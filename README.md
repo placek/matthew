@@ -4,7 +4,7 @@ Baza `egzegeza_mateusza.sqlite` przechowuje pełną egzegezę perykopa po
 perykopie. Zakres docelowy: **cała Ewangelia, Mt 1,1–28,20**, w sześćdziesięciu
 trzech perykopach. Stan dziś: maszyneria stoi, delimitacja jest zatwierdzona,
 **Wprowadzenie napisane** (7 sekcji, 21 podsekcji), opracowanych jest
-**trzynaście pierwszych perykop** (Mt 1,1–7,12, wszystkie w statusie `w_opracowaniu`).
+**czternaście pierwszych perykop** (Mt 1,1–7,29, wszystkie w statusie `w_opracowaniu`).
 Źródło samego tekstu (`db.sqlite`) jest kompletne.
 
 Repozytorium powstało na wzór `../john` wedle procedury z `NOWA_KSIEGA.md`.
@@ -254,13 +254,13 @@ Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 
 | # | Siglum | Tytuł | Plik danych | Status |
 |---|---|---|---|---|
-| 8 | Mt 4,17–25 | Początek nauczania i pierwsi uczniowie | `poczatek.json` | — |
-| 9 | Mt 5,1–16 | Błogosławieństwa, sól i światło | `blogoslawienstwa.json` | — |
-| 10 | Mt 5,17–48 | Wypełnienie Prawa i antytezy | `prawo.json` | — |
-| 11 | Mt 6,1–18 | Jałmużna, modlitwa Pańska i post | `sprawiedliwosc.json` | — |
-| 12 | Mt 6,19–34 | Skarb w niebie i troska o życie | `skarb.json` | — |
-| 13 | Mt 7,1–12 | Nie sądźcie; proście | `sad.json` | — |
-| 14 | Mt 7,13–29 | Ciasna brama, owoce i dom na skale | `brama.json` | — |
+| 8 | Mt 4,17–25 | Początek nauczania i pierwsi uczniowie | `poczatek.json` | w_opracowaniu |
+| 9 | Mt 5,1–16 | Błogosławieństwa, sól i światło | `blogoslawienstwa.json` | w_opracowaniu |
+| 10 | Mt 5,17–48 | Wypełnienie Prawa i antytezy | `prawo.json` | w_opracowaniu |
+| 11 | Mt 6,1–18 | Jałmużna, modlitwa Pańska i post | `sprawiedliwosc.json` | w_opracowaniu |
+| 12 | Mt 6,19–34 | Skarb w niebie i troska o życie | `skarb.json` | w_opracowaniu |
+| 13 | Mt 7,1–12 | Nie sądźcie; proście | `sad.json` | w_opracowaniu |
+| 14 | Mt 7,13–29 | Ciasna brama, owoce i dom na skale | `brama.json` | w_opracowaniu |
 | 15 | Mt 8,1–17 | Trędowaty, sługa setnika i teściowa Piotra | `uzdrowienia.json` | — |
 | 16 | Mt 8,18–27 | Koszt naśladowania i burza na jeziorze | `nasladowanie.json` | — |
 | 17 | Mt 8,28 – 9,8 | Opętani z Gadary i paralityk | `gadareni.json` | — |
