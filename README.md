@@ -261,7 +261,7 @@ Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 12 | Mt 6,19–34 | Skarb w niebie i troska o życie | `skarb.json` | w_opracowaniu |
 | 13 | Mt 7,1–12 | Nie sądźcie; proście | `sad.json` | w_opracowaniu |
 | 14 | Mt 7,13–29 | Ciasna brama, owoce i dom na skale | `brama.json` | w_opracowaniu |
-| 15 | Mt 8,1–17 | Trędowaty, sługa setnika i teściowa Piotra | `uzdrowienia.json` | — |
+| 15 | Mt 8,1–17 | Trędowaty, sługa setnika i teściowa Piotra | `uzdrowienia.json` | w_opracowaniu |
 | 16 | Mt 8,18–27 | Koszt naśladowania i burza na jeziorze | `nasladowanie.json` | — |
 | 17 | Mt 8,28 – 9,8 | Opętani z Gadary i paralityk | `gadareni.json` | — |
 | 18 | Mt 9,9–17 | Powołanie Mateusza, post i nowe wino | `mateusz.json` | — |
