@@ -264,7 +264,7 @@ Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 15 | Mt 8,1–17 | Trędowaty, sługa setnika i teściowa Piotra | `uzdrowienia.json` | w_opracowaniu |
 | 16 | Mt 8,18–27 | Koszt naśladowania i burza na jeziorze | `nasladowanie.json` | w_opracowaniu |
 | 17 | Mt 8,28 – 9,8 | Opętani z Gadary i paralityk | `gadareni.json` | w_opracowaniu |
-| 18 | Mt 9,9–17 | Powołanie Mateusza, post i nowe wino | `mateusz.json` | — |
+| 18 | Mt 9,9–17 | Powołanie Mateusza, post i nowe wino | `mateusz.json` | w_opracowaniu |
 | 19 | Mt 9,18–34 | Córka przełożonego, krwotok, niewidomi i niemy | `corka.json` | — |
 | 20 | Mt 9,35 – 10,15 | Żniwo, wybór Dwunastu i mowa misyjna | `zniwo.json` | — |
 | 21 | Mt 10,16–42 | Prześladowania, wyznanie i miecz | `przesladowania.json` | — |
