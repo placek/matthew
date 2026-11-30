@@ -275,7 +275,7 @@ Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 26 | Mt 13,1–23 | Przypowieść o siewcy i cel przypowieści | `siewca.json` | w_opracowaniu |
 | 27 | Mt 13,24–43 | Chwast, ziarno gorczycy i zaczyn | `chwast.json` | w_opracowaniu |
 | 28 | Mt 13,44–52 | Skarb, perła, sieć i nowe ze starym | `perla.json` | w_opracowaniu |
-| 29 | Mt 13,53 – 14,12 | Odrzucenie w Nazarecie i śmierć Chrzciciela | `nazaret.json` | — |
+| 29 | Mt 13,53 – 14,12 | Odrzucenie w Nazarecie i śmierć Chrzciciela | `nazaret.json` | w_opracowaniu |
 | 30 | Mt 14,13–21 | Rozmnożenie chlebów | `rozmnozenie.json` | — |
 | 31 | Mt 14,22–36 | Kroczenie po jeziorze | `chodzenie.json` | — |
 | 32 | Mt 15,1–20 | Tradycja starszych i to, co czyni nieczystym | `tradycja.json` | — |

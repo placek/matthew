@@ -38,7 +38,8 @@ SOURCES = tools/egzegeza_mateusza_build.py data/schema.sql \
           data/beelzebul.json \
           data/siewca.json \
           data/chwast.json \
-          data/perla.json
+          data/perla.json \
+          data/nazaret.json
 BUILD   = tools/egzegeza_mateusza_build.py
 APP     = browser/app.py
 EXPORT  = tools/export_pericope.py
