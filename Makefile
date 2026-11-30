@@ -40,7 +40,8 @@ SOURCES = tools/egzegeza_mateusza_build.py data/schema.sql \
           data/chwast.json \
           data/perla.json \
           data/nazaret.json \
-          data/rozmnozenie.json
+          data/rozmnozenie.json \
+          data/chodzenie.json
 BUILD   = tools/egzegeza_mateusza_build.py
 APP     = browser/app.py
 EXPORT  = tools/export_pericope.py

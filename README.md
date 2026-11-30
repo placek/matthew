@@ -277,7 +277,7 @@ Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 28 | Mt 13,44–52 | Skarb, perła, sieć i nowe ze starym | `perla.json` | w_opracowaniu |
 | 29 | Mt 13,53 – 14,12 | Odrzucenie w Nazarecie i śmierć Chrzciciela | `nazaret.json` | w_opracowaniu |
 | 30 | Mt 14,13–21 | Rozmnożenie chlebów | `rozmnozenie.json` | w_opracowaniu |
-| 31 | Mt 14,22–36 | Kroczenie po jeziorze | `chodzenie.json` | — |
+| 31 | Mt 14,22–36 | Kroczenie po jeziorze | `chodzenie.json` | w_opracowaniu |
 | 32 | Mt 15,1–20 | Tradycja starszych i to, co czyni nieczystym | `tradycja.json` | — |
 | 33 | Mt 15,21–39 | Kananejka i drugie rozmnożenie | `kananejka.json` | — |
 | 34 | Mt 16,1–12 | Żądanie znaku i kwas faryzeuszów | `znak.json` | — |
