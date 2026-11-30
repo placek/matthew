@@ -279,7 +279,7 @@ Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 30 | Mt 14,13–21 | Rozmnożenie chlebów | `rozmnozenie.json` | w_opracowaniu |
 | 31 | Mt 14,22–36 | Kroczenie po jeziorze | `chodzenie.json` | w_opracowaniu |
 | 32 | Mt 15,1–20 | Tradycja starszych i to, co czyni nieczystym | `tradycja.json` | w_opracowaniu |
-| 33 | Mt 15,21–39 | Kananejka i drugie rozmnożenie | `kananejka.json` | — |
+| 33 | Mt 15,21–39 | Kananejka i drugie rozmnożenie | `kananejka.json` | w_opracowaniu |
 | 34 | Mt 16,1–12 | Żądanie znaku i kwas faryzeuszów | `znak.json` | — |
 | 35 | Mt 16,13–20 | Wyznanie Piotra w Cezarei Filipowej | `cezarea.json` | — |
 
