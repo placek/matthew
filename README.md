@@ -274,7 +274,7 @@ Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 25 | Mt 12,22–50 | Beelzebul, znak Jonasza i prawdziwa rodzina | `beelzebul.json` | w_opracowaniu |
 | 26 | Mt 13,1–23 | Przypowieść o siewcy i cel przypowieści | `siewca.json` | w_opracowaniu |
 | 27 | Mt 13,24–43 | Chwast, ziarno gorczycy i zaczyn | `chwast.json` | w_opracowaniu |
-| 28 | Mt 13,44–52 | Skarb, perła, sieć i nowe ze starym | `perla.json` | — |
+| 28 | Mt 13,44–52 | Skarb, perła, sieć i nowe ze starym | `perla.json` | w_opracowaniu |
 | 29 | Mt 13,53 – 14,12 | Odrzucenie w Nazarecie i śmierć Chrzciciela | `nazaret.json` | — |
 | 30 | Mt 14,13–21 | Rozmnożenie chlebów | `rozmnozenie.json` | — |
 | 31 | Mt 14,22–36 | Kroczenie po jeziorze | `chodzenie.json` | — |
