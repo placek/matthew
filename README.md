@@ -276,7 +276,7 @@ Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 27 | Mt 13,24–43 | Chwast, ziarno gorczycy i zaczyn | `chwast.json` | w_opracowaniu |
 | 28 | Mt 13,44–52 | Skarb, perła, sieć i nowe ze starym | `perla.json` | w_opracowaniu |
 | 29 | Mt 13,53 – 14,12 | Odrzucenie w Nazarecie i śmierć Chrzciciela | `nazaret.json` | w_opracowaniu |
-| 30 | Mt 14,13–21 | Rozmnożenie chlebów | `rozmnozenie.json` | — |
+| 30 | Mt 14,13–21 | Rozmnożenie chlebów | `rozmnozenie.json` | w_opracowaniu |
 | 31 | Mt 14,22–36 | Kroczenie po jeziorze | `chodzenie.json` | — |
 | 32 | Mt 15,1–20 | Tradycja starszych i to, co czyni nieczystym | `tradycja.json` | — |
 | 33 | Mt 15,21–39 | Kananejka i drugie rozmnożenie | `kananejka.json` | — |
