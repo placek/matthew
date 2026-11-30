@@ -268,7 +268,7 @@ Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 19 | Mt 9,18–34 | Córka przełożonego, krwotok, niewidomi i niemy | `corka.json` | w_opracowaniu |
 | 20 | Mt 9,35 – 10,15 | Żniwo, wybór Dwunastu i mowa misyjna | `zniwo.json` | w_opracowaniu |
 | 21 | Mt 10,16–42 | Prześladowania, wyznanie i miecz | `przesladowania.json` | w_opracowaniu |
-| 22 | Mt 11,1–19 | Posłowie Chrzciciela i świadectwo o nim | `poslowie.json` | — |
+| 22 | Mt 11,1–19 | Posłowie Chrzciciela i świadectwo o nim | `poslowie.json` | w_opracowaniu |
 | 23 | Mt 11,20–30 | Biada miastom i jarzmo łagodne | `jarzmo.json` | — |
 | 24 | Mt 12,1–21 | Spory o szabat i Sługa Pański | `szabat.json` | — |
 | 25 | Mt 12,22–50 | Beelzebul, znak Jonasza i prawdziwa rodzina | `beelzebul.json` | — |
