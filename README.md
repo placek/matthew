@@ -271,7 +271,7 @@ Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 22 | Mt 11,1–19 | Posłowie Chrzciciela i świadectwo o nim | `poslowie.json` | w_opracowaniu |
 | 23 | Mt 11,20–30 | Biada miastom i jarzmo łagodne | `jarzmo.json` | w_opracowaniu |
 | 24 | Mt 12,1–21 | Spory o szabat i Sługa Pański | `szabat.json` | w_opracowaniu |
-| 25 | Mt 12,22–50 | Beelzebul, znak Jonasza i prawdziwa rodzina | `beelzebul.json` | — |
+| 25 | Mt 12,22–50 | Beelzebul, znak Jonasza i prawdziwa rodzina | `beelzebul.json` | w_opracowaniu |
 | 26 | Mt 13,1–23 | Przypowieść o siewcy i cel przypowieści | `siewca.json` | — |
 | 27 | Mt 13,24–43 | Chwast, ziarno gorczycy i zaczyn | `chwast.json` | — |
 | 28 | Mt 13,44–52 | Skarb, perła, sieć i nowe ze starym | `perla.json` | — |
