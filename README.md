@@ -266,7 +266,7 @@ Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 17 | Mt 8,28 – 9,8 | Opętani z Gadary i paralityk | `gadareni.json` | w_opracowaniu |
 | 18 | Mt 9,9–17 | Powołanie Mateusza, post i nowe wino | `mateusz.json` | w_opracowaniu |
 | 19 | Mt 9,18–34 | Córka przełożonego, krwotok, niewidomi i niemy | `corka.json` | w_opracowaniu |
-| 20 | Mt 9,35 – 10,15 | Żniwo, wybór Dwunastu i mowa misyjna | `zniwo.json` | — |
+| 20 | Mt 9,35 – 10,15 | Żniwo, wybór Dwunastu i mowa misyjna | `zniwo.json` | w_opracowaniu |
 | 21 | Mt 10,16–42 | Prześladowania, wyznanie i miecz | `przesladowania.json` | — |
 | 22 | Mt 11,1–19 | Posłowie Chrzciciela i świadectwo o nim | `poslowie.json` | — |
 | 23 | Mt 11,20–30 | Biada miastom i jarzmo łagodne | `jarzmo.json` | — |
