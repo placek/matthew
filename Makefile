@@ -34,7 +34,7 @@ SOURCES = tools/egzegeza_mateusza_build.py data/schema.sql \
           data/nasladowanie.json data/gadareni.json \
           data/mateusz.json data/corka.json \
           data/zniwo.json data/przesladowania.json \
-          data/poslowie.json data/jarzmo.json
+          data/poslowie.json data/jarzmo.json data/szabat.json
 BUILD   = tools/egzegeza_mateusza_build.py
 APP     = browser/app.py
 EXPORT  = tools/export_pericope.py
