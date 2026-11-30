@@ -1,0 +1,3121 @@
+{
+ "books": [
+  [
+   "Jon",
+   "Księga Jonasza",
+   "ST",
+   38
+  ],
+  [
+   "Na",
+   "Księga Nahuma",
+   "ST",
+   40
+  ]
+ ],
+ "verses": {
+  "chapter": 8,
+  "items": [
+   [
+    18,
+    "Ἰδὼν δὲ ὁ Ἰησοῦς ὄχλον περὶ αὐτὸν ἐκέλευσεν ἀπελθεῖν εἰς τὸ πέραν.",
+    "Zobaczywszy zaś Jezus tłum wokół siebie, kazał odpłynąć na drugi brzeg."
+   ],
+   [
+    19,
+    "καὶ προσελθὼν εἷς γραμματεὺς εἶπεν αὐτῷ· διδάσκαλε, ἀκολουθήσω σοι ὅπου ἐὰν ἀπέρχῃ.",
+    "I podszedłszy jeden uczony w Piśmie powiedział mu: Nauczycielu, pójdę za tobą, gdziekolwiek odejdziesz."
+   ],
+   [
+    20,
+    "καὶ λέγει αὐτῷ ὁ Ἰησοῦς· αἱ ἀλώπεκες φωλεοὺς ἔχουσιν καὶ τὰ πετεινὰ τοῦ οὐρανοῦ κατασκηνώσεις, ὁ δὲ υἱὸς τοῦ ἀνθρώπου οὐκ ἔχει ποῦ τὴν κεφαλὴν κλίνῃ.",
+    "I mówi mu Jezus: Lisy mają nory, a ptaki nieba legowiska, Syn zaś Człowieka nie ma gdzie głowy skłonić."
+   ],
+   [
+    21,
+    "ἕτερος δὲ τῶν μαθητῶν [αὐτοῦ] εἶπεν αὐτῷ· κύριε, ἐπίτρεψόν μοι πρῶτον ἀπελθεῖν καὶ θάψαι τὸν πατέρα μου.",
+    "Inny zaś z uczniów [jego] powiedział mu: Panie, pozwól mi najpierw odejść i pogrzebać ojca mego."
+   ],
+   [
+    22,
+    "ὁ δὲ Ἰησοῦς λέγει αὐτῷ· ἀκολούθει μοι καὶ ἄφες τοὺς νεκροὺς θάψαι τοὺς ἑαυτῶν νεκρούς.",
+    "Jezus zaś mówi mu: Pójdź za mną i pozwól umarłym pogrzebać swoich umarłych."
+   ],
+   [
+    23,
+    "Καὶ ἐμβάντι αὐτῷ εἰς τὸ πλοῖον ἠκολούθησαν αὐτῷ οἱ μαθηταὶ αὐτοῦ.",
+    "A gdy wszedł do łodzi, poszli za nim uczniowie jego."
+   ],
+   [
+    24,
+    "καὶ ἰδοὺ σεισμὸς μέγας ἐγένετο ἐν τῇ θαλάσσῃ, ὥστε τὸ πλοῖον καλύπτεσθαι ὑπὸ τῶν κυμάτων, αὐτὸς δὲ ἐκάθευδεν.",
+    "I oto wstrząs wielki stał się na morzu, tak że łódź była przykrywana falami; on zaś spał."
+   ],
+   [
+    25,
+    "καὶ προσελθόντες ἤγειραν αὐτὸν λέγοντες· κύριε, σῶσον, ἀπολλύμεθα.",
+    "I podszedłszy, obudzili go, mówiąc: Panie, ratuj, giniemy."
+   ],
+   [
+    26,
+    "καὶ λέγει αὐτοῖς· τί δειλοί ἐστε, ὀλιγόπιστοι; τότε ἐγερθεὶς ἐπετίμησεν τοῖς ἀνέμοις καὶ τῇ θαλάσσῃ, καὶ ἐγένετο γαλήνη μεγάλη.",
+    "I mówi im: Czemu jesteście lękliwi, małej wiary? Wtedy wstawszy, skarcił wiatry i morze, i stała się cisza wielka."
+   ],
+   [
+    27,
+    "οἱ δὲ ἄνθρωποι ἐθαύμασαν λέγοντες· ποταπός ἐστιν οὗτος ὅτι καὶ οἱ ἄνεμοι καὶ ἡ θάλασσα αὐτῷ ὑπακούουσιν;",
+    "Ludzie zaś zdziwili się, mówiąc: Kimże jest ten, że i wiatry, i morze są mu posłuszne?"
+   ]
+  ]
+ },
+ "lexemes": [
+  [
+   "κελεύω",
+   "keleuo",
+   "czasownik",
+   "rozkazywać — u Mateusza siedem wystąpień i wszystkie dotyczą rozporządzenia o czyjejś osobie albo ciele: Jezus każe odpłynąć (8,18) i każe tłumom usiąść (14,19), Herod każe dać głowę Chrzciciela (14,9), Piotr prosi, by Jezus rozkazał mu przyjść po wodzie (14,28), pan każe sprzedać nieoddającego długu (18,25), Piłat każe wydać ciało (27,58) i zabezpieczyć grób (27,64). Czasownik należy do rejestru władzy wykonawczej, nie do nauczania"
+  ],
+  [
+   "πέραν",
+   "peran",
+   "przysłówek",
+   "na drugą stronę, za (wodę) — u Mateusza siedem wystąpień, wszystkie związane z jeziorem albo z Jordanem: kraina za Jordanem w przytoczeniu Izajasza (4,15), tłumy z tamtej strony (4,25), dwie przeprawy w rozdziale ósmym (8,18.28), odesłanie uczniów na drugi brzeg po rozmnożeniu chlebów (14,22), przybycie na drugi brzeg bez chlebów (16,5) i wyruszenie do Judei za Jordan (19,1). Słowo wyznacza u Mateusza granicę: po tamtej stronie mieszkają poganie"
+  ],
+  [
+   "ἀπέρχομαι",
+   "aperchomai",
+   "czasownik",
+   "odejść, odpłynąć — w tej perykopie trzy razy, i to w trzech różnych ustach: Jezus każe odpłynąć (8,18), uczony w Piśmie obiecuje iść, gdziekolwiek Jezus odejdzie (8,19), a uczeń prosi, by wolno mu było odejść i pogrzebać ojca (8,21). To samo słowo opisuje więc przeprawę, naśladowanie i odłożenie naśladowania"
+  ],
+  [
+   "διδάσκαλος",
+   "didaskalos",
+   "rzeczownik",
+   "nauczyciel — u Mateusza dwanaście wystąpień, a rozkład jest u niego regułą, nie przypadkiem: w wołaczu διδάσκαλε zwracają się do Jezusa wyłącznie ludzie z zewnątrz i przeciwnicy — uczony w Piśmie (8,19), faryzeusze (9,11), uczeni i faryzeusze żądający znaku (12,38), bogaty młodzieniec (19,16), wysłannicy Herodian (22,16), saduceusze (22,24) i uczony pytający o największe przykazanie (22,36). Uczniowie mówią do niego κύριε. W 23,8 Jezus zabrania nazywać się nauczycielem, bo jeden jest ich nauczyciel"
+  ],
+  [
+   "γραμματεύς",
+   "grammateus",
+   "rzeczownik",
+   "uczony w Piśmie — w tej perykopie w wierszu dziewiętnastym, w scenie jedynej w swoim rodzaju: tylko tutaj uczony w Piśmie chce iść za Jezusem. Dwa wiersze przed Kazaniem zamknięto uwagą, że nauczał nie jak uczeni w Piśmie (7,29), a w 13,52 pojawi się uczony w Piśmie uczyniony uczniem królestwa, wyjmujący ze skarbca nowe i stare. Trzy miejsca na trzy stosunki: przeciwieństwo, oferta i przyswojenie"
+  ],
+  [
+   "ἀλώπηξ",
+   "alopex",
+   "rzeczownik",
+   "lis — u Mateusza jedyne wystąpienie, w 8,20. Lis kopie nory w ziemi i w literaturze rabinicznej bywa obrazem przebiegłości albo małości wobec lwa; u Łukasza 13,32 Jezus nazywa lisem Heroda. W tym wierszu nie ma jednak żadnej oceny zwierzęcia: lis i ptak przywołani są wyłącznie jako posiadacze stałego miejsca"
+  ],
+  [
+   "φωλεός",
+   "foleos",
+   "rzeczownik",
+   "nora, legowisko — w całym Nowym Testamencie tylko w Mt 8,20 i w paraleli Łk 9,58. Rzeczownik nazywa jamę wykopaną, miejsce stałe i własne, przeciwstawione temu, czego Syn Człowieka nie ma"
+  ],
+  [
+   "κατασκήνωσις",
+   "kataskenosis",
+   "rzeczownik",
+   "legowisko, miejsce rozbicia namiotu — u Mateusza jedyne wystąpienie, w 8,20. Rzeczownik jest urobiony od κατασκηνόω, czasownika rozbijania namiotu, który u Mateusza wraca w 13,32: ptaki nieba przychodzą i zamieszkują w gałęziach drzewa wyrosłego z ziarna gorczycy. Ptak ma więc u niego miejsce dwa razy — raz w tej skardze, raz w królestwie"
+  ],
+  [
+   "κλίνω",
+   "klino",
+   "czasownik",
+   "skłaniać, nachylać — u Mateusza jedyne wystąpienie, w 8,20, w zwrocie o braku miejsca na skłonienie głowy. Zwrot nie mówi o bezdomności jako nędzy, lecz o braku stałego legowiska: gdzie się skłania głowę, tam się mieszka"
+  ],
+  [
+   "ἕτερος",
+   "heteros",
+   "zaimek",
+   "inny, drugi (innego rodzaju) — u Mateusza dziesięć wystąpień, w tym dwa o dwóch panach, których nie można kochać razem (6,24). W 8,21 stoi wobec εἷς γραμματεύς z wiersza dziewiętnastego i nie znaczy po prostu następny: wskazuje drugiego, odmiennego od pierwszego. Przy tym Mateusz nazywa go jednym z uczniów, czego o uczonym w Piśmie nie powiedział"
+  ],
+  [
+   "ἐπιτρέπω",
+   "epitrepo",
+   "czasownik",
+   "pozwolić, zezwolić — u Mateusza dwa wystąpienia i oba dotyczą ustępstwa wobec okoliczności: uczeń prosi o pozwolenie na pogrzeb ojca (8,21), a Mojżesz pozwolił odprawiać żony ze względu na zatwardziałość serc (19,8). Tylko te dwie prośby o pozwolenie Mateusz tak nazywa, i jedna zostaje odrzucona, druga nazwana ustępstwem"
+  ],
+  [
+   "θάπτω",
+   "thapto",
+   "czasownik",
+   "pogrzebać — u Mateusza trzy wystąpienia: dwa w wierszach dwudziestym pierwszym i dwudziestym drugim oraz jedno o Chrzcicielu, którego ciało pogrzebali jego uczniowie (14,12). Jedyny pogrzeb, który w tej Ewangelii faktycznie się odbywa, jest więc pogrzebem dokonanym przez uczniów, i to uczniów kogoś innego"
+  ],
+  [
+   "νεκρός",
+   "nekros",
+   "przymiotnik",
+   "martwy, umarły — u Mateusza dwanaście wystąpień, a dwa z nich stoją w jednym zdaniu (8,22), w dwóch różnych znaczeniach: pierwsze jest przenośne, drugie dosłowne. Dalej słowo oznacza umarłych, których uczniowie mają wskrzeszać (10,8; 11,5), zmartwychwstanie Chrzciciela w rozumieniu Heroda (14,2), zmartwychwstanie Jezusa (17,9; 27,64; 28,7) i zmarłych w grobach (23,27)"
+  ],
+  [
+   "ἐμβαίνω",
+   "embaino",
+   "czasownik",
+   "wejść (do łodzi) — u Mateusza pięć wystąpień i zawsze o wejściu na pokład (8,23; 9,1; 13,2; 14,22; 15,39). Czasownik należy do słownictwa jeziora i w 8,23 wprowadza scenę, w której wejście do łodzi jest u Mateusza aktem naśladowania: uczniowie poszli za nim do łodzi"
+  ],
+  [
+   "σεισμός",
+   "seismos",
+   "rzeczownik",
+   "wstrząs, trzęsienie — u Mateusza cztery wystąpienia i wszystkie poza tym jednym dotyczą wstrząsu eschatologicznego albo paschalnego: trzęsienia ziemi w bólach rodzenia nowego czasu (24,7), trzęsienie przy śmierci Jezusa, po którym setnik wyznaje Syna Bożego (27,54), i trzęsienie przy grobie, gdy anioł odwala kamień (28,2). Marek nazywa burzę λαῖλαψ ἀνέμου (nawałnicą wiatru, Mk 4,37), Mateusz pisze σεισμὸς μέγας — i dokładnie tę samą parę słów powtórzy w 28,2"
+  ],
+  [
+   "καλύπτω",
+   "kalypto",
+   "czasownik",
+   "zakrywać — u Mateusza dwa wystąpienia: łódź jest zakrywana falami (8,24) i nie ma nic zakrytego, co nie zostanie odkryte (10,26). Bezokolicznik strony biernej po ὥστε opisuje w 8,24 skutek trwający, a nie jednorazowy: łódź znikała pod wodą kolejno"
+  ],
+  [
+   "κῦμα",
+   "kyma",
+   "rzeczownik",
+   "fala — u Mateusza dwa wystąpienia i oba w scenach na jeziorze: tu zakrywają łódź (8,24), a w 14,24 łódź jest przez nie dręczona tym samym czasownikiem, którym opisano chłopca setnika (βασανιζόμενον). Dwie burze tej Ewangelii mają więc wspólne słownictwo, choć kończą się inaczej: raz Jezus karci morze, raz idzie po nim"
+  ],
+  [
+   "καθεύδω",
+   "katheudo",
+   "czasownik",
+   "spać — u Mateusza siedem wystąpień, a ich zestawienie jest samo w sobie wykładem: Jezus śpi w burzy (8,24), dziewczynka nie umarła, lecz śpi (9,24), nieprzyjaciel sieje chwast, gdy ludzie śpią (13,25), dziewice zasypiają w oczekiwaniu (25,5), a uczniowie zasypiają w Getsemani trzy razy (26,40.43.45). Jedyny sen, który w tej księdze nie jest zaniedbaniem, jest snem w łodzi"
+  ],
+  [
+   "δειλός",
+   "deilos",
+   "przymiotnik",
+   "lękliwy, tchórzliwy — u Mateusza jedyne wystąpienie, w 8,26. Przymiotnik nie znaczy po prostu bojący się: oznacza człowieka ulegającego lękowi wbrew temu, co wie. W Ap 21,8 δειλοί otwierają listę wyłączonych z miasta, a w Pwt 20,8 lękliwy ma wrócić z pola walki, żeby nie udzielił lęku innym"
+  ],
+  [
+   "ἐπιτιμάω",
+   "epitimao",
+   "czasownik",
+   "skarcić, zgromić, nakazać z naganą — u Mateusza sześć wystąpień i poza tym jednym dotyczą ludzi albo ducha: Jezus karci uzdrowionych, by go nie rozgłaszali (12,16), Piotr karci Jezusa za zapowiedź męki, a potem sam zostaje skarcony (16,22), Jezus karci demona przy epileptyku (17,18), uczniowie karcą dzieci (19,13) i tłum karci niewidomych (20,31). Skarcenie morza jest więc u Mateusza czynnością, jaką w innych miejscach wykonuje się wobec osób, a w Septuagincie wobec morza wykonuje ją Bóg: ἐπετίμησεν τῇ ἐρυθρᾷ θαλάσσῃ (skarcił Morze Czerwone, Ps 105,9 LXX)"
+  ],
+  [
+   "γαλήνη",
+   "galene",
+   "rzeczownik",
+   "cisza morska, flauta — u Mateusza jedyne wystąpienie, w 8,26, z przymiotnikiem wielka. Para σεισμὸς μέγας — γαλήνη μεγάλη obejmuje scenę klamrą z jednego przymiotnika: wielkość wstrząsu zostaje zrównana wielkością ciszy"
+  ],
+  [
+   "ποταπός",
+   "potapos",
+   "zaimek",
+   "jakiego rodzaju, jakiż — u Mateusza jedyne wystąpienie, w 8,27. Zaimek pyta nie o imię ani o godność, lecz o rodzaj: jakiego rodzaju jest ten. Marek ma w tym miejscu τίς ἄρα οὗτός ἐστιν (kim więc on jest, Mk 4,41); Mateuszowe pytanie jest przez to bardziej o naturę niż o tożsamość"
+  ],
+  [
+   "ὑπακούω",
+   "hypakouo",
+   "czasownik",
+   "być posłusznym, słuchać — u Mateusza jedyne wystąpienie, w 8,27, i to o wiatrach i morzu. Czasownik jest złożeniem ze słuchania i opisuje posłuszeństwo podwładnego; w tej księdze nie pada o żadnym człowieku. Posłuszne okazują się u Mateusza tylko żywioły"
+  ],
+  [
+   "γίνομαι",
+   "ginomai",
+   "czasownik",
+   "stawać się, dziać się — w tej perykopie dwa razy i w dwóch wierszach, które się nawzajem odwołują: stał się wstrząs wielki (8,24) i stała się cisza wielka (8,26). Czasownik jest u Mateusza słowem zdarzenia bez nazwanego sprawcy i tym samym, które niesie formułę domknięcia pięciu mów — καὶ ἐγένετο ὅτε ἐτέλεσεν (7,28; 11,1; 13,53; 19,1; 26,1) — oraz zdanie o wstrząsie przy grobie (28,2)"
+  ]
+ ],
+ "semitic": [
+  [
+   "בַּר אֱנָשׁ",
+   "bar enasz",
+   "aram",
+   "syn człowieka — aramejski zwrot z Dn 7,13, gdzie ktoś jak syn człowieka przychodzi na obłokach do Przedwiecznego i otrzymuje władzę, chwałę i królestwo. W aramejszczyźnie potocznej wyrażenie znaczy po prostu człowiek albo ktoś, i ta dwuznaczność jest nieusuwalna: tytuł brzmi zarazem jak omowa własnej osoby i jak sygnał z wizji Daniela. Mateusz używa go w formie z podwójnym rodzajnikiem — ὁ υἱὸς τοῦ ἀνθρώπου — co omowę potoczną wyklucza i wskazuje osobę określoną"
+  ],
+  [
+   "קָבַר",
+   "qabar",
+   "hbr",
+   "pogrzebać — czasownik obowiązku, który w judaizmie Drugiej Świątyni należał do najcięższych powinności synowskich. Tobiasz poleca synowi pogrzebanie siebie i matki jako pierwszy nakaz testamentu (Tb 4,3–4), a grzebanie zmarłych jest u niego aktem sprawiedliwości wartym narażenia życia (Tb 1,17–19; 2,3–8). Dlatego prośba z Mt 8,21 nie jest wymówką, lecz powołaniem się na przykazanie"
+  ],
+  [
+   "מֵת",
+   "met",
+   "hbr",
+   "umarły — rzeczownik i imiesłów od מוּת (umrzeć). Kontakt z umarłym czyni nieczystym na siedem dni (Lb 19,11–16), a od tego zakazu wolny jest tylko kapłan wobec najbliższej rodziny (Kpł 21,1–3), arcykapłan i nazirejczyk zaś nie wolno im zbliżyć się nawet do ojca i matki (Kpł 21,11; Lb 6,6–7). Odpowiedź z Mt 8,22 stawia idącego za Jezusem w położeniu ściślejszym niż kapłańskie"
+  ],
+  [
+   "גָּעַר",
+   "gaar",
+   "hbr",
+   "zgromić, skarcić — czasownik, którym Pismo opisuje Boże rozporządzenie wobec morza i chaosu: zgromił Morze Czerwone i wyschło (Ps 106,9), gromi morze i je wysusza (Na 1,4), od zgromienia Pańskiego odsłoniły się łożyska wód (Ps 18,16). Septuaginta tłumaczy go przez ἐπιτιμάω, dokładnie ten czasownik, który stoi w Mt 8,26. Skarcenie morza jest więc w Pismach czynnością zastrzeżoną Bogu"
+  ],
+  [
+   "יָם",
+   "jam",
+   "hbr",
+   "morze — w poezji biblijnej nie tylko akwen, lecz moc oporu wobec Boga, pokonana przy stworzeniu i przy wyjściu: rozbiłeś głowy smoków na wodach (Ps 74,13), czy nie tyś wysuszył morze (Iz 51,9–10), zamknąłeś morze wrotami (Hi 38,8–11). Pytanie z Mt 8,27 o kogoś, komu morze jest posłuszne, należy do tego rejestru i w nim ma jedną możliwą odpowiedź"
+  ],
+  [
+   "תְּהוֹם",
+   "tehom",
+   "hbr",
+   "głębina, otchłań wodna — w Rdz 1,2 ciemność nad obliczem głębiny, nad którą unosi się רוּחַ (ruach, duch albo wiatr) Boży. Para wiatru i wód otwiera Pismo i w Mt 8,26–27 wraca jako para skarconych: τοῖς ἀνέμοις καὶ τῇ θαλάσσῃ (wiatrom i morzu)"
+  ],
+  [
+   "רוּחַ",
+   "ruach",
+   "hbr",
+   "wiatr, tchnienie, duch — jedno słowo hebrajskie na trzy rzeczy, które greka rozdziela na ἄνεμος i πνεῦμα. Dlatego skarcenie wiatrów w Mt 8,26 brzmi w uchu semickim bliżej skarcenia duchów, które Mateusz opisał dwanaście wierszy wcześniej (8,16) i opisze dwa wiersze dalej (8,28–32), niż brzmi po grecku"
+  ]
+ ],
+ "lexeme_semitic": [
+  [
+   "ἐπιτιμάω",
+   "gaar",
+   "Grecki czasownik jest w Septuagincie stałym odpowiednikiem hebrajskiego גָּעַר, a ten opisuje Boże gromienie morza (Ps 106,9; Na 1,4; Ps 18,16). Mt 8,26 używa więc o Jezusie czasownika, który w Pismach ma tylko jednego sprawcę."
+  ],
+  [
+   "θάλασσα",
+   "jam",
+   "Hebrajskie יָם niesie w poezji biblijnej znaczenie mocy oporu wobec Boga, poskromionej przy stworzeniu i przy wyjściu. Pytanie o kogoś, komu morze jest posłuszne (Mt 8,27), należy do tego rejestru."
+  ],
+  [
+   "ἄνεμος",
+   "ruach",
+   "Hebrajskie רוּחַ znaczy i wiatr, i ducha, więc skarcenie wiatrów brzmi w uchu semickim blisko skarcenia duchów z Mt 8,16. Grecki rozdział na ἄνεμος i πνεῦμα tę bliskość zaciera."
+  ],
+  [
+   "θάπτω",
+   "qabar",
+   "Pogrzebanie ojca było w judaizmie Drugiej Świątyni powinnością synowską pierwszego rzędu (Tb 4,3–4), więc prośba z Mt 8,21 powołuje się na przykazanie, a nie na wygodę."
+  ],
+  [
+   "νεκρός",
+   "met",
+   "Kontakt z umarłym czyni nieczystym na siedem dni (Lb 19,11–16), a wyjątek mają tylko kapłan wobec najbliższych oraz — w stronę odwrotną — arcykapłan i nazirejczyk, którym nie wolno zbliżyć się nawet do ojca (Kpł 21,11; Lb 6,6–7). Mt 8,22 stawia ucznia po tej surowszej stronie."
+  ]
+ ],
+ "occurrences": [
+  [
+   "ὄχλος",
+   18,
+   "ὄχλον"
+  ],
+  [
+   "κελεύω",
+   18,
+   "ἐκέλευσεν"
+  ],
+  [
+   "ἀπέρχομαι",
+   18,
+   "ἀπελθεῖν"
+  ],
+  [
+   "πέραν",
+   18,
+   "πέραν"
+  ],
+  [
+   "προσέρχομαι",
+   19,
+   "προσελθών"
+  ],
+  [
+   "γραμματεύς",
+   19,
+   "γραμματεύς"
+  ],
+  [
+   "διδάσκαλος",
+   19,
+   "διδάσκαλε"
+  ],
+  [
+   "ἀκολουθέω",
+   19,
+   "ἀκολουθήσω"
+  ],
+  [
+   "ἀπέρχομαι",
+   19,
+   "ἀπέρχῃ"
+  ],
+  [
+   "ἀλώπηξ",
+   20,
+   "ἀλώπεκες"
+  ],
+  [
+   "φωλεός",
+   20,
+   "φωλεούς"
+  ],
+  [
+   "πετεινόν",
+   20,
+   "πετεινά"
+  ],
+  [
+   "οὐρανός",
+   20,
+   "οὐρανοῦ"
+  ],
+  [
+   "κατασκήνωσις",
+   20,
+   "κατασκηνώσεις"
+  ],
+  [
+   "υἱός",
+   20,
+   "υἱός"
+  ],
+  [
+   "ἄνθρωπος",
+   20,
+   "ἀνθρώπου"
+  ],
+  [
+   "κεφαλή",
+   20,
+   "κεφαλήν"
+  ],
+  [
+   "κλίνω",
+   20,
+   "κλίνῃ"
+  ],
+  [
+   "ἕτερος",
+   21,
+   "ἕτερος"
+  ],
+  [
+   "μαθητής",
+   21,
+   "μαθητῶν"
+  ],
+  [
+   "κύριος",
+   21,
+   "κύριε"
+  ],
+  [
+   "ἐπιτρέπω",
+   21,
+   "ἐπίτρεψον"
+  ],
+  [
+   "πρῶτον",
+   21,
+   "πρῶτον"
+  ],
+  [
+   "ἀπέρχομαι",
+   21,
+   "ἀπελθεῖν"
+  ],
+  [
+   "θάπτω",
+   21,
+   "θάψαι"
+  ],
+  [
+   "πατήρ",
+   21,
+   "πατέρα"
+  ],
+  [
+   "ἀκολουθέω",
+   22,
+   "ἀκολούθει"
+  ],
+  [
+   "ἀφίημι",
+   22,
+   "ἄφες"
+  ],
+  [
+   "νεκρός",
+   22,
+   "νεκρούς"
+  ],
+  [
+   "θάπτω",
+   22,
+   "θάψαι"
+  ],
+  [
+   "ἐμβαίνω",
+   23,
+   "ἐμβάντι"
+  ],
+  [
+   "πλοῖον",
+   23,
+   "πλοῖον"
+  ],
+  [
+   "ἀκολουθέω",
+   23,
+   "ἠκολούθησαν"
+  ],
+  [
+   "μαθητής",
+   23,
+   "μαθηταί"
+  ],
+  [
+   "ἰδού",
+   24,
+   "ἰδού"
+  ],
+  [
+   "σεισμός",
+   24,
+   "σεισμός"
+  ],
+  [
+   "γίνομαι",
+   24,
+   "ἐγένετο"
+  ],
+  [
+   "θάλασσα",
+   24,
+   "θαλάσσῃ"
+  ],
+  [
+   "πλοῖον",
+   24,
+   "πλοῖον"
+  ],
+  [
+   "καλύπτω",
+   24,
+   "καλύπτεσθαι"
+  ],
+  [
+   "κῦμα",
+   24,
+   "κυμάτων"
+  ],
+  [
+   "καθεύδω",
+   24,
+   "ἐκάθευδεν"
+  ],
+  [
+   "προσέρχομαι",
+   25,
+   "προσελθόντες"
+  ],
+  [
+   "ἐγείρω",
+   25,
+   "ἤγειραν"
+  ],
+  [
+   "κύριος",
+   25,
+   "κύριε"
+  ],
+  [
+   "σῴζω",
+   25,
+   "σῶσον"
+  ],
+  [
+   "ἀπόλλυμι",
+   25,
+   "ἀπολλύμεθα"
+  ],
+  [
+   "δειλός",
+   26,
+   "δειλοί"
+  ],
+  [
+   "ὀλιγόπιστος",
+   26,
+   "ὀλιγόπιστοι"
+  ],
+  [
+   "ἐγείρω",
+   26,
+   "ἐγερθείς"
+  ],
+  [
+   "ἐπιτιμάω",
+   26,
+   "ἐπετίμησεν"
+  ],
+  [
+   "ἄνεμος",
+   26,
+   "ἀνέμοις"
+  ],
+  [
+   "θάλασσα",
+   26,
+   "θαλάσσῃ"
+  ],
+  [
+   "γαλήνη",
+   26,
+   "γαλήνη"
+  ],
+  [
+   "ἄνθρωπος",
+   27,
+   "ἄνθρωποι"
+  ],
+  [
+   "θαυμάζω",
+   27,
+   "ἐθαύμασαν"
+  ],
+  [
+   "ποταπός",
+   27,
+   "ποταπός"
+  ],
+  [
+   "ἄνεμος",
+   27,
+   "ἄνεμοι"
+  ],
+  [
+   "θάλασσα",
+   27,
+   "θάλασσα"
+  ],
+  [
+   "ὑπακούω",
+   27,
+   "ὑπακούουσιν"
+  ]
+ ],
+ "works": [
+  [
+   "G. Bornkamm",
+   "Die Sturmstillung im Matthäusevangelium",
+   "Uciszenie burzy w Ewangelii Mateusza",
+   "1948",
+   "wspolczesna"
+  ],
+  [
+   "H. J. Held",
+   "Matthäus als Interpret der Wundergeschichten",
+   "Mateusz jako interpretator opowiadań o cudach",
+   "1960",
+   "wspolczesna"
+  ],
+  [
+   "J. Homerski",
+   "Ewangelia według św. Mateusza",
+   "Ewangelia według św. Mateusza",
+   "1979",
+   "wspolczesna"
+  ],
+  [
+   "Anonim",
+   "Enuma elisz",
+   "Enuma elisz",
+   "II tysiąclecie przed Chr.",
+   "inna"
+  ]
+ ],
+ "themes": [
+  [
+   "Syn Człowieczy: pierwsze wystąpienie",
+   "ὁ υἱὸς τοῦ ἀνθρώπου pada u Mateusza pierwszy raz w 8,20 i jest to wystąpienie zaskakująco nieuroczyste: zdanie mówi o braku miejsca na skłonienie głowy. Forma grecka ma podwójny rodzajnik, czego aramejskie בַּר אֱנָשׁ (bar enasz) w znaczeniu potocznym — człowiek, ktoś — nie wymaga, więc zwrot wskazuje osobę określoną i odsyła do Dn 7,13, gdzie ktoś jak syn człowieka przychodzi na obłokach i otrzymuje władzę. Mateusz rozdziela potem ten tytuł na trzy pola: ukrycie i brak miejsca (8,20; 11,19; 12,8), zapowiedzi męki (17,22; 20,18; 26,2) i przyjście w chwale (16,27; 24,30; 25,31; 26,64). Kolejność jest jego decyzją: pierwszy raz tytuł pada tam, gdzie mówi o niedostatku, a nie o władzy. Przy tym jedynym człowiekiem, który w tej Ewangelii używa tego tytułu, jest Jezus; nikt go tak nie nazywa i nikt o to nie pyta."
+  ],
+  [
+   "διδάσκαλε w ustach obcych, κύριε w ustach uczniów",
+   "W Mt 8,19 uczony w Piśmie mówi διδάσκαλε (nauczycielu), a dwa wiersze dalej uczeń mówi κύριε (panie), i nie jest to urozmaicenie stylu. Wszystkie wołacze διδάσκαλε skierowane do Jezusa pochodzą u Mateusza od ludzi z zewnątrz albo od przeciwników: uczony w Piśmie (8,19), faryzeusze (9,11), uczeni żądający znaku (12,38), bogaty młodzieniec (19,16), Herodianie (22,16), saduceusze (22,24) i uczony pytający o przykazanie (22,36). Uczniowie wołają κύριε — także w tej perykopie, w łodzi (8,25). Rozróżnienie jest u Mateusza konsekwentne i działa jak sygnał przynależności: forma zwrotu podaje, z której strony ktoś mówi, zanim powie, co chce. W 23,8 Jezus zabrania nazywać kogokolwiek nauczycielem, bo jeden jest ich nauczyciel, co ten rachunek domyka."
+  ],
+  [
+   "uczony w Piśmie: 7,29 – 8,19 – 13,52",
+   "Mateusz stawia uczonych w Piśmie w trzech położeniach wobec Jezusa i wszystkie trzy mieszczą się w sześciu rozdziałach. W 7,29 Kazanie zamyka uwaga, że nauczał z władzą, a nie jak ich uczeni w Piśmie — czyli jako przeciwieństwo sposobu. W 8,19 jeden z nich podchodzi i obiecuje iść za nim, gdziekolwiek pójdzie, i to jedyne miejsce w tej Ewangelii, gdzie uczony w Piśmie chce być uczniem; odpowiedź nie jest ani odmową, ani przyjęciem, lecz podaniem ceny. W 13,52 pojawia się uczony w Piśmie uczyniony uczniem królestwa, który ze swojego skarbca wyjmuje nowe i stare — figura czytana od starożytności jako autoportret autora księgi. Trzy miejsca dają więc drogę: przeciwieństwo, oferta, przyswojenie."
+  ],
+  [
+   "σεισμός: burza, śmierć i zmartwychwstanie",
+   "Marek nazywa burzę λαῖλαψ ἀνέμου (nawałnica wiatru, Mk 4,37), Łukasz λαῖλαψ ἀνέμου (Łk 8,23). Mateusz pisze σεισμὸς μέγας (wstrząs wielki) i jest to jedyne w Nowym Testamencie użycie tego rzeczownika o burzy morskiej. Pozostałe trzy jego wystąpienia u Mateusza są apokaliptyczne albo paschalne: trzęsienia ziemi w bólach rodzenia nowego czasu (24,7), wstrząs przy śmierci Jezusa, po którym setnik wyznaje Syna Bożego (27,54), i wstrząs przy grobie, gdy anioł odwala kamień (28,2). Zbieżność idzie dalej niż sam wyraz: 8,24 brzmi καὶ ἰδοὺ σεισμὸς μέγας ἐγένετο, a 28,2 καὶ ἰδοὺ σεισμὸς ἐγένετο μέγας — te same cztery słowa po tym samym καὶ ἰδού. Burza na jeziorze jest u Mateusza napisana słownictwem Paschy."
+  ],
+  [
+   "sen Jezusa i sen uczniów",
+   "καθεύδω pada u Mateusza siedem razy, a jego lista czyta się jak wykład o czujności. Jezus śpi w burzy (8,24); dziewczynka nie umarła, lecz śpi (9,24); nieprzyjaciel sieje chwast, gdy ludzie śpią (13,25); dziewice zasypiają w oczekiwaniu na pana młodego (25,5); uczniowie zasypiają w Getsemani trzykrotnie (26,40.43.45). Jedyny sen, który w tej księdze nie jest zaniedbaniem ani obrazem śmierci, jest snem Jezusa w zalewanej łodzi. Odwrócenie jest przy tym pełne: tutaj uczniowie budzą jego, a w Getsemani on budzi ich, i tam pyta, czy nie mogli czuwać jednej godziny. Oba miejsca łączy jeszcze jedno słowo — ἐγείρω (podnieść, obudzić): w 8,25 obudzili go, w 8,26 wstał, a w 26,46 to on mówi uczniom wstańcie, idziemy."
+  ],
+  [
+   "ὀλιγόπιστοι: wiara mała, nie żadna",
+   "ὀλιγόπιστος (małej wiary) jest słowem niemal wyłącznie Mateuszowym: pada u niego w 6,30; 8,26; 14,31 i 16,8, a rzeczownik ὀλιγοπιστία w 17,20; poza Mateuszem tylko Łk 12,28. Wszystkie wystąpienia dotyczą uczniów i żadne nie dotyczy przeciwników, którym Jezus zarzuca co innego. Zarzut nie brzmi więc niewierzący, lecz wierzący za mało, i to ma w tej perykopie skutek dla porządku zdarzeń: u Marka Jezus najpierw uspokaja morze, a potem pyta o wiarę (Mk 4,39–40), u Mateusza najpierw pyta, a potem karci żywioły. Pytanie o wiarę jest u niego postawione wtedy, gdy łódź jeszcze tonie. Cztery wystąpienia tego przymiotnika rozkładają się przy tym na cztery troski: o jedzenie i odzienie (6,30), o życie w burzy (8,26), o utrzymanie się na wodzie (14,31) i o chleb w łodzi (16,8)."
+  ],
+  [
+   "skarcenie morza: język egzorcyzmu i Psalmów",
+   "ἐπιτιμάω (skarcić) jest u Mateusza czasownikiem używanym wobec osób i duchów: Jezus karci uzdrowionych, by milczeli (12,16), karci demona (17,18), Piotr karci Jezusa i zostaje skarcony (16,22), uczniowie karcą dzieci (19,13), tłum karci niewidomych (20,31). Skarcenie wiatrów i morza jest zatem u niego gramatycznie traktowaniem żywiołu jak kogoś. Drugie dno jest septuagintalne: tym samym czasownikiem oddawane jest hebrajskie גָּעַר (gaar) o Bożym gromieniu wód — zgromił Morze Czerwone i wyschło (Ps 105,9 LXX), gromi morze i je wysusza (Na 1,4), od zgromienia Pańskiego odsłoniły się łożyska wód (Ps 18,16). W Pismach morze karci wyłącznie Bóg, a hebrajskie רוּחַ (ruach) znaczy zarazem wiatr i ducha, więc granica między uciszeniem burzy a egzorcyzmem jest w języku semickim cieńsza niż po grecku."
+  ],
+  [
+   "Jonasz w łodzi: typologia przygotowana przez samego Mateusza",
+   "Zestawienie z Jonaszem nie jest tu wkładane w tekst z zewnątrz, bo Mateusz sam je później zrobi: znak Jonasza pada u niego dwa razy (12,39–41; 16,4) i jest jedynym znakiem, jaki zapowiada. Zbieżności scen są rzeczowe: prorok śpi w czasie, gdy okręt ma się rozbić (Jon 1,5), zostaje obudzony przez przerażonych żeglarzy wołających o ratunek (Jon 1,6), a morze po rozwiązaniu sprawy staje się ciche — ἔστη ἡ θάλασσα ἐκ τοῦ σάλου αὐτῆς (Jon 1,15 LXX). Różnica jest jednak równie rzeczowa i Mateusz jej nie zaciera: Jonasz śpi, bo uciekł, a uciszenie przychodzi dopiero, gdy wypadnie za burtę; w Mt 8 śpiący nie ucieka przed niczym, a morze ucisza samo jego słowo. Trzecia scena domyka rachunek: w 12,40 Jonasz zapowiada trzy dni w sercu ziemi, a w 28,2 ten sam rzeczownik σεισμός, którym nazwano burzę, towarzyszy odwaleniu kamienia."
+  ],
+  [
+   "pogrzeb ojca i surowość ponad arcykapłańską",
+   "Prośba z Mt 8,21 nie jest wymówką i nie wolno jej tak czytać. Pogrzebanie ojca należało do najcięższych powinności synowskich: Tobiasz czyni z niego pierwszy punkt testamentu (Tb 4,3–4), a grzebanie porzuconych zmarłych jest u niego aktem sprawiedliwości wartym narażenia życia (Tb 1,17–19). Kontakt ze zmarłym zaciągał nieczystość siedmiodniową (Lb 19,11–16), ale właśnie dla najbliższej rodziny Prawo czyniło wyjątek: kapłan może się zbliżyć do ojca, matki, syna, córki, brata i niezamężnej siostry (Kpł 21,1–3). Wyjątek od wyjątku mają tylko dwaj: arcykapłan (Kpł 21,11) i nazirejczyk (Lb 6,6–7), którym nie wolno zbliżyć się nawet do ojca i matki. Odpowiedź Jezusa stawia więc idącego za nim w położeniu, które Prawo zastrzegało dla arcykapłana i dla człowieka pod ślubem — i to jest miara ceny, nie zaś lekceważenie czwartego przykazania, które Mateusz dwukrotnie przytoczy jako obowiązujące (15,4; 19,19)."
+  ],
+  [
+   "łódź jako scena naśladowania",
+   "Mateusz przebudował wejście do łodzi tak, że przestało być czynnością techniczną. Marek pisze, że odprawili tłum i wzięli go z sobą (Mk 4,36), Łukasz że wsiadł z uczniami (Łk 8,22); Mateusz pisze ἐμβάντι αὐτῷ εἰς τὸ πλοῖον ἠκολούθησαν αὐτῷ οἱ μαθηταὶ αὐτοῦ — a gdy wszedł do łodzi, poszli za nim uczniowie jego (8,23). Czasownikiem jest ἀκολουθέω, ten sam, którym w tej perykopie uczony w Piśmie obiecuje pójście (8,19) i którym Jezus wzywa drugiego (8,22), i ten sam, którym poszli za nim rybacy (4,20.22). Wejście na pokład staje się przez to trzecim wystąpieniem tego czasownika w dziesięciu wierszach i odpowiedzią na dwie poprzedzające rozmowy: dwóch pytało o warunki, a ci po prostu weszli. Dlatego burza, która następuje, jest u Mateusza sprawdzeniem tego, co właśnie zrobili, a nie przygodą na jeziorze — i dlatego jego scena kończy się nie pytaniem uczniów o tożsamość mistrza, lecz pytaniem o rodzaj, zadanym przez ludzi."
+  ],
+  [
+   "Panie, ratuj: 8,25 i 14,30",
+   "Wołanie κύριε, σῶσον (Panie, ratuj) pada w tej Ewangelii dwa razy i oba razy na wodzie: w łodzi w 8,25 i z ust Piotra zapadającego się w fale w 14,30, gdzie brzmi κύριε, σῶσόν με (Panie, ratuj mnie). Oba razy odpowiedź zawiera ten sam zarzut — ὀλιγόπιστοι w 8,26, ὀλιγόπιστε w 14,31 — i oba razy pomoc przychodzi. Czasownik σῴζω ma u Mateusza przy tym dwa końce: w 1,21 imię Jezus objaśnione jest przez to, że on zbawi swój lud od jego grzechów, a w 27,40.42.49 pod krzyżem trzykrotnie żąda się, by się wybawił sam i by go wybawił Bóg. Między ratunkiem z fal a odmową ratunku dla siebie rozciąga się u niego całe znaczenie tego słowa."
+  ]
+ ],
+ "pericopes": [
+  {
+   "pericope": {
+    "cs": 8,
+    "vs": 18,
+    "ce": 8,
+    "ve": 27,
+    "title": "Koszt naśladowania i burza na jeziorze",
+    "motto": "Filius autem hominis non habet ubi caput reclinet (Syn zaś Człowieka nie ma, gdzie skłonić głowę)",
+    "status": "w_opracowaniu",
+    "position": 16
+   },
+   "intro": "Dziesięć wierszy, w których nie ma ani jednego uzdrowienia, a które stoją w środku bloku uzdrowień. Mateusz przerywa ciąg cudów dwiema rozmowami o cenie pójścia za nim i dopiero potem wprowadza łódź — a burza, która przychodzi, jest sprawdzeniem tego, co w tych rozmowach zostało powiedziane. Marek ma uciszenie burzy jako pierwszy z czterech cudów po mowie przypowieściowej i nie poprzedza go niczym (Mk 4,35–41); Mateusz zabiera z innego miejsca dwa logia o naśladowaniu i wstawia je przed przeprawą. Przez to przestawienie scena na jeziorze przestaje być opowiadaniem o potędze, a staje się opowiadaniem o uczniach.\n\nSpoina jest zrobiona jednym czasownikiem. ἀκολουθέω (iść za) pada w tych dziesięciu wierszach trzy razy: uczony w Piśmie obiecuje pójść, gdziekolwiek Jezus odejdzie (w. 19), drugi słyszy rozkaz pójścia (w. 22), a uczniowie wchodzą za nim do łodzi (w. 23). Dwóch pytało o warunki, ci weszli; i to ich, nie pytających, zastaje wstrząs.\n\nRzeczownik, którym Mateusz ten wstrząs nazywa, jest drugim kluczem perykopy. Marek i Łukasz piszą λαῖλαψ ἀνέμου (nawałnica wiatru), Mateusz pisze σεισμὸς μέγας (wstrząs wielki) — i to samo wyrażenie, po tym samym καὶ ἰδού, postawi przy odwaleniu kamienia od grobu (28,2). Jego trzy pozostałe wystąpienia σεισμός są apokaliptyczne albo paschalne (24,7; 27,54; 28,2), a to pierwsze opisuje wodę pod łodzią. Pytanie, którym perykopa się kończy — jakiego rodzaju jest ten — nie dostaje odpowiedzi; dostanie ją setnik pod krzyżem, po wstrząsie nazwanym tym samym słowem.",
+   "struktura": "Dwie rozmowy i jedna scena, zszyte wejściem do łodzi. Pierwsza rozmowa (w. 19–20) jest ofertą i odpowiedzią: podchodzi uczony w Piśmie, mówi διδάσκαλε i obiecuje bezwarunkowo, a słyszy zdanie o lisach, ptakach i braku miejsca na skłonienie głowy. Druga (w. 21–22) jest prośbą i odmową: podchodzi jeden z uczniów, mówi κύριε i prosi o odłożenie na czas pogrzebu ojca, a słyszy rozkaz i zdanie o umarłych grzebiących umarłych. Trzecia część (w. 23–27) jest sceną bez dialogu po stronie Jezusa aż do jednego pytania.\n\nSymetria obu rozmów jest ścisła i różni je jedna rzecz w każdym członie. Pierwszy mówiący jest obcy, drugi jest uczniem. Pierwszy mówi nauczycielu, drugi panie. Pierwszy nie prosi o nic i obiecuje wszystko, drugi prosi o jedno i nie obiecuje niczego. Pierwszy słyszy opis położenia, drugi rozkaz. Żadna z dwóch odpowiedzi nie jest odmową przyjęcia i żadna nie jest przyjęciem: obie podają cenę, a Mateusz nie mówi, co obaj zrobili. Zamiast tego podaje, co zrobili inni — weszli do łodzi.\n\nScena na jeziorze jest zbudowana na dwóch wielkościach i jednym przymiotniku. σεισμὸς μέγας otwiera (w. 24), γαλήνη μεγάλη zamyka (w. 26), a między nimi stoi zdanie najkrótsze w całej perykopie: αὐτὸς δὲ ἐκάθευδεν — on zaś spał. Porządek dalszych czynności jest u Mateusza odwrócony wobec Marka: tam Jezus najpierw karci morze, potem pyta o wiarę, tutaj najpierw pyta — τί δειλοί ἐστε, ὀλιγόπιστοι — a karci dopiero potem. Pytanie o wiarę pada więc wtedy, gdy łódź jeszcze jest pod falami.\n\nGranice perykopy wyznacza woda. Wiersz osiemnasty jest rozkazem przeprawy na drugi brzeg, wiersz dwudziesty ósmy zaczyna się od przybycia na drugi brzeg, do krainy Gadareńczyków, więc całość mieści się dokładnie między rozkazem i jego wykonaniem. Ostatnie zdanie nie należy ani do Jezusa, ani do uczniów: pytanie zadają οἱ ἄνθρωποι, ludzie, i Mateusz nie wyjaśnia, kim są.",
+   "blocks": [
+    {
+     "cs": 8,
+     "vs": 18,
+     "ce": 8,
+     "ve": 18,
+     "label": "w. 18",
+     "greek": "Ἰδὼν δὲ ὁ Ἰησοῦς ὄχλον περὶ αὐτὸν ἐκέλευσεν ἀπελθεῖν εἰς τὸ πέραν.",
+     "transl": "Zobaczywszy zaś Jezus tłum wokół siebie, kazał odpłynąć na drugi brzeg.",
+     "units": [
+      [
+       "Ἰδὼν δὲ ὁ Ἰησοῦς ὄχλον περὶ αὐτόν",
+       "Zobaczywszy zaś Jezus tłum wokół siebie",
+       "Imiesłów widzenia wprowadza u Mateusza decyzję, a nie litość — tak samo w 9,36, gdzie widok tłumów wywołuje zdanie o owcach bez pasterza, i w 8,14, gdzie widok chorej poprzedza dotknięcie. Tutaj skutkiem widzenia jest odpłynięcie. Liczba tłumu jest przy tym w tym wierszu najpoważniejszym problemem tekstowym perykopy: tekst drukowany ma liczbę pojedynczą ὄχλον, poświadczoną w zasadzie tylko Vaticanusem, a wszystkie główne rodziny mają liczbę mnogą albo πολλοὺς ὄχλους. Przy lekcji krótszej Jezus odpływa od jednego tłumu, przy dłuższej od wielkiego zgromadzenia — i to drugie lepiej pasuje do 8,1, gdzie tłumy poszły za nim z góry."
+      ],
+      [
+       "ἐκέλευσεν ἀπελθεῖν",
+       "kazał odpłynąć",
+       "κελεύω jest u Mateusza czasownikiem rozporządzenia, nie nauczania: Herod każe podać głowę Chrzciciela (14,9), Piotr prosi o rozkaz, by przyjść po wodzie (14,28), pan każe sprzedać dłużnika (18,25), Piłat każe wydać ciało i zabezpieczyć grób (27,58.64). Bezokolicznik stoi bez podmiotu, więc nie jest powiedziane, komu Jezus każe odpłynąć; z wiersza dwudziestego trzeciego wynika, że uczniom, ale sam rozkaz jest bezosobowy i to on, a nie zaproszenie, otwiera całą scenę."
+      ],
+      [
+       "εἰς τὸ πέραν",
+       "na drugi brzeg",
+       "πέραν wyznacza u Mateusza granicę zasiedlenia: kraina za Jordanem w przytoczeniu Izajasza o Galilei pogan (4,15), tłumy przychodzące z tamtej strony (4,25), dwie przeprawy rozdziału ósmego (8,18.28), odesłanie uczniów (14,22), przybycie bez chlebów (16,5) i wyjście do Judei za Jordan (19,1). Tutaj drugi brzeg jest konkretny i zostanie nazwany dziesięć wierszy dalej: kraina Gadareńczyków, gdzie pasie się stado świń. Rozkaz przeprawy jest więc rozkazem wyjścia na teren pogański, a dwie rozmowy o cenie pójścia za Jezusem stoją dokładnie przed tym wyjściem."
+      ]
+     ]
+    },
+    {
+     "cs": 8,
+     "vs": 19,
+     "ce": 8,
+     "ve": 20,
+     "label": "w. 19–20",
+     "greek": "καὶ προσελθὼν εἷς γραμματεὺς εἶπεν αὐτῷ· διδάσκαλε, ἀκολουθήσω σοι ὅπου ἐὰν ἀπέρχῃ. καὶ λέγει αὐτῷ ὁ Ἰησοῦς· αἱ ἀλώπεκες φωλεοὺς ἔχουσιν καὶ τὰ πετεινὰ τοῦ οὐρανοῦ κατασκηνώσεις, ὁ δὲ υἱὸς τοῦ ἀνθρώπου οὐκ ἔχει ποῦ τὴν κεφαλὴν κλίνῃ.",
+     "transl": "I podszedłszy jeden uczony w Piśmie powiedział mu: Nauczycielu, pójdę za tobą, gdziekolwiek odejdziesz. I mówi mu Jezus: Lisy mają nory, a ptaki nieba legowiska, Syn zaś Człowieka nie ma gdzie głowy skłonić.",
+     "units": [
+      [
+       "καὶ προσελθὼν εἷς γραμματεύς",
+       "I podszedłszy jeden uczony w Piśmie",
+       "Liczebnik εἷς w funkcji rodzajnika nieokreślonego — jakiś uczony w Piśmie — jest semityzmem, bo hebrajski i aramejski oddają nieokreśloność właśnie przez jeden. Czasownik podejścia jest ten sam, którym w poprzedniej perykopie zbliżali się trędowaty i setnik (8,2.5), a tu podchodzi człowiek ze stanu, wobec którego Kazanie postawiło Jezusa w sprzeczności dwa wiersze wcześniej: nauczał z władzą, a nie jak ich uczeni w Piśmie (7,29). To jedyne w tej Ewangelii miejsce, w którym uczony w Piśmie chce iść za Jezusem; drugie, w którym jest mu bliski, to 13,52 o uczonym uczynionym uczniem królestwa."
+      ],
+      [
+       "διδάσκαλε",
+       "Nauczycielu",
+       "Wołacz, który u Mateusza nigdy nie pada z ust ucznia. Wszystkie dwanaście wystąpień διδάσκαλος rozkładają się tak, że zwrot bezpośredni należy do ludzi z zewnątrz i do przeciwników: uczony w Piśmie tutaj, faryzeusze (9,11), uczeni żądający znaku (12,38), bogaty młodzieniec (19,16), Herodianie (22,16), saduceusze (22,24) i uczony pytający o przykazanie (22,36). Dwa wiersze dalej uczeń powie κύριε. Różnica jest u Mateusza sygnałem przynależności i działa niezależnie od treści zdania; w 23,8 Jezus zabrania dawać komukolwiek ten tytuł, bo jeden jest nauczyciel."
+      ],
+      [
+       "ἀκολουθήσω σοι ὅπου ἐὰν ἀπέρχῃ",
+       "pójdę za tobą, gdziekolwiek odejdziesz",
+       "Czas przyszły zapowiedzi, nie prośba o przyjęcie: mówiący sam orzeka o sobie. Zdanie względne z ὅπου ἐάν i coniunctivem obejmuje każdy kierunek bez wyjątku, a ponieważ dwa wiersze wcześniej padł rozkaz przeprawy na pogański brzeg, obietnica jest konkretniejsza, niż mówiący zakłada. ἀκολουθέω pada w tej perykopie trzy razy, w trzech trybach bytowych: tutaj jako obietnica, w w. 22 jako rozkaz, w w. 23 jako wykonanie."
+      ],
+      [
+       "αἱ ἀλώπεκες φωλεοὺς ἔχουσιν",
+       "Lisy mają nory",
+       "Trzy z czterech rzeczowników tego wiersza są u Mateusza jedyne w swoim rodzaju: ἀλώπηξ, φωλεός i κατασκήνωσις nie wracają u niego ani razu, a φωλεός w całym Nowym Testamencie stoi tylko tutaj i w paraleli Łk 9,58. Lis nie jest tu obrazem przebiegłości ani małości, jak w literaturze rabinicznej i jak u Łukasza 13,32 o Herodzie; przywołany jest wyłącznie jako posiadacz stałego miejsca. Zdanie nie mówi bowiem o samotności, lecz o legowisku."
+      ],
+      [
+       "καὶ τὰ πετεινὰ τοῦ οὐρανοῦ κατασκηνώσεις",
+       "a ptaki nieba legowiska",
+       "Rzeczownik κατασκήνωσις jest urobiony od czasownika rozbijania namiotu i Mateusz użyje tego czasownika raz: w 13,32 ptaki nieba przychodzą i κατασκηνοῦν (zamieszkują) w gałęziach drzewa wyrosłego z ziarna gorczycy. Ptak ma więc w tej Ewangelii miejsce dwukrotnie — raz w zdaniu o tym, czego Syn Człowieka nie ma, raz w królestwie. Ptaki nieba są przy tym u Mateusza także argumentem w Kazaniu: nie sieją ani nie zbierają, a Ojciec je karmi (6,26), i to zdanie stało trzy rozdziały wcześniej jako pocieszenie, tu zaś wraca jako kontrast."
+      ],
+      [
+       "ὁ δὲ υἱὸς τοῦ ἀνθρώπου",
+       "Syn zaś Człowieka",
+       "Pierwsze w tej Ewangelii wystąpienie tytułu i zarazem najmniej uroczyste. Forma grecka ma podwójny rodzajnik, czego aramejskie בַּר אֱנָשׁ (bar enasz) w znaczeniu potocznym — człowiek, ktoś — nie wymaga; podwójny rodzajnik wskazuje więc osobę określoną i odsyła do Dn 7,13, gdzie ktoś jak syn człowieka przychodzi na obłokach do Przedwiecznego i otrzymuje władzę, chwałę i królestwo. Mateusz rozdzieli potem ten tytuł na trzy pola — ukrycia i braku (8,20; 11,19; 12,8), zapowiedzi męki (17,22; 20,18; 26,2) i przyjścia w chwale (16,27; 24,30; 25,31; 26,64) — i nigdy nie włoży go w usta nikogo oprócz samego Jezusa. To, że pierwsze wystąpienie mówi o braku miejsca, a nie o władzy, jest jego decyzją kompozycyjną."
+      ],
+      [
+       "οὐκ ἔχει ποῦ τὴν κεφαλὴν κλίνῃ",
+       "nie ma gdzie głowy skłonić",
+       "Trzykrotne ἔχειν tego wiersza — lisy mają, ptaki mają, Syn Człowieka nie ma — jest jego całą konstrukcją. κλίνω pada u Mateusza tylko tutaj i nie znaczy położyć się do snu, lecz skłonić: gdzie się skłania głowę, tam się mieszka. Odpowiedź nie jest ani przyjęciem obietnicy, ani jej odrzuceniem; jest podaniem tego, czego mówiący nie wziął w rachubę. Zdanie przy tym nie mówi o ubóstwie jako cnocie i nie zawiera żadnego wezwania — stwierdza położenie, a wnioski zostawia temu, kto właśnie obiecał iść gdziekolwiek."
+      ]
+     ]
+    },
+    {
+     "cs": 8,
+     "vs": 21,
+     "ce": 8,
+     "ve": 22,
+     "label": "w. 21–22",
+     "greek": "ἕτερος δὲ τῶν μαθητῶν [αὐτοῦ] εἶπεν αὐτῷ· κύριε, ἐπίτρεψόν μοι πρῶτον ἀπελθεῖν καὶ θάψαι τὸν πατέρα μου. ὁ δὲ Ἰησοῦς λέγει αὐτῷ· ἀκολούθει μοι καὶ ἄφες τοὺς νεκροὺς θάψαι τοὺς ἑαυτῶν νεκρούς.",
+     "transl": "Inny zaś z uczniów [jego] powiedział mu: Panie, pozwól mi najpierw odejść i pogrzebać ojca mego. Jezus zaś mówi mu: Pójdź za mną i pozwól umarłym pogrzebać swoich umarłych.",
+     "units": [
+      [
+       "ἕτερος δὲ τῶν μαθητῶν",
+       "Inny zaś z uczniów",
+       "ἕτερος nie znaczy po prostu następny, lecz drugi i odmienny — w 6,24 tym słowem nazwani są dwaj panowie, których nie można kochać razem. Rozstrzygające jest jednak, że Mateusz nazywa go jednym z uczniów, czego o uczonym w Piśmie nie powiedział. Dwaj mówiący nie są więc parą tego samego rodzaju: pierwszy jest obcy i obiecuje wszystko, drugi należy i prosi o jedno. Zaimek αὐτοῦ wydawcy drukują w nawiasie, bo Sinaiticus, Vaticanus i minuskuł 33 go nie mają; przy lekcji krótszej zdanie mówi o uczniach w ogóle, nie o jego uczniach."
+      ],
+      [
+       "κύριε",
+       "Panie",
+       "Drugi mówiący zwraca się inaczej niż pierwszy, i to jest w tej parze scen najpewniejszy sygnał Mateuszowy. W jego Ewangelii uczniowie mówią κύριε, obcy i przeciwnicy διδάσκαλε; tym samym wołaczem wołają w tej samej perykopie ci z łodzi (8,25), a w poprzedniej trędowaty i setnik (8,2.6.8). Zwrot nie przesądza przy tym o treści prośby: człowiek, który mówi do Jezusa panie, prosi właśnie o odłożenie."
+      ],
+      [
+       "ἐπίτρεψόν μοι πρῶτον ἀπελθεῖν",
+       "pozwól mi najpierw odejść",
+       "ἐπιτρέπω pada u Mateusza dwa razy, i drugie wystąpienie rozstrzyga o rejestrze tego słowa: Mojżesz pozwolił odprawiać żony ze względu na zatwardziałość serc (19,8), czyli ustąpił. Prośba brzmi zatem o ustępstwo, a przysłówek πρῶτον nazywa kolejność, nie rezygnację: najpierw pogrzeb, potem pójście. Dokładnie ta kolejność jest w odpowiedzi odwrócona. Czasownik odejścia jest trzecim w tej perykopie wystąpieniem ἀπέρχομαι — Jezus kazał odpłynąć, uczony obiecał iść, gdziekolwiek Jezus odejdzie, a ten prosi, by samemu odejść w inną stronę."
+      ],
+      [
+       "καὶ θάψαι τὸν πατέρα μου",
+       "i pogrzebać ojca mego",
+       "Prośba nie jest wymówką i czytanie jej jako wymówki psuje całą scenę. Pogrzebanie ojca było powinnością synowską pierwszego rzędu: Tobiasz czyni z niego pierwszy punkt testamentu dla syna (Tb 4,3–4), a grzebanie porzuconych zmarłych jest u niego aktem sprawiedliwości wartym narażenia życia (Tb 1,17–19). θάπτω pada u Mateusza trzy razy, dwa w tej wymianie zdań i raz o Chrzcicielu, którego ciało pogrzebali jego uczniowie (14,12) — jedyny pogrzeb, który w tej Ewangelii faktycznie się odbywa, jest więc dokonany przez uczniów, ale nie tego nauczyciela."
+      ],
+      [
+       "ἀκολούθει μοι",
+       "Pójdź za mną",
+       "Tryb rozkazujący czasu teraźniejszego: nie pójdź raz, lecz chodź za mną stale. To ta sama forma, którą Mateusz usłyszy od Jezusa przy komorze celnej (9,9), i ten sam czasownik, którym rybacy poszli za nim od sieci (4,20.22). Rozkaz stoi tu przed uzasadnieniem, a nie po nim, i jest jedyną rzeczą, której w tej odpowiedzi nie da się odczytać jako komentarza do położenia: pierwszemu mówiącemu Jezus opisał stan, drugiemu wydaje polecenie."
+      ],
+      [
+       "καὶ ἄφες τοὺς νεκροὺς θάψαι τοὺς ἑαυτῶν νεκρούς",
+       "i pozwól umarłym pogrzebać swoich umarłych",
+       "Dwa razy ten sam rzeczownik w jednym zdaniu i w dwóch różnych znaczeniach: pierwsi νεκροί są umarłymi w sensie przenośnym, drudzy w sensie dosłownym. Czasownik ἄφες jest tym samym, którym Mateusz mówi o odpuszczeniu grzechów (6,12.14–15; 9,2) i o porzuceniu sieci (4,20.22); tutaj znaczy zostaw, przestań się tym zajmować. Zdanie jest najtwardsze w całej Ewangelii po stronie wymagań i Mateusz go nie łagodzi: nie dodaje, jak Łukasz, zlecenia głoszenia królestwa (Łk 9,60), nie wyjaśnia, czy ojciec już umarł, i nie mówi, co uczeń zrobił. Próby zmiękczenia przez odczytanie pierwszego νεκρούς jako grabarzy albo przez aramejski wyraz o innym znaczeniu nie mają oparcia w tekście, jaki mamy."
+      ],
+      [
+       "τοὺς ἑαυτῶν νεκρούς",
+       "swoich umarłych",
+       "Zaimek zwrotny w liczbie mnogiej oddziela dwie grupy: tamci mają swoich umarłych, a ten, który idzie za Jezusem, już ich nie ma w tym sensie. Rachunek prawny jest tu ostrzejszy, niż się zwykle zauważa. Kontakt ze zmarłym zaciągał nieczystość siedmiodniową (Lb 19,11–16), ale właśnie dla najbliższej rodziny Prawo czyniło wyjątek i kapłanowi wolno było zbliżyć się do ojca, matki, syna, córki, brata i niezamężnej siostry (Kpł 21,1–3). Wyjątek od tego wyjątku mają w Prawie tylko dwaj: arcykapłan (Kpł 21,11) i nazirejczyk (Lb 6,6–7), którym nie wolno zbliżyć się nawet do ojca i matki. Odpowiedź Jezusa stawia idącego za nim w tym właśnie położeniu, a nie znosi czwartego przykazania, które Mateusz dwukrotnie przytoczy jako obowiązujące (15,4; 19,19)."
+      ]
+     ]
+    },
+    {
+     "cs": 8,
+     "vs": 23,
+     "ce": 8,
+     "ve": 24,
+     "label": "w. 23–24",
+     "greek": "Καὶ ἐμβάντι αὐτῷ εἰς τὸ πλοῖον ἠκολούθησαν αὐτῷ οἱ μαθηταὶ αὐτοῦ. καὶ ἰδοὺ σεισμὸς μέγας ἐγένετο ἐν τῇ θαλάσσῃ, ὥστε τὸ πλοῖον καλύπτεσθαι ὑπὸ τῶν κυμάτων, αὐτὸς δὲ ἐκάθευδεν.",
+     "transl": "A gdy wszedł do łodzi, poszli za nim uczniowie jego. I oto wstrząs wielki stał się na morzu, tak że łódź była przykrywana falami; on zaś spał.",
+     "units": [
+      [
+       "Καὶ ἐμβάντι αὐτῷ εἰς τὸ πλοῖον",
+       "A gdy wszedł do łodzi",
+       "Celownik z imiesłowem, konstrukcja, którą Mateusz w tym rozdziale lubi i którą świadkowie wielokrotnie wyrównują (8,1.5). ἐμβαίνω jest u niego czasownikiem wyłącznie łodziowym (8,23; 9,1; 13,2; 14,22; 15,39), a rodzajnik przy πλοῖον wskazuje łódź znaną — tę z 4,21–22, w której siedzieli Zebedeusze, naprawiając sieci. Część świadków rodzajnika nie ma, i aparat zaznacza, że lekcja krótsza zgadza się z tekstem paralelnym."
+      ],
+      [
+       "ἠκολούθησαν αὐτῷ οἱ μαθηταὶ αὐτοῦ",
+       "poszli za nim uczniowie jego",
+       "Tu leży cała Mateuszowa redakcja tej scenki. Marek pisze, że odprawili tłum i wzięli Jezusa z sobą (Mk 4,36), Łukasz, że wsiadł z uczniami (Łk 8,22); u Mateusza uczniowie idą za nim do łodzi i czasownikiem jest ἀκολουθέω — ten sam, którym obiecał pójść uczony w Piśmie (w. 19) i którym Jezus wezwał drugiego (w. 22). Wejście na pokład jest zatem trzecim w dziesięciu wierszach wystąpieniem tego czasownika i odpowiedzią na dwie poprzedzające rozmowy: dwóch rozważało warunki, ci weszli. Dlatego burza, która następuje, jest sprawdzeniem tego, co właśnie zrobili, i dlatego Mateusz może zbudować z niej scenę o wierze, a nie o żywiołach."
+      ],
+      [
+       "καὶ ἰδοὺ σεισμὸς μέγας ἐγένετο",
+       "I oto wstrząs wielki stał się",
+       "Marek i Łukasz piszą λαῖλαψ ἀνέμου (nawałnica wiatru, Mk 4,37; Łk 8,23); Mateusz pisze σεισμός i jest to w Nowym Testamencie jedyne użycie tego rzeczownika o burzy morskiej. Jego trzy pozostałe wystąpienia u Mateusza są apokaliptyczne albo paschalne: trzęsienia ziemi w bólach rodzenia nowego czasu (24,7), wstrząs przy śmierci Jezusa (27,54) i wstrząs przy grobie, gdy anioł odwala kamień (28,2). Zbieżność z ostatnim idzie dalej niż wyraz: tutaj καὶ ἰδοὺ σεισμὸς μέγας ἐγένετο, tam καὶ ἰδοὺ σεισμὸς ἐγένετο μέγας — te same słowa po tym samym καὶ ἰδού, w odwróconym szyku. Burza na jeziorze jest u Mateusza opisana słownictwem Paschy, a dla czytelnika, który dojdzie do rozdziału dwudziestego ósmego, to zestawienie jest nie do przeoczenia."
+      ],
+      [
+       "ἐν τῇ θαλάσσῃ",
+       "na morzu",
+       "Jezioro Genezaret Mateusz nazywa konsekwentnie morzem, jak czyni to Septuaginta wobec wszelkich wielkich wód. Rzeczownik ma w poezji biblijnej drugie dno: hebrajskie יָם (jam) jest tam nie tylko akwenem, lecz mocą oporu, pokonaną przy stworzeniu i przy wyjściu — rozbiłeś głowy smoków na wodach (Ps 74,13), zamknąłeś morze wrotami (Hi 38,8–11), czy nie tyś wysuszył morze (Iz 51,9–10). Józef Flawiusz opisuje przy tym realia bez mitologii: jezioro leży w zagłębieniu dwustu metrów poniżej poziomu morza, otoczone wzniesieniami, i wiatr z wąwozów spada na nie nagle. Oba rejestry są w tym wierszu obecne i Mateusz żadnego nie wybiera."
+      ],
+      [
+       "ὥστε τὸ πλοῖον καλύπτεσθαι ὑπὸ τῶν κυμάτων",
+       "tak że łódź była przykrywana falami",
+       "Spójnik skutkowy z bezokolicznikiem strony biernej czasu teraźniejszego: nie została przykryta raz, lecz znikała pod wodą kolejno. καλύπτω pada u Mateusza jeszcze raz i w kontekście zupełnie innym — nie ma nic zakrytego, co nie zostanie odkryte (10,26). κῦμα również dwa razy, oba na jeziorze: tu zakrywają łódź, a w 14,24 łódź jest przez nie dręczona czasownikiem βασανίζω, tym samym, którym setnik opisał mękę swojego chłopca (8,6). Dwie burze tej Ewangelii mają wspólne słownictwo i różny przebieg: raz Jezus karci morze, raz po nim idzie."
+      ],
+      [
+       "αὐτὸς δὲ ἐκάθευδεν",
+       "on zaś spał",
+       "Najkrótsze zdanie perykopy i jej punkt ciężkości. Mateusz usuwa Markowe szczegóły — rufę i poduszkę (Mk 4,38) — i zostawia samą czynność w czasie przeszłym niedokonanym: spał i spał dalej. καθεύδω pada u niego siedem razy, a ich zestawienie jest wykładem o czujności: dziewczynka nie umarła, lecz śpi (9,24), nieprzyjaciel sieje chwast, gdy ludzie śpią (13,25), dziewice zasypiają (25,5), uczniowie zasypiają w Getsemani trzykrotnie (26,40.43.45). Jedyny sen, który w tej księdze nie jest ani zaniedbaniem, ani obrazem śmierci, jest snem w zalewanej łodzi — i jest to dokładne odwrócenie Getsemani, gdzie oni śpią, a on czuwa."
+      ]
+     ]
+    },
+    {
+     "cs": 8,
+     "vs": 25,
+     "ce": 8,
+     "ve": 26,
+     "label": "w. 25–26",
+     "greek": "καὶ προσελθόντες ἤγειραν αὐτὸν λέγοντες· κύριε, σῶσον, ἀπολλύμεθα. καὶ λέγει αὐτοῖς· τί δειλοί ἐστε, ὀλιγόπιστοι; τότε ἐγερθεὶς ἐπετίμησεν τοῖς ἀνέμοις καὶ τῇ θαλάσσῃ, καὶ ἐγένετο γαλήνη μεγάλη.",
+     "transl": "I podszedłszy, obudzili go, mówiąc: Panie, ratuj, giniemy. I mówi im: Czemu jesteście lękliwi, małej wiary? Wtedy wstawszy, skarcił wiatry i morze, i stała się cisza wielka.",
+     "units": [
+      [
+       "καὶ προσελθόντες ἤγειραν αὐτόν",
+       "I podszedłszy, obudzili go",
+       "Czwarte w tym rozdziale wystąpienie czasownika podejścia: podchodzili trędowaty, setnik, uczony w Piśmie, teraz uczniowie w łodzi. Mateusz nie nazywa ich w tym wierszu uczniami i część świadków tę lukę wypełnia, dokładając οἱ μαθηταί albo οἱ μαθηταὶ αὐτοῦ. ἐγείρω jest przy tym tym samym czasownikiem, którym w 8,15 podniosła się teściowa Piotra, a w 8,26 wstanie Jezus; w tej perykopie pada dwa razy w dwóch wierszach, raz o budzeniu, raz o wstawaniu. Marek ma tu zarzut wobec Jezusa — nie troszczysz się, że giniemy (Mk 4,38) — a Mateusz go usuwa."
+      ],
+      [
+       "κύριε, σῶσον, ἀπολλύμεθα",
+       "Panie, ratuj, giniemy",
+       "Trzy wyrazy bez spójników: wołacz, rozkaz, orzeczenie. Rozkaz stoi bez dopełnienia — tekst drukowany nie ma ἡμᾶς (nas), które dokładają kodeks L, W, Θ i tekst większościowy wraz z przekładami łacińskimi i syryjskimi. Przy lekcji krótszej wołanie jest absolutne: ratuj, bez powiedzenia kogo. Drugie takie wołanie w tej Ewangelii pada również na wodzie, z ust Piotra zapadającego się w fale — κύριε, σῶσόν με (14,30) — i również otrzymuje w odpowiedzi ten sam zarzut małej wiary. σῴζω ma u Mateusza dwa końce: w 1,21 imię Jezus objaśnione jest tym, że zbawi swój lud od jego grzechów, a pod krzyżem trzykrotnie żąda się, żeby wybawił siebie (27,40.42.49). Czasownik ἀπολλύμεθα stoi w czasie teraźniejszym: giniemy właśnie teraz."
+      ],
+      [
+       "τί δειλοί ἐστε, ὀλιγόπιστοι",
+       "Czemu jesteście lękliwi, małej wiary?",
+       "Kolejność zdarzeń jest u Mateusza odwrócona wobec Marka i jest to najważniejsza decyzja redakcyjna tej scenki: u Marka Jezus najpierw gromi wiatr, a dopiero potem pyta o lęk i brak wiary (Mk 4,39–40), tutaj najpierw pyta, a karci potem. Pytanie o wiarę pada więc wtedy, gdy łódź jeszcze jest pod falami. δειλός stoi u Mateusza tylko tutaj i nie znaczy po prostu bojący się: w Pwt 20,8 lękliwy ma wrócić z pola walki, by nie udzielił lęku innym, a w Ap 21,8 δειλοί otwierają listę wyłączonych z miasta. ὀλιγόπιστος jest zaś niemal wyłącznie Mateuszowe (6,30; 8,26; 14,31; 16,8; rzeczownik w 17,20) i pada zawsze o uczniach, nigdy o przeciwnikach: zarzut nie brzmi niewierzący, lecz wierzący za mało. Aparat notuje przy tym możliwość innej interpunkcji samego τί."
+      ],
+      [
+       "τότε ἐγερθεὶς ἐπετίμησεν",
+       "Wtedy wstawszy, skarcił",
+       "Przysłówek τότε jest u Mateusza spoiną narracyjną i tutaj wyznacza kolejność: najpierw pytanie, potem czyn. Imiesłów ἐγερθείς powtarza czasownik z wiersza poprzedniego — obudzili go, więc wstał — a ten sam czasownik opisuje u Mateusza wskrzeszenia i zmartwychwstanie (11,5; 27,52; 28,6–7). ἐπιτιμάω jest czasownikiem, którym u niego karci się osoby i duchy: uzdrowionych, by milczeli (12,16), Piotra (16,22), demona przy epileptyku (17,18), dzieci (19,13), niewidomych (20,31). W Septuagincie natomiast karci morze wyłącznie Bóg — ἐπετίμησεν τῇ ἐρυθρᾷ θαλάσσῃ, skarcił Morze Czerwone (Ps 105,9 LXX), a za greckim czasownikiem stoi hebrajskie גָּעַר (gaar) z Na 1,4 i Ps 18,16."
+      ],
+      [
+       "τοῖς ἀνέμοις καὶ τῇ θαλάσσῃ",
+       "wiatry i morze",
+       "Para wiatru i wody otwiera Pismo: nad głębiną unosi się רוּחַ (ruach) Boży, a hebrajskie słowo znaczy zarazem wiatr i ducha (Rdz 1,2). W grece rozdział na ἄνεμος i πνεῦμα tę bliskość zaciera, ale dla ucha semickiego skarcenie wiatrów brzmi blisko skarcenia duchów, które Mateusz opisał dziewięć wierszy wcześniej (8,16) i opisze dwa wiersze dalej, w kraju Gadareńczyków (8,28–32). ἄνεμος ma przy tym u Mateusza jeszcze jedno znaczące miejsce: wiatry uderzają w dom zbudowany na skale i w dom na piasku (7,25.27), i są to dwa wystąpienia bezpośrednio poprzedzające nasze. Wiatr, który w przypowieści próbował fundament, tutaj zostaje skarcony."
+      ],
+      [
+       "καὶ ἐγένετο γαλήνη μεγάλη",
+       "i stała się cisza wielka",
+       "γαλήνη pada u Mateusza tylko tutaj i razem z σεισμὸς μέγας z wiersza dwudziestego czwartego tworzy klamrę z jednego przymiotnika: wielkość wstrząsu zostaje zrównana wielkością ciszy. Czasownik ἐγένετο jest ten sam w obu wierszach, więc jedno stawanie się zostaje odwołane drugim. W Jon 1,15 LXX po wyrzuceniu proroka morze staje ἐκ τοῦ σάλου αὐτοῦ, ustaje w swoim wzburzeniu; zbieżność obrazu jest wyraźna, a różnica rzeczowa — tam ciszę kupuje wypadnięcie za burtę, tutaj sprowadza ją słowo."
+      ]
+     ]
+    },
+    {
+     "cs": 8,
+     "vs": 27,
+     "ce": 8,
+     "ve": 27,
+     "label": "w. 27",
+     "greek": "οἱ δὲ ἄνθρωποι ἐθαύμασαν λέγοντες· ποταπός ἐστιν οὗτος ὅτι καὶ οἱ ἄνεμοι καὶ ἡ θάλασσα αὐτῷ ὑπακούουσιν;",
+     "transl": "Ludzie zaś zdziwili się, mówiąc: Kimże jest ten, że i wiatry, i morze są mu posłuszne?",
+     "units": [
+      [
+       "οἱ δὲ ἄνθρωποι",
+       "Ludzie zaś",
+       "Najdziwniejsze dwa wyrazy perykopy. W łodzi są uczniowie, którzy weszli za nim w wierszu dwudziestym trzecim, a pytanie zadają οἱ ἄνθρωποι — ludzie. Marek ma tu po prostu oni i mówi wprost o uczniach (Mk 4,41), Łukasz także (Łk 8,25). Rzeczownik jest u Mateusza słowem o człowieku jako takim i w tym wierszu stoi dziewięć wierszy po ἄνθρωπος z ust setnika — i ja jestem człowiekiem pod władzą (8,9). Rozwiązania bywają dwa: albo Mateusz uogólnia pytanie, oddając je każdemu, kto scenę słyszy, albo w scenie są jeszcze inne łodzie, o których Marek wspomina (Mk 4,36). Tekstu to nie rozstrzyga; kodeks W dokłada tu liczbę pojedynczą ὁ ἄνθρωπος."
+      ],
+      [
+       "ἐθαύμασαν",
+       "zdziwili się",
+       "Drugie w tym rozdziale wystąpienie θαυμάζω i dokładne odwrócenie pierwszego: w 8,10 dziwi się Jezus, usłyszawszy wiarę poganina, tutaj dziwią się ludzie, zobaczywszy ciszę. U Mateusza zdziwienie jest reakcją stałą i niekonkluzywną — dziwią się tłumy (9,33; 15,31), uczniowie (21,20), przeciwnicy (22,22) i Piłat (27,14) — i nigdy nie przechodzi samo w wyznanie. Zdziwienie jest u niego ostatnim stanem przed rozstrzygnięciem albo zamiast niego."
+      ],
+      [
+       "ποταπός ἐστιν οὗτος",
+       "Kimże jest ten",
+       "ποταπός pytania o rodzaj, nie o tożsamość: jakiego rodzaju jest ten. Marek ma τίς ἄρα οὗτός ἐστιν, kim więc on jest (Mk 4,41), czyli pytanie o osobę; Mateuszowe jest pytaniem o naturę i dlatego trudniejsze. Zaimek οὗτος bez tytułu — ten — brzmi w jego Ewangelii dwuznacznie, bo tak samo mówią o Jezusie ci, którzy go nie przyjmują (13,55; 26,61.71). Pytanie zostaje bez odpowiedzi do rozdziału czternastego, gdzie po drugiej scenie na wodzie uczniowie powiedzą: prawdziwie jesteś Synem Bożym (14,33), i do rozdziału dwudziestego siódmego, gdzie po wstrząsie nazwanym tym samym słowem to samo wyzna setnik (27,54)."
+      ],
+      [
+       "ὅτι καὶ οἱ ἄνεμοι καὶ ἡ θάλασσα",
+       "że i wiatry, i morze",
+       "Spójnik ὅτι podaje powód zdziwienia, a podwójne καί wylicza oba żywioły osobno, dokładnie w tej kolejności, w jakiej zostały skarcone w wierszu poprzednim. Pytanie jest zbudowane tak, że odpowiedź jest w Pismach jedna: morze słucha tego, kto je zamknął wrotami (Hi 38,8–11), kto zgromił Morze Czerwone (Ps 106,9) i kto wyprowadził żeglarzy z nawałnicy — wichrowi nakazał, i stanęły fale (Ps 107,29). Psalm sto siódmy jest przy tym najbliższą paralelą całej scenki: wołanie do Pana w utrapieniu, uciszenie burzy, cisza fal i doprowadzenie do przystani."
+      ],
+      [
+       "αὐτῷ ὑπακούουσιν",
+       "są mu posłuszne",
+       "ὑπακούω pada u Mateusza tylko tutaj. Czasownik jest złożeniem ze słuchania i opisuje posłuszeństwo podwładnego — dokładnie to, co dziewiętnaście wierszy wcześniej setnik wyłożył na przykładzie żołnierzy i niewolnika (8,9). Rachunek jest wtedy zamknięty: poganin wytłumaczył, że słowo mającego władzę działa bez obecności, a teraz okazuje się, że posłuszne są nie tylko ludzie pod rozkazem, lecz wiatr i woda. W tej księdze nie ma drugiego miejsca, w którym ktokolwiek albo cokolwiek byłoby nazwane posłusznym."
+      ]
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "kontekst",
+     "title": "Kontekst historyczny, językowy, kulturowy i religijny",
+     "body": null,
+     "children": [
+      [
+       "Jezioro i jego nawałnice",
+       "Realia scenki są sprawdzalne i nie wymagają żadnej alegorii. Jezioro Genezaret leży w zagłębieniu około dwustu metrów poniżej poziomu morza, ma niespełna dwadzieścia jeden kilometrów długości i trzynaście szerokości, a otaczają je wzniesienia przecięte wąwozami, którymi wiatr — zwłaszcza wschodni, spadający z Golanu — zsuwa się na wodę nagle i bez zapowiedzi. Józef Flawiusz opisuje tę okolicę szczegółowo w opisie Galilei: słodką wodę, obfitość ryb, źródło w Kafarnaum i gęstość zaludnienia brzegów (Bellum III,506–521). Do tego dochodzi dana archeologiczna z 1986 roku: na brzegu koło Ginosar odkryto łódź z pierwszego wieku, długości ośmiu i dwóch dziesiątych metra i szerokości dwóch i trzech dziesiątych, zbudowaną z dębu i cedru, o pojemności kilkunastu osób. Zdanie, że uczniowie weszli za nim do łodzi, nie jest więc obrazem — to jest opis konkretnego sprzętu, w którym kilkunastu ludzi i jeden śpiący mieszczą się bez trudu, a przykrycie falami oznacza zalanie burty, nie przenośnię."
+      ],
+      [
+       "Uczony w Piśmie i obyczaj naśladowania nauczyciela",
+       "Uczony w Piśmie — hebrajski סוֹפֵר (sofer) — był w judaizmie Drugiej Świątyni zawodowym znawcą i wykładaczem Prawa, nie zawsze faryzeuszem, choć Mateusz wymienia obie grupy często razem. Jego pozycja zależała od wykształcenia i od uznania, a droga do niej prowadziła przez lata przy jednym nauczycielu. Obyczaj był przy tym jasny i w tej scence ma znaczenie: uczeń wybierał mistrza i przychodził do niego, a nie odwrotnie. Zdanie uczonego w Piśmie z wiersza dziewiętnastego jest zatem wykonane dokładnie wedle konwencji: podchodzi, nazywa go nauczycielem i zgłasza się na ucznia. Odpowiedź tę konwencję rozbija w dwóch punktach. Nie mówi o nauce ani o warunkach przyjęcia, lecz o braku stałego miejsca, i nie zawiera wezwania — które dwa wiersze dalej padnie wobec kogoś, kto o nic nie zgłaszał się sam. U Mateusza idzie się za Jezusem na wezwanie, nie na zgłoszenie, i dlatego czterech rybaków porzuca sieci bez rozmowy (4,18–22), a celnik wstaje od komory (9,9)."
+      ],
+      [
+       "Co znaczyło pogrzebanie ojca",
+       "Obrzęd żydowski w pierwszym wieku miał dwa etapy i to rozróżnienie zmienia ciężar prośby z wiersza dwudziestego pierwszego. Pogrzeb pierwszy odbywał się w dniu śmierci albo nazajutrz — ciało składano w grobowcu wykutym w skale, na półce; po nim następowało siedem dni żałoby ciężkiej i trzydzieści dni łagodniejszej. Po około roku, gdy ciało się rozłożyło, rodzina wracała i zbierała kości do skrzynki kamiennej; obrzęd ten, nazywany wtórnym złożeniem, jest w Jerozolimie i okolicach poświadczony setkami ossuariów z okresu od pierwszego wieku przed Chr. do roku siedemdziesiątego. Część komentatorów czyta prośbę jako odniesioną do tego drugiego etapu: ojciec już leży w grobowcu, a syn prosi o rok. Hipoteza jest kusząca, bo tłumaczy, dlaczego człowiek obowiązany do pogrzebu w ciągu doby stoi tutaj i rozmawia, ale tekst jej nie potwierdza i trzeba ją trzymać jako hipotezę. Rozstrzygające dla sceny jest coś, co pewne: w obu odczytaniach prośba powołuje się na przykazanie, a nie na wygodę."
+      ],
+      [
+       "Nieczystość zwłok i dwa wyjątki Prawa",
+       "Kto dotknie zwłok, jest nieczysty siedem dni i musi być pokropiony wodą oczyszczenia; kto tego zaniedba, zostaje usunięty ze zgromadzenia (Lb 19,11–20). Prawo czyni jednak wyjątek właśnie dla rodziny: kapłanowi, który zwykle nie może się zanieczyścić przy umarłym, wolno to przy matce, ojcu, synu, córce, bracie i niezamężnej siostrze (Kpł 21,1–3). Wyjątek od tego wyjątku mają w całym Pięcioksięgu tylko dwaj: arcykapłan, który nie może się zbliżyć nawet do ojca i matki (Kpł 21,11), oraz nazirejczyk pod ślubem (Lb 6,6–7). Qumran zaostrza te przepisy jeszcze bardziej, wyznaczając osobne miejsca dla grzebania i regulując nieczystość domu zmarłego (11QT 48–51). Zestawienie jest więc takie: odpowiedź z wiersza dwudziestego drugiego nie zwalnia z obowiązku pogrzebu w ogóle, lecz stawia idącego za Jezusem w położeniu, które Prawo zastrzegało dla arcykapłana i dla człowieka pod ślubem — i tylko to tłumaczy, dlaczego słowa są tak twarde."
+      ],
+      [
+       "Morze jako moc oporu",
+       "W poezji biblijnej יָם (jam) nie jest wyłącznie akwenem. Bóg rozbija głowy smoków na wodach i miażdży Lewiatana (Ps 74,13–14), poskramia pychę morza (Ps 89,10), zamyka je wrotami i wyznacza granicę, której nie przekroczy (Hi 38,8–11), a Izajasz woła do ramienia Pańskiego, które pokonało Rahaba i wysuszyło morze, by przeszli odkupieni (Iz 51,9–10). Rejestr jest wspólny z literaturą Mezopotamii, gdzie Marduk rozcina Tiamat i z jej ciała buduje świat (Enuma elisz), ale różnica jest zasadnicza i trzeba ją nazwać: w Rdz 1,2 głębina nie walczy, lecz jest materią, nad którą unosi się רוּחַ (ruach) Boży, i żadnej bitwy nie ma. Biblijne morze jest więc poskromione, a nie zwyciężone w pojedynku. Pytanie z wiersza dwudziestego siódmego należy dokładnie do tego rejestru i w nim ma jedną możliwą odpowiedź: posłuszeństwo wody przysługuje temu, kto ją zamknął wrotami."
+      ],
+      [
+       "Psalm sto siódmy jako wzór scenki",
+       "Najbliższą paralelą literacką całej scenki nie jest żadna opowieść o cudzie, lecz jeden fragment Psałterza. Ps 107,23–32 opisuje tych, którzy zstępują w morze na okrętach: widzą dzieła Pańskie na głębinie, Bóg wzbudza wicher, fale wznoszą się i opadają, żeglarze tracą rozum i wołają do Pana w utrapieniu — a on wyprowadza ich z udręczenia, ucisza burzę, fale milkną, i prowadzi ich do przystani, której pragnęli; na koniec psalm wzywa, by wyznali jego łaskę wobec zgromadzenia. Kolejność jest ta sama co u Mateusza: burza, wołanie, uciszenie, cisza, mowa ludzi. Jest to ten sam psalm, z którego poprzednia perykopa wzięła zdanie o słowie posłanym, które uzdrowiło (Ps 107,20), i o zgromadzeniu od wschodu i zachodu (Ps 107,3). Mateusz go nie przytacza i nie wskazuje — ale trzy jego wątki stoją w dwóch kolejnych perykopach."
+      ],
+      [
+       "Sen w burzy: Jonasz i topika starożytna",
+       "Śpiący podczas nawałnicy jest w literaturze starożytnej figurą rozpoznawalną i dwuznaczną. U Jonasza sen jest uchylaniem się: prorok zszedł do wnętrza okrętu, zasnął twardo, a kapitan budzi go pytaniem, co śpisz, wstań, wołaj do twojego Boga (Jon 1,5–6). Morze ucisza się dopiero po wyrzuceniu go za burtę i wtedy ustaje w swoim wzburzeniu (Jon 1,15). W topice greckiej spokojny sen sternika bywa natomiast oznaką panowania nad sytuacją albo obojętności bogów. Mateusz nie wyjaśnia, do którego rejestru należy sen z wiersza dwudziestego czwartego, ale jedno rozstrzyga: śpiący nie ucieka przed niczym i nie jest przyczyną burzy, a uciszenie przychodzi przez jego słowo, nie przez jego usunięcie. Zestawienie z Jonaszem nie jest przy tym wkładane w tekst z zewnątrz, bo Mateusz sam wprowadzi znak Jonasza jako jedyny znak, jaki zapowiada (12,39–41; 16,4)."
+      ],
+      [
+       "Łódź jako obraz wspólnoty",
+       "Obraz łodzi jako wspólnoty wierzących jest w chrześcijaństwie starożytnym wczesny i dobrze poświadczony. Tertulian czyta łódź apostołów w scenie uciszenia burzy wprost jako figurę Kościoła wstrząsanego prześladowaniem, a sen Jezusa jako czas, w którym wydaje się on nieobecny (De baptismo 12). Hilary z Poitiers rozwija tę samą alegorię w komentarzu do Mateusza. W sztuce najwcześniejszej scena ta jest jednak rzadka, a jej miejsce zajmuje okręt Jonasza: cykle jonaszowe należą do najczęstszych motywów malarstwa katakumbowego trzeciego wieku i niosą ten sam zestaw obrazów — burza, okręt, wyrzucenie, ocalenie. Nazwa nawy kościelnej od łacińskiego navis jest natomiast późniejsza i jej związek z tą perykopą jest wtórny; datowania tego użycia trzeba sprawdzić w opracowaniach architektury."
+      ]
+     ]
+    },
+    {
+     "type": "teologia",
+     "title": "Obserwacje teologiczne i filozoficzne w duchu tomistycznym",
+     "body": "Pięć kwestii, z których cztery mają u Tomasza miejsce wyznaczone i jedną z nich rozstrzyga on, przytaczając właśnie ten wiersz: czy posłuszeństwo żywiołu dowodzi czegoś więcej niż siły, czym różni się lęk naturalny od wady lęku, czym jest wiara mała, czy wolno odłożyć wezwanie dla obowiązku wobec rodziców, i co znaczy, że Syn Człowieka nie ma gdzie skłonić głowy.",
+     "children": [
+      [
+       "Posłuszeństwo żywiołu",
+       "Pytanie z wiersza dwudziestego siódmego nie brzmi, jak silny jest ten, lecz jakiego rodzaju jest ten — i to rozróżnienie jest teologicznie całą stawką. Tomasz przyjmuje, że żadna substancja stworzona, także anielska i ciała niebieskie, nie zmienia materii na własne żądanie, lecz tylko przez przyczyny naturalne, którymi może się posłużyć (ST I, q. 110, a. 2–3); skutek poza porządkiem całej natury stworzonej jest zarezerwowany Bogu (ST I, q. 105, a. 6–8). Uciszenie wichru nie jest więc przewagą jednej mocy nad drugą, lecz rozporządzeniem tego, kto porządek ustanowił. Dlatego Mateusz stawia tutaj czasownik ὑπακούω (być posłusznym), jedyny raz w całej księdze: żywioł nie zostaje przemożony, lecz usłuchał. Tomasz dodaje przy tym, że cuda Chrystusa nad stworzeniem nierozumnym należą do znaków jego bóstwa mocniej niż uzdrowienia, bo przy chorobie można podejrzewać przyczynę naturalną, a przy wichrze nie (por. ST III, q. 43–44)."
+      ],
+      [
+       "Lęk, który nie jest wadą, i lęk, który nią jest",
+       "Zarzut δειλοί ἐστε (jesteście lękliwi) nie dotyczy odczuwania strachu. U Tomasza lęk jest uczuciem władzy pożądliwej wobec zła trudnego do odparcia i jako uczucie nie jest ani dobry, ani zły (ST I–II, q. 41–44); staje się wadą, gdy przekracza miarę rozumu i odwodzi od tego, co należy zrobić — i tę wadę nazywa *timiditas* (tchórzostwo), przeciwną męstwu (ST II–II, q. 125, a. 1–2). Rozstrzygające jest to, że Tomasz przyjmuje lęk także w Chrystusie, jako uczucie prawdziwe i bezgrzeszne, wskazując Getsemani (ST III, q. 15, a. 7). Uczniowie z łodzi nie są więc ganieni za to, że się boją, lecz za to, że lęk wziął u nich górę nad tym, co już wiedzieli: że ten, kto śpi na dziobie, dziewięć wierszy wcześniej jednym słowem wyrzucił duchy. Greckie δειλός ma dokładnie ten odcień — człowiek ulegający lękowi wbrew swojej wiedzy — i dlatego w Pwt 20,8 lękliwego odsyła się z pola walki, żeby nie udzielił lęku innym."
+      ],
+      [
+       "Czym jest wiara mała",
+       "ὀλιγοπιστία nie jest u Mateusza połowiczną niewiarą i scholastyka pozwala to ująć ściśle. Tomasz orzeka, że wiara może być w jednym większa niż w drugim, i to podwójnie: co do pewności przylgnięcia oraz co do wyznawanej treści (ST II–II, q. 5, a. 4), ale zarazem, że kto odrzuca choćby jeden artykuł przyjęty jako objawiony, nie ma wiary wcale (ST II–II, q. 5, a. 3). Z obu tych twierdzeń razem wynika, że mała wiara jest wiarą prawdziwą o słabym przylgnięciu, a nie częścią wiary. Mateuszowe użycie potwierdza to dokładnie: ὀλιγόπιστος pada u niego wyłącznie o uczniach (6,30; 8,26; 14,31; 16,8) i nigdy o przeciwnikach, którym zarzuca co innego, a w 17,20 dodaje, że wiara jak ziarno gorczycy wystarcza, by przenieść górę. Mało wiary i dużo wiary mierzy się więc nie liczbą twierdzeń, lecz tym, czy w burzy wiara jeszcze działa."
+      ],
+      [
+       "Czy wolno odłożyć wezwanie",
+       "Scena z wierszy dwudziestego pierwszego i dwudziestego drugiego jest u Tomasza omawiana jako kwestia praktyczna, nie retoryczna. Powinność wobec rodziców należy u niego do *pietas* — cnoty oddawania tego, co się winno rodzicom i ojczyźnie, podporządkowanej sprawiedliwości (ST II–II, q. 101, a. 1–3) — i jest obowiązkiem rzeczywistym, ustępującym jedynie czci Bożej, i to nie zawsze: gdy rodzice są w koniecznej potrzebie, obowiązek wobec nich wiąże (ST II–II, q. 101, a. 4). Osobno Tomasz rozważa, czy wstąpienie do stanu zakonnego należy odkładać, i odpowiada, że nie, powołując się na niebezpieczeństwo zwłoki dla samego postanowienia (ST II–II, q. 189, a. 10). Oba rozstrzygnięcia razem dają miarę tej scenki: Jezus nie znosi czwartego przykazania — Mateusz dwukrotnie przytoczy je jako obowiązujące (15,4; 19,19) — lecz orzeka, że w tym jednym wypadku wezwanie jest pilniejsze niż powinność, której nikt nie podważa. Dlatego zdanie jest twarde, a nie dwuznaczne."
+      ],
+      [
+       "Nie ma gdzie skłonić głowy",
+       "Tomasz przytacza ten wiersz, rozstrzygając, czy Chrystus powinien był prowadzić życie ubogie, i odpowiada, że tak — bo głoszący powinien być wolny od troski o rzeczy doczesne i dawać świadectwo temu, co głosi (ST III, q. 40, a. 3). Trzeba przy tym zauważyć, czego ten wiersz nie mówi. Nie mówi o nędzy ani o bezdomności jako o celu; mówi o braku stałego miejsca, przy użyciu czasownika κλίνω (skłonić), którego Mateusz nie użyje więcej. Nie zawiera też wezwania ani nakazu dla nikogo: jest odpowiedzią na obietnicę pójścia gdziekolwiek i podaniem jednego faktu, którego obiecujący nie wziął w rachubę. Teologicznie waży tu zestawienie z wcieleniem: ten, o którym 1,23 powiedziało, że jest Bogiem z nami, mówi tutaj, że nie ma, gdzie się położyć, a zwierzę i ptak mają. Ubóstwo nie jest zatem w tym zdaniu cnotą do naśladowania, lecz kształtem, jaki przyjęło przyjście — i dopiero stąd bierze się jego późniejsze użycie w sporze o ubóstwo Chrystusa."
+      ]
+     ]
+    },
+    {
+     "type": "autor_ludzki",
+     "title": "Autor ludzki: kim jest i co chce przekazać",
+     "body": "Materiał tej perykopy pochodzi z dwóch źródeł i Mateusz zrobił z niego jedną rzecz, której nie ma u nikogo. Dwa logia o cenie pójścia za Jezusem stoją u Łukasza w drodze do Jerozolimy i są tam trzy, nie dwa: po uczonym i po proszącym o pogrzeb przychodzi trzeci, który chce pożegnać domowników i słyszy zdanie o ręce na pługu (Łk 9,57–62). Uciszenie burzy jest u Marka pierwszym z czterech cudów po mowie przypowieściowej i nie jest niczym poprzedzone (Mk 4,35–41). Mateusz bierze dwa logia z jednego miejsca, ucina trzecie i wstawia parę przed przeprawę, którą zabiera z drugiego. Skutek jest natychmiastowy: scena na jeziorze przestaje być opowiadaniem o potędze nad żywiołem, a staje się ciągiem dalszym rozmowy o naśladowaniu, bo w łodzi siedzą ci, którzy właśnie poszli za nim, podczas gdy dwóch rozważających warunki zostało na brzegu.\n\nSpoinę zrobił jednym czasownikiem i trzema jego formami. ἀκολουθέω stoi w wierszu dziewiętnastym w czasie przyszłym jako obietnica, w dwudziestym drugim w trybie rozkazującym jako wezwanie, a w dwudziestym trzecim w aoryście jako fakt. Żadne z tych trzech wystąpień nie jest u Marka ani u Łukasza: tam do łodzi się wsiada. Mateusz pisze ἠκολούθησαν αὐτῷ οἱ μαθηταὶ αὐτοῦ — poszli za nim uczniowie jego — i tym jednym zdaniem robi z wejścia na pokład akt tego samego rodzaju, co porzucenie sieci przez rybaków (4,20.22) i wstanie celnika od komory (9,9).\n\nSkracanie jest drugą techniką i w tej perykopie jest zdumiewająco konsekwentne. Markowa burza liczy około stu dwudziestu wyrazów, Mateuszowa niespełna osiemdziesiąt, a to, co wypadło, nie jest przypadkowe. Zniknęła rufa i poduszka, na której Jezus spał (Mk 4,38). Zniknął zarzut uczniów — nie troszczysz się, że giniemy — zastąpiony prośbą: Panie, ratuj. Zniknęła mowa do morza w drugiej osobie, σιώπα, πεφίμωσο (milcz, zamilknij, Mk 4,39), i został sam czasownik skarcenia. Zniknęło też zdanie o tym, że ulękli się lękiem wielkim (Mk 4,41). Mateusz usuwa z tej scenki wszystko, co malownicze, i zostawia dwie wielkości — wstrząs wielki i ciszę wielką — oraz jedno pytanie.\n\nNajmocniejsze posunięcie jest jednak leksykalne i widać je dopiero przy lekturze całej księgi. Marek i Łukasz nazywają burzę λαῖλαψ ἀνέμου (nawałnica wiatru), Mateusz pisze σεισμὸς μέγας. Rzeczownik ten pada u niego jeszcze trzy razy i wszystkie trzy wystąpienia są apokaliptyczne albo paschalne: trzęsienia ziemi jako początek bólów (24,7), wstrząs w chwili śmierci Jezusa, po którym setnik wyznaje Syna Bożego (27,54), i wstrząs przy grobie (28,2). Ostatnie z nich jest zbieżne z naszym nie tylko wyrazem, ale całym zdaniem: tutaj καὶ ἰδοὺ σεισμὸς μέγας ἐγένετο, tam καὶ ἰδοὺ σεισμὸς ἐγένετο μέγας. Burza na jeziorze jest u Mateusza napisana słownictwem Paschy — a pytanie, które ją zamyka, zostanie odpowiedziane dokładnie tam, gdzie to słownictwo wraca.\n\nTrzecie posunięcie dotyczy porządku i jest najczęściej przeoczane. U Marka Jezus najpierw gromi wiatr, morze ucisza się, a potem pada pytanie o lęk i brak wiary (Mk 4,39–40). U Mateusza kolejność jest odwrotna: najpierw τί δειλοί ἐστε, ὀλιγόπιστοι, a potem τότε ἐγερθεὶς ἐπετίμησεν. Pytanie o wiarę pada, gdy łódź jeszcze jest pod falami, a przysłówek τότε nie pozostawia wątpliwości co do następstwa. Mateusz robi tak w całym tym bloku: w poprzedniej perykopie pochwała wiary poganina wyprzedziła uzdrowienie jego chłopca (8,10–13), a tutaj zarzut małej wiary wyprzedza ciszę. Wiara jest u niego sprawą do rozstrzygnięcia przed cudem, nie wnioskiem z niego.\n\nWreszcie dwa wyrazy, których nikt nie wyjaśnił do końca. Pytanie w wierszu dwudziestym siódmym zadają οἱ ἄνθρωποι — ludzie — choć w łodzi są uczniowie, których Mateusz nazwał uczniami cztery wiersze wcześniej. Marek i Łukasz mówią wprost o uczniach. Dwa wyjścia są możliwe: albo Mateusz uogólnia pytanie i oddaje je każdemu, kto patrzy, albo pamięta o innych łodziach, o których Marek wspomniał, a on sam je pominął. Niezależnie od rozstrzygnięcia skutek jest jeden i zgodny z resztą jego pracy: ostatnie zdanie perykopy nie należy do uczniów, a pytanie o rodzaj tego, komu słucha woda, zostaje postawione w trzeciej osobie i bez odpowiedzi.",
+     "children": []
+    },
+    {
+     "type": "autor_bozy",
+     "title": "Autor Boży: co Duch Święty chce przekazać",
+     "body": "Perykopa jest zbudowana z rzeczy policzalnych: trzy formy jednego czasownika naśladowania, dwa różne wołacze w dwóch kolejnych zdaniach, jeden rzeczownik wracający przy grobie, jedno odwrócenie kolejności wobec Marka i jedno pytanie, na które odpowiedź przychodzi dopiero dwadzieścia rozdziałów dalej.",
+     "children": [
+      [
+       "Trzy razy iść za",
+       "ἀκολουθέω pada w tych dziesięciu wierszach trzy razy i w trzech trybach bytowych. W wierszu dziewiętnastym jest obietnicą w czasie przyszłym: pójdę za tobą, gdziekolwiek odejdziesz — i mówi to ktoś, kto o nic nie został poproszony. W dwudziestym drugim jest rozkazem w czasie teraźniejszym: chodź za mną — i słyszy go ktoś, kto prosił o odłożenie. W dwudziestym trzecim jest faktem w aoryście: poszli za nim uczniowie jego — i nie powiedziano o nich nic więcej. Trzy stopnie: zadeklarować, usłyszeć, wejść. Rozstrzygające jest to, że żadnej z dwóch deklaracji Mateusz nie domyka. Nie mówi, czy uczony w Piśmie wsiadł, nie mówi, czy proszący o pogrzeb poszedł. Mówi tylko, kto był w łodzi, gdy przyszedł wstrząs — i to jest u niego cała definicja naśladowania: nie rozmowa o warunkach, lecz obecność w miejscu, w którym pytanie o wiarę zostanie zadane."
+      ],
+      [
+       "Dwa wołacze w dwóch zdaniach",
+       "Uczony w Piśmie mówi διδάσκαλε, uczeń dwa wiersze dalej mówi κύριε, a trzy wiersze po nim ci w łodzi wołają znowu κύριε. U Mateusza to nie jest urozmaicenie: wszystkie zwroty διδάσκαλε skierowane do Jezusa należą do ludzi z zewnątrz i do przeciwników (8,19; 9,11; 12,38; 19,16; 22,16.24.36), a uczniowie wołają κύριε. Forma zwrotu podaje więc, z której strony ktoś mówi, zanim poda, czego chce — i działa niezależnie od treści, bo przecież właśnie ten, kto mówi panie, prosi o odłożenie. Rachunek domyka 23,8, gdzie Jezus zakazuje dawać komukolwiek tytuł nauczyciela, bo jeden jest ich nauczyciel. Tytuł, którym uczony w Piśmie się posłużył, zostanie w tej księdze wprost odebrany wszystkim."
+      ],
+      [
+       "Wstrząs, który wraca przy grobie",
+       "σεισμός pada u Mateusza cztery razy i trzy z tych miejsc są paschalne albo apokaliptyczne: bóle rodzenia nowego czasu (24,7), śmierć Jezusa i wyznanie setnika (27,54), odwalenie kamienia (28,2). Czwarte jest tutaj i opisuje wodę pod łodzią. Zbieżność nie zatrzymuje się na wyrazie: 8,24 brzmi καὶ ἰδοὺ σεισμὸς μέγας ἐγένετο, a 28,2 καὶ ἰδοὺ σεισμὸς ἐγένετο μέγας — te same cztery słowa po tej samej formule wprowadzającej, w odwróconym szyku. Marek i Łukasz mają w tym miejscu nawałnicę wiatru, więc wybór rzeczownika jest Mateuszowy i jest wyborem, nie przypadkiem. Wynika z tego, że burzy na jeziorze nie czyta on jako epizodu pogodowego: nazywa ją słowem, którym nazwie moment, gdy rozdarła się zasłona i gdy odsunięto kamień. Uczniowie w zalewanej łodzi są przez to postawieni wobec tego samego, co setnik pod krzyżem — i stawiają to samo pytanie, tylko w porządku odwrotnym, bo oni pytają, a on odpowiada."
+      ],
+      [
+       "Wiara przed ciszą",
+       "U Marka wiara jest wnioskiem: najpierw cisza, potem pytanie, czemu nie macie wiary (Mk 4,39–40). U Mateusza wiara jest warunkiem postawionym w trakcie: τί δειλοί ἐστε, ὀλιγόπιστοι pada, gdy łódź jest jeszcze pod falami, a τότε wprowadza skarcenie żywiołów jako rzecz następną. To samo przestawienie zrobił w perykopie poprzedniej, gdzie pochwała wiary setnika stoi przed uzdrowieniem chłopca (8,10–13), i zrobi je jeszcze raz, gdy Piotr zatonie w falach i usłyszy ten sam zarzut przed podaniem ręki (14,31). Trzy razy ta sama kolejność: najpierw rachunek wiary, potem skutek. Teologicznie znaczy to, że cud nie jest u Mateusza argumentem na rzecz wiary, lecz czymś, co następuje po jej rozstrzygnięciu; a ponieważ w trzeciej scence tego rozdziału nikt nie wierzył ani nie prosił, a uzdrowienie nastąpiło (8,14–15), wiara nie jest u niego także warunkiem koniecznym. Jest miarą, nie zapłatą i nie przyczyną."
+      ],
+      [
+       "Pytanie, które czeka dwadzieścia rozdziałów",
+       "Perykopa kończy się pytaniem ποταπός ἐστιν οὗτος — jakiego rodzaju jest ten — i Mateusz go nie zamyka. Marek pytał o osobę (τίς ἄρα οὗτός ἐστιν), Mateusz pyta o rodzaj, co jest pytaniem o naturę, nie o tożsamość, i dlatego nie da się na nie odpowiedzieć imieniem. Odpowiedzi w tej księdze są dwie i obie przychodzą po scenach zbudowanych z tego samego materiału. Pierwsza po drugiej scenie na wodzie: ci w łodzi oddają mu pokłon i mówią prawdziwie jesteś Synem Bożym (14,33) — i tam znowu jest wiatr, znowu jest zarzut małej wiary, i znowu to samo wołanie o ratunek. Druga pod krzyżem: po wstrząsie nazwanym tym samym rzeczownikiem setnik i jego ludzie mówią prawdziwie ten był Synem Bożym (27,54). Zdziwienie z wiersza dwudziestego siódmego nie jest więc u Mateusza odpowiedzią ani jej namiastką; jest stanem, w którym pozostaje się do chwili, gdy wstrząs przyjdzie po raz ostatni."
+      ]
+     ]
+    },
+    {
+     "type": "odniesienia",
+     "title": "Sieć odniesień biblijnych",
+     "body": "W tej perykopie nie ma ani jednego przytoczenia Pisma — i to jest pierwsza rzecz warta zauważenia, bo poprzednia kończyła się formułą wypełnienia. Odniesienia są tu wszystkie pośrednie i rozkładają się na cztery pola.\n\nPierwsze jest prawne i dotyczy pogrzebu: Lb 19 z nieczystością zwłok, Kpł 21 z wyjątkiem dla rodziny i z zakazem dla arcykapłana, Lb 6 z nazirejczykiem, a przy nich Tobiasz, u którego pogrzebanie ojca jest pierwszym punktem testamentu. Osobno stoi 1 Krl 19,19–21, gdzie Elizeusz prosi o to samo i dostaje zgodę — najmocniejszy kontrast w całej perykopie, i to kontrast wewnątrzbiblijny.\n\nDrugie jest tytularne i dotyczy Syna Człowieczego: Dn 7,13 z postacią otrzymującą władzę, Ez 2,1 z prorokiem wołanym synu człowieczy i Ps 8,5 z małością, której dano panowanie. Trzy rejestry, z których Mateusz żadnego nie usuwa.\n\nTrzecie jest morskie i jest najgęstsze: Hi 38 z wrotami morza, Ps 74 i 89 z poskromieniem wód, Iz 51 z Rahabem, Ps 106,9 i Na 1,4 z Bożym gromieniem morza — tym samym czasownikiem, który stoi w wierszu dwudziestym szóstym. Osobno i ponad wszystkim Ps 107,23–32, który ma kolejność całej scenki: burza, wołanie, uciszenie, cisza, mowa ludzi.\n\nCzwarte jest wewnątrzmateuszowe i w nim mieści się właściwa praca autora: σεισμός z 24,7; 27,54 i 28,2, ὀλιγόπιστος z 6,30; 14,31 i 16,8, καθεύδω z Getsemani, ἀκολουθέω z 4,20 i 9,9, dwa wołania o ratunek na wodzie, dwa pytania o tożsamość i dwie odpowiedzi — jedna w łodzi (14,33), druga pod krzyżem (27,54).",
+     "children": [
+      [
+       "Mt 4,25 → w. 18",
+       "Tłumy przychodzą do niego z Galilei, Dekapolu, Jerozolimy, Judei i z drugiej strony Jordanu. Pierwsze u Mateusza użycie πέραν o ludziach, nie o kierunku ruchu Jezusa: stamtąd przychodzą do niego, a tu on tam płynie."
+      ],
+      [
+       "Mt 8,28 → w. 18",
+       "Przybycie na drugi brzeg, do krainy Gadareńczyków. Rozkaz z wiersza osiemnastego zostaje wykonany dopiero tam, więc cała perykopa mieści się między rozkazem i jego spełnieniem, a celem przeprawy jest teren pogański."
+      ],
+      [
+       "Mt 14,22–23 → w. 18",
+       "Drugi raz Jezus przymusza uczniów do wejścia w łódź i do odpłynięcia na drugi brzeg, sam zostając na górze. Oba razy przeprawa jest u Mateusza zarządzona, nie uzgodniona, i oba razy kończy się burzą."
+      ],
+      [
+       "Łk 9,57–62 → w. 19–20",
+       "U Łukasza oba logia stoją w drodze do Jerozolimy i mają trzeciego rozmówcę — tego, kto chce pożegnać domowników i słyszy zdanie o ręce na pługu. Łukasz nie nazywa pierwszego uczonym w Piśmie i nie nazywa drugiego uczniem; obie te informacje są Mateuszowe i obie zmieniają scenę."
+      ],
+      [
+       "Mt 7,28–29 → w. 19–20",
+       "Kazanie zamyka uwaga, że nauczał z władzą, a nie jak ich uczeni w Piśmie. Dwa wiersze dalej uczony w Piśmie podchodzi i zgłasza się na ucznia — zestawienie jest u Mateusza niemal natychmiastowe i nie da się go uznać za przypadek."
+      ],
+      [
+       "Mt 13,51–52 → w. 19–20",
+       "Każdy uczony w Piśmie, który stał się uczniem królestwa, podobny jest do człowieka wyjmującego ze swojego skarbca nowe i stare. Jedyne u Mateusza miejsce, w którym uczony w Piśmie zostaje uczniem, i od starożytności czytane jako autoportret autora księgi."
+      ],
+      [
+       "Mt 23,8–10 → w. 19–20",
+       "Nie dajcie się nazywać nauczycielem, bo jeden jest wasz nauczyciel. Tytuł, którym posłużył się uczony w Piśmie, zostaje w tej księdze odebrany wszystkim — i to domyka Mateuszowy rachunek dwóch wołaczy."
+      ],
+      [
+       "Mt 4,18–22 → w. 19–20",
+       "Czterech rybaków zostaje wezwanych i idzie natychmiast, bez rozmowy i bez obietnic. U Mateusza idzie się za Jezusem na wezwanie, nie na zgłoszenie, i właśnie dlatego zgłaszający się uczony w Piśmie nie dostaje odpowiedzi w postaci przyjęcia."
+      ],
+      [
+       "Dn 7,13–14 → w. 19–20",
+       "Ktoś jak syn człowieka przychodzi na obłokach do Przedwiecznego i otrzymuje władzę, chwałę i królestwo, którego nie zniszczą. Aramejskie בַּר אֱנָשׁ (bar enasz) stoi za greckim ὁ υἱὸς τοῦ ἀνθρώπου, a podwójny rodzajnik u Mateusza wyklucza znaczenie potoczne i wskazuje tę właśnie postać."
+      ],
+      [
+       "Ez 2,1–3 → w. 19–20",
+       "Prorok jest wołany synu człowieczy dziesiątki razy i tytuł znaczy tam dokładnie człowiek — ktoś postawiony wobec Boga w swojej kruchości. Oba rejestry, danielowy i ezechielowy, są w tym zwrocie obecne, a Mateusz żadnego nie usuwa."
+      ],
+      [
+       "Ps 8,5–7 → w. 19–20",
+       "Czymże jest człowiek, że o nim pamiętasz, i syn człowieczy, że się nim zajmujesz. Psalm łączy małość syna człowieczego z oddaną mu władzą nad dziełami rąk Bożych — ta sama para, która stoi w Mt 8,20 i Mt 28,18."
+      ],
+      [
+       "Mt 6,25–26 → w. 19–20",
+       "Ptaki nieba nie sieją ani nie zbierają, a Ojciec wasz je karmi; o ileż więcej wy. Trzy rozdziały wcześniej ptak był pocieszeniem dla troskliwych, a tutaj jest miarą tego, czego Syn Człowieka nie ma."
+      ],
+      [
+       "Mt 13,31–32 → w. 19–20",
+       "Ptaki nieba przychodzą i zamieszkują w gałęziach drzewa wyrosłego z ziarna gorczycy. Czasownik κατασκηνόω jest podstawą rzeczownika κατασκήνωσις z 8,20, więc ptak ma u Mateusza miejsce dwa razy: raz w zdaniu o braku, raz w królestwie."
+      ],
+      [
+       "Mt 11,18–19 → w. 19–20",
+       "Przyszedł Syn Człowieka, je i pije, i mówią: oto żarłok i pijak. Drugie z Mateuszowych wystąpień tytułu w rejestrze poniżenia, a nie władzy — i również dotyczy tego, co Syn Człowieka ma albo czego nie ma."
+      ],
+      [
+       "Mt 12,8 → w. 19–20",
+       "Syn Człowieka jest panem szabatu. Trzecie wystąpienie tytułu, w którym brak miejsca i brak przywileju przechodzą w orzeczenie o władzy nad instytucją Prawa."
+      ],
+      [
+       "Mt 16,27–28 → w. 19–20",
+       "Syn Człowieka przyjdzie w chwale Ojca ze swoimi aniołami i odda każdemu wedle jego czynów. Trzecie pole tytułu u Mateusza — przyjście w chwale — wobec którego pierwsze wystąpienie z 8,20 jest celowym przeciwieństwem."
+      ],
+      [
+       "Mt 20,28 → w. 19–20",
+       "Syn Człowieka przyszedł nie po to, by mu służono, lecz by służyć i dać życie swoje jako okup za wielu. Zdanie łączy obie strony tytułu: brak przywileju i władzę oddania życia."
+      ],
+      [
+       "Łk 13,31–32 → w. 19–20",
+       "Idźcie, powiedzcie temu lisowi — Jezus nazywa tak Heroda. Jedyne miejsce w Ewangeliach, w którym lis ma znaczenie ocenne, co pokazuje, że w Mt 8,20 takiego znaczenia nie ma: lis jest tam wyłącznie posiadaczem nory."
+      ],
+      [
+       "Łk 9,59–60 → w. 21–22",
+       "Łukasz dodaje do odpowiedzi zlecenie: ty zaś idź i głoś królestwo Boże. Mateusz tego nie dodaje i zostawia samo pozwól umarłym grzebać umarłych, przez co zdanie jest u niego twardsze i nieuzasadnione żadnym zadaniem."
+      ],
+      [
+       "Tb 4,3–4 → w. 21–22",
+       "Pierwszy punkt testamentu Tobiasza dla syna brzmi: gdy umrę, pogrzeb mnie godnie, a matki nie zaniedbuj. Pogrzebanie ojca jest tu powinnością synowską pierwszego rzędu, więc prośba z Mt 8,21 powołuje się na przykazanie."
+      ],
+      [
+       "Tb 1,17–19 → w. 21–22",
+       "Tobiasz grzebie porzuconych zmarłych ze swojego narodu, narażając życie, i to właśnie czyni go sprawiedliwym. Grzebanie zmarłych należało więc do uczynków miłosierdzia najwyżej cenionych, a nie do spraw, które się odkłada."
+      ],
+      [
+       "Rdz 50,1–14 → w. 21–22",
+       "Józef grzebie Jakuba, prosi faraona o pozwolenie na wyjście z Egiptu i wyprawia ojcu żałobę siedmiodniową. Wzór pogrzebu ojcowskiego w Pięcioksięgu, z którego wynika, czego dotyczy prośba z Mt 8,21: pozwolenia na odejście."
+      ],
+      [
+       "Kpł 21,1–3 → w. 21–22",
+       "Kapłan nie może się zanieczyścić przy umarłym ze swojego ludu, z wyjątkiem najbliższych: matki, ojca, syna, córki, brata i niezamężnej siostry. Wyjątek dla rodziny pokazuje, że prośba o pogrzeb ojca jest w Prawie zabezpieczona nawet wobec kapłaństwa."
+      ],
+      [
+       "Kpł 21,10–12 → w. 21–22",
+       "Arcykapłan nie może rozpuścić włosów ani rozdzierać szat, nie może zbliżyć się do żadnego umarłego, także do ojca i matki, i nie wyjdzie ze świętego miejsca. Figura, w której Mt 8,22 stawia idącego za Jezusem: surowość zastrzeżona dla jednego człowieka w narodzie."
+      ],
+      [
+       "Lb 6,6–7 → w. 21–22",
+       "Nazirejczyk przez wszystkie dni swojego ślubu nie zbliży się do umarłego, także do ojca, matki, brata i siostry, bo poświęcenie jego Boga jest na jego głowie. Druga figura tego samego położenia — i jedyna, która jest czasowa i dobrowolna."
+      ],
+      [
+       "Lb 19,11–16 → w. 21–22",
+       "Kto dotknie zwłok, jest nieczysty siedem dni, a kto nie da się pokropić, zostaje usunięty ze zgromadzenia. Przepis ten wyznacza cenę pogrzebu w porządku kultowym i tłumaczy, dlaczego odpowiedź Jezusa brzmi jak zwolnienie, którego Prawo nie przewiduje dla nikogo poza arcykapłanem i nazirejczykiem."
+      ],
+      [
+       "1 Krl 19,19–21 → w. 21–22",
+       "Elizeusz prosi o pożegnanie ojca i matki, a Eliasz pozwala — idź, wróć, cóż ci uczyniłem. Najmocniejsze zestawienie kontrastowe, bo prośba jest ta sama, a odpowiedź przeciwna; Łukasz ma u siebie trzeciego rozmówcę właśnie z tym pożegnaniem (Łk 9,61–62), Mateusz go nie ma."
+      ],
+      [
+       "Mt 10,34–39 → w. 21–22",
+       "Nie przyszedłem przynieść pokoju, lecz miecz; kto miłuje ojca albo matkę bardziej niż mnie, nie jest mnie godny. Mowa misyjna rozwija to, co w 8,22 jest jednym zdaniem, i robi z tego regułę wprost: rozdarcie rodziny jest następstwem wezwania."
+      ],
+      [
+       "Mt 12,46–50 → w. 21–22",
+       "Kto jest moją matką i kto moimi braćmi — ten, kto czyni wolę Ojca. Mateusz przenosi więzy rodzinne na posłuszeństwo, a scena z 8,21–22 jest pierwszym miejscem, w którym to przeniesienie coś kosztuje."
+      ],
+      [
+       "Mt 15,3–6 → w. 21–22",
+       "Jezus zarzuca faryzeuszom, że przez tradycję o korbanie unieważniają przykazanie czci ojca i matki. Zdanie z 8,22 nie może być zatem czytane jako unieważnienie czwartego przykazania, bo ten sam autor stawia jego obronę w ustach Jezusa przeciw przeciwnikom."
+      ],
+      [
+       "Mt 19,19 → w. 21–22",
+       "Czcij ojca i matkę — w wyliczeniu przykazań podanych bogatemu młodzieńcowi. Drugie potwierdzenie, że Mateusz uznaje tę powinność za obowiązującą, i miara tego, jak wyjątkowe jest zdanie z 8,22."
+      ],
+      [
+       "Mt 14,12 → w. 21–22",
+       "Uczniowie Chrzciciela przyszli, zabrali jego ciało i pogrzebali je. Jedyny pogrzeb faktycznie opowiedziany u Mateusza jest dokonany przez uczniów, lecz nie tego nauczyciela — a odbywa się po tym, jak w 8,22 ktoś usłyszał, że grzebanie należy do umarłych."
+      ],
+      [
+       "Mt 19,7–8 → w. 21–22",
+       "Mojżesz pozwolił odprawiać żony ze względu na zatwardziałość serc. Drugie i ostatnie u Mateusza wystąpienie czasownika ἐπιτρέπω określa rejestr prośby z 8,21: chodzi o ustępstwo, nie o uprawnienie."
+      ],
+      [
+       "Mt 9,9 → w. 21–22",
+       "Pójdź za mną — i wstawszy, poszedł za nim. Ten sam rozkaz w tej samej formie, ale skierowany do kogoś, kto nie prosił o nic, i wykonany bez jednego słowa; Mateusz stawia obie scenki w odległości dwunastu wierszy."
+      ],
+      [
+       "Mk 4,35–41 → w. 23–24",
+       "Marek ma rufę i poduszkę, zarzut uczniów — nie troszczysz się, że giniemy — rozkaz do morza w drugiej osobie (milcz, zamilknij) i zdanie o tym, że ulękli się lękiem wielkim. Mateusz usuwa wszystkie te cztery rzeczy, skraca scenę o jedną trzecią i zamienia nawałnicę wiatru na wstrząs."
+      ],
+      [
+       "Łk 8,22–25 → w. 23–24",
+       "Łukasz zachowuje λαῖλαψ ἀνέμου i Markowe pytanie o tożsamość, dodaje natomiast, że uczniowie mieli lęk i zdumienie. Trzy wersje różnią się dokładnie tym, co w nich jest przedmiotem opowiadania: u Marka potęga, u Łukasza zdumienie, u Mateusza naśladowanie."
+      ],
+      [
+       "Mt 4,21–22 → w. 23–24",
+       "Jakub i Jan siedzą w łodzi z ojcem, naprawiając sieci, i zostawiwszy łódź i ojca, idą za nim. Rodzajnik w 8,23 wskazuje łódź znaną, a zestawienie z 4,22 jest dodatkową ironią: tam zostawili łódź i ojca, tutaj ktoś prosi o pozwolenie na pogrzeb ojca i słyszy odmowę."
+      ],
+      [
+       "Mt 14,22–33 → w. 23–24",
+       "Druga scena na wodzie ma ten sam zestaw: łódź, wiatr przeciwny, fale dręczące łódź, wołanie o ratunek, zarzut małej wiary. Kończy się jednak inaczej niż nasza — pokłonem i wyznaniem prawdziwie jesteś Synem Bożym, czyli odpowiedzią na pytanie postawione w 8,27."
+      ],
+      [
+       "Mt 24,7–8 → w. 23–24",
+       "Będą głody i trzęsienia ziemi, a to wszystko jest początkiem bólów. Drugie wystąpienie σεισμός u Mateusza i pierwsze w rejestrze apokaliptycznym."
+      ],
+      [
+       "Mt 27,51–54 → w. 23–24",
+       "Zasłona rozdziera się, ziemia drży, skały pękają, a setnik i jego ludzie mówią: prawdziwie ten był Synem Bożym. Trzecie wystąpienie σεισμός, i jedyne, po którym pada odpowiedź na pytanie z 8,27."
+      ],
+      [
+       "Mt 28,2 → w. 23–24",
+       "I oto stał się wstrząs wielki, bo anioł Pański zstąpił z nieba i odwalił kamień. Zdanie jest zbudowane z tych samych słów co 8,24, w odwróconym szyku i po tej samej formule καὶ ἰδού — zbieżność jedyna w całej księdze."
+      ],
+      [
+       "Jon 1,4–6 → w. 23–24",
+       "Pan zrywa wielki wiatr, okręt ma się rozbić, żeglarze wołają każdy do swego boga, a prorok zszedł w głąb okrętu i zasnął; kapitan budzi go: co śpisz, wstań, wołaj do twojego Boga. Figura jest w czterech punktach zbieżna, a różni się tym, że śpiący u Mateusza nie ucieka i nie jest przyczyną burzy."
+      ],
+      [
+       "Jon 1,15–16 → w. 23–24",
+       "Wyrzucili Jonasza w morze, a morze ustało w swoim wzburzeniu, i ludzie ulękli się Pana. Cisza przychodzi tam przez usunięcie śpiącego, u Mateusza przez jego słowo, a reakcja ludzi jest w obu miejscach ta sama."
+      ],
+      [
+       "Mt 12,38–41 → w. 23–24",
+       "Znak Jonasza jest u Mateusza jedynym znakiem, jaki Jezus zapowiada, i obejmuje trzy dni w sercu ziemi. Typologia jonaszowa nie jest więc wkładana w scenę burzy z zewnątrz: autor sam ją w swojej księdze wprowadza."
+      ],
+      [
+       "Rdz 1,1–2 → w. 23–24",
+       "Ciemność nad obliczem głębiny, a רוּחַ (ruach) Boży unosi się nad wodami. Para tchnienia i wody otwiera Pismo i wraca w 8,26 jako para skarconych: wiatry i morze."
+      ],
+      [
+       "Mt 26,36–46 → w. 23–24",
+       "W Getsemani uczniowie trzykrotnie zasypiają, a Jezus czuwa i budzi ich, pytając, czy nie mogli czuwać jednej godziny. Dokładne odwrócenie scenki z łodzi, z tym samym czasownikiem καθεύδω i z tym samym ἐγείρω, tylko w odwróconych rolach."
+      ],
+      [
+       "Mt 13,24–25 → w. 23–24",
+       "Nieprzyjaciel przyszedł i nasiał chwastu, gdy ludzie spali. Drugi z czterech snów zaniedbania u Mateusza, wobec których sen w łodzi jest jedynym wyjątkiem."
+      ],
+      [
+       "Mt 25,1–13 → w. 23–24",
+       "Wszystkie dziewice zdrzemnęły się i zasnęły, a wołanie przyszło o północy. Sen jako zaniedbanie czujności, zakończony nakazem czuwania — przeciwieństwo snu z wiersza dwudziestego czwartego."
+      ],
+      [
+       "Mt 14,28–31 → w. 25–26",
+       "Piotr idzie po wodzie, widzi wiatr, zaczyna tonąć i woła: Panie, ratuj mnie — a Jezus wyciąga rękę i mówi: małej wiary, czemu zwątpiłeś. Oba wołania o ratunek w tej Ewangelii padają na wodzie i oba otrzymują ten sam zarzut."
+      ],
+      [
+       "Mt 1,21 → w. 25–26",
+       "Nazwiesz go imieniem Jezus, bo on zbawi swój lud od jego grzechów. Pierwsze u Mateusza wystąpienie σῴζω wyznacza przedmiot tego czasownika; wołanie z łodzi stosuje go do życia, a nie do grzechów."
+      ],
+      [
+       "Mt 27,40–42 → w. 25–26",
+       "Wybaw samego siebie; innych wybawiał, siebie wybawić nie może. Ten sam czasownik trzykrotnie pod krzyżem i w trybie żądania, którego Jezus nie wykonuje — wobec wołania z łodzi, które zostaje wysłuchane natychmiast."
+      ],
+      [
+       "Mt 6,30 → w. 25–26",
+       "Jeśli więc trawę polną Bóg tak przyodziewa, czyż nie o wiele więcej was, małej wiary. Pierwsze z czterech wystąpień ὀλιγόπιστος u Mateusza i jedyne w Kazaniu; przedmiotem troski jest tam odzienie, tutaj życie."
+      ],
+      [
+       "Mt 16,5–8 → w. 25–26",
+       "Małej wiary, czemu rozprawiacie, że nie macie chlebów. Czwarte wystąpienie tego przymiotnika, znowu w łodzi i znowu wobec uczniów, którzy już widzieli dwa rozmnożenia."
+      ],
+      [
+       "Mt 17,19–20 → w. 25–26",
+       "Z powodu małej waszej wiary; jeśli będziecie mieć wiarę jak ziarno gorczycy, powiecie tej górze: przenieś się. Jedyne miejsce, w którym Mateusz podaje miarę wiary wystarczającej, i dlatego najlepszy komentarz do zarzutu z 8,26."
+      ],
+      [
+       "Ps 106,9 → w. 25–26",
+       "Zgromił Morze Czerwone i wyschło, i przeprowadził ich przez głębiny jak przez pustynię. W Septuagincie stoi tu ἐπετίμησεν, dokładnie ten czasownik, którym Mateusz opisuje skarcenie morza, a za nim hebrajskie גָּעַר (gaar)."
+      ],
+      [
+       "Na 1,4 → w. 25–26",
+       "Gromi morze i wysusza je, a wszystkie rzeki zamienia w suchy ląd. Drugie główne miejsce, w którym podmiotem gromienia wód jest Bóg, i to w opisie jego przyjścia na sąd."
+      ],
+      [
+       "Ps 18,15–16 → w. 25–26",
+       "Od zgromienia twojego, Panie, od tchnienia twojego gniewu odsłoniły się łożyska wód i ukazały się fundamenty świata. Trzecie poświadczenie tego samego czasownika i tego samego sprawcy."
+      ],
+      [
+       "Pwt 20,8 → w. 25–26",
+       "Kto jest lękliwy i miękkiego serca, niech wróci do swojego domu, żeby nie osłabił serc braci. Przymiotnik δειλός ma więc w Pismach znaczenie prawne i wojskowe: lęk jest tam zaraźliwy i dlatego dyskwalifikuje."
+      ],
+      [
+       "Ap 21,7–8 → w. 25–26",
+       "Lękliwi otwierają listę tych, których udziałem jest jezioro ognia — przed niewiernymi, zabójcami i kłamcami. Jedyne miejsce w Nowym Testamencie, w którym δειλία jest wymieniona jako wykluczająca, i dlatego miara ciężaru zarzutu z 8,26."
+      ],
+      [
+       "Mt 17,18 → w. 25–26",
+       "Jezus skarcił go, i demon wyszedł z chłopca. Ten sam czasownik ἐπιτιμάω wobec ducha, co w 8,26 wobec wiatrów, a hebrajskie רוּחַ (ruach) znaczy jedno i drugie."
+      ],
+      [
+       "Ps 107,23–32 → w. 27",
+       "Ci, którzy zstępują w morze na okrętach, widzą dzieła Pańskie na głębinie; wzbudza wicher, fale się podnoszą, a oni wołają do Pana w utrapieniu i on ucisza burzę, fale milkną i prowadzi ich do przystani, której pragnęli. Kolejność jest ta sama co u Mateusza: burza, wołanie, uciszenie, cisza, mowa ludzi — i jest to ten sam psalm, z którego poprzednia perykopa wzięła słowo posłane, które uzdrowiło (107,20), oraz zgromadzenie od wschodu i zachodu (107,3)."
+      ],
+      [
+       "Hi 38,8–11 → w. 27",
+       "Kto zamknął morze wrotami i powiedział: dotąd przyjdziesz, a nie dalej. Odpowiedź na pytanie ποταπός ἐστιν οὗτος jest w Pismach jedna i brzmi właśnie tak: morze słucha tego, kto wyznaczył mu granicę."
+      ],
+      [
+       "Ps 74,13–14 → w. 27",
+       "Rozdzieliłeś morze swoją mocą, rozbiłeś głowy smoków na wodach, zmiażdżyłeś łby Lewiatana. Rejestr poskromienia wód, wspólny z literaturą ościenną, ale u psalmisty bez pojedynku: morze jest poskromione, nie zwyciężone w walce."
+      ],
+      [
+       "Ps 89,9–10 → w. 27",
+       "Ty panujesz nad wzburzeniem morza, gdy fale się podnoszą, ty je uśmierzasz. Najbliższe psalmowe orzeczenie o panowaniu nad falami i o ich uśmierzaniu, w kontekście pytania, kto jest podobny Panu."
+      ],
+      [
+       "Iz 51,9–10 → w. 27",
+       "Czy to nie ty pokonałeś Rahaba i przebiłeś smoka, czy nie ty wysuszyłeś morze, by przeszli odkupieni. Pytanie retoryczne Izajasza i pytanie ludzi z łodzi są zbudowane na jednym założeniu: panowanie nad morzem wskazuje jednego sprawcę."
+      ],
+      [
+       "Mt 14,33 → w. 27",
+       "Ci, którzy byli w łodzi, oddali mu pokłon, mówiąc: prawdziwie jesteś Synem Bożym. Pierwsza z dwóch odpowiedzi na pytanie z 8,27, dana po drugiej scenie na wodzie i przez tych samych ludzi."
+      ],
+      [
+       "Mt 8,9 → w. 27",
+       "Setnik wykłada, że jego rozkaz jest wykonywany, bo sam stoi pod władzą. Czasownik ὑπακούω z 8,27 należy do tego samego pola i jest u Mateusza jedyny; dziewiętnaście wierszy po wykładzie poganina posłuszne okazują się wiatr i woda."
+      ],
+      [
+       "Mt 13,54–56 → w. 27",
+       "Skąd u niego ta mądrość i te dzieła mocy; czyż nie jest to syn cieśli. Zaimek οὗτος bez tytułu brzmi u Mateusza także w ustach tych, którzy nie przyjmują — i tak samo brzmi w pytaniu z 8,27, które dlatego nie jest jeszcze wyznaniem."
+      ]
+     ]
+    },
+    {
+     "type": "recepcja",
+     "title": "Znaczenie w historii i liturgii Kościoła",
+     "body": null,
+     "children": [
+      [
+       "Lisy, ptaki i spór o ubóstwo Chrystusa",
+       "Zdanie o braku miejsca na skłonienie głowy przeszło w tradycji drogę od obrazu duchowego do argumentu prawnego. W literaturze monastycznej było jednym z miejsc podstawowych dla wyrzeczenia się własności, a w trzynastym wieku weszło w sam środek sporu o ubóstwo franciszkańskie, gdzie pytanie brzmiało nie o pobożność, lecz o fakt: czy Chrystus i apostołowie mieli cokolwiek na własność, osobno albo wspólnie. Konstytucja Jana XXII *Cum inter nonnullos* (1323) uznała twierdzenie, że Chrystus i apostołowie nie mieli nic, za błędne i heretyckie, przez co Mt 8,20 przestał być dowodem na absolutne ubóstwo, a został świadectwem braku stałego miejsca. Rozróżnienie jest subtelne, lecz dokładnie takie, jakie daje sam wiersz: mówi o legowisku, nie o posiadaniu. Dla historii zakonów skutek był znaczny, bo rozstrzygnięcie dotknęło samej reguły; szczegóły przebiegu sporu i brzmienie dokumentów wymagają sprawdzenia w źródłach."
+      ],
+      [
+       "Pozwól umarłym grzebać umarłych",
+       "Jest to zdanie, które w dziejach wykładni najczęściej próbowano złagodzić, i warto nazwać te próby po imieniu, bo każda zostawia ślad. Pierwsza odczytuje pierwsze νεκρούς jako zawodowych grabarzy — bez oparcia w grece, która ma tu ten sam rzeczownik dwa razy. Druga przyjmuje, że ojciec jeszcze nie umarł, a syn prosi o zwłokę na lata, aż do pogrzebu — możliwa, lecz tekst o tym nie mówi. Trzecia odwołuje się do aramejskiego podłoża i zakłada inne słowo w podstawie — niesprawdzalna. Czwarta, poważniejsza, wskazuje na obrzęd wtórnego złożenia kości po roku i czyni z prośby prośbę o rok; to hipoteza historyczna z oparciem archeologicznym, ale nie w tekście. Tradycja patrystyczna szła inną drogą: nie łagodziła zdania, lecz czytała pierwszych umarłych jako umarłych niewiarą, zostawiając jego twardość nienaruszoną. Mateusz jest przy tym ostrzejszy niż Łukasz, bo nie dodaje zlecenia głoszenia królestwa — i to u niego, nie u Łukasza, zdanie stoi bez żadnego uzasadnienia."
+      ],
+      [
+       "Łódź, burza i Jonasz w sztuce i w nauczaniu",
+       "Odczytanie łodzi jako wspólnoty wierzących jest starsze niż jakikolwiek zachowany obraz tej scenki. Tertulian pisze o łodzi apostołów wprost jako o figurze Kościoła wstrząsanego falami prześladowania, a sen Jezusa czyta jako czas, w którym wydaje się on nieobecny (De baptismo 12); Hilary z Poitiers rozwija tę samą alegorię w komentarzu. W malarstwie katakumbowym trzeciego wieku scena uciszenia burzy jest natomiast rzadka, a jej miejsce zajmuje cykl jonaszowy, należący do najczęstszych motywów tej sztuki i niosący ten sam zestaw: okręt, burza, wyrzucenie, ocalenie. Obraz łodzi Kościoła utrwalił się w nauczaniu na tyle, że wrócił w dwudziestym wieku jako publiczna metafora w mowie o kryzysie Kościoła. Związek nazwy nawy kościelnej z łacińskim navis jest przy tym poświadczony dopiero w średniowieczu i z tą perykopą wiąże się wtórnie; datowania trzeba sprawdzić w opracowaniach architektury."
+      ],
+      [
+       "Sen wiary",
+       "Najtrwalszym odczytaniem kaznodziejskim tej scenki jest to, które podał Augustyn: burza jest w sercu, a Chrystus śpi w tym, kto zapomniał o wierze, więc trzeba obudzić wiarę, żeby ucichł wiatr. Odwrócenie jest celowe i mocne — to nie Chrystus zasypia, lecz wiara w człowieku — i przez to z pytania o potęgę nad żywiołem powstaje pytanie o uwagę. Linia ta przechodzi przez średniowieczne kazania i wraca w duchowości nowożytnej jako obraz duszy w nawałnicy; w literaturze ascetycznej łączy się z tematem oschłości i poczucia nieobecności Boga. Trzeba przy tym zauważyć granicę takiego odczytania: Mateusz nie mówi, że burza jest w sercu, i kończy perykopę nie uspokojeniem uczniów, lecz pytaniem ludzi o to, kim jest ten, komu woda jest posłuszna. Alegoria pastoralna i tekst idą tu w tę samą stronę tylko do połowy."
+      ],
+      [
+       "Liturgia",
+       "W rycie rzymskim po odnowie soborowej perykopa jest podzielona na dwie Ewangelie dni powszednich trzynastego tygodnia okresu zwykłego: Mt 8,18–22 w poniedziałek i Mt 8,23–27 we wtorek; przypisanie dni należy sprawdzić w Lekcjonarzu, bo układ dni powszednich bywa w wydaniach podawany różnie. W rycie rzymskim w formie trydenckiej uciszenie burzy jest Ewangelią czwartej niedzieli po Objawieniu Pańskim (Mt 8,23–27), a więc czytano je w niedzielę i w cyklu objawieniowym, bez poprzedzających logiów o naśladowaniu — dawny porządek przeciął tę perykopę dokładnie tam, gdzie Mateusz ją zszył. W tradycji bizantyjskiej Mateusz czytany jest po Pięćdziesiątnicy w porządku ciągłym; piąta niedziela po Pięćdziesiątnicy ma Ewangelię o opętanych z kraju Gadareńczyków (Mt 8,28 – 9,1), więc nasza perykopa wypada w tym porządku na dni powszednie tygodnia poprzedzającego, a dokładne przypisanie wierszy dniom wymaga sprawdzenia w Ewangeliarzu. Osobno od lekcjonarza stoi zdanie z wiersza dwudziestego: należy do czytań o życiu apostolskim i o ubóstwie, między innymi w formularzach o świętych zakonodawcach; zakres tego użycia trzeba sprawdzić w Lekcjonarzu o świętych. Przy obrzędach pogrzebu wiersz dwudziesty drugi nie jest używany, i jest to przemilczenie znaczące: żadna tradycja liturgiczna nie czyta go nad zmarłym."
+      ]
+     ]
+    },
+    {
+     "type": "patrystyka",
+     "title": "Komentarze Ojców Kościoła (catena patrum)",
+     "body": "Pięć głosów na pięć pytań, które tekst zostawia otwarte: co było w zamiarze uczonego w Piśmie, czy odpowiedź o umarłych nie uchyla czwartego przykazania, czym jest łódź i czym sen, dlaczego pytanie o wiarę pada przed uciszeniem, i kim są ludzie z ostatniego wiersza. Orygenes nie wchodzi do kateny, bo jego komentarz do Mateusza zachował się od rozdziału trzynastego. Treść podano w parafrazie, nie jako cytat, a loci wymagają sprawdzenia przy źródłach.",
+     "children": []
+    },
+    {
+     "type": "zakonczenie",
+     "title": "Zakończenie: intencja całości",
+     "body": "Dwie rozmowy i jedna burza, a między nimi jedno zdanie, które wszystko wiąże: poszli za nim uczniowie jego. Mateusz przerwał ciąg uzdrowień, żeby postawić pytanie o cenę, i dopiero potem wprowadził wodę. Kolejność jest u niego odwrotna niż u Marka, gdzie burza jest cudem wśród cudów: tutaj najpierw ktoś obiecuje iść gdziekolwiek, potem ktoś prosi o jeden dzień zwłoki, a potem przychodzi wstrząs — i zastaje nie tych dwóch, lecz tych, którzy weszli do łodzi bez rozmowy.\n\nObie odpowiedzi są przy tym tego samego rodzaju i żadna nie jest odmową. Pierwszemu Jezus podaje fakt: lisy mają nory, ptaki mają legowiska, a Syn Człowieka nie ma, gdzie skłonić głowę. Nie ma w tym zdaniu wezwania ani nagany, jest tylko rzecz, której obiecujący nie wziął w rachubę; i to jest pierwsze w tej Ewangelii wystąpienie tytułu, który dwadzieścia rozdziałów dalej będzie mówił o przyjściu w chwale. Drugiemu Jezus podaje rozkaz i obok niego zdanie najtwardsze w całej księdze. Nie unieważnia czwartego przykazania — tego samego autora Jezus będzie go bronił przeciw faryzeuszom (15,3–6) — lecz stawia idącego za sobą w położeniu, które Prawo zastrzegało dla arcykapłana i dla człowieka pod ślubem. Cena jest więc podana dwa razy i ani razu nie jest zniżona.\n\nBurza jest sprawdzeniem i Mateusz zbudował ją z materiału, który poznajemy dopiero na końcu księgi. Nie nazwał jej nawałnicą wiatru, jak Marek i Łukasz, lecz σεισμός — rzeczownikiem, który u niego oznacza wstrząsy początku bólów, chwilę śmierci na krzyżu i odwalenie kamienia od grobu. Zdanie z wiersza dwudziestego czwartego i zdanie z 28,2 są zbudowane z tych samych słów. Czytelnik, który dojdzie do końca, zobaczy, że uczniowie w zalewanej łodzi zostali postawieni wobec tego samego, co setnik pod krzyżem.\n\nDlatego pytanie o wiarę pada przed uciszeniem, a nie po nim. U Marka wiara jest wnioskiem z cudu; tutaj jest sprawą do rozstrzygnięcia, gdy łódź wciąż jest pod falami. Mateusz robi to trzykrotnie w tym samym bloku: pochwała wiary poganina wyprzedza uzdrowienie jego chłopca, zarzut małej wiary wyprzedza ciszę, a wyciągnięta ręka do tonącego Piotra przyjdzie po tym samym zarzucie. Mała wiara nie jest u niego niewiarą i nie jest przeszkodą — jest miarą tych, którzy już weszli do łodzi.\n\nZostaje ostatnie zdanie, które nie należy do nikogo z opowiadania. Pytają οἱ ἄνθρωποι, ludzie, i pytają nie o imię, lecz o rodzaj: jakiego rodzaju jest ten, że i wiatry, i morze są mu posłuszne. W Pismach odpowiedź na takie pytanie jest jedna i wszyscy ją znają — morze słucha tego, kto zamknął je wrotami. Mateusz jej nie dopisuje. Zdziwienie zostawia niedomknięte przez sześć rozdziałów, aż ci sami ludzie w tej samej łodzi powiedzą: prawdziwie jesteś Synem Bożym (14,33), i przez dziewiętnaście, aż to samo powie poganin pod krzyżem, po wstrząsie nazwanym tym samym słowem. Posłuszeństwo żywiołu nie jest u niego dowodem, który kończy sprawę; jest pytaniem, które trzeba donieść do końca księgi.",
+     "children": []
+    },
+    {
+     "type": "nota",
+     "title": "Nota warsztatowa",
+     "body": "Perykopa szesnasta, druga z bloku uzdrowień rozdziałów ósmego i dziewiątego, i jedyna w tym bloku bez uzdrowienia. Sekcja I w sześciu blokach i trzydziestu czterech jednostkach analizy; bloki pierwszy i ostatni obejmują po jednym wierszu, bo wiersz osiemnasty jest rozkazem otwierającym, a dwudziesty siódmy pytaniem domykającym i oba stoją osobno wobec trzech scen środkowych.\n\nLiczby wystąpień policzono w bazie tekstowej repozytorium po numerach Stronga: ἀκολουθέω dwadzieścia pięć razy w księdze, w tej perykopie trzy (8,19.22.23); σεισμός cztery (8,24; 24,7; 27,54; 28,2); καθεύδω siedem (8,24; 9,24; 13,25; 25,5; 26,40.43.45); ὀλιγόπιστος cztery plus rzeczownik w 17,20 (6,30; 8,26; 14,31; 16,8); ἐπιτιμάω sześć; ἄνεμος dziewięć, w tym 7,25.27 bezpośrednio przed naszą perykopą; διδάσκαλος dwanaście, zawsze w zwrocie bezpośrednim od ludzi z zewnątrz; γραμματεύς dwadzieścia dwa; θάπτω trzy (8,21.22; 14,12); νεκρός dwanaście, w tym dwa w jednym wierszu 8,22; ἐπιτρέπω dwa (8,21; 19,8); ἐμβαίνω pięć; πέραν siedem; κῦμα dwa (8,24; 14,24); κελεύω siedem. Pojedyncze wystąpienia w całej księdze: ἀλώπηξ, φωλεός, κατασκήνωσις, κλίνω — wszystkie cztery w jednym wierszu 8,20 — oraz δειλός, γαλήνη, ποταπός i ὑπακούω. Zgodność brzmienia 8,24 i 28,2 sprawdzono w tekście greckim: καὶ ἰδοὺ σεισμὸς μέγας ἐγένετο wobec καὶ ἰδοὺ σεισμὸς ἐγένετο μέγας.\n\nDo sprawdzenia przy źródłach: numery homilii Chryzostoma do rozdziału ósmego, podział komentarza Hieronima na księgi, numeracja rozdziałów komentarza Hilarego oraz numer kazania Augustyna o śpiącej wierze — przyjęto Sermo 63, który tej scenki dotyczy, ale wydania podają też Sermo 63A i 63B o tej samej treści i przypisanie trzeba potwierdzić. Miejsce w *De baptismo* Tertuliana podano jako rozdział dwunasty i również wymaga weryfikacji.\n\nDo sprawdzenia liturgicznego: przypisanie Mt 8,18–22 i Mt 8,23–27 dniom trzynastego tygodnia okresu zwykłego, obecność Mt 8,23–27 jako Ewangelii czwartej niedzieli po Objawieniu w porządku trydenckim oraz miejsce rozdziału ósmego w bizantyjskim cyklu Mateuszowym poza piątą niedzielą po Pięćdziesiątnicy. Uwaga, że wiersz dwudziesty drugi nie wchodzi do obrzędów pogrzebu, oparta jest na przeglądzie zestawów czytań i wymaga potwierdzenia w *Ordo exsequiarum*.\n\nDo sprawdzenia rzeczowego: wymiary łodzi z Ginosar i datowanie znaleziska z 1986 roku, sigla opisu jeziora u Józefa Flawiusza (Bellum III,506–521), numeracja kolumn Zwoju Świątynnego przy przepisach o zmarłych (11QT 48–51), wokalizacje terminów hebrajskich, a także przebieg i dokumenty sporu o ubóstwo franciszkańskie, gdzie przytoczono *Cum inter nonnullos* z roku 1323. Świadków rękopiśmiennych odczytano z tabeli *commentaries* w bazie tekstowej, czyli z aparatu Nestle-Alanda.\n\nDwie rzeczy zostały świadomie pominięte. Pierwsza: odczytanie łodzi jako Kościoła, a burzy jako prześladowania, jest w analizie podane jako dane recepcji i jako głos Hilarego, ale nie użyte jako klucz, bo Mateusz nie daje mu sygnału tekstowego, a jego własna praca redakcyjna idzie w stronę naśladowania, nie eklezjologii. Druga: hipoteza o wtórnym złożeniu kości, która czyniłaby z prośby o pogrzeb prośbę o rok, jest podana w kontekście jako hipoteza i nie została użyta w analizie wiersza, bo nie ma dla niej oparcia w tekście.",
+     "children": []
+    }
+   ],
+   "patristic": [
+    [
+     "w. 19–20",
+     "św. Jan Chryzostom",
+     "Homiliae in Matthaeum",
+     "Hom. in Mt. 27",
+     "Chryzostom czyta ofertę uczonego w Piśmie jako wyliczoną. Człowiek widział uzdrowienia i widział tłumy, i obliczył, że bycie przy takim nauczycielu coś przynosi; dlatego nie pyta o naukę ani o warunki, lecz zgłasza się od razu i obiecuje wszystko. Odpowiedź, powiada Chryzostom, nie odrzuca go i nie zawstydza na oczach innych — podaje mu tylko tę jedną rzecz, której w swoim rachunku nie uwzględnił, i zostawia go z nią samego. Dodaje przy tym uwagę o samym zdaniu: nie powiedziano, że Syn Człowieka nie ma domu, lecz że nie ma, gdzie skłonić głowę, a to jest mniej niż dom i mniej niż nora. Ten, do kogo lisy i ptaki należą, nie ma u siebie tego, co dał im."
+    ],
+    [
+     "w. 21–22",
+     "św. Hieronim",
+     "Commentariorum in Matthaeum libri IV",
+     "Comm. in Mt. I (ad 8,22)",
+     "Hieronim stawia zarzut i sam na niego odpowiada: czyż nie jest bezbożne zabronić synowi pogrzebu ojca. Odpowiada dwoma krokami. Po pierwsze, rzecz dobra nie zawsze jest pilniejsza od lepszej, a pogrzeb mógł wykonać ktoś inny — zaniedbanie dotyczyło nie ojca, lecz wezwania. Po drugie, umarli, którym zostawia się grzebanie umarłych, są umarłymi niewiarą; w jednym zdaniu stoją więc dwie śmierci, a Jezus rozdziela je bez tłumaczenia. Hieronim nie łagodzi przy tym twardości zdania i nie podsuwa, że ojciec jeszcze żył; przeciwnie, zauważa, że rzecz dotyczy człowieka już nazwanego uczniem, więc nie jest to odmowa przyjęcia, lecz porządek pilności wewnątrz naśladowania."
+    ],
+    [
+     "w. 23–24",
+     "św. Hilary z Poitiers",
+     "Commentarius in Matthaeum",
+     "In Matth. 7",
+     "Hilary czyta całą scenę jako obraz Kościoła. Łódź jest wspólnotą, morze światem, burza prześladowaniem, a sen Jezusa czasem, w którym wydaje się nieobecny i w którym próbuje się wiara tych, co weszli na pokład. Lektura jest alegoryczna i Mateusz nie daje jej sygnału tekstowego, trzeba to powiedzieć wprost. W jednym punkcie Hilary dotyka jednak tekstu ściśle: podkreśla, że na pokładzie są tylko ci, którzy za nim weszli, a dwóch rozmawiających o warunkach zostało na brzegu, i że próba przychodzi wyłącznie do tych pierwszych. Z tego wyprowadza wniosek, który z gramatyką Mateusza się zgadza: burza nie jest karą ani przypadkiem, lecz tym, co spotyka naśladujących — i dlatego pytanie o wiarę ma w tej scenie sens, a nie byłoby go, gdyby zadano je komuś na brzegu."
+    ],
+    [
+     "w. 25–26",
+     "św. Augustyn",
+     "Sermones",
+     "Sermo 63",
+     "Augustyn odwraca scenę i jego odwrócenie stało się najtrwalszym odczytaniem tej perykopy. Chrystus nie zasypia w łodzi na jeziorze, powiada, lecz w sercu człowieka: gdy zapominasz o wierze, Chrystus w tobie śpi, i wtedy wiatry mają nad tobą władzę. Obudź wiarę — i on wstanie, i nakaże wiatrom. Wniosek Augustyna jest praktyczny: nie pytaj, gdzie jest Bóg, gdy się boisz, lecz sprawdź, czy pamiętasz, w kogo uwierzyłeś. Granicę tego odczytania trzeba przy tym nazwać, bo Augustyn nie twierdzi, że na jeziorze nic się nie stało, ani że burza jest tylko obrazem; przenosi akcent z żywiołu na uwagę i czyta zarzut małej wiary jako pytanie skierowane do słuchacza kazania, a nie tylko do ludzi w łodzi."
+    ],
+    [
+     "w. 27",
+     "św. Jan Chryzostom",
+     "Homiliae in Matthaeum",
+     "Hom. in Mt. 28",
+     "Chryzostom zatrzymuje się nad tym, czego inni nie zauważają: pytanie zadają ludzie, nie uczniowie. Tłumaczy to dwiema możliwościami i żadnej nie narzuca — albo w pobliżu były inne łodzie, albo ewangelista nazywa tak uczniów po tym, co właśnie okazali, bo pytają jak ci, którzy jeszcze nie wiedzą. Druga uwaga dotyczy samego pytania: nie brzmi ono, jak wielką ma moc, lecz jakiego rodzaju jest ten, a to jest pytanie o naturę, nie o siłę. Chryzostom zestawia je z tym, co było przedtem — poganin wyłożył, jak działa rozkaz — i zauważa, że teraz posłuszne okazują się nie ludzie, lecz żywioły; stąd jego wniosek, że cud nad morzem jest dowodem wyraźniejszym niż uzdrowienia, bo przy chorobie można jeszcze szukać przyczyny naturalnej, a przy wichrze już nie."
+    ]
+   ],
+   "textual": [
+    [
+     18,
+     "ὄχλον",
+     "liczba rzeczownika",
+     "Tekst drukowany ma liczbę pojedynczą ὄχλον, poświadczoną w zasadzie tylko Vaticanusem i częścią rękopisów sahidyckich. Poprawiona ręka Sinaiticusa, kodeksy C, L, Θ, 0233, rodzina f13, minuskuł 33 i tekst większościowy wraz z tradycją łacińską i syryjską harkleńską mają πολλοὺς ὄχλους (liczne tłumy); kodeks W i minuskuł 1424 πολὺν ὄχλον (wielki tłum); pierwotna ręka Sinaiticusa, rodzina f1 i część bohairskich po prostu ὄχλους (tłumy).",
+     "Jest to najpoważniejszy problem tekstowy perykopy i wybór wydawców opiera się wyłącznie na kryteriach wewnętrznych, bo świadectwo zewnętrzne stoi przeciw lekcji drukowanej. Za liczbą pojedynczą przemawia to, że wszystkie trzy pozostałe lekcje dają się wyjaśnić jako wzmocnienie, a także że Mateusz w 8,1 pisał ὄχλοι πολλοί, więc kopista miał skąd wziąć liczbę mnogą. Przeciw niej stoi niemal cała tradycja rękopiśmienna. Rzeczowo różnica jest niewielka — motyw odpłynięcia zostaje ten sam — ale metodycznie to miejsce jest dobrym przykładem, jak daleko wydanie krytyczne gotowe jest pójść za Vaticanusem przeciw większości."
+    ],
+    [
+     21,
+     "τῶν μαθητῶν [αὐτοῦ]",
+     "zaimek w nawiasie wydawców",
+     "Zaimka αὐτοῦ nie mają Sinaiticus, Vaticanus, minuskuł 33, nieliczne inne, rękopisy starołacińskie i przekład sahidycki; mają go C, L, W, Θ, 0250, rodziny f1 i f13 oraz tekst większościowy wraz z tradycją łacińską, syryjską, mezokemską i bohairską. Wydawcy drukują go w nawiasie, a aparat zaznacza to miejsce jako sporne wśród wydawców.",
+     "Przy lekcji krótszej zdanie mówi o jednym z uczniów w ogóle, przy dłuższej o jednym z jego uczniów. Różnica dotyczy tego, co w tej scenie jest istotne: czy mówiący należy już do grona. Mateusz nazywa go μαθητής w obu wypadkach, więc przynależność nie znika, ale lekcja krótsza zostawia ją mniej określoną. Dla kontrastu z uczonym w Piśmie z wiersza dziewiętnastego, którego Mateusz uczniem nie nazywa, rozstrzygnięcie nie jest konieczne — kontrast działa przy obu lekcjach."
+    ],
+    [
+     22,
+     "ὁ δὲ Ἰησοῦς",
+     "opuszczenie imienia",
+     "Imienia Ἰησοῦς nie mają Sinaiticus, minuskuł 33 oraz rękopisy starołacińskie b, c, k, q i przekład syryjski sinajski.",
+     "Przy lekcji krótszej zdanie brzmi po prostu on zaś mówi mu, a podmiot pozostaje domyślny. W rozdziale ósmym Mateusz wprowadza imię Jezusa często i świadkowie wahają się przy nim wielokrotnie — w 8,3, 8,5 i 8,7 w stronę przeciwną, czyli przez dodanie. Wahanie dotyczy więc nie tego wiersza, lecz obyczaju kopistów przy imionach, i rzeczowo niczego nie zmienia."
+    ],
+    [
+     22,
+     "λέγει",
+     "czas gramatyczny",
+     "Zamiast czasu teraźniejszego λέγει kodeksy L, W, Θ, rodzina f13 i tekst większościowy mają aoryst εἶπεν (powiedział). Lekcji drukowanej trzymają się Sinaiticus, Vaticanus, C, rodzina f1, minuskuły 33 i 892 oraz lekcjonarze 844 i 2211.",
+     "Czas teraźniejszy historyczny jest u Mateusza zwyczajny i w tej perykopie pada trzy razy przy wprowadzaniu mowy Jezusa (8,20.22.26), podczas gdy mowa rozmówców jest wprowadzana aorystem εἶπεν (8,19.21). Rozkład jest więc konsekwentny i to on przemawia za lekcją drukowaną; aoryst w w. 22 wyrównywałby oba porządki do siebie i usuwałby tę regularność."
+    ],
+    [
+     23,
+     "εἰς τὸ πλοῖον",
+     "rodzajnik",
+     "Rodzajnika τό nie mają poprawiona ręka Sinaiticusa, Vaticanus, C, rodziny f1 i f13, minuskuły 33, 565 i 892 oraz lekcjonarze 844 i 2211; mają go pierwotna i druga ręka Sinaiticusa, kodeksy L, W, Θ i tekst większościowy. Aparat zaznacza, że lekcja krótsza zgadza się z tekstem paralelnym.",
+     "Rzecz jest drobna, lecz dotyczy znaczenia: z rodzajnikiem mowa o łodzi znanej — tej z 4,21–22 albo tej, którą w 8,18 kazano przygotować — bez rodzajnika o jakiejkolwiek łodzi. Lekcja bez rodzajnika zgadza się z Markiem i Łukaszem, co czyni ją podejrzaną o wyrównanie synoptyczne; z drugiej strony ma za sobą Vaticanusa. Wydawcy drukują rodzajnik, więc u Mateusza łódź jest określona, i to wspiera czytanie wejścia na pokład jako powrotu do rzeczy znanej, a nie przypadkowego środka transportu."
+    ],
+    [
+     25,
+     "προσελθόντες",
+     "dodanie podmiotu",
+     "Po imiesłowie προσελθόντες kodeks C w ręce drugiej, L, rodzina f13 i tekst większościowy wraz z rękopisem starołacińskim h i Euzebiuszem dokładają οἱ μαθηταί (uczniowie); C w ręce pierwotnej, W, Θ, rodzina f1 i minuskuł 1424 wraz z częścią łacińskich, syryjskich i mezokemskim mają οἱ μαθηταὶ αὐτοῦ (jego uczniowie). Tekstu krótszego trzymają się Sinaiticus, Vaticanus, minuskuły 33 i 892, lekcjonarze 844 i 2211 oraz tradycja łacińska, sahidycka i bohairska.",
+     "Mateusz nie nazywa tu podchodzących i dwa wiersze dalej napisze ludzie, nie uczniowie — co jest w tej perykopie zagadką i co kopiści usuwają właśnie w tym miejscu. Lekcje dłuższe są więc objaśnieniem, a nie tekstem pierwotnym, i dobrze pokazują, co w tej scence było dla starożytnego czytelnika niejasne. Przy lekcji krótszej podmiot pozostaje bezosobowy w obu wierszach, a Mateuszowa zagadka z wiersza dwudziestego siódmego zostaje nietknięta."
+    ],
+    [
+     25,
+     "σῶσον",
+     "dodanie dopełnienia",
+     "Po rozkaźniku σῶσον kodeksy L, W, Θ, 0242 i tekst większościowy wraz z całą tradycją łacińską, syryjską i Euzebiuszem dokładają ἡμᾶς (nas). Tekstu krótszego trzymają się Sinaiticus, Vaticanus, C, rodziny f1 i f13, minuskuły 33 i 892 oraz część rękopisów bohairskich.",
+     "Rozkaz bez dopełnienia brzmi po grecku urwanie i dlatego dodatek jest zrozumiały, zwłaszcza że Marek i Łukasz mają w tym miejscu zdania pełne. Krótsze wołanie — κύριε, σῶσον, ἀπολλύμεθα, trzy wyrazy bez spójników — jest jednak mocniejsze i zgodne z tym, co Mateusz robi w całej tej scence, czyli ze skracaniem. Warto zauważyć, że w drugiej scenie na wodzie dopełnienie stoi w tekście drukowanym: κύριε, σῶσόν με (14,30), i tam go nikt nie dodawał."
+    ],
+    [
+     26,
+     "τί δειλοί ἐστε",
+     "interpunkcja zaimka",
+     "Aparat notuje możliwość innego postawienia znaku zdaniowego przy τί: pytanie można rozdzielić na dwa — co to, lękliwi jesteście — albo czytać jednolicie: czemu jesteście lękliwi. Rękopisy interpunkcji w dzisiejszym sensie nie niosły, więc nie jest to wariant tekstu, lecz wariant odczytania.",
+     "Rzecz drobna gramatycznie i ciężka tonalnie. Przy lekturze jednolitej zdanie jest pytaniem o przyczynę lęku, przy rozdzielonej — wykrzyknieniem i zarzutem jednocześnie. Mateusz używa τί pytająco dziesiątki razy, co przemawia za lekturą jednolitą, ale warto pamiętać, że w 7,13–14 wydawcy przyjęli dla τί odczytanie wykrzyknikowe, więc ta możliwość nie jest u niego obca."
+    ],
+    [
+     27,
+     "οὗτος",
+     "dodanie rzeczownika",
+     "Po zaimku οὗτος kodeks W i nieliczne inne dokładają ὁ ἄνθρωπος (ten człowiek).",
+     "Dodatek jest poświadczony cienko, ale ciekawy, bo wprowadza do pytania o rodzaj słowo, które stoi w tym samym wierszu jako podmiot: pytają ludzie, jakiego rodzaju jest ten człowiek. Lekcja ta usuwa dwuznaczność Mateuszowego οὗτος, który w jego Ewangelii brzmi także w ustach nieprzyjmujących (13,55; 26,61), i przez to zamyka pytanie, zamiast je zostawić otwarte. Jest zatem wtórna, lecz pokazuje kierunek, w którym czytelnicy chcieli to zdanie poprowadzić."
+    ]
+   ],
+   "citations": [
+    [
+     "św. Tomasz z Akwinu",
+     "ST I, q. 110, a. 2–3",
+     [
+      "section",
+      "Posłuszeństwo żywiołu"
+     ],
+     "Żadna substancja stworzona, także anielska, nie zmienia materii na własne żądanie, lecz jedynie przez przyczyny naturalne, którymi może się posłużyć. Uciszenie wichru nie jest więc przewagą mocy nad mocą, lecz rozporządzeniem tego, kto porządek natury ustanowił.",
+     "Summa Theologiae"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "ST III, q. 43, a. 4; q. 44, a. 2",
+     [
+      "section",
+      "Posłuszeństwo żywiołu"
+     ],
+     "Cuda Chrystusa nad stworzeniem nierozumnym należą do znaków wskazujących jego bóstwo wyraźniej niż uzdrowienia, bo przy chorobie można podejrzewać przyczynę naturalną, a przy wichrze nie. Jest to dokładnie wniosek, do którego prowadzi pytanie z Mt 8,27.",
+     "Summa Theologiae"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "ST II–II, q. 125, a. 1–2",
+     [
+      "section",
+      "Lęk, który nie jest wadą, i lęk, który nią jest"
+     ],
+     "Tchórzostwo (*timiditas*) jest wadą przeciwną męstwu i polega na tym, że lęk odwodzi od czynu, który rozum nakazuje. Zarzut δειλοί ἐστε nie dotyczy więc odczuwania strachu, lecz ulegnięcia mu wbrew temu, co uczniowie już wiedzieli.",
+     "Summa Theologiae"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "ST III, q. 15, a. 7",
+     [
+      "section",
+      "Lęk, który nie jest wadą, i lęk, który nią jest"
+     ],
+     "W Chrystusie był lęk prawdziwy i bezgrzeszny, czego dowodem jest Getsemani. Lęk jako uczucie nie jest zatem przedmiotem nagany w Mt 8,26 i nie może być nim u nikogo.",
+     "Summa Theologiae"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "ST II–II, q. 5, a. 3–4",
+     [
+      "section",
+      "Czym jest wiara mała"
+     ],
+     "Kto odrzuca choćby jeden artykuł przyjęty jako objawiony, nie ma wiary wcale, ale wiara może być w jednym większa niż w drugim — co do pewności przylgnięcia i co do wyznawanej treści. Mała wiara jest zatem wiarą prawdziwą o słabym przylgnięciu, nie częścią wiary.",
+     "Summa Theologiae"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "ST II–II, q. 101, a. 1–4",
+     [
+      "section",
+      "Czy wolno odłożyć wezwanie"
+     ],
+     "Powinność wobec rodziców należy do cnoty *pietas* i jest obowiązkiem rzeczywistym, ustępującym czci Bożej, lecz nie wtedy, gdy rodzice są w koniecznej potrzebie. Rozstrzygnięcie to wyznacza granicę, w której Mt 8,22 nie znosi czwartego przykazania, choć orzeka o pilności wezwania.",
+     "Summa Theologiae"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "ST II–II, q. 189, a. 10",
+     [
+      "section",
+      "Czy wolno odłożyć wezwanie"
+     ],
+     "Wstąpienia do stanu doskonalszego nie należy odkładać, bo zwłoka zagraża samemu postanowieniu. Tomasz omawia tę kwestię jako praktyczną i w tym samym rejestrze, w którym stoi odpowiedź z Mt 8,22.",
+     "Summa Theologiae"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "ST III, q. 40, a. 3",
+     [
+      "section",
+      "Nie ma gdzie skłonić głowy"
+     ],
+     "Chrystus powinien był prowadzić życie ubogie, bo głoszący ma być wolny od troski o rzeczy doczesne i dawać świadectwo temu, co głosi; dowodem z Pisma jest zdanie o tym, że Syn Człowieka nie ma gdzie skłonić głowy. Tomasz przytacza więc ten właśnie wiersz jako rozstrzygający.",
+     "Summa Theologiae"
+    ],
+    [
+     "Jan XXII",
+     "Cum inter nonnullos (1323)",
+     [
+      "section",
+      "Lisy, ptaki i spór o ubóstwo Chrystusa"
+     ],
+     "Konstytucja uznała twierdzenie, że Chrystus i apostołowie nie mieli nic ani osobno, ani wspólnie, za błędne i heretyckie. Mt 8,20 przestał przez to być dowodem na absolutne ubóstwo, a został świadectwem braku stałego miejsca — co odpowiada temu, co wiersz faktycznie mówi.",
+     "Cum inter nonnullos"
+    ],
+    [
+     "Tertulian",
+     "De baptismo 12",
+     [
+      "section",
+      "Łódź, burza i Jonasz w sztuce i w nauczaniu"
+     ],
+     "Łódź apostołów wstrząsana falami jest figurą Kościoła nurtowanego prześladowaniem, a sen Pana czasem, w którym wydaje się on nieobecny. Najstarsze znane odczytanie eklezjalne tej scenki, wcześniejsze niż jakikolwiek zachowany jej obraz.",
+     "De baptismo"
+    ],
+    [
+     "św. Augustyn",
+     "Sermo 63",
+     [
+      "section",
+      "Sen wiary"
+     ],
+     "Chrystus nie zasypia w łodzi, lecz w sercu człowieka, który zapomniał o wierze; obudź wiarę, a on wstanie i nakaże wiatrom. Odczytanie to stało się najtrwalszą linią kaznodziejską tej perykopy, a numer kazania wymaga potwierdzenia, bo wydania podają też Sermo 63A i 63B o tej samej treści.",
+     "Sermones"
+    ],
+    [
+     "Józef Flawiusz",
+     "Bellum III,506–521",
+     [
+      "section",
+      "Jezioro i jego nawałnice"
+     ],
+     "Opis jeziora Genezaret: słodka woda, obfitość ryb, źródło w Kafarnaum, gęsto zaludnione brzegi i okoliczne wzniesienia. Realia nagłych nawałnic wynikają z położenia akwenu w zagłębieniu i z wąwozów opadających ku wodzie; sigla wymagają sprawdzenia w wydaniu.",
+     "Bellum Iudaicum"
+    ],
+    [
+     "H. J. Held",
+     "Matthäus als Interpret der Wundergeschichten",
+     [
+      "section",
+      "Autor ludzki: kim jest i co chce przekazać"
+     ],
+     "Held wykazał, że Mateusz przekształca opowiadania o cudach w scenki o uczniach: skraca narrację, rozbudowuje dialog i wstawia rachunek wiary przed skutkiem. Uciszenie burzy jest u niego sztandarowym przykładem tej techniki, a kluczem jest wprowadzenie ἀκολουθέω do wejścia w łódź.",
+     "Matthäus als Interpret der Wundergeschichten"
+    ],
+    [
+     "G. Bornkamm",
+     "Die Sturmstillung im Matthäusevangelium",
+     [
+      "section",
+      "Autor ludzki: kim jest i co chce przekazać"
+     ],
+     "Bornkamm pokazał, że umieszczenie dwóch logiów o naśladowaniu przed przeprawą czyni z burzy obraz położenia ucznia, a nie epizod pogodowy. Praca ta jest punktem wyjścia całej późniejszej dyskusji o redakcji Mt 8–9.",
+     "Die Sturmstillung im Matthäusevangelium"
+    ],
+    [
+     "Qumran",
+     "11QT 48–51",
+     [
+      "section",
+      "Nieczystość zwłok i dwa wyjątki Prawa"
+     ],
+     "Zwój Świątynny zaostrza przepisy o nieczystości zwłok, wyznaczając osobne miejsca grzebania i regulując nieczystość domu zmarłego. Pokazuje to, że w judaizmie Drugiej Świątyni rygor w tej sprawie raczej rósł, niż malał; numeracja kolumn wymaga sprawdzenia.",
+     "Zwój Świątynny (11QT)"
+    ],
+    [
+     "Miszna",
+     "Berachot 3,1; Sanhedrin 6,5",
+     [
+      "section",
+      "Co znaczyło pogrzebanie ojca"
+     ],
+     "Miszna zwalnia zajętego pogrzebem z obowiązku modlitwy i reguluje zbieranie kości po roku. Oba przepisy pokazują, że pogrzeb miał pierwszeństwo nawet przed powinnościami kultowymi, i że obrzęd miał dwa etapy; sigla traktatów wymagają sprawdzenia.",
+     "Mishna"
+    ],
+    [
+     "A. Paciorek",
+     "Ewangelia według świętego Mateusza, ad 8,18–27",
+     [
+      "section",
+      "Co znaczyło pogrzebanie ojca"
+     ],
+     "Komentarz polski omawia hipotezę wtórnego złożenia kości jako tło prośby z wiersza dwudziestego pierwszego i zachowuje przy niej ostrożność. Przyjęto tu to samo stanowisko: hipoteza należy do kontekstu, nie do wykładni wiersza.",
+     "Ewangelia według świętego Mateusza (Nowy Komentarz Biblijny)"
+    ]
+   ],
+   "theme_links": [
+    [
+     "Syn Człowieczy: pierwsze wystąpienie",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "Syn Człowieczy: pierwsze wystąpienie",
+     [
+      "block",
+      "w. 19–20"
+     ]
+    ],
+    [
+     "Syn Człowieczy: pierwsze wystąpienie",
+     [
+      "unit",
+      "w. 19–20",
+      5
+     ]
+    ],
+    [
+     "Syn Człowieczy: pierwsze wystąpienie",
+     [
+      "unit",
+      "w. 19–20",
+      6
+     ]
+    ],
+    [
+     "Syn Człowieczy: pierwsze wystąpienie",
+     [
+      "section",
+      "Nie ma gdzie skłonić głowy"
+     ]
+    ],
+    [
+     "διδάσκαλε w ustach obcych, κύριε w ustach uczniów",
+     [
+      "unit",
+      "w. 19–20",
+      1
+     ]
+    ],
+    [
+     "διδάσκαλε w ustach obcych, κύριε w ustach uczniów",
+     [
+      "unit",
+      "w. 21–22",
+      1
+     ]
+    ],
+    [
+     "διδάσκαλε w ustach obcych, κύριε w ustach uczniów",
+     [
+      "section",
+      "Dwa wołacze w dwóch zdaniach"
+     ]
+    ],
+    [
+     "uczony w Piśmie: 7,29 – 8,19 – 13,52",
+     [
+      "unit",
+      "w. 19–20",
+      0
+     ]
+    ],
+    [
+     "uczony w Piśmie: 7,29 – 8,19 – 13,52",
+     [
+      "section",
+      "Uczony w Piśmie i obyczaj naśladowania nauczyciela"
+     ]
+    ],
+    [
+     "uczony w Piśmie: 7,29 – 8,19 – 13,52",
+     [
+      "block",
+      "w. 19–20"
+     ]
+    ],
+    [
+     "σεισμός: burza, śmierć i zmartwychwstanie",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "σεισμός: burza, śmierć i zmartwychwstanie",
+     [
+      "block",
+      "w. 23–24"
+     ]
+    ],
+    [
+     "σεισμός: burza, śmierć i zmartwychwstanie",
+     [
+      "unit",
+      "w. 23–24",
+      2
+     ]
+    ],
+    [
+     "σεισμός: burza, śmierć i zmartwychwstanie",
+     [
+      "section",
+      "Wstrząs, który wraca przy grobie"
+     ]
+    ],
+    [
+     "sen Jezusa i sen uczniów",
+     [
+      "unit",
+      "w. 23–24",
+      5
+     ]
+    ],
+    [
+     "sen Jezusa i sen uczniów",
+     [
+      "section",
+      "Sen w burzy: Jonasz i topika starożytna"
+     ]
+    ],
+    [
+     "sen Jezusa i sen uczniów",
+     [
+      "section",
+      "Sen wiary"
+     ]
+    ],
+    [
+     "ὀλιγόπιστοι: wiara mała, nie żadna",
+     [
+      "unit",
+      "w. 25–26",
+      2
+     ]
+    ],
+    [
+     "ὀλιγόπιστοι: wiara mała, nie żadna",
+     [
+      "section",
+      "Czym jest wiara mała"
+     ]
+    ],
+    [
+     "ὀλιγόπιστοι: wiara mała, nie żadna",
+     [
+      "section",
+      "Wiara przed ciszą"
+     ]
+    ],
+    [
+     "ὀλιγόπιστοι: wiara mała, nie żadna",
+     [
+      "block",
+      "w. 25–26"
+     ]
+    ],
+    [
+     "skarcenie morza: język egzorcyzmu i Psalmów",
+     [
+      "unit",
+      "w. 25–26",
+      3
+     ]
+    ],
+    [
+     "skarcenie morza: język egzorcyzmu i Psalmów",
+     [
+      "unit",
+      "w. 25–26",
+      4
+     ]
+    ],
+    [
+     "skarcenie morza: język egzorcyzmu i Psalmów",
+     [
+      "section",
+      "Morze jako moc oporu"
+     ]
+    ],
+    [
+     "skarcenie morza: język egzorcyzmu i Psalmów",
+     [
+      "section",
+      "Posłuszeństwo żywiołu"
+     ]
+    ],
+    [
+     "Jonasz w łodzi: typologia przygotowana przez samego Mateusza",
+     [
+      "unit",
+      "w. 23–24",
+      5
+     ]
+    ],
+    [
+     "Jonasz w łodzi: typologia przygotowana przez samego Mateusza",
+     [
+      "section",
+      "Sen w burzy: Jonasz i topika starożytna"
+     ]
+    ],
+    [
+     "Jonasz w łodzi: typologia przygotowana przez samego Mateusza",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "pogrzeb ojca i surowość ponad arcykapłańską",
+     [
+      "block",
+      "w. 21–22"
+     ]
+    ],
+    [
+     "pogrzeb ojca i surowość ponad arcykapłańską",
+     [
+      "unit",
+      "w. 21–22",
+      3
+     ]
+    ],
+    [
+     "pogrzeb ojca i surowość ponad arcykapłańską",
+     [
+      "unit",
+      "w. 21–22",
+      6
+     ]
+    ],
+    [
+     "pogrzeb ojca i surowość ponad arcykapłańską",
+     [
+      "section",
+      "Co znaczyło pogrzebanie ojca"
+     ]
+    ],
+    [
+     "pogrzeb ojca i surowość ponad arcykapłańską",
+     [
+      "section",
+      "Nieczystość zwłok i dwa wyjątki Prawa"
+     ]
+    ],
+    [
+     "pogrzeb ojca i surowość ponad arcykapłańską",
+     [
+      "section",
+      "Pozwól umarłym grzebać umarłych"
+     ]
+    ],
+    [
+     "pogrzeb ojca i surowość ponad arcykapłańską",
+     [
+      "section",
+      "Czy wolno odłożyć wezwanie"
+     ]
+    ],
+    [
+     "łódź jako scena naśladowania",
+     [
+      "unit",
+      "w. 23–24",
+      1
+     ]
+    ],
+    [
+     "łódź jako scena naśladowania",
+     [
+      "section",
+      "Trzy razy iść za"
+     ]
+    ],
+    [
+     "łódź jako scena naśladowania",
+     [
+      "section",
+      "Łódź, burza i Jonasz w sztuce i w nauczaniu"
+     ]
+    ],
+    [
+     "łódź jako scena naśladowania",
+     [
+      "section",
+      "Autor ludzki: kim jest i co chce przekazać"
+     ]
+    ],
+    [
+     "łódź jako scena naśladowania",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "Panie, ratuj: 8,25 i 14,30",
+     [
+      "unit",
+      "w. 25–26",
+      1
+     ]
+    ],
+    [
+     "Panie, ratuj: 8,25 i 14,30",
+     [
+      "section",
+      "Pytanie, które czeka dwadzieścia rozdziałów"
+     ]
+    ],
+    [
+     "pójście za: od czterech do tłumów",
+     [
+      "unit",
+      "w. 19–20",
+      2
+     ]
+    ],
+    [
+     "pójście za: od czterech do tłumów",
+     [
+      "unit",
+      "w. 21–22",
+      4
+     ]
+    ],
+    [
+     "pójście za: od czterech do tłumów",
+     [
+      "unit",
+      "w. 23–24",
+      1
+     ]
+    ],
+    [
+     "chorzy przyniesieni: program rozdziałów ósmego i dziewiątego",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "ἐξουσία: od zdumienia tłumów do władzy nad niebem i ziemią",
+     [
+      "unit",
+      "w. 27",
+      4
+     ]
+    ],
+    [
+     "ἐξουσία: od zdumienia tłumów do władzy nad niebem i ziemią",
+     [
+      "section",
+      "Posłuszeństwo żywiołu"
+     ]
+    ],
+    [
+     "pierwsza wiara księgi i jej adresat",
+     [
+      "unit",
+      "w. 25–26",
+      2
+     ]
+    ],
+    [
+     "dwaj setnicy Mateusza",
+     [
+      "unit",
+      "w. 27",
+      2
+     ]
+    ],
+    [
+     "królestwo niebios jako omowa",
+     [
+      "unit",
+      "w. 19–20",
+      4
+     ]
+    ],
+    [
+     "dotyk i słowo: dwa sposoby uzdrowienia",
+     [
+      "unit",
+      "w. 25–26",
+      3
+     ]
+    ]
+   ],
+   "revision_note": "2026-11-30: perykopa szesnasta bazy Mateusza (Mt 8,18–27), dwa logia o cenie naśladowania i uciszenie burzy. Sekcja I w sześciu blokach i trzydziestu czterech jednostkach analizy. Oś pierwsza: trzy formy ἀκολουθέω w dziesięciu wierszach — obietnica uczonego w Piśmie (8,19), rozkaz dla ucznia (8,22) i fakt wejścia do łodzi (8,23), gdzie czasownik jest Mateuszowym dodatkiem wobec Marka i Łukasza. Oś druga: σεισμὸς μέγας zamiast Markowej nawałnicy wiatru, a zdanie 8,24 jest zbudowane z tych samych słów co 28,2 o odwaleniu kamienia; pozostałe wystąpienia σεισμός u Mateusza to 24,7 i 27,54. Oś trzecia: odwrócona wobec Marka kolejność — pytanie o wiarę przed uciszeniem, nie po nim. Pierwsze w księdze wystąpienie tytułu Syn Człowieka (8,20) pada w zdaniu o braku miejsca, a cztery rzeczowniki tego wiersza są u Mateusza jedyne. Sześćdziesiąt osiem odniesień biblijnych, pięć głosów kateny (Chryzostom dwukrotnie, Hieronim, Hilary, Augustyn), dziewięć not aparatu, osiemnaście cytacji, dwadzieścia cztery nowe leksemy, siedem terminów semickich, jedenaście nowych motywów, dwie nowe księgi (Jon, Na). Liczby wystąpień policzone po numerach Stronga w db.sqlite. Status w_opracowaniu; loci patrystyczne — zwłaszcza numer kazania Augustyna — sigla liturgiczne i dane archeologiczne wymagają weryfikacji przy źródłach.",
+   "refs": [
+    [
+     [
+      "section",
+      "Mt 4,25 → w. 18"
+     ],
+     "Mt",
+     4,
+     25,
+     4,
+     25,
+     "Mt 4,25",
+     "por",
+     "Tłumy przychodzą do niego z Galilei, Dekapolu, Jerozolimy, Judei i z drugiej strony Jordanu. Pierwsze u Mateusza użycie πέραν o ludziach, nie o kierunku ruchu Jezusa: stamtąd przychodzą do niego, a tu on tam płynie."
+    ],
+    [
+     [
+      "section",
+      "Mt 8,28 → w. 18"
+     ],
+     "Mt",
+     8,
+     28,
+     8,
+     28,
+     "Mt 8,28",
+     "por",
+     "Przybycie na drugi brzeg, do krainy Gadareńczyków. Rozkaz z wiersza osiemnastego zostaje wykonany dopiero tam, więc cała perykopa mieści się między rozkazem i jego spełnieniem, a celem przeprawy jest teren pogański."
+    ],
+    [
+     [
+      "section",
+      "Mt 14,22–23 → w. 18"
+     ],
+     "Mt",
+     14,
+     22,
+     14,
+     23,
+     "Mt 14,22–23",
+     "paralela",
+     "Drugi raz Jezus przymusza uczniów do wejścia w łódź i do odpłynięcia na drugi brzeg, sam zostając na górze. Oba razy przeprawa jest u Mateusza zarządzona, nie uzgodniona, i oba razy kończy się burzą."
+    ],
+    [
+     [
+      "section",
+      "Łk 9,57–62 → w. 19–20"
+     ],
+     "Łk",
+     9,
+     57,
+     9,
+     62,
+     "Łk 9,57–62",
+     "paralela",
+     "U Łukasza oba logia stoją w drodze do Jerozolimy i mają trzeciego rozmówcę — tego, kto chce pożegnać domowników i słyszy zdanie o ręce na pługu. Łukasz nie nazywa pierwszego uczonym w Piśmie i nie nazywa drugiego uczniem; obie te informacje są Mateuszowe i obie zmieniają scenę."
+    ],
+    [
+     [
+      "section",
+      "Mt 7,28–29 → w. 19–20"
+     ],
+     "Mt",
+     7,
+     28,
+     7,
+     29,
+     "Mt 7,28–29",
+     "kontrast",
+     "Kazanie zamyka uwaga, że nauczał z władzą, a nie jak ich uczeni w Piśmie. Dwa wiersze dalej uczony w Piśmie podchodzi i zgłasza się na ucznia — zestawienie jest u Mateusza niemal natychmiastowe i nie da się go uznać za przypadek."
+    ],
+    [
+     [
+      "section",
+      "Mt 13,51–52 → w. 19–20"
+     ],
+     "Mt",
+     13,
+     51,
+     13,
+     52,
+     "Mt 13,51–52",
+     "rozwiniecie",
+     "Każdy uczony w Piśmie, który stał się uczniem królestwa, podobny jest do człowieka wyjmującego ze swojego skarbca nowe i stare. Jedyne u Mateusza miejsce, w którym uczony w Piśmie zostaje uczniem, i od starożytności czytane jako autoportret autora księgi."
+    ],
+    [
+     [
+      "section",
+      "Mt 23,8–10 → w. 19–20"
+     ],
+     "Mt",
+     23,
+     8,
+     23,
+     10,
+     "Mt 23,8–10",
+     "rozwiniecie",
+     "Nie dajcie się nazywać nauczycielem, bo jeden jest wasz nauczyciel. Tytuł, którym posłużył się uczony w Piśmie, zostaje w tej księdze odebrany wszystkim — i to domyka Mateuszowy rachunek dwóch wołaczy."
+    ],
+    [
+     [
+      "section",
+      "Mt 4,18–22 → w. 19–20"
+     ],
+     "Mt",
+     4,
+     18,
+     4,
+     22,
+     "Mt 4,18–22",
+     "kontrast",
+     "Czterech rybaków zostaje wezwanych i idzie natychmiast, bez rozmowy i bez obietnic. U Mateusza idzie się za Jezusem na wezwanie, nie na zgłoszenie, i właśnie dlatego zgłaszający się uczony w Piśmie nie dostaje odpowiedzi w postaci przyjęcia."
+    ],
+    [
+     [
+      "section",
+      "Dn 7,13–14 → w. 19–20"
+     ],
+     "Dn",
+     7,
+     13,
+     7,
+     14,
+     "Dn 7,13–14",
+     "tlo",
+     "Ktoś jak syn człowieka przychodzi na obłokach do Przedwiecznego i otrzymuje władzę, chwałę i królestwo, którego nie zniszczą. Aramejskie בַּר אֱנָשׁ (bar enasz) stoi za greckim ὁ υἱὸς τοῦ ἀνθρώπου, a podwójny rodzajnik u Mateusza wyklucza znaczenie potoczne i wskazuje tę właśnie postać."
+    ],
+    [
+     [
+      "section",
+      "Ez 2,1–3 → w. 19–20"
+     ],
+     "Ez",
+     2,
+     1,
+     2,
+     3,
+     "Ez 2,1–3",
+     "tlo",
+     "Prorok jest wołany synu człowieczy dziesiątki razy i tytuł znaczy tam dokładnie człowiek — ktoś postawiony wobec Boga w swojej kruchości. Oba rejestry, danielowy i ezechielowy, są w tym zwrocie obecne, a Mateusz żadnego nie usuwa."
+    ],
+    [
+     [
+      "section",
+      "Ps 8,5–7 → w. 19–20"
+     ],
+     "Ps",
+     8,
+     5,
+     8,
+     7,
+     "Ps 8,5–7",
+     "tlo",
+     "Czymże jest człowiek, że o nim pamiętasz, i syn człowieczy, że się nim zajmujesz. Psalm łączy małość syna człowieczego z oddaną mu władzą nad dziełami rąk Bożych — ta sama para, która stoi w Mt 8,20 i Mt 28,18."
+    ],
+    [
+     [
+      "section",
+      "Mt 6,25–26 → w. 19–20"
+     ],
+     "Mt",
+     6,
+     25,
+     6,
+     26,
+     "Mt 6,25–26",
+     "kontrast",
+     "Ptaki nieba nie sieją ani nie zbierają, a Ojciec wasz je karmi; o ileż więcej wy. Trzy rozdziały wcześniej ptak był pocieszeniem dla troskliwych, a tutaj jest miarą tego, czego Syn Człowieka nie ma."
+    ],
+    [
+     [
+      "section",
+      "Mt 13,31–32 → w. 19–20"
+     ],
+     "Mt",
+     13,
+     31,
+     13,
+     32,
+     "Mt 13,31–32",
+     "por",
+     "Ptaki nieba przychodzą i zamieszkują w gałęziach drzewa wyrosłego z ziarna gorczycy. Czasownik κατασκηνόω jest podstawą rzeczownika κατασκήνωσις z 8,20, więc ptak ma u Mateusza miejsce dwa razy: raz w zdaniu o braku, raz w królestwie."
+    ],
+    [
+     [
+      "section",
+      "Mt 11,18–19 → w. 19–20"
+     ],
+     "Mt",
+     11,
+     18,
+     11,
+     19,
+     "Mt 11,18–19",
+     "por",
+     "Przyszedł Syn Człowieka, je i pije, i mówią: oto żarłok i pijak. Drugie z Mateuszowych wystąpień tytułu w rejestrze poniżenia, a nie władzy — i również dotyczy tego, co Syn Człowieka ma albo czego nie ma."
+    ],
+    [
+     [
+      "section",
+      "Mt 12,8 → w. 19–20"
+     ],
+     "Mt",
+     12,
+     8,
+     12,
+     8,
+     "Mt 12,8",
+     "por",
+     "Syn Człowieka jest panem szabatu. Trzecie wystąpienie tytułu, w którym brak miejsca i brak przywileju przechodzą w orzeczenie o władzy nad instytucją Prawa."
+    ],
+    [
+     [
+      "section",
+      "Mt 16,27–28 → w. 19–20"
+     ],
+     "Mt",
+     16,
+     27,
+     16,
+     28,
+     "Mt 16,27–28",
+     "rozwiniecie",
+     "Syn Człowieka przyjdzie w chwale Ojca ze swoimi aniołami i odda każdemu wedle jego czynów. Trzecie pole tytułu u Mateusza — przyjście w chwale — wobec którego pierwsze wystąpienie z 8,20 jest celowym przeciwieństwem."
+    ],
+    [
+     [
+      "section",
+      "Mt 20,28 → w. 19–20"
+     ],
+     "Mt",
+     20,
+     28,
+     20,
+     28,
+     "Mt 20,28",
+     "rozwiniecie",
+     "Syn Człowieka przyszedł nie po to, by mu służono, lecz by służyć i dać życie swoje jako okup za wielu. Zdanie łączy obie strony tytułu: brak przywileju i władzę oddania życia."
+    ],
+    [
+     [
+      "section",
+      "Łk 13,31–32 → w. 19–20"
+     ],
+     "Łk",
+     13,
+     31,
+     13,
+     32,
+     "Łk 13,31–32",
+     "por",
+     "Idźcie, powiedzcie temu lisowi — Jezus nazywa tak Heroda. Jedyne miejsce w Ewangeliach, w którym lis ma znaczenie ocenne, co pokazuje, że w Mt 8,20 takiego znaczenia nie ma: lis jest tam wyłącznie posiadaczem nory."
+    ],
+    [
+     [
+      "section",
+      "Łk 9,59–60 → w. 21–22"
+     ],
+     "Łk",
+     9,
+     59,
+     9,
+     60,
+     "Łk 9,59–60",
+     "paralela",
+     "Łukasz dodaje do odpowiedzi zlecenie: ty zaś idź i głoś królestwo Boże. Mateusz tego nie dodaje i zostawia samo pozwól umarłym grzebać umarłych, przez co zdanie jest u niego twardsze i nieuzasadnione żadnym zadaniem."
+    ],
+    [
+     [
+      "section",
+      "Tb 4,3–4 → w. 21–22"
+     ],
+     "Tb",
+     4,
+     3,
+     4,
+     4,
+     "Tb 4,3–4",
+     "tlo",
+     "Pierwszy punkt testamentu Tobiasza dla syna brzmi: gdy umrę, pogrzeb mnie godnie, a matki nie zaniedbuj. Pogrzebanie ojca jest tu powinnością synowską pierwszego rzędu, więc prośba z Mt 8,21 powołuje się na przykazanie."
+    ],
+    [
+     [
+      "section",
+      "Tb 1,17–19 → w. 21–22"
+     ],
+     "Tb",
+     1,
+     17,
+     1,
+     19,
+     "Tb 1,17–19",
+     "tlo",
+     "Tobiasz grzebie porzuconych zmarłych ze swojego narodu, narażając życie, i to właśnie czyni go sprawiedliwym. Grzebanie zmarłych należało więc do uczynków miłosierdzia najwyżej cenionych, a nie do spraw, które się odkłada."
+    ],
+    [
+     [
+      "section",
+      "Rdz 50,1–14 → w. 21–22"
+     ],
+     "Rdz",
+     50,
+     1,
+     50,
+     14,
+     "Rdz 50,1–14",
+     "tlo",
+     "Józef grzebie Jakuba, prosi faraona o pozwolenie na wyjście z Egiptu i wyprawia ojcu żałobę siedmiodniową. Wzór pogrzebu ojcowskiego w Pięcioksięgu, z którego wynika, czego dotyczy prośba z Mt 8,21: pozwolenia na odejście."
+    ],
+    [
+     [
+      "section",
+      "Kpł 21,1–3 → w. 21–22"
+     ],
+     "Kpł",
+     21,
+     1,
+     21,
+     3,
+     "Kpł 21,1–3",
+     "tlo",
+     "Kapłan nie może się zanieczyścić przy umarłym ze swojego ludu, z wyjątkiem najbliższych: matki, ojca, syna, córki, brata i niezamężnej siostry. Wyjątek dla rodziny pokazuje, że prośba o pogrzeb ojca jest w Prawie zabezpieczona nawet wobec kapłaństwa."
+    ],
+    [
+     [
+      "section",
+      "Kpł 21,10–12 → w. 21–22"
+     ],
+     "Kpł",
+     21,
+     10,
+     21,
+     12,
+     "Kpł 21,10–12",
+     "typologia",
+     "Arcykapłan nie może rozpuścić włosów ani rozdzierać szat, nie może zbliżyć się do żadnego umarłego, także do ojca i matki, i nie wyjdzie ze świętego miejsca. Figura, w której Mt 8,22 stawia idącego za Jezusem: surowość zastrzeżona dla jednego człowieka w narodzie."
+    ],
+    [
+     [
+      "section",
+      "Lb 6,6–7 → w. 21–22"
+     ],
+     "Lb",
+     6,
+     6,
+     6,
+     7,
+     "Lb 6,6–7",
+     "typologia",
+     "Nazirejczyk przez wszystkie dni swojego ślubu nie zbliży się do umarłego, także do ojca, matki, brata i siostry, bo poświęcenie jego Boga jest na jego głowie. Druga figura tego samego położenia — i jedyna, która jest czasowa i dobrowolna."
+    ],
+    [
+     [
+      "section",
+      "Lb 19,11–16 → w. 21–22"
+     ],
+     "Lb",
+     19,
+     11,
+     19,
+     16,
+     "Lb 19,11–16",
+     "tlo",
+     "Kto dotknie zwłok, jest nieczysty siedem dni, a kto nie da się pokropić, zostaje usunięty ze zgromadzenia. Przepis ten wyznacza cenę pogrzebu w porządku kultowym i tłumaczy, dlaczego odpowiedź Jezusa brzmi jak zwolnienie, którego Prawo nie przewiduje dla nikogo poza arcykapłanem i nazirejczykiem."
+    ],
+    [
+     [
+      "section",
+      "1 Krl 19,19–21 → w. 21–22"
+     ],
+     "1 Krl",
+     19,
+     19,
+     19,
+     21,
+     "1 Krl 19,19–21",
+     "kontrast",
+     "Elizeusz prosi o pożegnanie ojca i matki, a Eliasz pozwala — idź, wróć, cóż ci uczyniłem. Najmocniejsze zestawienie kontrastowe, bo prośba jest ta sama, a odpowiedź przeciwna; Łukasz ma u siebie trzeciego rozmówcę właśnie z tym pożegnaniem (Łk 9,61–62), Mateusz go nie ma."
+    ],
+    [
+     [
+      "section",
+      "Mt 10,34–39 → w. 21–22"
+     ],
+     "Mt",
+     10,
+     34,
+     10,
+     39,
+     "Mt 10,34–39",
+     "rozwiniecie",
+     "Nie przyszedłem przynieść pokoju, lecz miecz; kto miłuje ojca albo matkę bardziej niż mnie, nie jest mnie godny. Mowa misyjna rozwija to, co w 8,22 jest jednym zdaniem, i robi z tego regułę wprost: rozdarcie rodziny jest następstwem wezwania."
+    ],
+    [
+     [
+      "section",
+      "Mt 12,46–50 → w. 21–22"
+     ],
+     "Mt",
+     12,
+     46,
+     12,
+     50,
+     "Mt 12,46–50",
+     "rozwiniecie",
+     "Kto jest moją matką i kto moimi braćmi — ten, kto czyni wolę Ojca. Mateusz przenosi więzy rodzinne na posłuszeństwo, a scena z 8,21–22 jest pierwszym miejscem, w którym to przeniesienie coś kosztuje."
+    ],
+    [
+     [
+      "section",
+      "Mt 15,3–6 → w. 21–22"
+     ],
+     "Mt",
+     15,
+     3,
+     15,
+     6,
+     "Mt 15,3–6",
+     "por",
+     "Jezus zarzuca faryzeuszom, że przez tradycję o korbanie unieważniają przykazanie czci ojca i matki. Zdanie z 8,22 nie może być zatem czytane jako unieważnienie czwartego przykazania, bo ten sam autor stawia jego obronę w ustach Jezusa przeciw przeciwnikom."
+    ],
+    [
+     [
+      "section",
+      "Mt 19,19 → w. 21–22"
+     ],
+     "Mt",
+     19,
+     19,
+     19,
+     19,
+     "Mt 19,19",
+     "por",
+     "Czcij ojca i matkę — w wyliczeniu przykazań podanych bogatemu młodzieńcowi. Drugie potwierdzenie, że Mateusz uznaje tę powinność za obowiązującą, i miara tego, jak wyjątkowe jest zdanie z 8,22."
+    ],
+    [
+     [
+      "section",
+      "Mt 14,12 → w. 21–22"
+     ],
+     "Mt",
+     14,
+     12,
+     14,
+     12,
+     "Mt 14,12",
+     "por",
+     "Uczniowie Chrzciciela przyszli, zabrali jego ciało i pogrzebali je. Jedyny pogrzeb faktycznie opowiedziany u Mateusza jest dokonany przez uczniów, lecz nie tego nauczyciela — a odbywa się po tym, jak w 8,22 ktoś usłyszał, że grzebanie należy do umarłych."
+    ],
+    [
+     [
+      "section",
+      "Mt 19,7–8 → w. 21–22"
+     ],
+     "Mt",
+     19,
+     7,
+     19,
+     8,
+     "Mt 19,7–8",
+     "por",
+     "Mojżesz pozwolił odprawiać żony ze względu na zatwardziałość serc. Drugie i ostatnie u Mateusza wystąpienie czasownika ἐπιτρέπω określa rejestr prośby z 8,21: chodzi o ustępstwo, nie o uprawnienie."
+    ],
+    [
+     [
+      "section",
+      "Mt 9,9 → w. 21–22"
+     ],
+     "Mt",
+     9,
+     9,
+     9,
+     9,
+     "Mt 9,9",
+     "paralela",
+     "Pójdź za mną — i wstawszy, poszedł za nim. Ten sam rozkaz w tej samej formie, ale skierowany do kogoś, kto nie prosił o nic, i wykonany bez jednego słowa; Mateusz stawia obie scenki w odległości dwunastu wierszy."
+    ],
+    [
+     [
+      "section",
+      "Mk 4,35–41 → w. 23–24"
+     ],
+     "Mk",
+     4,
+     35,
+     4,
+     41,
+     "Mk 4,35–41",
+     "paralela",
+     "Marek ma rufę i poduszkę, zarzut uczniów — nie troszczysz się, że giniemy — rozkaz do morza w drugiej osobie (milcz, zamilknij) i zdanie o tym, że ulękli się lękiem wielkim. Mateusz usuwa wszystkie te cztery rzeczy, skraca scenę o jedną trzecią i zamienia nawałnicę wiatru na wstrząs."
+    ],
+    [
+     [
+      "section",
+      "Łk 8,22–25 → w. 23–24"
+     ],
+     "Łk",
+     8,
+     22,
+     8,
+     25,
+     "Łk 8,22–25",
+     "paralela",
+     "Łukasz zachowuje λαῖλαψ ἀνέμου i Markowe pytanie o tożsamość, dodaje natomiast, że uczniowie mieli lęk i zdumienie. Trzy wersje różnią się dokładnie tym, co w nich jest przedmiotem opowiadania: u Marka potęga, u Łukasza zdumienie, u Mateusza naśladowanie."
+    ],
+    [
+     [
+      "section",
+      "Mt 4,21–22 → w. 23–24"
+     ],
+     "Mt",
+     4,
+     21,
+     4,
+     22,
+     "Mt 4,21–22",
+     "tlo",
+     "Jakub i Jan siedzą w łodzi z ojcem, naprawiając sieci, i zostawiwszy łódź i ojca, idą za nim. Rodzajnik w 8,23 wskazuje łódź znaną, a zestawienie z 4,22 jest dodatkową ironią: tam zostawili łódź i ojca, tutaj ktoś prosi o pozwolenie na pogrzeb ojca i słyszy odmowę."
+    ],
+    [
+     [
+      "section",
+      "Mt 14,22–33 → w. 23–24"
+     ],
+     "Mt",
+     14,
+     22,
+     14,
+     33,
+     "Mt 14,22–33",
+     "paralela",
+     "Druga scena na wodzie ma ten sam zestaw: łódź, wiatr przeciwny, fale dręczące łódź, wołanie o ratunek, zarzut małej wiary. Kończy się jednak inaczej niż nasza — pokłonem i wyznaniem prawdziwie jesteś Synem Bożym, czyli odpowiedzią na pytanie postawione w 8,27."
+    ],
+    [
+     [
+      "section",
+      "Mt 24,7–8 → w. 23–24"
+     ],
+     "Mt",
+     24,
+     7,
+     24,
+     8,
+     "Mt 24,7–8",
+     "por",
+     "Będą głody i trzęsienia ziemi, a to wszystko jest początkiem bólów. Drugie wystąpienie σεισμός u Mateusza i pierwsze w rejestrze apokaliptycznym."
+    ],
+    [
+     [
+      "section",
+      "Mt 27,51–54 → w. 23–24"
+     ],
+     "Mt",
+     27,
+     51,
+     27,
+     54,
+     "Mt 27,51–54",
+     "paralela",
+     "Zasłona rozdziera się, ziemia drży, skały pękają, a setnik i jego ludzie mówią: prawdziwie ten był Synem Bożym. Trzecie wystąpienie σεισμός, i jedyne, po którym pada odpowiedź na pytanie z 8,27."
+    ],
+    [
+     [
+      "section",
+      "Mt 28,2 → w. 23–24"
+     ],
+     "Mt",
+     28,
+     2,
+     28,
+     2,
+     "Mt 28,2",
+     "paralela",
+     "I oto stał się wstrząs wielki, bo anioł Pański zstąpił z nieba i odwalił kamień. Zdanie jest zbudowane z tych samych słów co 8,24, w odwróconym szyku i po tej samej formule καὶ ἰδού — zbieżność jedyna w całej księdze."
+    ],
+    [
+     [
+      "section",
+      "Jon 1,4–6 → w. 23–24"
+     ],
+     "Jon",
+     1,
+     4,
+     1,
+     6,
+     "Jon 1,4–6",
+     "typologia",
+     "Pan zrywa wielki wiatr, okręt ma się rozbić, żeglarze wołają każdy do swego boga, a prorok zszedł w głąb okrętu i zasnął; kapitan budzi go: co śpisz, wstań, wołaj do twojego Boga. Figura jest w czterech punktach zbieżna, a różni się tym, że śpiący u Mateusza nie ucieka i nie jest przyczyną burzy."
+    ],
+    [
+     [
+      "section",
+      "Jon 1,15–16 → w. 23–24"
+     ],
+     "Jon",
+     1,
+     15,
+     1,
+     16,
+     "Jon 1,15–16",
+     "typologia",
+     "Wyrzucili Jonasza w morze, a morze ustało w swoim wzburzeniu, i ludzie ulękli się Pana. Cisza przychodzi tam przez usunięcie śpiącego, u Mateusza przez jego słowo, a reakcja ludzi jest w obu miejscach ta sama."
+    ],
+    [
+     [
+      "section",
+      "Mt 12,38–41 → w. 23–24"
+     ],
+     "Mt",
+     12,
+     38,
+     12,
+     41,
+     "Mt 12,38–41",
+     "rozwiniecie",
+     "Znak Jonasza jest u Mateusza jedynym znakiem, jaki Jezus zapowiada, i obejmuje trzy dni w sercu ziemi. Typologia jonaszowa nie jest więc wkładana w scenę burzy z zewnątrz: autor sam ją w swojej księdze wprowadza."
+    ],
+    [
+     [
+      "section",
+      "Rdz 1,1–2 → w. 23–24"
+     ],
+     "Rdz",
+     1,
+     1,
+     1,
+     2,
+     "Rdz 1,1–2",
+     "tlo",
+     "Ciemność nad obliczem głębiny, a רוּחַ (ruach) Boży unosi się nad wodami. Para tchnienia i wody otwiera Pismo i wraca w 8,26 jako para skarconych: wiatry i morze."
+    ],
+    [
+     [
+      "section",
+      "Mt 26,36–46 → w. 23–24"
+     ],
+     "Mt",
+     26,
+     36,
+     26,
+     46,
+     "Mt 26,36–46",
+     "kontrast",
+     "W Getsemani uczniowie trzykrotnie zasypiają, a Jezus czuwa i budzi ich, pytając, czy nie mogli czuwać jednej godziny. Dokładne odwrócenie scenki z łodzi, z tym samym czasownikiem καθεύδω i z tym samym ἐγείρω, tylko w odwróconych rolach."
+    ],
+    [
+     [
+      "section",
+      "Mt 13,24–25 → w. 23–24"
+     ],
+     "Mt",
+     13,
+     24,
+     13,
+     25,
+     "Mt 13,24–25",
+     "por",
+     "Nieprzyjaciel przyszedł i nasiał chwastu, gdy ludzie spali. Drugi z czterech snów zaniedbania u Mateusza, wobec których sen w łodzi jest jedynym wyjątkiem."
+    ],
+    [
+     [
+      "section",
+      "Mt 25,1–13 → w. 23–24"
+     ],
+     "Mt",
+     25,
+     1,
+     25,
+     13,
+     "Mt 25,1–13",
+     "por",
+     "Wszystkie dziewice zdrzemnęły się i zasnęły, a wołanie przyszło o północy. Sen jako zaniedbanie czujności, zakończony nakazem czuwania — przeciwieństwo snu z wiersza dwudziestego czwartego."
+    ],
+    [
+     [
+      "section",
+      "Mt 14,28–31 → w. 25–26"
+     ],
+     "Mt",
+     14,
+     28,
+     14,
+     31,
+     "Mt 14,28–31",
+     "paralela",
+     "Piotr idzie po wodzie, widzi wiatr, zaczyna tonąć i woła: Panie, ratuj mnie — a Jezus wyciąga rękę i mówi: małej wiary, czemu zwątpiłeś. Oba wołania o ratunek w tej Ewangelii padają na wodzie i oba otrzymują ten sam zarzut."
+    ],
+    [
+     [
+      "section",
+      "Mt 1,21 → w. 25–26"
+     ],
+     "Mt",
+     1,
+     21,
+     1,
+     21,
+     "Mt 1,21",
+     "por",
+     "Nazwiesz go imieniem Jezus, bo on zbawi swój lud od jego grzechów. Pierwsze u Mateusza wystąpienie σῴζω wyznacza przedmiot tego czasownika; wołanie z łodzi stosuje go do życia, a nie do grzechów."
+    ],
+    [
+     [
+      "section",
+      "Mt 27,40–42 → w. 25–26"
+     ],
+     "Mt",
+     27,
+     40,
+     27,
+     42,
+     "Mt 27,40–42",
+     "kontrast",
+     "Wybaw samego siebie; innych wybawiał, siebie wybawić nie może. Ten sam czasownik trzykrotnie pod krzyżem i w trybie żądania, którego Jezus nie wykonuje — wobec wołania z łodzi, które zostaje wysłuchane natychmiast."
+    ],
+    [
+     [
+      "section",
+      "Mt 6,30 → w. 25–26"
+     ],
+     "Mt",
+     6,
+     30,
+     6,
+     30,
+     "Mt 6,30",
+     "por",
+     "Jeśli więc trawę polną Bóg tak przyodziewa, czyż nie o wiele więcej was, małej wiary. Pierwsze z czterech wystąpień ὀλιγόπιστος u Mateusza i jedyne w Kazaniu; przedmiotem troski jest tam odzienie, tutaj życie."
+    ],
+    [
+     [
+      "section",
+      "Mt 16,5–8 → w. 25–26"
+     ],
+     "Mt",
+     16,
+     5,
+     16,
+     8,
+     "Mt 16,5–8",
+     "por",
+     "Małej wiary, czemu rozprawiacie, że nie macie chlebów. Czwarte wystąpienie tego przymiotnika, znowu w łodzi i znowu wobec uczniów, którzy już widzieli dwa rozmnożenia."
+    ],
+    [
+     [
+      "section",
+      "Mt 17,19–20 → w. 25–26"
+     ],
+     "Mt",
+     17,
+     19,
+     17,
+     20,
+     "Mt 17,19–20",
+     "rozwiniecie",
+     "Z powodu małej waszej wiary; jeśli będziecie mieć wiarę jak ziarno gorczycy, powiecie tej górze: przenieś się. Jedyne miejsce, w którym Mateusz podaje miarę wiary wystarczającej, i dlatego najlepszy komentarz do zarzutu z 8,26."
+    ],
+    [
+     [
+      "section",
+      "Ps 106,9 → w. 25–26"
+     ],
+     "Ps",
+     106,
+     9,
+     106,
+     9,
+     "Ps 106,9",
+     "typologia",
+     "Zgromił Morze Czerwone i wyschło, i przeprowadził ich przez głębiny jak przez pustynię. W Septuagincie stoi tu ἐπετίμησεν, dokładnie ten czasownik, którym Mateusz opisuje skarcenie morza, a za nim hebrajskie גָּעַר (gaar)."
+    ],
+    [
+     [
+      "section",
+      "Na 1,4 → w. 25–26"
+     ],
+     "Na",
+     1,
+     4,
+     1,
+     4,
+     "Na 1,4",
+     "tlo",
+     "Gromi morze i wysusza je, a wszystkie rzeki zamienia w suchy ląd. Drugie główne miejsce, w którym podmiotem gromienia wód jest Bóg, i to w opisie jego przyjścia na sąd."
+    ],
+    [
+     [
+      "section",
+      "Ps 18,15–16 → w. 25–26"
+     ],
+     "Ps",
+     18,
+     15,
+     18,
+     16,
+     "Ps 18,15–16",
+     "tlo",
+     "Od zgromienia twojego, Panie, od tchnienia twojego gniewu odsłoniły się łożyska wód i ukazały się fundamenty świata. Trzecie poświadczenie tego samego czasownika i tego samego sprawcy."
+    ],
+    [
+     [
+      "section",
+      "Pwt 20,8 → w. 25–26"
+     ],
+     "Pwt",
+     20,
+     8,
+     20,
+     8,
+     "Pwt 20,8",
+     "tlo",
+     "Kto jest lękliwy i miękkiego serca, niech wróci do swojego domu, żeby nie osłabił serc braci. Przymiotnik δειλός ma więc w Pismach znaczenie prawne i wojskowe: lęk jest tam zaraźliwy i dlatego dyskwalifikuje."
+    ],
+    [
+     [
+      "section",
+      "Ap 21,7–8 → w. 25–26"
+     ],
+     "Ap",
+     21,
+     7,
+     21,
+     8,
+     "Ap 21,7–8",
+     "por",
+     "Lękliwi otwierają listę tych, których udziałem jest jezioro ognia — przed niewiernymi, zabójcami i kłamcami. Jedyne miejsce w Nowym Testamencie, w którym δειλία jest wymieniona jako wykluczająca, i dlatego miara ciężaru zarzutu z 8,26."
+    ],
+    [
+     [
+      "section",
+      "Mt 17,18 → w. 25–26"
+     ],
+     "Mt",
+     17,
+     18,
+     17,
+     18,
+     "Mt 17,18",
+     "por",
+     "Jezus skarcił go, i demon wyszedł z chłopca. Ten sam czasownik ἐπιτιμάω wobec ducha, co w 8,26 wobec wiatrów, a hebrajskie רוּחַ (ruach) znaczy jedno i drugie."
+    ],
+    [
+     [
+      "section",
+      "Ps 107,23–32 → w. 27"
+     ],
+     "Ps",
+     107,
+     23,
+     107,
+     32,
+     "Ps 107,23–32",
+     "paralela",
+     "Ci, którzy zstępują w morze na okrętach, widzą dzieła Pańskie na głębinie; wzbudza wicher, fale się podnoszą, a oni wołają do Pana w utrapieniu i on ucisza burzę, fale milkną i prowadzi ich do przystani, której pragnęli. Kolejność jest ta sama co u Mateusza: burza, wołanie, uciszenie, cisza, mowa ludzi — i jest to ten sam psalm, z którego poprzednia perykopa wzięła słowo posłane, które uzdrowiło (107,20), oraz zgromadzenie od wschodu i zachodu (107,3)."
+    ],
+    [
+     [
+      "section",
+      "Hi 38,8–11 → w. 27"
+     ],
+     "Hi",
+     38,
+     8,
+     38,
+     11,
+     "Hi 38,8–11",
+     "tlo",
+     "Kto zamknął morze wrotami i powiedział: dotąd przyjdziesz, a nie dalej. Odpowiedź na pytanie ποταπός ἐστιν οὗτος jest w Pismach jedna i brzmi właśnie tak: morze słucha tego, kto wyznaczył mu granicę."
+    ],
+    [
+     [
+      "section",
+      "Ps 74,13–14 → w. 27"
+     ],
+     "Ps",
+     74,
+     13,
+     74,
+     14,
+     "Ps 74,13–14",
+     "tlo",
+     "Rozdzieliłeś morze swoją mocą, rozbiłeś głowy smoków na wodach, zmiażdżyłeś łby Lewiatana. Rejestr poskromienia wód, wspólny z literaturą ościenną, ale u psalmisty bez pojedynku: morze jest poskromione, nie zwyciężone w walce."
+    ],
+    [
+     [
+      "section",
+      "Ps 89,9–10 → w. 27"
+     ],
+     "Ps",
+     89,
+     9,
+     89,
+     10,
+     "Ps 89,9–10",
+     "tlo",
+     "Ty panujesz nad wzburzeniem morza, gdy fale się podnoszą, ty je uśmierzasz. Najbliższe psalmowe orzeczenie o panowaniu nad falami i o ich uśmierzaniu, w kontekście pytania, kto jest podobny Panu."
+    ],
+    [
+     [
+      "section",
+      "Iz 51,9–10 → w. 27"
+     ],
+     "Iz",
+     51,
+     9,
+     51,
+     10,
+     "Iz 51,9–10",
+     "tlo",
+     "Czy to nie ty pokonałeś Rahaba i przebiłeś smoka, czy nie ty wysuszyłeś morze, by przeszli odkupieni. Pytanie retoryczne Izajasza i pytanie ludzi z łodzi są zbudowane na jednym założeniu: panowanie nad morzem wskazuje jednego sprawcę."
+    ],
+    [
+     [
+      "section",
+      "Mt 14,33 → w. 27"
+     ],
+     "Mt",
+     14,
+     33,
+     14,
+     33,
+     "Mt 14,33",
+     "rozwiniecie",
+     "Ci, którzy byli w łodzi, oddali mu pokłon, mówiąc: prawdziwie jesteś Synem Bożym. Pierwsza z dwóch odpowiedzi na pytanie z 8,27, dana po drugiej scenie na wodzie i przez tych samych ludzi."
+    ],
+    [
+     [
+      "section",
+      "Mt 8,9 → w. 27"
+     ],
+     "Mt",
+     8,
+     9,
+     8,
+     9,
+     "Mt 8,9",
+     "por",
+     "Setnik wykłada, że jego rozkaz jest wykonywany, bo sam stoi pod władzą. Czasownik ὑπακούω z 8,27 należy do tego samego pola i jest u Mateusza jedyny; dziewiętnaście wierszy po wykładzie poganina posłuszne okazują się wiatr i woda."
+    ],
+    [
+     [
+      "section",
+      "Mt 13,54–56 → w. 27"
+     ],
+     "Mt",
+     13,
+     54,
+     13,
+     56,
+     "Mt 13,54–56",
+     "por",
+     "Skąd u niego ta mądrość i te dzieła mocy; czyż nie jest to syn cieśli. Zaimek οὗτος bez tytułu brzmi u Mateusza także w ustach tych, którzy nie przyjmują — i tak samo brzmi w pytaniu z 8,27, które dlatego nie jest jeszcze wyznaniem."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Łk",
+     9,
+     57,
+     9,
+     62,
+     "Łk 9,57–62",
+     "paralela",
+     "U Łukasza oba logia stoją w drodze do Jerozolimy i mają trzeciego rozmówcę — tego, kto chce pożegnać domowników i słyszy zdanie o ręce na pługu. Łukasz nie nazywa pierwszego uczonym w Piśmie i nie nazywa drugiego uczniem; obie te informacje są Mateuszowe i obie zmieniają scenę."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Dn",
+     7,
+     13,
+     7,
+     14,
+     "Dn 7,13–14",
+     "tlo",
+     "Ktoś jak syn człowieka przychodzi na obłokach do Przedwiecznego i otrzymuje władzę, chwałę i królestwo, którego nie zniszczą. Aramejskie בַּר אֱנָשׁ (bar enasz) stoi za greckim ὁ υἱὸς τοῦ ἀνθρώπου, a podwójny rodzajnik u Mateusza wyklucza znaczenie potoczne i wskazuje tę właśnie postać."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Kpł",
+     21,
+     10,
+     21,
+     12,
+     "Kpł 21,10–12",
+     "typologia",
+     "Arcykapłan nie może rozpuścić włosów ani rozdzierać szat, nie może zbliżyć się do żadnego umarłego, także do ojca i matki, i nie wyjdzie ze świętego miejsca. Figura, w której Mt 8,22 stawia idącego za Jezusem: surowość zastrzeżona dla jednego człowieka w narodzie."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Lb",
+     6,
+     6,
+     6,
+     7,
+     "Lb 6,6–7",
+     "typologia",
+     "Nazirejczyk przez wszystkie dni swojego ślubu nie zbliży się do umarłego, także do ojca, matki, brata i siostry, bo poświęcenie jego Boga jest na jego głowie. Druga figura tego samego położenia — i jedyna, która jest czasowa i dobrowolna."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Mk",
+     4,
+     35,
+     4,
+     41,
+     "Mk 4,35–41",
+     "paralela",
+     "Marek ma rufę i poduszkę, zarzut uczniów — nie troszczysz się, że giniemy — rozkaz do morza w drugiej osobie (milcz, zamilknij) i zdanie o tym, że ulękli się lękiem wielkim. Mateusz usuwa wszystkie te cztery rzeczy, skraca scenę o jedną trzecią i zamienia nawałnicę wiatru na wstrząs."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Mt",
+     14,
+     22,
+     14,
+     33,
+     "Mt 14,22–33",
+     "paralela",
+     "Druga scena na wodzie ma ten sam zestaw: łódź, wiatr przeciwny, fale dręczące łódź, wołanie o ratunek, zarzut małej wiary. Kończy się jednak inaczej niż nasza — pokłonem i wyznaniem prawdziwie jesteś Synem Bożym, czyli odpowiedzią na pytanie postawione w 8,27."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Mt",
+     27,
+     51,
+     27,
+     54,
+     "Mt 27,51–54",
+     "paralela",
+     "Zasłona rozdziera się, ziemia drży, skały pękają, a setnik i jego ludzie mówią: prawdziwie ten był Synem Bożym. Trzecie wystąpienie σεισμός, i jedyne, po którym pada odpowiedź na pytanie z 8,27."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Mt",
+     28,
+     2,
+     28,
+     2,
+     "Mt 28,2",
+     "paralela",
+     "I oto stał się wstrząs wielki, bo anioł Pański zstąpił z nieba i odwalił kamień. Zdanie jest zbudowane z tych samych słów co 8,24, w odwróconym szyku i po tej samej formule καὶ ἰδού — zbieżność jedyna w całej księdze."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Jon",
+     1,
+     4,
+     1,
+     6,
+     "Jon 1,4–6",
+     "typologia",
+     "Pan zrywa wielki wiatr, okręt ma się rozbić, żeglarze wołają każdy do swego boga, a prorok zszedł w głąb okrętu i zasnął; kapitan budzi go: co śpisz, wstań, wołaj do twojego Boga. Figura jest w czterech punktach zbieżna, a różni się tym, że śpiący u Mateusza nie ucieka i nie jest przyczyną burzy."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Ps",
+     106,
+     9,
+     106,
+     9,
+     "Ps 106,9",
+     "typologia",
+     "Zgromił Morze Czerwone i wyschło, i przeprowadził ich przez głębiny jak przez pustynię. W Septuagincie stoi tu ἐπετίμησεν, dokładnie ten czasownik, którym Mateusz opisuje skarcenie morza, a za nim hebrajskie גָּעַר (gaar)."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Ps",
+     107,
+     23,
+     107,
+     32,
+     "Ps 107,23–32",
+     "paralela",
+     "Ci, którzy zstępują w morze na okrętach, widzą dzieła Pańskie na głębinie; wzbudza wicher, fale się podnoszą, a oni wołają do Pana w utrapieniu i on ucisza burzę, fale milkną i prowadzi ich do przystani, której pragnęli. Kolejność jest ta sama co u Mateusza: burza, wołanie, uciszenie, cisza, mowa ludzi — i jest to ten sam psalm, z którego poprzednia perykopa wzięła słowo posłane, które uzdrowiło (107,20), oraz zgromadzenie od wschodu i zachodu (107,3)."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Hi",
+     38,
+     8,
+     38,
+     11,
+     "Hi 38,8–11",
+     "tlo",
+     "Kto zamknął morze wrotami i powiedział: dotąd przyjdziesz, a nie dalej. Odpowiedź na pytanie ποταπός ἐστιν οὗτος jest w Pismach jedna i brzmi właśnie tak: morze słucha tego, kto wyznaczył mu granicę."
+    ]
+   ]
+  }
+ ]
+}
