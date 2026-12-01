@@ -386,7 +386,7 @@ członami. Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 46 | Mt 21,18–32 | Ficus arefacta, quaestio de potestate et duo filii (Figowiec, pytanie o władzę i dwaj synowie) | `figowiec.json` | w_opracowaniu |
 | 47 | Mt 21,33–46 | Agricolae iniqui (Przewrotni rolnicy) | `winnica.json` | w_opracowaniu |
 | 48 | Mt 22,1–14 | Nuptiae regis (Uczta królewska) | `uczta.json` | w_opracowaniu |
-| 49 | Mt 22,15–46 | Census, resurrectio, mandatum maximum et Filius David (Podatek, zmartwychwstanie, przykazanie i Syn Dawida) | `pytania.json` | — |
+| 49 | Mt 22,15–46 | Census, resurrectio, mandatum maximum et Filius David (Podatek, zmartwychwstanie, przykazanie i Syn Dawida) | `pytania.json` | w_opracowaniu |
 | 50 | Mt 23,1–39 | Vae scribis et pharisaeis (Biada uczonym w Piśmie i faryzeuszom) | `biada.json` | — |
 | 51 | Mt 24,1–28 | Eversio templi et tribulatio magna (Zburzenie świątyni i wielkie utrapienie) | `zburzenie.json` | — |
 | 52 | Mt 24,29–51 | Adventus Filii hominis et vigilantia (Przyjście Syna Człowieczego i czujność) | `przyjscie.json` | — |
