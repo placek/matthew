@@ -292,7 +292,7 @@ Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 38 | Mt 17,14–27 | Epileptyk, druga zapowiedź i podatek na świątynię | `epileptyk.json` | w_opracowaniu |
 | 39 | Mt 18,1–14 | Najmniejszy w Królestwie i zgubiona owca | `najmniejszy.json` | w_opracowaniu |
 | 40 | Mt 18,15–35 | Upomnienie braterskie i nielitościwy dłużnik | `upomnienie.json` | w_opracowaniu |
-| 41 | Mt 19,1–15 | Nierozerwalność małżeństwa, bezżeństwo i dzieci | `malzenstwo.json` | — |
+| 41 | Mt 19,1–15 | Nierozerwalność małżeństwa, bezżeństwo i dzieci | `malzenstwo.json` | w_opracowaniu |
 | 42 | Mt 19,16–30 | Bogaty młodzieniec i nagroda | `bogaty.json` | — |
 | 43 | Mt 20,1–16 | Robotnicy w winnicy | `robotnicy.json` | — |
 | 44 | Mt 20,17–34 | Trzecia zapowiedź, synowie Zebedeusza i niewidomi | `zebedeusz.json` | — |
