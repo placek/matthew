@@ -388,7 +388,7 @@ członami. Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 48 | Mt 22,1–14 | Nuptiae regis (Uczta królewska) | `uczta.json` | w_opracowaniu |
 | 49 | Mt 22,15–46 | Census, resurrectio, mandatum maximum et Filius David (Podatek, zmartwychwstanie, przykazanie i Syn Dawida) | `pytania.json` | w_opracowaniu |
 | 50 | Mt 23,1–39 | Vae scribis et pharisaeis (Biada uczonym w Piśmie i faryzeuszom) | `biada.json` | w_opracowaniu |
-| 51 | Mt 24,1–28 | Eversio templi et tribulatio magna (Zburzenie świątyni i wielkie utrapienie) | `zburzenie.json` | — |
+| 51 | Mt 24,1–28 | Eversio templi et tribulatio magna (Zburzenie świątyni i wielkie utrapienie) | `zburzenie.json` | w_opracowaniu |
 | 52 | Mt 24,29–51 | Adventus Filii hominis et vigilantia (Przyjście Syna Człowieczego i czujność) | `przyjscie.json` | — |
 | 53 | Mt 25,1–30 | Decem virgines et talenta (Dziesięć panien i talenty) | `panny.json` | — |
 | 54 | Mt 25,31–46 | Iudicium ultimum: oves et haedi (Sąd Ostateczny: owce i kozły) | `owce.json` | — |
