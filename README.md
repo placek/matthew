@@ -296,7 +296,7 @@ Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 42 | Mt 19,16–30 | Bogaty młodzieniec i nagroda | `bogaty.json` | w_opracowaniu |
 | 43 | Mt 20,1–16 | Robotnicy w winnicy | `robotnicy.json` | w_opracowaniu |
 | 44 | Mt 20,17–34 | Trzecia zapowiedź, synowie Zebedeusza i niewidomi | `zebedeusz.json` | w_opracowaniu |
-| 45 | Mt 21,1–17 | Wjazd do Jerozolimy i oczyszczenie świątyni | `wjazd.json` | — |
+| 45 | Mt 21,1–17 | Wjazd do Jerozolimy i oczyszczenie świątyni | `wjazd.json` | w_opracowaniu |
 | 46 | Mt 21,18–32 | Figowiec, pytanie o władzę i dwaj synowie | `figowiec.json` | — |
 | 47 | Mt 21,33–46 | Przewrotni rolnicy | `winnica.json` | — |
 | 48 | Mt 22,1–14 | Uczta królewska | `uczta.json` | — |
