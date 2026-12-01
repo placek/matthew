@@ -1,0 +1,2757 @@
+{
+ "books": [],
+ "verses": {
+  "chapter": 25,
+  "items": [
+   [
+    1,
+    "Τότε ὁμοιωθήσεται ἡ βασιλεία τῶν οὐρανῶν δέκα παρθένοις, αἵτινες λαβοῦσαι τὰς λαμπάδας ἑαυτῶν ἐξῆλθον εἰς ὑπάντησιν τοῦ νυμφίου.",
+    "Wtedy podobne będzie królestwo niebios do dziesięciu panien, które wziąwszy swoje lampy, wyszły na spotkanie pana młodego."
+   ],
+   [
+    2,
+    "πέντε δὲ ἐξ αὐτῶν ἦσαν μωραὶ καὶ πέντε φρόνιμοι.",
+    "Pięć zaś z nich było głupich, a pięć rozsądnych."
+   ],
+   [
+    3,
+    "αἱ γὰρ μωραὶ λαβοῦσαι τὰς λαμπάδας αὐτῶν οὐκ ἔλαβον μεθʼ ἑαυτῶν ἔλαιον.",
+    "Głupie bowiem, wziąwszy swoje lampy, nie wzięły ze sobą oliwy;"
+   ],
+   [
+    4,
+    "αἱ δὲ φρόνιμοι ἔλαβον ἔλαιον ἐν τοῖς ἀγγείοις μετὰ τῶν λαμπάδων ἑαυτῶν.",
+    "rozsądne zaś wzięły oliwę w naczyniach wraz ze swoimi lampami."
+   ],
+   [
+    5,
+    "χρονίζοντος δὲ τοῦ νυμφίου ἐνύσταξαν πᾶσαι καὶ ἐκάθευδον.",
+    "Gdy pan młody zwlekał, wszystkie zdrzemnęły się i zasnęły."
+   ],
+   [
+    6,
+    "μέσης δὲ νυκτὸς κραυγὴ γέγονεν· ἰδοὺ ὁ νυμφίος, ἐξέρχεσθε εἰς ἀπάντησιν [αὐτοῦ].",
+    "O północy zaś rozległ się krzyk: Oto pan młody, wyjdźcie na spotkanie jego."
+   ],
+   [
+    7,
+    "τότε ἠγέρθησαν πᾶσαι αἱ παρθένοι ἐκεῖναι καὶ ἐκόσμησαν τὰς λαμπάδας ἑαυτῶν.",
+    "Wtedy wstały wszystkie owe panny i oporządziły swoje lampy."
+   ],
+   [
+    8,
+    "αἱ δὲ μωραὶ ταῖς φρονίμοις εἶπαν· δότε ἡμῖν ἐκ τοῦ ἐλαίου ὑμῶν, ὅτι αἱ λαμπάδες ἡμῶν σβέννυνται.",
+    "Głupie zaś rzekły rozsądnym: Dajcie nam ze swojej oliwy, bo nasze lampy gasną."
+   ],
+   [
+    9,
+    "ἀπεκρίθησαν δὲ αἱ φρόνιμοι λέγουσαι· μήποτε οὐ μὴ ἀρκέσῃ ἡμῖν καὶ ὑμῖν· πορεύεσθε μᾶλλον πρὸς τοὺς πωλοῦντας καὶ ἀγοράσατε ἑαυταῖς.",
+    "Odpowiedziały zaś rozsądne, mówiąc: Czasem nie wystarczyłoby nam i wam; idźcie raczej do sprzedających i kupcie sobie."
+   ],
+   [
+    10,
+    "ἀπερχομένων δὲ αὐτῶν ἀγοράσαι ἦλθεν ὁ νυμφίος, καὶ αἱ ἕτοιμοι εἰσῆλθον μετʼ αὐτοῦ εἰς τοὺς γάμους καὶ ἐκλείσθη ἡ θύρα.",
+    "A gdy odeszły kupić, przyszedł pan młody, i gotowe weszły z nim na gody — i zamknięto drzwi."
+   ],
+   [
+    11,
+    "ὕστερον δὲ ἔρχονται καὶ αἱ λοιπαὶ παρθένοι λέγουσαι· κύριε κύριε, ἄνοιξον ἡμῖν.",
+    "Później zaś przychodzą i pozostałe panny, mówiąc: Panie, panie, otwórz nam."
+   ],
+   [
+    12,
+    "ὁ δὲ ἀποκριθεὶς εἶπεν· ἀμὴν λέγω ὑμῖν, οὐκ οἶδα ὑμᾶς.",
+    "On zaś odpowiadając rzekł: Amen mówię wam, nie znam was."
+   ],
+   [
+    13,
+    "γρηγορεῖτε οὖν, ὅτι οὐκ οἴδατε τὴν ἡμέραν οὐδὲ τὴν ὥραν.",
+    "Czuwajcie więc, bo nie znacie dnia ani godziny."
+   ],
+   [
+    14,
+    "Ὥσπερ γὰρ ἄνθρωπος ἀποδημῶν ἐκάλεσεν τοὺς ἰδίους δούλους καὶ παρέδωκεν αὐτοῖς τὰ ὑπάρχοντα αὐτοῦ,",
+    "Jak bowiem człowiek odjeżdżający wezwał swoich własnych sług i przekazał im swoje mienie,"
+   ],
+   [
+    15,
+    "καὶ ᾧ μὲν ἔδωκεν πέντε τάλαντα, ᾧ δὲ δύο, ᾧ δὲ ἕν, ἑκάστῳ κατὰ τὴν ἰδίαν δύναμιν, καὶ ἀπεδήμησεν. εὐθέως",
+    "i jednemu dał pięć talentów, drugiemu dwa, a innemu jeden — każdemu wedle jego własnej możności — i odjechał. Zaraz"
+   ],
+   [
+    16,
+    "πορευθεὶς ὁ τὰ πέντε τάλαντα λαβὼν ἠργάσατο ἐν αὐτοῖς καὶ ἐκέρδησεν ἄλλα πέντε·",
+    "poszedł ten, który wziął pięć talentów, obrócił nimi i zyskał drugie pięć;"
+   ],
+   [
+    17,
+    "ὡσαύτως ὁ τὰ δύο ἐκέρδησεν ἄλλα δύο.",
+    "tak samo ten, który wziął dwa, zyskał drugie dwa."
+   ],
+   [
+    18,
+    "ὁ δὲ τὸ ἓν λαβὼν ἀπελθὼν ὤρυξεν γῆν καὶ ἔκρυψεν τὸ ἀργύριον τοῦ κυρίου αὐτοῦ.",
+    "Ten zaś, który wziął jeden, odszedłszy, wykopał ziemię i ukrył srebro swojego pana."
+   ],
+   [
+    19,
+    "μετὰ δὲ πολὺν χρόνον ἔρχεται ὁ κύριος τῶν δούλων ἐκείνων καὶ συναίρει λόγον μετʼ αὐτῶν.",
+    "Po długim zaś czasie przychodzi pan owych sług i rozlicza się z nimi."
+   ],
+   [
+    20,
+    "καὶ προσελθὼν ὁ τὰ πέντε τάλαντα λαβὼν προσήνεγκεν ἄλλα πέντε τάλαντα λέγων· κύριε, πέντε τάλαντά μοι παρέδωκας· ἴδε ἄλλα πέντε τάλαντα ἐκέρδησα.",
+    "I podszedłszy ten, który wziął pięć talentów, przyniósł drugie pięć talentów, mówiąc: Panie, pięć talentów mi przekazałeś; oto drugie pięć talentów zyskałem."
+   ],
+   [
+    21,
+    "ἔφη αὐτῷ ὁ κύριος αὐτοῦ· εὖ, δοῦλε ἀγαθὲ καὶ πιστέ, ἐπὶ ὀλίγα ἦς πιστός, ἐπὶ πολλῶν σε καταστήσω· εἴσελθε εἰς τὴν χαρὰν τοῦ κυρίου σου.",
+    "Rzekł mu jego pan: Dobrze, sługo dobry i wierny; nad niewielu byłeś wierny, nad wieloma cię postawię. Wejdź do radości swojego pana."
+   ],
+   [
+    22,
+    "προσελθὼν [δὲ] καὶ ὁ τὰ δύο τάλαντα εἶπεν· κύριε, δύο τάλαντά μοι παρέδωκας· ἴδε ἄλλα δύο τάλαντα ἐκέρδησα.",
+    "Podszedłszy zaś i ten z dwoma talentami, rzekł: Panie, dwa talenty mi przekazałeś; oto drugie dwa talenty zyskałem."
+   ],
+   [
+    23,
+    "ἔφη αὐτῷ ὁ κύριος αὐτοῦ· εὖ, δοῦλε ἀγαθὲ καὶ πιστέ, ἐπὶ ὀλίγα ἦς πιστός, ἐπὶ πολλῶν σε καταστήσω· εἴσελθε εἰς τὴν χαρὰν τοῦ κυρίου σου.",
+    "Rzekł mu jego pan: Dobrze, sługo dobry i wierny; nad niewielu byłeś wierny, nad wieloma cię postawię. Wejdź do radości swojego pana."
+   ],
+   [
+    24,
+    "προσελθὼν δὲ καὶ ὁ τὸ ἓν τάλαντον εἰληφὼς εἶπεν· κύριε, ἔγνων σε ὅτι σκληρὸς εἶ ἄνθρωπος, θερίζων ὅπου οὐκ ἔσπειρας καὶ συνάγων ὅθεν οὐ διεσκόρπισας,",
+    "Podszedłszy zaś i ten, który wziął jeden talent, rzekł: Panie, poznałem cię, że jesteś człowiek twardy: żniesz, gdzie nie posiałeś, i zbierasz, skąd nie rozsypałeś;"
+   ],
+   [
+    25,
+    "καὶ φοβηθεὶς ἀπελθὼν ἔκρυψα τὸ τάλαντόν σου ἐν τῇ γῇ· ἴδε ἔχεις τὸ σόν.",
+    "i bojąc się, odszedłem i ukryłem twój talent w ziemi. Oto masz, co twoje."
+   ],
+   [
+    26,
+    "ἀποκριθεὶς δὲ ὁ κύριος αὐτοῦ εἶπεν αὐτῷ· πονηρὲ δοῦλε καὶ ὀκνηρέ, ᾔδεις ὅτι θερίζω ὅπου οὐκ ἔσπειρα καὶ συνάγω ὅθεν οὐ διεσκόρπισα;",
+    "Odpowiadając zaś jego pan rzekł mu: Zły sługo i gnuśny! Wiedziałeś, że żnę, gdzie nie posiałem, i zbieram, skąd nie rozsypałem?"
+   ],
+   [
+    27,
+    "ἔδει σε οὖν βαλεῖν τὰ ἀργύριά μου τοῖς τραπεζίταις, καὶ ἐλθὼν ἐγὼ ἐκομισάμην ἂν τὸ ἐμὸν σὺν τόκῳ.",
+    "Powinieneś więc był złożyć moje srebro u bankierów, a ja, przyszedłszy, odebrałbym swoje z odsetkiem."
+   ],
+   [
+    28,
+    "ἄρατε οὖν ἀπʼ αὐτοῦ τὸ τάλαντον καὶ δότε τῷ ἔχοντι τὰ δέκα τάλαντα·",
+    "Weźcie więc od niego talent i dajcie temu, który ma dziesięć talentów."
+   ],
+   [
+    29,
+    "τῷ γὰρ ἔχοντι παντὶ δοθήσεται καὶ περισσευθήσεται, τοῦ δὲ μὴ ἔχοντος καὶ ὃ ἔχει ἀρθήσεται ἀπʼ αὐτοῦ.",
+    "Każdemu bowiem, kto ma, będzie dane i będzie miał w nadmiarze; temu zaś, kto nie ma, i to, co ma, zostanie od niego zabrane."
+   ],
+   [
+    30,
+    "καὶ τὸν ἀχρεῖον δοῦλον ἐκβάλετε εἰς τὸ σκότος τὸ ἐξώτερον· ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων.",
+    "A niepotrzebnego sługę wyrzućcie w ciemność zewnętrzną. Tam będzie płacz i zgrzytanie zębów."
+   ]
+  ]
+ },
+ "lexemes": [
+  [
+   "λαμπάς",
+   "lampas",
+   "rzeczownik",
+   "lampa, pochodnia, kaganek — pięć wystąpień u Mateusza i wszystkie w tej jednej przypowieści (25,1.3.4.7.8). Wyraz jest niejednoznaczny i rozstrzygnięcie zmienia obraz: λαμπάς oznacza w grece zarówno pochodnię z owiniętym płótnem maczanym w oliwie, jak i małą lampkę glinianą z knotem. Za pochodnią mówi czasownik κοσμέω (oporządzić) w wierszu siódmym, bo pochodnię się oporządza przez owinięcie nowym płótnem; za lampką — potrzeba zapasu oliwy w osobnym naczyniu. Mateusz nie używa przy tym wyrazu λύχνος (kaganek), który pada u niego dwa razy w obrazie światła stawianego na świeczniku (5,15) i oka jako lampy ciała (6,22) — czyli w przypowieści o pannach stoi wyraz z innego pola: z pola orszaku i święta"
+  ],
+  [
+   "ἀπάντησις",
+   "apantesis",
+   "rzeczownik",
+   "wyjście naprzeciw, spotkanie — jedno wystąpienie u Mateusza (25,6) i w całym Nowym Testamencie poza miejscem Pawłowym jedyne (1 Tes 4,17). W grece hellenistycznej wyraz był niemal urzędowy: oznaczał uroczyste wyjście mieszkańców miasta naprzeciw przybywającemu władcy albo zwycięzcy, czyli obrzęd należący do παρουσία (przybycie). Oba wyrazy stoją w tej mowie — παρουσία cztery razy w rozdziale poprzednim i ἀπάντησις tutaj — i razem tworzą obraz jeden: przybywa ten, komu wychodzi się naprzeciw. Pierwszy wiersz przypowieści ma w przyjętym brzmieniu wyraz pokrewny ὑπάντησις, który u Mateusza pada raz jeszcze, przy Gadareńczykach wychodzących naprzeciw Jezusowi (8,34)"
+  ],
+  [
+   "ἔλαιον",
+   "elaion",
+   "rzeczownik",
+   "oliwa, olej z oliwek — trzy wystąpienia u Mateusza i wszystkie w tej przypowieści (25,3.4.8). Rzeczownik jest tym samym wyrazem, od którego pochodzi nazwa Góry Oliwnej (ὄρος τῶν ἐλαιῶν), a mowa ta jest wygłoszona właśnie tam (24,3) — zbieżność, której Mateusz nie podkreśla, lecz która w tekście stoi. W Pismach oliwa służy do trzech rzeczy: do światła w lampach przybytku (Wj 27,20), do namaszczania królów i kapłanów (1 Sm 16,13) i do codziennego pokarmu. Wykładnia alegoryczna sięgała po dwa pierwsze znaczenia; przypowieść mówi wyłącznie o pierwszym"
+  ],
+  [
+   "νυστάζω",
+   "nystazo",
+   "czasownik",
+   "drzemać, kiwać się ze snu — jedno wystąpienie u Mateusza (25,5) i w całym Nowym Testamencie poza jednym miejscem Drugiego Listu Piotra jedyne (2 P 2,3). Wyraz opisuje zapadanie w sen, nie sam sen, i dlatego stoi przed drugim czasownikiem: ἐνύσταξαν πᾶσαι καὶ ἐκάθευδον (wszystkie zdrzemnęły się i zasnęły). Aoryst opisuje czynność jednorazową, czas przeszły niedokonany — stan trwający. Rzecz dla całej przypowieści rozstrzygająca jest ta, że sen nie dzieli panien: zasnęły wszystkie, i rozsądne, i głupie"
+  ],
+  [
+   "κραυγή",
+   "krauge",
+   "rzeczownik",
+   "krzyk, wołanie — jedno wystąpienie u Mateusza (25,6) i w całej jego księdze jedyne. Rzeczownik stoi bez podmiotu: nie powiedziano, kto krzyknął. Czasownik pokrewny κραυγάζω pada u Mateusza raz, w przytoczeniu z Izajasza o słudze, który nie będzie się sprzeczał ani krzyczał (12,19) — czyli ten jeden rdzeń opisuje u niego dwie rzeczy przeciwne: milczenie Mesjasza w jego przyjściu pierwszym i krzyk zapowiadający przyjście drugie"
+  ],
+  [
+   "ἀρκέω",
+   "arkeo",
+   "czasownik",
+   "wystarczać — jedno wystąpienie u Mateusza (25,9) i w całej jego księdze jedyne, w trybie łączącym po podwójnym przeczeniu. Przymiotnik pokrewny ἀρκετός (wystarczający) pada u niego dwa razy: dość ma dzień swojej biedy (6,34) i dość uczniowi, jeśli będzie jak jego nauczyciel (10,25). Trzy miejsca mówią zatem o wystarczalności trzy różne rzeczy, a tutaj — jedyny raz — mowa o tym, czego nie wystarcza"
+  ],
+  [
+   "ὀρύσσω",
+   "orysso",
+   "czasownik",
+   "kopać, ryć — dwa wystąpienia u Mateusza i oba w przypowieściach ostatniego tygodnia: gospodarz wykopał w winnicy tłocznię (21,33) i sługa wykopał ziemię, żeby ukryć srebro (25,18). Zestawienie jest wymowne: tym samym czasownikiem opisana jest praca, która winnicę urządza, i praca, która talent zakopuje. Zakopywanie pieniędzy w ziemi było w świecie starożytnym sposobem przechowywania powszechnym i uznawanym za bezpieczny — w piśmiennictwie rabinicznym uchodziło nawet za postępowanie zwalniające przechowawcę z odpowiedzialności. Zarzut wobec sługi nie dotyczy więc nieostrożności"
+  ],
+  [
+   "ἀργύριον",
+   "argyrion",
+   "rzeczownik",
+   "srebro, pieniądz srebrny — dziesięć wystąpień u Mateusza i ich rozkład jest w tej księdze jednym z najcięższych. Dwa razy pada w tej przypowieści, o srebrze pana ukrytym w ziemi i o srebrze, które miało trafić do bankierów (25,18.27); raz w nakazie misyjnym, żeby nie brać srebra w pas (10,9); pięć razy w opowiadaniu o wydaniu Jezusa — trzydzieści srebrników obiecanych Judaszowi, zwróconych, nazwanych ceną krwi i użytych na pole (26,15; 27,3.5.6.9) — a dwa razy jeszcze o srebrze danym strażnikom i starszym (28,12.15). Srebro jest zatem u Mateusza wyrazem dwóch rzeczy: powierzenia i zapłaty za wydanie"
+  ],
+  [
+   "σκληρός",
+   "skleros",
+   "przymiotnik",
+   "twardy, szorstki, nieustępliwy — jedno wystąpienie u Mateusza (25,24) i w całej jego księdze jedyne; rzeczownik złożony σκληροκαρδία (twardość serca) pada u niego raz, w zdaniu o przyczynie przepisu o liście rozwodowym (19,8). Przymiotnik opisuje w grece rzeczy nieustępliwe i ludzi nieznoszących sprzeciwu. Rzecz warto zapisać: jedyne miejsce, w którym u Mateusza nazywa się kogoś twardym, jest zdaniem wypowiedzianym o panu przez sługę, który się boi — i zdanie to nie zostaje w przypowieści ani potwierdzone, ani zaprzeczone"
+  ],
+  [
+   "ὀκνηρός",
+   "okneros",
+   "przymiotnik",
+   "gnuśny, opieszały, uchylający się — jedno wystąpienie u Mateusza (25,26) i w całym Nowym Testamencie poza dwoma miejscami w listach Pawłowych nie występuje (Rz 12,11; Flp 3,1). Wyraz należy do języka ksiąg mądrościowych, gdzie gnuśny jest stałą postacią przeciwstawianą pracowitemu (Prz 6,6.9; 10,26; 26,13–16). Postawiony obok πονηρός (zły), tworzy w wierszu dwudziestym szóstym parę, która odpowiada parze z pochwały dwóch pierwszych sług: dobry i wierny wobec złego i gnuśnego"
+  ],
+  [
+   "τραπεζίτης",
+   "trapezites",
+   "rzeczownik",
+   "bankier, wekslarz; dosłownie: ten, kto siedzi przy stole — jedno wystąpienie u Mateusza (25,27) i w całym Nowym Testamencie jedyne. Wyraz pochodzi od τράπεζα (stół), który u Mateusza pada dwa razy: o psach jedzących pod stołem (15,27) i o stołach wekslarzy przewróconych w świątyni (21,12). Zestawienie jest w tej księdze ostre: te same stoły, które Jezus przewraca w świątyni, w przypowieści są miejscem, do którego sługa miał zanieść srebro. Przypowieść nie ocenia zatem rzemiosła bankierskiego, lecz posługuje się nim jako obrazem rzeczy najmniejszej, jaką można było zrobić"
+  ],
+  [
+   "κομίζω",
+   "komizo",
+   "czasownik",
+   "przynosić; w stronie zwrotnej: odebrać swoje, otrzymać z powrotem — jedno wystąpienie u Mateusza (25,27) i w całej jego księdze jedyne, w stronie środkowej. Strona ta jest w grece handlowej utarta i oznacza odebranie należności. Zdanie pana jest przez to zbudowane jako rachunek: przyszedłszy, odebrałbym swoje z odsetkiem — i jest to jedyne miejsce przypowieści, w którym pan mówi o sobie językiem interesu"
+  ],
+  [
+   "τόκος",
+   "tokos",
+   "rzeczownik",
+   "odsetek, procent; dosłownie: potomstwo, to, co się rodzi — jedno wystąpienie u Mateusza (25,27) i w całym Nowym Testamencie poza miejscem Łukaszowym jedyne (Łk 19,23). Wyraz jest w grece obrazowy: pieniądz, który rodzi pieniądz. Prawo izraelskie pobierania odsetek od rodaka zakazywało (Wj 22,24; Kpł 25,36–37; Pwt 23,20–21), zezwalając na nie wobec obcego, a piśmiennictwo rabiniczne rozbudowało ten zakaz znacznie. Zdanie pana nie jest zatem pochwałą lichwy, lecz argumentem na najniższym możliwym poziomie: nawet to mogłeś zrobić"
+  ],
+  [
+   "ἀχρεῖος",
+   "achreios",
+   "przymiotnik",
+   "nieużyteczny, niepotrzebny, niezdatny do niczego — jedno wystąpienie u Mateusza (25,30) i w całym Nowym Testamencie poza miejscem Łukaszowym jedyne (Łk 17,10). Wyraz jest złożeniem przeczącym od χρεία (potrzeba) i oznacza dokładnie to, z czego nie ma pożytku. Rzecz warto zapisać, bo zarzut wobec trzeciego sługi narasta w trzech stopniach: zły, gnuśny, nieużyteczny. Nie powiedziano o nim ani że ukradł, ani że zmarnował, ani że sprzeniewierzył"
+  ],
+  [
+   "διασκορπίζω",
+   "diaskorpizo",
+   "czasownik",
+   "rozsypywać, rozpraszać — dwa wystąpienia u Mateusza i oba w tym samym zdaniu powtórzonym dwukrotnie: raz w ustach sługi, raz w ustach pana (25,24.26). Czasownik należy w grece rolniczej do rozsypywania ziarna na polu, a w greckim brzmieniu Pism do rozproszenia ludu i stad (Ez 34,5–6; Za 13,7). Zdanie θερίζων ὅπου οὐκ ἔσπειρας καὶ συνάγων ὅθεν οὐ διεσκόρπισας (żniesz, gdzie nie posiałeś, i zbierasz, skąd nie rozsypałeś) jest przysłowiowe i opisuje człowieka, który korzysta z pracy cudzej — przy czym pan powtarza je bez sprostowania"
+  ]
+ ],
+ "semitic": [
+  [
+   "שֶׁמֶן",
+   "szemen",
+   "hbr",
+   "oliwa, olej — hebrajski wyraz na olej z oliwek, w Pismach używany do trzech rzeczy i każde z tych użyć stoi za wykładnią przypowieści o pannach. Pierwsze: światło. Oliwa czysta, wybita z oliwek, miała podtrzymywać światło w przybytku nieustannie (Wj 27,20; Kpł 24,2) — i to użycie jest w przypowieści jedynym, o którym mówi tekst. Drugie: namaszczenie. Oliwą namaszcza się kapłanów i królów, a od tego pochodzi wyraz masziach (namaszczony, Mesjasz) — i to użycie otwiera wykładnię alegoryczną. Trzecie: pokarm i gościna, skąd obrazy obfitości (Pwt 11,14; Ps 23,5).\n\nW obrzędzie weselnym oliwa była potrzebna dosłownie, bo orszak szedł po ciemku i pochodnie trzeba było podtrzymywać. Realia te są dla przypowieści ważniejsze niż alegoria: panny nie mają zapasu rzeczy, której nie da się pożyczyć w chwili, gdy jest potrzebna.\n\nPytanie, czym jest oliwa, jest w dziejach wykładni pytaniem głównym i odpowiedzi było wiele — dobre czyny, miłość, Duch Święty, łaska, wiara. Tekst nie podaje żadnej z nich i nie jest w tym nieuważny: nieprzekazywalność jest w przypowieści ważniejsza od tożsamości. Sigla wymagają sprawdzenia"
+  ],
+  [
+   "נֵר",
+   "ner",
+   "hbr",
+   "lampa, kaganek — hebrajski wyraz na małą lampkę oliwną, w Pismach obrazowo bogaty: lampa Pańska jest duchem człowieka badającym wnętrze (Prz 20,27), słowo Boże jest lampą dla stóp (Ps 119,105), lampa Dawida ma nie zgasnąć w Jerozolimie (1 Krl 11,36; 15,4), a lampa bezbożnych gaśnie (Prz 13,9; Hi 18,6).\n\nObraz gasnącej lampy bezbożnego jest w literaturze mądrościowej stały i to on stoi najbliżej zdania panien głupich: αἱ λαμπάδες ἡμῶν σβέννυνται (nasze lampy gasną). Nie jest to przytoczenie, lecz wspólne pole wyobrażeń.\n\nLampa sabatowa zapalana przed zachodem słońca w piątek jest osobnym obyczajem domowym, poświadczonym wcześnie, i wiąże światło lampy z porządkiem czasu — co przy przypowieści o czuwaniu nocnym warto zapisać. Loci rabiniczne wymagają sprawdzenia"
+  ],
+  [
+   "כִּכָּר",
+   "kikkar",
+   "hbr",
+   "talent, krąg; w miarach: największa jednostka wagi — hebrajski wyraz oznaczający zarazem krąg, placek chleba i odważnik najcięższy, od którego grecki τάλαντον wziął swoje miejsce w przekładzie Pism. Jeden kikkar liczył trzy tysiące sykli, czyli około trzydziestu czterech kilogramów srebra; w Pismach mierzy się nim daninę państw, złoto na przybytek i okup (Wj 38,24–27; 1 Krl 9,14; 2 Krl 5,5).\n\nWielkość tej jednostki jest dla przypowieści rozstrzygająca i w kazaniach stale pomijana. Jeden talent srebra odpowiadał wynagrodzeniu robotnika za kilkanaście lat pracy, więc najmniejsza z powierzonych sum jest majątkiem, a nie drobnostką. Sługa, który „otrzymał tylko jeden\", otrzymał więcej, niż mógłby zarobić przez całe życie.\n\nMateusz używa tego wyrazu jeszcze w przypowieści o nielitościwym słudze, gdzie dług wynosi dziesięć tysięcy talentów (18,24) — czyli sumę przekraczającą roczne dochody państwa. Obie przypowieści posługują się więc tą jednostką dla wielkości nieprawdopodobnych. Przeliczenia wymagają sprawdzenia"
+  ],
+  [
+   "נֶשֶׁךְ",
+   "neszech",
+   "hbr",
+   "odsetek, lichwa; dosłownie: ukąszenie — hebrajski wyraz na procent pobierany od pożyczki, w Pismach obłożony zakazem. Nie będziesz brał od brata odsetek ani od pieniędzy, ani od żywności (Pwt 23,20); jeśli pożyczasz ubogiemu z mojego ludu, nie będziesz mu narzucał lichwy (Wj 22,24); nie weźmiesz od niego odsetek, bo bój się Boga (Kpł 25,36–37). Pobieranie odsetek od obcego było dozwolone, od rodaka nie.\n\nZdanie pana z wiersza dwudziestego siódmego — mogłeś złożyć moje srebro u bankierów, a ja odebrałbym swoje z odsetkiem — jest wobec tego prawa niewygodne i w wykładni bywało łagodzone. Trzeba zapisać, czym jest w opowiadaniu: argumentem wyprowadzonym z własnych słów sługi. Sługa powiedział, że pan jest twardy i zbiera, czego nie rozsypał; pan odpowiada jego własną miarą — jeśli mnie takim uważałeś, tym bardziej mogłeś zrobić rzecz najmniejszą.\n\nPraktyka pierwszego wieku była przy tym rozwinięta i omijanie zakazu było powszechne: zakładano spółki, obracano pieniędzmi przez obcych, a bankierzy przy stołach przyjmowali depozyty za udział w zysku. Przypowieść mówi językiem tej praktyki, nie językiem prawa. Sigla wymagają sprawdzenia"
+  ]
+ ],
+ "lexeme_semitic": [
+  [
+   "ἔλαιον",
+   "szemen",
+   "Grecki ἔλαιον oddaje hebrajskie szemen, którego pierwsze użycie w Pismach jest użyciem świetlnym: oliwa czysta podtrzymuje światło w przybytku nieustannie (Wj 27,20). W przypowieści o pannach chodzi wyłącznie o to użycie."
+  ],
+  [
+   "λαμπάς",
+   "ner",
+   "Hebrajskie ner jest lampą o bogatym polu obrazowym — lampa dla stóp (Ps 119,105), lampa Dawida (1 Krl 11,36), gasnąca lampa bezbożnego (Prz 13,9) — i to ostatnie wyobrażenie stoi najbliżej zdania „nasze lampy gasną\"."
+  ],
+  [
+   "τάλαντον",
+   "kikkar",
+   "Grecki τάλαντον odpowiada hebrajskiemu kikkar, odważnikowi najcięższemu, liczącemu trzy tysiące sykli; jeden talent srebra odpowiadał wynagrodzeniu robotnika za kilkanaście lat pracy, więc najmniejsza z sum przypowieści jest majątkiem."
+  ],
+  [
+   "τόκος",
+   "neszech",
+   "Hebrajskie neszech oznacza odsetek pobierany od pożyczki i w Pismach jest obłożone zakazem wobec rodaka (Wj 22,24; Kpł 25,36–37; Pwt 23,20); zdanie pana nie jest pochwałą lichwy, lecz argumentem z własnych słów sługi."
+  ]
+ ],
+ "occurrences": [
+  [
+   "ὁμοιόω",
+   1,
+   "ὁμοιωθήσεται"
+  ],
+  [
+   "παρθένος",
+   1,
+   "παρθένοις"
+  ],
+  [
+   "παρθένος",
+   7,
+   "παρθένοι"
+  ],
+  [
+   "παρθένος",
+   11,
+   "παρθένοι"
+  ],
+  [
+   "λαμπάς",
+   1,
+   "λαμπάδας"
+  ],
+  [
+   "λαμπάς",
+   4,
+   "λαμπάδων"
+  ],
+  [
+   "λαμπάς",
+   8,
+   "λαμπάδες"
+  ],
+  [
+   "ὑπάντησις",
+   1,
+   "ὑπάντησιν"
+  ],
+  [
+   "νυμφίος",
+   1,
+   "νυμφίου"
+  ],
+  [
+   "νυμφίος",
+   5,
+   "νυμφίου"
+  ],
+  [
+   "νυμφίος",
+   6,
+   "νυμφίος"
+  ],
+  [
+   "νυμφίος",
+   10,
+   "νυμφίος"
+  ],
+  [
+   "μωρός",
+   2,
+   "μωραί"
+  ],
+  [
+   "μωρός",
+   3,
+   "μωραί"
+  ],
+  [
+   "μωρός",
+   8,
+   "μωραί"
+  ],
+  [
+   "φρόνιμος",
+   2,
+   "φρόνιμοι"
+  ],
+  [
+   "φρόνιμος",
+   4,
+   "φρόνιμοι"
+  ],
+  [
+   "φρόνιμος",
+   9,
+   "φρόνιμοι"
+  ],
+  [
+   "ἔλαιον",
+   3,
+   "ἔλαιον"
+  ],
+  [
+   "ἔλαιον",
+   4,
+   "ἔλαιον"
+  ],
+  [
+   "ἔλαιον",
+   8,
+   "ἐλαίου"
+  ],
+  [
+   "ἀγγεῖον",
+   4,
+   "ἀγγείοις"
+  ],
+  [
+   "χρονίζω",
+   5,
+   "χρονίζοντος"
+  ],
+  [
+   "νυστάζω",
+   5,
+   "ἐνύσταξαν"
+  ],
+  [
+   "καθεύδω",
+   5,
+   "ἐκάθευδον"
+  ],
+  [
+   "κραυγή",
+   6,
+   "κραυγή"
+  ],
+  [
+   "ἀπάντησις",
+   6,
+   "ἀπάντησιν"
+  ],
+  [
+   "κοσμέω",
+   7,
+   "ἐκόσμησαν"
+  ],
+  [
+   "σβέννυμι",
+   8,
+   "σβέννυνται"
+  ],
+  [
+   "ἀρκέω",
+   9,
+   "ἀρκέσῃ"
+  ],
+  [
+   "ἕτοιμος",
+   10,
+   "ἕτοιμοι"
+  ],
+  [
+   "κλείω",
+   10,
+   "ἐκλείσθη"
+  ],
+  [
+   "ἀνοίγω",
+   11,
+   "ἄνοιξον"
+  ],
+  [
+   "γρηγορέω",
+   13,
+   "γρηγορεῖτε"
+  ],
+  [
+   "ἀποδημέω",
+   14,
+   "ἀποδημῶν"
+  ],
+  [
+   "ἀποδημέω",
+   15,
+   "ἀπεδήμησεν"
+  ],
+  [
+   "ἴδιος",
+   14,
+   "ἰδίους"
+  ],
+  [
+   "ἴδιος",
+   15,
+   "ἰδίαν"
+  ],
+  [
+   "ὑπάρχω",
+   14,
+   "ὑπάρχοντα"
+  ],
+  [
+   "τάλαντον",
+   15,
+   "τάλαντα"
+  ],
+  [
+   "τάλαντον",
+   24,
+   "τάλαντον"
+  ],
+  [
+   "τάλαντον",
+   28,
+   "τάλαντα"
+  ],
+  [
+   "δύναμις",
+   15,
+   "δύναμιν"
+  ],
+  [
+   "ἐργάζομαι",
+   16,
+   "ἠργάσατο"
+  ],
+  [
+   "κερδαίνω",
+   16,
+   "ἐκέρδησεν"
+  ],
+  [
+   "κερδαίνω",
+   20,
+   "ἐκέρδησα"
+  ],
+  [
+   "ὀρύσσω",
+   18,
+   "ὤρυξεν"
+  ],
+  [
+   "κρύπτω",
+   18,
+   "ἔκρυψεν"
+  ],
+  [
+   "κρύπτω",
+   25,
+   "ἔκρυψα"
+  ],
+  [
+   "ἀργύριον",
+   18,
+   "ἀργύριον"
+  ],
+  [
+   "ἀργύριον",
+   27,
+   "ἀργύριά"
+  ],
+  [
+   "συναίρω",
+   19,
+   "συναίρει"
+  ],
+  [
+   "πιστός",
+   21,
+   "πιστέ"
+  ],
+  [
+   "πιστός",
+   23,
+   "πιστέ"
+  ],
+  [
+   "καθίστημι",
+   21,
+   "καταστήσω"
+  ],
+  [
+   "καθίστημι",
+   23,
+   "καταστήσω"
+  ],
+  [
+   "ὀλίγος",
+   21,
+   "ὀλίγα"
+  ],
+  [
+   "ὀλίγος",
+   23,
+   "ὀλίγα"
+  ],
+  [
+   "χαρά",
+   21,
+   "χαράν"
+  ],
+  [
+   "χαρά",
+   23,
+   "χαράν"
+  ],
+  [
+   "σκληρός",
+   24,
+   "σκληρός"
+  ],
+  [
+   "θερίζω",
+   24,
+   "θερίζων"
+  ],
+  [
+   "θερίζω",
+   26,
+   "θερίζω"
+  ],
+  [
+   "διασκορπίζω",
+   24,
+   "διεσκόρπισας"
+  ],
+  [
+   "διασκορπίζω",
+   26,
+   "διεσκόρπισα"
+  ],
+  [
+   "ὀκνηρός",
+   26,
+   "ὀκνηρέ"
+  ],
+  [
+   "τραπεζίτης",
+   27,
+   "τραπεζίταις"
+  ],
+  [
+   "κομίζω",
+   27,
+   "ἐκομισάμην"
+  ],
+  [
+   "τόκος",
+   27,
+   "τόκῳ"
+  ],
+  [
+   "περισσεύω",
+   29,
+   "περισσευθήσεται"
+  ],
+  [
+   "ἀχρεῖος",
+   30,
+   "ἀχρεῖον"
+  ],
+  [
+   "σκότος",
+   30,
+   "σκότος"
+  ],
+  [
+   "ἐξώτερος",
+   30,
+   "ἐξώτερον"
+  ]
+ ],
+ "works": [
+  [
+   "M. Weber",
+   "Die protestantische Ethik und der Geist des Kapitalismus",
+   "Etyka protestancka a duch kapitalizmu",
+   20,
+   "wspolczesna"
+  ],
+  [
+   "J. Milton",
+   "Sonnet XIX (When I consider how my light is spent)",
+   "Sonet XIX",
+   17,
+   "inna"
+  ],
+  [
+   "P. Nicolai",
+   "Wachet auf, ruft uns die Stimme",
+   "Obudźcie się, woła nas głos",
+   16,
+   "inna"
+  ]
+ ],
+ "themes": [
+  [
+   "παρθένος: od proroctwa Emmanuela do orszaku",
+   "Rzeczownik παρθένος (panna, dziewica) pada u Mateusza cztery razy i trzy z nich są w tej przypowieści (25,1.7.11). Czwarte — a w porządku księgi pierwsze — stoi w przytoczeniu z Izajasza, które jest w tej Ewangelii pierwszym przytoczeniem z formułą wypełnienia: oto panna pocznie i porodzi syna (1,23; Iz 7,14).\n\nZestawienie jest zaskakujące i warto je zapisać bez dopisywania mu znaczenia. Ta księga używa tego wyrazu dwa razy: raz o matce Mesjasza i raz o dziesięciu dziewczętach z orszaku weselnego, z których pięć zostaje na dworze. Mateusz nie łączy tych miejsc i niczego o nich nie mówi.\n\nOsobna rzecz jest ta, że orszak panien jest w obrzędzie weselnym zajęciem dziewcząt nie z rodziny, a z sąsiedztwa: towarzyszą, świecą i wprowadzają. Nie są pannami młodymi. Dlatego alegoria, w której panny są duszami zaślubionymi Chrystusowi, nie wynika z obrazu, choć w dziejach wykładni stała się odczytaniem głównym."
+  ],
+  [
+   "pięć i pięć: podział od pierwszego zdania",
+   "Podział pada w drugim wierszu przypowieści i to jest w jej budowie rzecz najtrudniejsza: πέντε δὲ ἐξ αὐτῶν ἦσαν μωραὶ καὶ πέντε φρόνιμοι (pięć zaś z nich było głupich, a pięć rozsądnych). Nie powiedziano, że pięć się takimi okazało — powiedziano, że takimi były, zanim cokolwiek się stało. Opowiadanie podaje zatem wynik przed próbą, a próba jedynie go ujawnia.\n\nJest to u Mateusza sposób stały i w tej księdze ma odpowiedniki: dwie drogi i dwie bramy (7,13–14), dwa domy na skale i na piasku (7,24–27), dwaj synowie (21,28–31), owce i kozły (25,32–33). Za każdym razem podział jest dwójkowy, za każdym razem równy i za każdym razem opisany, a nie wyjaśniony.\n\nLiczba dziesięć jest przy tym liczbą zgromadzenia: dziesięciu mężczyzn stanowiło w judaizmie najmniejszą wspólnotę zdolną do modlitwy publicznej. Rozpadnięcie się dziesięciu na pięć i pięć jest zatem obrazem wspólnoty przepołowionej — i to jest w tej przypowieści groza, której nie ma ani w przypowieści o chwaście, ani o sieci: tam zło przychodzi z zewnątrz albo zbiera się wszystko, tutaj połowa orszaku nie wchodzi."
+  ],
+  [
+   "μωρός: wyraz zakazany w 5,22 i użyty w 25,2",
+   "Przymiotnik μωρός (głupi) pada u Mateusza siedem razy i jego rozkład jest w tej księdze kłopotliwy. Trzy razy stoi w tej przypowieści (25,2.3.8). Raz opisuje sól, która zwietrzała — dosłownie: zgłupiała (5,13). Raz męża, który zbudował dom na piasku (7,26). Raz jest w ustach Jezusa wołaczem skierowanym do uczonych i faryzeuszów: głupi i ślepi (23,17). I raz, w Kazaniu na Górze, stoi w zakazie: kto powie swojemu bratu „głupcze\", podlega karze ognia piekielnego (5,22).\n\nZestawienie dwóch ostatnich miejsc z trzema pierwszymi jest rzeczą, której wykładnia zwykle nie podnosi, a która w tekście stoi wprost. Ten sam wyraz jest w tej księdze zakazany jako obelga wobec brata i użyty przez Jezusa dwa razy: o przeciwnikach i o pannach.\n\nRozwiązania są dwa i żadne nie jest pewne. Pierwsze: zakaz z 5,22 dotyczy obelgi rzucanej w gniewie, nie orzeczenia o cudzej głupocie — i za tym mówi kontekst, bo zakaz stoi w szeregu z gniewem i z wyrazem „pusta głowo\". Drugie: zakaz dotyczy brata, czyli członka wspólnoty, a nie przeciwnika i nie postaci przypowieści. Rzecz warto zapisać jako napięcie wewnątrz księgi, nie jako sprzeczność."
+  ],
+  [
+   "oliwa, której nie można pożyczyć",
+   "Odmowa panien rozsądnych jest miejscem, w którym przypowieść bywa odczytywana jako nauka o nieuczynności — i trzeba powiedzieć, dlaczego nią nie jest. Odpowiedź nie brzmi „nie damy\", a μήποτε οὐ μὴ ἀρκέσῃ ἡμῖν καὶ ὑμῖν (czasem nie wystarczyłoby nam i wam). Jest to zdanie o ilości, nie o woli, i gdyby oliwę podzielono, nie weszłaby żadna.\n\nZ tego wynika rzecz, która jest w tej przypowieści jej nauką główną i jedyną sformułowaną w tekście: jest coś, czego w chwili rozstrzygającej nie da się pożyczyć. Nie mówi się, czym oliwa jest, i wykładnia podawała wiele odpowiedzi — dobre czyny, miłość, łaska, Duch, wiara. Przypowieść pozostawia to otwarte, bo nie o tożsamość oliwy w niej chodzi, a o jej nieprzekazywalność.\n\nRada, żeby iść do sprzedających, jest przy tym w realiach obrazu niewykonalna: o północy nikt nie sprzedaje oliwy. Szczegół ten jest celowy. Nie jest wskazaniem wyjścia, lecz pokazaniem, że wyjścia już nie ma — i dlatego panny idą, a drzwi zamykają się w ich nieobecności."
+  ],
+  [
+   "zasnęły wszystkie: sen, który nie dzieli",
+   "Zdanie ἐνύσταξαν πᾶσαι καὶ ἐκάθευδον (wszystkie zdrzemnęły się i zasnęły) jest w tej przypowieści najczęściej pomijanym i najważniejszym. Zasypiają obie grupy. Sen nie jest w niej winą, bo gdyby był, przypowieść miałaby pięć winnych i pięć niewinnych z tego samego powodu.\n\nCzasownik καθεύδω pada u Mateusza siedem razy i rozkład jest wymowny: Jezus śpi w łodzi podczas burzy (8,24), dziewczynka nie umarła, lecz śpi (9,24), nieprzyjaciel zasiewa chwast, gdy ludzie spali (13,25), panny zasypiają (25,5) i trzy razy zasypiają uczniowie w Getsemani (26,40.43.45). Sen jest zatem u Mateusza raz spokojem, raz śmiercią pozorną, raz nieuwagą, raz rzeczą naturalną i raz zawodem — i tylko w Getsemani jest naganny, bo tam dano wprost nakaz czuwania.\n\nStąd wniosek, który godzi tę przypowieść z nakazem z wiersza trzynastego. Czuwanie, o którym mowa, nie jest niezasypianiem — bo wszystkie zasnęły, a pięć weszło. Jest posiadaniem zapasu przed snem. Rzecz różnicująca stała się przed opowiadaniem i poza nim: oliwa albo była wzięta, albo nie."
+  ],
+  [
+   "krzyk o północy bez mówiącego",
+   "O północy rozlega się krzyk i nie powiedziano, kto krzyczy: μέσης δὲ νυκτὸς κραυγὴ γέγονεν (o północy zaś rozległ się krzyk). Rzeczownik κραυγή pada u Mateusza raz, a czasownik stoi w czasie przeszłym dokonanym — stał się krzyk — co w grece opisuje stan powstały, nie czynność czyjąś.\n\nBrak podmiotu jest u Mateusza w opisach rzeczy ostatecznych postępowaniem stałym. W mowie poprzedniej ciała niebieskie są zaćmiewane bez wskazania działającego (24,29), a dni zostają skrócone bez podania, kto je skraca (24,22). Tutaj krzyk po prostu jest.\n\nRzeczownik pokrewny czasownik κραυγάζω pada u Mateusza także raz, w najdłuższym przytoczeniu całej księgi, o słudze Pańskim, który nie będzie się sprzeczał ani krzyczał, i nikt nie usłyszy jego głosu na ulicach (12,19; Iz 42,2). Jeden rdzeń opisuje więc w tej Ewangelii dwie rzeczy przeciwne: milczenie przy przyjściu pierwszym i krzyk przy drugim."
+  ],
+  [
+   "ἐκλείσθη ἡ θύρα: trzy drzwi tej księgi",
+   "Zdanie ἐκλείσθη ἡ θύρα (zamknięto drzwi) jest w tej przypowieści punktem, od którego nic już nie da się zrobić, i stoi w stronie biernej bez wskazania działającego. Czasownik κλείω pada u Mateusza trzy razy i trzy razy w zdaniach o zamykaniu zupełnie różnym. W Kazaniu na Górze: wejdź do swojej izby i zamknij drzwi, a módl się do Ojca w ukryciu (6,6) — zamknięcie dobre. W mowie przeciw uczonym: zamykacie królestwo niebios przed ludźmi, sami nie wchodzicie i wchodzącym nie pozwalacie (23,13) — zamknięcie złe, i to zrobione przez ludzi. Tutaj — zamknięcie ostateczne, zrobione przez nikogo nazwanego.\n\nRzeczownik θύρα pada cztery razy i jego szereg jest jeszcze szerszy: drzwi modlitwy (6,6), drzwi, za którymi ktoś stoi (24,33), drzwi zamknięte (25,10) i drzwi grobu zatoczone kamieniem (27,60).\n\nObraz drzwi zamkniętych nie ma w Pismach odpowiednika ścisłego, lecz jego siła w dziejach wykładni była wielka: łacińskie ianua clausa weszło do kaznodziejstwa i do sztuki, a w przedstawieniach panien na portalach kościelnych zamknięte drzwi bywają osobnym motywem obok pochodni odwróconych w dół."
+  ],
+  [
+   "κύριε κύριε i οὐκ οἶδα ὑμᾶς: klamra z Kazania na Górze",
+   "Wiersze jedenasty i dwunasty są jednym z najmocniejszych wewnętrznych związków całej księgi i związek ten da się sprawdzić policzalnie. Podwójny wołacz κύριε κύριε (Panie, panie) pada u Mateusza trzy razy: dwa razy w Kazaniu na Górze (7,21.22) i raz tutaj (25,11). Nigdzie więcej.\n\nOba miejsca są zbudowane tak samo. Ktoś woła „Panie, panie\", powołując się na coś własnego — tam na prorokowanie, wyrzucanie złych duchów i czynienie cudów w jego imieniu, tutaj na przynależność do orszaku. I w obu pada odpowiedź odmowna, której treścią jest nieznajomość: οὐδέποτε ἔγνων ὑμᾶς (nigdy was nie poznałem, 7,23) i οὐκ οἶδα ὑμᾶς (nie znam was, 25,12).\n\nKlamra ta spina Kazanie na Górze z ostatnią mową i jest w tej księdze rozmyślna. Pierwsza mowa kończy się ostrzeżeniem, że wołanie „Panie, panie\" nie wystarczy, bo liczy się czynienie woli Ojca; ostatnia mowa powtarza to samo ostrzeżenie w postaci opowiadania. Pomiędzy nimi stoi cała Ewangelia.\n\nOsobno warto zapisać, że czasownik „znać\" jest w obu miejscach użyty w znaczeniu semickim: znać kogoś znaczy w Pismach uznawać i wybierać, nie posiadać o kimś wiadomości. Odmowa nie dotyczy więc informacji."
+  ],
+  [
+   "talent jako majątek, nie drobnostka",
+   "Wielkość sum w przypowieści o talentach jest w kazaniach stale pomijana, a bez niej opowiadanie czyta się odwrotnie, niż jest zbudowane. Talent nie jest monetą, lecz odważnikiem: liczył trzy tysiące sykli, czyli około trzydziestu czterech kilogramów srebra. Jeden talent odpowiadał wynagrodzeniu zwykłego robotnika za kilkanaście lat pracy.\n\nZ tego wynikają dwie rzeczy. Pierwsza: trzeci sługa nie otrzymał drobnostki. Otrzymał więcej, niż mógłby zarobić przez całe życie, i zdanie „dostał tylko jeden\" jest zrozumiałe wyłącznie przez porównanie z dwoma pozostałymi, nie samo w sobie. Druga: pochwała ἐπὶ ὀλίγα ἦς πιστός (nad niewielu byłeś wierny) nazywa pięć talentów rzeczą małą — czyli miara pana jest inna niż miara opowiadania, i to jest w nim rzecz celowa.\n\nMateusz używa tej jednostki jeszcze raz, w przypowieści o nielitościwym słudze, gdzie dług wynosi dziesięć tysięcy talentów (18,24), czyli sumę przekraczającą roczne dochody rzymskiej prowincji. Obie przypowieści posługują się więc talentem dla wielkości nieprawdopodobnych, nie dla rachunku.\n\nNowożytne znaczenie wyrazu „talent\" jako wrodzonego daru powstało z tej właśnie przypowieści i jest jednym z najwyraźniejszych śladów Ewangelii w językach europejskich. W opowiadaniu talent nie jest jednak zdolnością — jest cudzym majątkiem."
+  ],
+  [
+   "κατὰ τὴν ἰδίαν δύναμιν: miara powierzenia",
+   "Zwrot ἑκάστῳ κατὰ τὴν ἰδίαν δύναμιν (każdemu wedle jego własnej możności) jest jedynym zdaniem w tej przypowieści, które objaśnia nierówność. Rzeczownik δύναμις pada u Mateusza wielokrotnie i niemal zawsze znaczy moc albo czyn mocy; tutaj — jeden jedyny raz — znaczy zdolność, czyli to, co kto udźwignie.\n\nZdanie to usuwa z przypowieści dwa odczytania. Pierwsze: że powierzenie jest niesprawiedliwe, bo nierówne — nierówność jest w nim wprost wyprowadzona z nierównej możności. Drugie: że od każdego wymaga się tyle samo — rachunek dwóch pierwszych sług jest różny w ilości i ta sama pochwała pada przy obu, słowo w słowo.\n\nTrzeci sługa nie jest zatem rozliczany wedle pięciu talentów. Jest rozliczany wedle jednego — i to jest w przypowieści rzecz sprawiedliwa. Jego zarzut nie dotyczy przy tym nierówności i warto to zauważyć: nie mówi, że dostał mniej, lecz że pan jest twardy.\n\nW wykładni scholastycznej zwrot ten stał się jednym z miejsc, na których opiera się nauka o różnej mierze łaski i o tym, że nikomu nie brakuje tego, co jest mu potrzebne — przy czym samo zdanie mówi tylko o powierzeniu, nie o uzdolnieniu wewnętrznym."
+  ],
+  [
+   "ukryte w ziemi: skarb z radości i talent ze strachu",
+   "Czasownik κρύπτω (ukryć) pada u Mateusza siedem razy w sześciu wierszach, a dwa z tych wierszy stawiają obok siebie dwie czynności zewnętrznie takie same i przeciwne co do serca. W przypowieści o skarbie człowiek znajduje skarb ukryty w polu, ukrywa go i z radości idzie sprzedać wszystko, co ma, żeby kupić to pole (13,44). W przypowieści o talentach sługa odchodzi, wykopuje ziemię i ukrywa srebro swojego pana (25,18), a potem mówi, dlaczego: bojąc się (25,25).\n\nZestawienie nie jest przypadkowe, bo oba miejsca mają ten sam czasownik, tę samą ziemię i tę samą czynność. Różni je pobudka i skutek: tam ukrycie jest wstępem do kupna wszystkiego, tutaj — wstępem do oddania nietkniętego.\n\nZakopywanie pieniędzy w ziemi było w świecie starożytnym sposobem przechowywania zwykłym i uważanym za bezpieczny; w piśmiennictwie rabinicznym uchodziło za postępowanie zwalniające przechowawcę z odpowiedzialności za stratę. Sługa postąpił zatem roztropnie wedle miary prawa i został osądzony. Zarzut nie dotyczy nieostrożności, lecz tego, że roztropność wobec cudzego majątku okazała się jedyną rzeczą, jaką z powierzenia wyniósł."
+  ],
+  [
+   "pan twardy: zdanie, którego nikt nie zaprzecza",
+   "Trzeci sługa mówi o panu rzecz ciężką: σκληρὸς εἶ ἄνθρωπος, θερίζων ὅπου οὐκ ἔσπειρας (jesteś człowiek twardy, żniesz, gdzie nie posiałeś). Zdanie jest przysłowiowe i opisuje tego, kto korzysta z cudzej pracy.\n\nRzecz godna zapisania jest ta, że pan tego zdania nie zaprzecza. Powtarza je w pytaniu — ᾔδεις ὅτι θερίζω ὅπου οὐκ ἔσπειρα (wiedziałeś, że żnę, gdzie nie posiałem?) — i buduje na nim swoje rozstrzygnięcie: jeśli mnie takim uważałeś, tym bardziej powinieneś był złożyć srebro u bankierów. Jest to argument wyprowadzony z przesłanki przeciwnika, w logice nazywany dowodem z cudzego założenia, i nie orzeka o tym, czy przesłanka jest prawdziwa.\n\nStąd wynika ostrożność, której ta przypowieść wymaga, a której wykładnia alegoryczna często nie dochowuje. Jeśli pan jest Bogiem, to zdanie o twardości nie zostało potwierdzone, lecz obrócone; jeśli przypowieść jest opowiadaniem, pan jest postacią i jego twardość należy do obrazu. Jedno i drugie zabrania budowania na tym wierszu nauki o Bogu żnącym, gdzie nie posiał.\n\nPozostaje natomiast rzecz, którą opowiadanie mówi wprost i która jest najtwardsza: sługa postąpił dokładnie tak, jak wynikało z jego wyobrażenia o panu. Jego wyobrażenie było źródłem jego postępowania — i zostało mu przedstawione jako rachunek."
+  ],
+  [
+   "wejdź do radości swojego pana",
+   "Zdanie εἴσελθε εἰς τὴν χαρὰν τοῦ κυρίου σου (wejdź do radości swojego pana) pada dwa razy słowo w słowo (25,21.23) i jest w tej przypowieści jedyną nagrodą nazwaną po imieniu. Nie jest nagrodą rzeczową ani zwolnieniem ze służby: pierwsza część obietnicy mówi o postawieniu nad wieloma rzeczami, czyli o rozszerzeniu zarządzania, a druga o wejściu do radości, która jest radością pana, nie sługi.\n\nRzeczownik χαρά pada u Mateusza sześć razy i jego rozkład jest w tej księdze piękny: radość magów, gdy ujrzeli gwiazdę (2,10), radość, z jaką przyjmuje się słowo (13,20), radość człowieka, który znalazł skarb (13,44), dwa razy radość pana tutaj i radość kobiet wracających od grobu (28,8). Sześć radości, z których dwie są cudze.\n\nZwrot „wejdź do radości\" nie ma w grece hellenistycznej odpowiednika utartego i jest najpewniej Mateuszowy. W wykładni odczytywano go przez ucztę, przez wesele i przez widzenie uszczęśliwiające; tekst nie podaje żadnej z tych treści, a tylko dwa słowa: wejdź i radość pana.\n\nOsobno warto zauważyć, że czasownik εἰσέρχομαι wiąże tę przypowieść z poprzednią. Tam panny gotowe weszły z panem młodym na gody, a drzwi się zamknęły (25,10). Tutaj sługa dobry ma wejść do radości pana. Dwie przypowieści kończą się tym samym czasownikiem i tą samą różnicą: ktoś wchodzi, a ktoś zostaje na dworze."
+  ],
+  [
+   "temu, kto ma, będzie dane: zdanie powiedziane dwa razy",
+   "Zdanie τῷ γὰρ ἔχοντι παντὶ δοθήσεται καὶ περισσευθήσεται (każdemu bowiem, kto ma, będzie dane i będzie miał w nadmiarze) pada u Mateusza dwa razy i oba razy jako uzasadnienie dołączone do czegoś innego. Pierwszy raz w rozdziale o przypowieściach, jako wyjaśnienie, dlaczego jednym dane jest poznać tajemnice królestwa, a innym nie (13,12). Drugi raz tutaj, jako uzasadnienie odebrania talentu.\n\nZdanie jest przysłowiowe i brzmi jak obserwacja z życia gospodarczego: majątek rośnie tam, gdzie już jest. W obu miejscach Mateuszowych nie jest jednak orzeczeniem o pieniądzu, a o tym, co z powierzonym się robi. Łukasz podaje je dwa razy (Łk 8,18; 19,26), Marek raz (Mk 4,25) — czyli należy do najlepiej poświadczonych zdań tradycji.\n\nRzecz, którą trzeba zapisać, dotyczy jego użycia w dziejach. Zdanie bywało przytaczane jako uzasadnienie nierówności majątkowej i jako zasada gospodarcza, a w sporze o etykę pracy stało się jednym z miejsc dowodowych. Przypowieść mówi o czym innym: o tym, że powierzone, czego się nie używa, zostaje odebrane, bo nie było własnością.\n\nZakończenie przypowieści przechodzi przy tym w wierszu trzydziestym z języka opowiadania w język sądu: niepotrzebny sługa zostaje wyrzucony w ciemność zewnętrzną, a zdanie zamyka refren o płaczu i zgrzytaniu zębów. Jest to szósty i ostatni raz, kiedy refren ten pada w tej księdze."
+  ]
+ ],
+ "pericopes": [
+  {
+   "pericope": {
+    "cs": 25,
+    "vs": 1,
+    "ce": 25,
+    "ve": 30,
+    "title": "Decem virgines et talenta (Dziesięć panien i talenty)",
+    "motto": "Vigilate, quia nescitis diem neque horam (Czuwajcie, bo nie znacie dnia ani godziny)",
+    "status": "w_opracowaniu",
+    "position": 53
+   },
+   "intro": "Dwie przypowieści tej perykopy są drugą i trzecią z czterech, którymi mowa o rzeczach ostatnich odpowiada na pytanie o czas. Pierwsza stała na końcu poprzedniej perykopy: wierny i zły sługa (24,45–51). Czwarta przyjdzie zaraz po tych dwóch i nie będzie już przypowieścią, lecz opisem sądu (25,31–46). Wszystkie cztery są zbudowane na jednym założeniu, które w dwóch z nich jest wypowiedziane tym samym czasownikiem: pan zwleka (24,48; 25,5).\n\nBudowa obu przypowieści tej perykopy jest ta sama i zestawienie ich jest u Mateusza celowe. Ktoś odchodzi albo nie przychodzi; czas się dłuży; ci, którzy czekają, dzielą się na dwie grupy; przychodzi chwila rozstrzygająca; jedna grupa wchodzi, druga zostaje na dworze. Różni je przedmiot. W pierwszej chodzi o zapas, którego w ostatniej chwili nie da się pożyczyć. W drugiej o użycie tego, co zostało powierzone. Pierwsza mówi o czasie przed przyjściem, druga o rachunku po nim.\n\nObie są przy tym u Mateusza wyłączne. Przypowieści o dziesięciu pannach nie ma żaden inny ewangelista. Przypowieść o talentach ma u Łukasza odpowiednik, lecz odpowiednik na tyle odmienny — z minami zamiast talentów, z poselstwem obywateli i z królem, który wraca, żeby wytracić przeciwników (Łk 19,11–27) — że pytanie, czy to jedna przypowieść w dwóch postaciach, czy dwie różne, pozostaje w literaturze otwarte.\n\nRzecz, od której trzeba zacząć, dotyczy dwóch szczegółów, które wykładnia najczęściej pomija. W pierwszej przypowieści zasypiają wszystkie panny, i rozsądne, i głupie. W drugiej najmniejsza powierzona suma jest majątkiem przewyższającym to, co zwykły robotnik zarobiłby przez całe życie. Bez tych dwóch rzeczy obie przypowieści czyta się odwrotnie, niż są zbudowane.",
+   "struktura": "Pięć bloków. Pierwszy (w. 1–5) wprowadza dziesięć panien, podział na pięć głupich i pięć rozsądnych, zwłokę pana młodego i sen wszystkich. Drugi (w. 6–13) jest nocnym krzykiem, odmową oliwy, zamknięciem drzwi i odpowiedzią „nie znam was\", zamkniętą nakazem czuwania. Trzeci (w. 14–18) rozpoczyna drugą przypowieść: odjazd człowieka, powierzenie talentów wedle możności i ukrycie jednego w ziemi. Czwarty (w. 19–23) jest rozliczeniem dwóch pierwszych sług i pochwałą powtórzoną słowo w słowo. Piąty (w. 24–30) jest mową trzeciego sługi, odpowiedzią pana, odebraniem talentu i wyrzuceniem w ciemność zewnętrzną.\n\nSzew między blokiem drugim i trzecim jest szwem między dwiema przypowieściami, lecz nie między dwoma tematami: nakaz czuwania z wiersza trzynastego domyka pierwszą przypowieść i zarazem zapowiada drugą, która pokazuje, czym czuwanie jest w praktyce. Mateusz łączy je spójnikiem ὥσπερ γάρ (jak bowiem), czyli podaje drugą jako uzasadnienie nakazu.",
+   "blocks": [
+    {
+     "cs": 25,
+     "vs": 1,
+     "ce": 25,
+     "ve": 5,
+     "label": "w. 1–5",
+     "greek": "Τότε ὁμοιωθήσεται ἡ βασιλεία τῶν οὐρανῶν δέκα παρθένοις, αἵτινες λαβοῦσαι τὰς λαμπάδας ἑαυτῶν ἐξῆλθον εἰς ὑπάντησιν τοῦ νυμφίου. πέντε δὲ ἐξ αὐτῶν ἦσαν μωραὶ καὶ πέντε φρόνιμοι. αἱ γὰρ μωραὶ λαβοῦσαι τὰς λαμπάδας αὐτῶν οὐκ ἔλαβον μεθʼ ἑαυτῶν ἔλαιον. αἱ δὲ φρόνιμοι ἔλαβον ἔλαιον ἐν τοῖς ἀγγείοις μετὰ τῶν λαμπάδων ἑαυτῶν. χρονίζοντος δὲ τοῦ νυμφίου ἐνύσταξαν πᾶσαι καὶ ἐκάθευδον.",
+     "transl": "Wtedy podobne będzie królestwo niebios do dziesięciu panien, które wziąwszy swoje lampy, wyszły na spotkanie pana młodego. Pięć zaś z nich było głupich, a pięć rozsądnych. Głupie bowiem, wziąwszy swoje lampy, nie wzięły ze sobą oliwy; rozsądne zaś wzięły oliwę w naczyniach wraz ze swoimi lampami. Gdy pan młody zwlekał, wszystkie zdrzemnęły się i zasnęły.",
+     "units": [
+      [
+       "Τότε ὁμοιωθήσεται ἡ βασιλεία τῶν οὐρανῶν δέκα παρθένοις … ἐξῆλθον εἰς ὑπάντησιν τοῦ νυμφίου",
+       "Wtedy podobne będzie królestwo niebios do dziesięciu panien … wyszły na spotkanie pana młodego",
+       "Formuła porównania jest tu w czasie przyszłym i jest to u Mateusza osobliwość. Czasownik ὁμοιόω pada u niego osiem razy, a w formułach przypowieści stoi zwykle w aoryście — ὡμοιώθη (podobne stało się, 13,24; 18,23; 22,2) — albo wprowadza się porównanie przez ὁμοία ἐστίν (podobne jest, 13,31.33.44.45.47). Tutaj jedyny raz pada czas przyszły: ὁμοιωθήσεται (podobne będzie). Przypowieść nie mówi więc, do czego królestwo jest podobne, lecz do czego będzie podobne — czyli opisuje nie stan rzeczy, a chwilę rozstrzygającą.\n\nRzeczownik παρθένος pada u Mateusza cztery razy: trzy razy w tej przypowieści i raz w przytoczeniu z Izajasza, które w tej Ewangelii jest pierwszym przytoczeniem z formułą wypełnienia — oto panna pocznie i porodzi syna (1,23). Zestawienia tego Mateusz nie podkreśla i nic o nim nie mówi.\n\nLiczba dziesięć jest liczbą zgromadzenia: dziesięciu mężczyzn stanowiło w judaizmie najmniejszą wspólnotę zdolną do modlitwy publicznej. Rozpadnięcie się dziesięciu na pięć i pięć jest zatem obrazem wspólnoty przepołowionej, a nie obrazem świata podzielonego na wierzących i niewierzących.\n\nRzeczownik ὑπάντησις (wyjście naprzeciw) pada u Mateusza dwa razy, a drugie wystąpienie jest w opowiadaniu o dwóch opętanych z krainy Gadareńczyków, gdzie całe miasto wychodzi naprzeciw Jezusowi i prosi, żeby odszedł z ich granic (8,34). Wyraz należy przy tym do języka obrzędowego: oznaczał uroczyste wyjście mieszkańców naprzeciw przybywającemu władcy. Panna młoda nie jest w tej przypowieści wymieniona ani razu, a część świadków łacińskich i syryjskich dopisuje ją w pierwszym wierszu — rzecz rozbiera się w nocie tekstualnej."
+      ],
+      [
+       "πέντε δὲ ἐξ αὐτῶν ἦσαν μωραὶ καὶ πέντε φρόνιμοι … οὐκ ἔλαβον μεθʼ ἑαυτῶν ἔλαιον",
+       "Pięć zaś z nich było głupich, a pięć rozsądnych … nie wzięły ze sobą oliwy",
+       "Podział pada w drugim zdaniu przypowieści i składnia jest w nim znacząca: ἦσαν μωραί (były głupie), czas przeszły niedokonany, czyli stan wcześniejszy od opowiadania. Nie powiedziano, że pięć się takimi okazało. Próba nie czyni ich takimi, lecz to ujawnia — i w tym ta przypowieść jest u Mateusza spójna z całym jego sposobem opowiadania o podziale: dwie drogi (7,13–14), dwa domy (7,24–27), dwaj synowie (21,28–31), owce i kozły (25,32–33).\n\nPrzymiotnik μωρός pada u Mateusza siedem razy i jego rozkład rodzi napięcie, którego wykładnia zwykle nie podnosi. Trzy razy opisuje panny, raz sól, która zwietrzała (5,13), raz męża budującego na piasku (7,26), raz uczonych i faryzeuszów w ustach Jezusa (23,17) — a raz pada w zakazie z Kazania na Górze: kto powie swojemu bratu „głupcze\", podlega karze ognia (5,22). Napięcie to zapisano osobno przy motywie; nie jest sprzecznością, bo zakaz dotyczy obelgi wobec brata, lecz jest w tej księdze słyszalne.\n\nPrzymiotnik φρόνιμος (rozsądny) pada siedem razy i jego rozkład jest jednolity: rozsądny jest ten, kto buduje na skale (7,24), uczniowie mają być rozsądni jak węże (10,16), rozsądny jest sługa postawiony nad czeladzią (24,45) i rozsądne są te panny (25,2.4.8.9). Rozsądek jest u Mateusza zawsze cnotą przewidywania — i w tej przypowieści przewidywanie ma przedmiot zupełnie zwyczajny: zapas oliwy.\n\nRóżnica między grupami jest przy tym opisana nie przez to, co rozsądne zrobiły, a przez to, czego głupie nie zrobiły: οὐκ ἔλαβον μεθʼ ἑαυτῶν ἔλαιον (nie wzięły ze sobą oliwy). Czasownik λαμβάνω pada w trzech kolejnych wierszach cztery razy i jest osią całego bloku: wszystkie wzięły lampy, pięć nie wzięło oliwy, pięć wzięło oliwę w naczyniach. Rzeczownik ἀγγεῖον (naczynie) pada u Mateusza dwa razy, a drugie wystąpienie jest w przypowieści o sieci, gdzie dobre ryby zbiera się do naczyń (13,48)."
+      ],
+      [
+       "χρονίζοντος δὲ τοῦ νυμφίου ἐνύσταξαν πᾶσαι καὶ ἐκάθευδον",
+       "Gdy pan młody zwlekał, wszystkie zdrzemnęły się i zasnęły",
+       "Zwłoka jest w tej przypowieści założeniem, nie zarzutem. Czasownik χρονίζω pada u Mateusza dwa razy: w myśli złego sługi, że pan zwleka (24,48), i tutaj, w zdaniu o panu młodym. Obie przypowieści zakładają więc, że przyjście się odwleka, i obie pytają, co się wtedy robi. Imiesłów stoi w dopełniaczu samodzielnym — konstrukcja, która w grece opisuje okoliczność trwającą, w czasie której dzieje się rzecz zdania głównego.\n\nZdanie o śnie jest w tej przypowieści najczęściej pomijane i najważniejsze: ἐνύσταξαν πᾶσαι καὶ ἐκάθευδον (wszystkie zdrzemnęły się i zasnęły). Zasypiają obie grupy. Gdyby sen był winą, przypowieść miałaby pięć winnych i pięć niewinnych z tego samego powodu — i rozstrzygnięcie byłoby dowolne.\n\nCzasownik νυστάζω (drzemać) pada u Mateusza raz i opisuje zapadanie w sen, nie sam sen; aoryst oznacza czynność jednorazową. Drugi czasownik, καθεύδω (spać), stoi w czasie przeszłym niedokonanym, czyli opisuje stan trwający. Zdanie jest zatem zbudowane dokładnie: najpierw zapadły w sen, potem spały.\n\nCzasownik καθεύδω pada u Mateusza siedem razy i jego rozkład obejmuje całą rozpiętość tego, czym sen w tej księdze jest: Jezus śpi w łodzi podczas burzy (8,24), dziewczynka nie umarła, lecz śpi (9,24), nieprzyjaciel sieje chwast, gdy ludzie spali (13,25), panny zasypiają i trzy razy zasypiają uczniowie w Getsemani (26,40.43.45). Naganny jest tylko ten ostatni, bo tam dano wprost nakaz czuwania. Stąd wniosek, który godzi tę przypowieść z wierszem trzynastym: czuwanie nie jest niezasypianiem, bo wszystkie zasnęły, a pięć weszło. Jest posiadaniem zapasu, zanim się zaśnie."
+      ]
+     ]
+    },
+    {
+     "cs": 25,
+     "vs": 6,
+     "ce": 25,
+     "ve": 13,
+     "label": "w. 6–13",
+     "greek": "μέσης δὲ νυκτὸς κραυγὴ γέγονεν· ἰδοὺ ὁ νυμφίος, ἐξέρχεσθε εἰς ἀπάντησιν [αὐτοῦ]. τότε ἠγέρθησαν πᾶσαι αἱ παρθένοι ἐκεῖναι καὶ ἐκόσμησαν τὰς λαμπάδας ἑαυτῶν. αἱ δὲ μωραὶ ταῖς φρονίμοις εἶπαν· δότε ἡμῖν ἐκ τοῦ ἐλαίου ὑμῶν, ὅτι αἱ λαμπάδες ἡμῶν σβέννυνται. ἀπεκρίθησαν δὲ αἱ φρόνιμοι λέγουσαι· μήποτε οὐ μὴ ἀρκέσῃ ἡμῖν καὶ ὑμῖν· πορεύεσθε μᾶλλον πρὸς τοὺς πωλοῦντας καὶ ἀγοράσατε ἑαυταῖς. ἀπερχομένων δὲ αὐτῶν ἀγοράσαι ἦλθεν ὁ νυμφίος, καὶ αἱ ἕτοιμοι εἰσῆλθον μετʼ αὐτοῦ εἰς τοὺς γάμους καὶ ἐκλείσθη ἡ θύρα. ὕστερον δὲ ἔρχονται καὶ αἱ λοιπαὶ παρθένοι λέγουσαι· κύριε κύριε, ἄνοιξον ἡμῖν. ὁ δὲ ἀποκριθεὶς εἶπεν· ἀμὴν λέγω ὑμῖν, οὐκ οἶδα ὑμᾶς. γρηγορεῖτε οὖν, ὅτι οὐκ οἴδατε τὴν ἡμέραν οὐδὲ τὴν ὥραν.",
+     "transl": "O północy zaś rozległ się krzyk: Oto pan młody, wyjdźcie na spotkanie jego. Wtedy wstały wszystkie owe panny i oporządziły swoje lampy. Głupie zaś rzekły rozsądnym: Dajcie nam ze swojej oliwy, bo nasze lampy gasną. Odpowiedziały zaś rozsądne, mówiąc: Czasem nie wystarczyłoby nam i wam; idźcie raczej do sprzedających i kupcie sobie. A gdy odeszły kupić, przyszedł pan młody, i gotowe weszły z nim na gody — i zamknięto drzwi. Później zaś przychodzą i pozostałe panny, mówiąc: Panie, panie, otwórz nam. On zaś odpowiadając rzekł: Amen mówię wam, nie znam was. Czuwajcie więc, bo nie znacie dnia ani godziny.",
+     "units": [
+      [
+       "μέσης δὲ νυκτὸς κραυγὴ γέγονεν· ἰδοὺ ὁ νυμφίος, ἐξέρχεσθε εἰς ἀπάντησιν αὐτοῦ",
+       "O północy zaś rozległ się krzyk: Oto pan młody, wyjdźcie na spotkanie jego",
+       "Pora jest podana dokładnie i w realiach obrzędu jest możliwa: orszak weselny w Palestynie wyruszał po zmroku, a opóźnienia wynikały z targów o posag i dary między rodzinami, prowadzonych do ostatniej chwili. Północ nie jest zatem w tym wierszu obrazem apokaliptycznym, lecz godziną zwyczajnego opóźnienia — przy czym u Mateusza jest to zarazem druga ze czterech straży nocnych, czyli pora, o której w porównaniu z poprzedniej perykopy gospodarz nie wie, kiedy przyjdzie złodziej (24,43).\n\nRzeczownik κραυγή (krzyk) pada u Mateusza raz, a czasownik stoi w czasie przeszłym dokonanym: κραυγὴ γέγονεν (stał się krzyk). Nie powiedziano, kto krzyczy. Brak podmiotu jest u Mateusza w opisach rzeczy ostatecznych postępowaniem stałym — tak samo zaćmiewane są ciała niebieskie i skracane dni (24,22.29).\n\nRzeczownik ἀπάντησις (spotkanie) pada u Mateusza raz i w całym Nowym Testamencie poza tym miejscem raz jeszcze, w zdaniu Pawła o porwaniu wiernych na spotkanie Pana w powietrzu (1 Tes 4,17). W grece hellenistycznej wyraz należał do języka obrzędowego i oznaczał uroczyste wyjście naprzeciw przybywającemu — czyli dopełniał to, co nazywała παρουσία (przybycie). Oba wyrazy stoją w tej mowie: παρουσία cztery razy w rozdziale poprzednim, ἀπάντησις tutaj.\n\nCzasownik ἐκόσμησαν (oporządziły) jest w tym bloku szczegółem, od którego zależy obraz. κοσμέω pada u Mateusza trzy razy: o domu wymiecionym i uporządkowanym, do którego wraca duch nieczysty (12,44), o grobach proroków, które uczeni ozdabiają (23,29), i tutaj. Przy pochodni oporządzenie znaczy owinięcie nowym płótnem maczanym w oliwie; przy lampce — przycięcie knota. W jedną i drugą stronę rzecz wymaga oliwy, i dlatego następne zdanie mówi o jej braku."
+      ],
+      [
+       "δότε ἡμῖν ἐκ τοῦ ἐλαίου ὑμῶν … μήποτε οὐ μὴ ἀρκέσῃ ἡμῖν καὶ ὑμῖν· πορεύεσθε μᾶλλον πρὸς τοὺς πωλοῦντας",
+       "Dajcie nam ze swojej oliwy … Czasem nie wystarczyłoby nam i wam; idźcie raczej do sprzedających",
+       "Odmowa panien rozsądnych jest miejscem, w którym przypowieść bywa odczytywana jako nauka o nieuczynności, i trzeba powiedzieć, dlaczego nią nie jest. Odpowiedź nie brzmi „nie damy\", lecz μήποτε οὐ μὴ ἀρκέσῃ ἡμῖν καὶ ὑμῖν (czasem nie wystarczyłoby nam i wam) — zdanie o ilości, nie o woli. Składnia jest przy tym wyjątkowo mocna: μήποτε z podwójnym przeczeniem οὐ μή należy do najsilniejszych wyrażeń niemożliwości, jakie grecka składnia ma. Gdyby oliwę podzielono, nie weszłaby żadna.\n\nCzasownik σβέννυμι (gasnąć) pada u Mateusza raz i stoi w czasie teraźniejszym strony biernej: αἱ λαμπάδες ἡμῶν σβέννυνται (nasze lampy gasną) — czyli nie zgasły jeszcze, lecz gasną. Obraz gasnącej lampy należy do literatury mądrościowej, gdzie gaśnie lampa bezbożnego (Prz 13,9; Hi 18,6); nie jest to przytoczenie, lecz wspólne pole wyobrażeń.\n\nRada, żeby iść do sprzedających, jest w realiach obrazu niewykonalna, bo o północy oliwy nikt nie sprzedaje. Szczegół ten jest celowy: nie wskazuje wyjścia, lecz pokazuje, że wyjścia już nie ma. Panny idą — i to jest w przypowieści ich ostatnia czynność.\n\nZ całości wynika nauka, która jest w tym opowiadaniu jedyną wypowiedzianą wprost: jest coś, czego w chwili rozstrzygającej nie da się pożyczyć. Czym jest oliwa, przypowieść nie mówi, a wykładnia podawała wiele odpowiedzi — dobre czyny, miłość, łaska, Duch Święty, wiara. Milczenie tekstu nie jest tu niedbalstwem: w tej przypowieści waży nie tożsamość oliwy, lecz jej nieprzekazywalność."
+      ],
+      [
+       "ἐκλείσθη ἡ θύρα … κύριε κύριε, ἄνοιξον ἡμῖν … οὐκ οἶδα ὑμᾶς",
+       "zamknięto drzwi … Panie, panie, otwórz nam … nie znam was",
+       "Zdanie ἐκλείσθη ἡ θύρα (zamknięto drzwi) stoi w stronie biernej bez wskazania działającego i jest punktem, od którego w tym opowiadaniu nic już nie da się zrobić. Czasownik κλείω pada u Mateusza trzy razy i trzy razy o zamykaniu zupełnie różnym: wejdź do swojej izby i zamknij drzwi, a módl się w ukryciu (6,6); zamykacie królestwo niebios przed ludźmi (23,13); i tutaj. Rzeczownik θύρα pada cztery razy, od drzwi modlitwy przez drzwi, za którymi ktoś stoi (24,33), i drzwi zamknięte aż do drzwi grobu (27,60).\n\nNastępne dwa wiersze są jednym z najmocniejszych związków wewnętrznych całej księgi i związek ten da się sprawdzić policzalnie. Podwójny wołacz κύριε κύριε (Panie, panie) pada u Mateusza trzy razy: dwa razy w zakończeniu Kazania na Górze (7,21.22) i raz tutaj. Nigdzie więcej. Oba miejsca są zbudowane tak samo: ktoś woła „Panie, panie\", powołując się na coś własnego, i dostaje odpowiedź odmowną, której treścią jest nieznajomość — οὐδέποτε ἔγνων ὑμᾶς (nigdy was nie poznałem, 7,23) i οὐκ οἶδα ὑμᾶς (nie znam was, 25,12).\n\nKlamra ta spina pierwszą mowę tej Ewangelii z ostatnią. Kazanie na Górze kończy się ostrzeżeniem, że wołanie „Panie, panie\" nie wystarczy, bo liczy się czynienie woli Ojca (7,21); mowa o rzeczach ostatnich powtarza to samo ostrzeżenie w postaci opowiadania. Pomiędzy nimi stoi cała księga.\n\nCzasownik „znać\" jest przy tym w obu miejscach użyty w znaczeniu semickim: znać kogoś znaczy w Pismach uznawać i wybierać, nie mieć o kimś wiadomości. Odmowa nie dotyczy więc informacji. Osobno warto zauważyć, że prośba brzmi ἄνοιξον ἡμῖν (otwórz nam) i że czasownik ἀνοίγω stoi u Mateusza także w obietnicy z tej samej pierwszej mowy: kołaczcie, a będzie wam otworzone (7,7). Obietnica i odmowa używają tego samego wyrazu."
+      ],
+      [
+       "γρηγορεῖτε οὖν, ὅτι οὐκ οἴδατε τὴν ἡμέραν οὐδὲ τὴν ὥραν",
+       "Czuwajcie więc, bo nie znacie dnia ani godziny",
+       "Zdanie jest powtórzeniem nakazu z poprzedniej perykopy (24,42) i zarazem jego dopełnieniem: tam powiedziano „nie wiecie, w jakim dniu\", dalej „o godzinie, której się nie domyślacie\", a tutaj po raz pierwszy dzień i godzina stoją razem w jednym zdaniu nakazu. W całej mowie para ta pada trzy razy: w zdaniu, że dnia i godziny nie zna nikt (24,36), w zdaniu o złym słudze, którego pan przychodzi w dniu i godzinie, których on nie zna (24,50), i tutaj.\n\nCzasownik γρηγορέω pada u Mateusza sześć razy; to jest trzecie wystąpienie, a trzy pozostałe są w Getsemani (26,38.40.41). Nakaz zostaje więc powtórzony dwa razy w tej mowie i trzy razy złamany rozdział dalej.\n\nOsobliwością tego wiersza jest jego stosunek do opowiadania, które domyka. Przypowieść powiedziała, że zasnęły wszystkie, a nakaz brzmi: czuwajcie. Sprzeczności nie ma, lecz trzeba ją nazwać dokładnie: czuwanie nie oznacza w tej przypowieści niezasypiania, bo niezasypianie nie odróżniło nikogo. Oznacza posiadanie zapasu — czyli rzecz zrobioną przed snem, nie w jego trakcie.\n\nCzęść świadków dopisuje do tego wiersza zdanie z poprzedniej perykopy: „w której Syn Człowieka przychodzi\" (24,44). Dopisek jest wtórny i rozbiera się go w nocie tekstualnej; jest jednak świadectwem, że kopiści czytali oba nakazy jako jeden i uzupełniali je wzajemnie."
+      ]
+     ]
+    },
+    {
+     "cs": 25,
+     "vs": 14,
+     "ce": 25,
+     "ve": 18,
+     "label": "w. 14–18",
+     "greek": "Ὥσπερ γὰρ ἄνθρωπος ἀποδημῶν ἐκάλεσεν τοὺς ἰδίους δούλους καὶ παρέδωκεν αὐτοῖς τὰ ὑπάρχοντα αὐτοῦ, καὶ ᾧ μὲν ἔδωκεν πέντε τάλαντα, ᾧ δὲ δύο, ᾧ δὲ ἕν, ἑκάστῳ κατὰ τὴν ἰδίαν δύναμιν, καὶ ἀπεδήμησεν. εὐθέως πορευθεὶς ὁ τὰ πέντε τάλαντα λαβὼν ἠργάσατο ἐν αὐτοῖς καὶ ἐκέρδησεν ἄλλα πέντε· ὡσαύτως ὁ τὰ δύο ἐκέρδησεν ἄλλα δύο. ὁ δὲ τὸ ἓν λαβὼν ἀπελθὼν ὤρυξεν γῆν καὶ ἔκρυψεν τὸ ἀργύριον τοῦ κυρίου αὐτοῦ.",
+     "transl": "Jak bowiem człowiek odjeżdżający wezwał swoich własnych sług i przekazał im swoje mienie, i jednemu dał pięć talentów, drugiemu dwa, a innemu jeden — każdemu wedle jego własnej możności — i odjechał. Zaraz poszedł ten, który wziął pięć talentów, obrócił nimi i zyskał drugie pięć; tak samo ten, który wziął dwa, zyskał drugie dwa. Ten zaś, który wziął jeden, odszedłszy, wykopał ziemię i ukrył srebro swojego pana.",
+     "units": [
+      [
+       "Ὥσπερ γὰρ ἄνθρωπος ἀποδημῶν ἐκάλεσεν τοὺς ἰδίους δούλους καὶ παρέδωκεν αὐτοῖς τὰ ὑπάρχοντα αὐτοῦ",
+       "Jak bowiem człowiek odjeżdżający wezwał swoich własnych sług i przekazał im swoje mienie",
+       "Przypowieść zaczyna się porównaniem, którego Mateusz nie domyka. ὥσπερ γάρ (jak bowiem) zapowiada drugi człon — „tak będzie\" — a ten nie pada; opowiadanie przechodzi od razu w zdanie o powierzeniu i nigdy nie wraca do porównania. Składnia taka nosi nazwę zdania urwanego i u Mateusza nie jest częsta; w tej samej mowie stoi jednak jej odpowiednik, bo wiersz o dniach Noego jest zbudowany podobnie (24,37). Rzecz warto zapisać, bo pokazuje, że przypowieść jest tu podana jako uzasadnienie nakazu z wiersza trzynastego, nie jako obraz samoistny.\n\nCzasownik ἀποδημέω (odjechać) pada u Mateusza trzy razy: dwa razy w tej przypowieści i raz w przypowieści o winnicy, gdzie gospodarz zasadził winnicę, oddał ją w dzierżawę i odjechał (21,33). Oba opowiadania mają zatem tę samą zawiązkę i to jest u Mateusza sposób stały: nieobecność pana jest w jego przypowieściach warunkiem, w którym rzecz się rozstrzyga.\n\nCzasownik παραδίδωμι (przekazać, wydać) pada u Mateusza w trzydziestu jeden wierszach i to jest w jego księdze jeden z najcięższych wyrazów: opisuje wydanie Jana (4,12), wydawanie uczniów sądom (10,17–19), trzykrotne zapowiedzi wydania Syna Człowieka (17,22; 20,18; 26,2) i całe opowiadanie o Judaszu (26,15–16.21–25.46–48). Trzy z tych trzydziestu jednego wystąpień są w tej przypowieści i opisują przekazanie majątku (25,14.20.22). Wyraz, który u Mateusza niemal zawsze znaczy wydanie na śmierć, raz znaczy powierzenie — i to jest zbieżność, której on sam nie komentuje.\n\nPrzymiotnik ἴδιος (własny) pada w tym bloku dwa razy: swoich własnych sług i wedle własnej możności. Zaimek ten wzmacnia przynależność i jest w tym opowiadaniu ważny, bo cała przypowieść dotyczy różnicy między tym, co własne, a tym, co powierzone. Rzeczownik τὰ ὑπάρχοντα (mienie) pada u Mateusza trzy razy i trzy razy o mieniu, które przechodzi z rąk do rąk (19,21; 24,47; 25,14)."
+      ],
+      [
+       "ᾧ μὲν ἔδωκεν πέντε τάλαντα, ᾧ δὲ δύο, ᾧ δὲ ἕν, ἑκάστῳ κατὰ τὴν ἰδίαν δύναμιν",
+       "jednemu dał pięć talentów, drugiemu dwa, a innemu jeden — każdemu wedle jego własnej możności",
+       "Wielkość sum jest w tym wierszu rzeczą pierwszą i w kazaniach stale pomijaną. Talent nie jest monetą, lecz odważnikiem: liczył trzy tysiące sykli, czyli około trzydziestu czterech kilogramów srebra, i odpowiadał wynagrodzeniu zwykłego robotnika za kilkanaście lat pracy. Najmniejsza z powierzonych sum jest zatem majątkiem, a nie drobnostką, i zdanie „dostał tylko jeden\" ma sens wyłącznie w porównaniu z dwoma pozostałymi.\n\nZwrot ἑκάστῳ κατὰ τὴν ἰδίαν δύναμιν (każdemu wedle jego własnej możności) jest jedynym zdaniem przypowieści, które objaśnia nierówność, i usuwa dwa odczytania naraz. Pierwsze: że powierzenie jest niesprawiedliwe — nierówność jest w nim wprost wyprowadzona z nierównej możności. Drugie: że od każdego wymaga się tyle samo — rachunek dwóch pierwszych sług jest różny w ilości, a pochwała przy obu pada słowo w słowo.\n\nRzeczownik δύναμις pada u Mateusza wielokrotnie i niemal zawsze znaczy moc albo czyn mocy — cuda nazywane są δυνάμεις (11,20.21.23; 13,54.58), a w mowie poprzedniej δυνάμεις τῶν οὐρανῶν znaczy zastępy niebios (24,29). Tutaj jeden jedyny raz znaczy zdolność, czyli to, co kto udźwignie.\n\nPrzysłówek εὐθέως (zaraz) stoi w przyjętym brzmieniu na samym końcu tego wiersza, bez znaku przestankowego — i w wydaniach krytycznych świadomie pozostawiono tę dwuznaczność. Może należeć do zdania o odjeździe (odjechał zaraz) albo do zdania następnego (zaraz poszedł). Rzecz rozbiera się w nocie tekstualnej."
+      ],
+      [
+       "ὁ δὲ τὸ ἓν λαβὼν ἀπελθὼν ὤρυξεν γῆν καὶ ἔκρυψεν τὸ ἀργύριον τοῦ κυρίου αὐτοῦ",
+       "Ten zaś, który wziął jeden, odszedłszy, wykopał ziemię i ukrył srebro swojego pana",
+       "Zdanie opisuje postępowanie, które w świecie starożytnym było zwykłym i uznanym sposobem przechowywania. Zakopywanie pieniędzy w ziemi stosowano powszechnie, a w piśmiennictwie rabinicznym uchodziło ono za sposób zwalniający przechowawcę z odpowiedzialności za stratę. Sługa postąpił zatem roztropnie wedle miary prawa — i właśnie to jest w jego osądzeniu najtrudniejsze.\n\nCzasownik ὀρύσσω (kopać) pada u Mateusza dwa razy i oba razy w przypowieściach ostatniego tygodnia: gospodarz wykopał w winnicy tłocznię (21,33) i sługa wykopał ziemię. Tym samym wyrazem opisana jest praca, która winnicę urządza, i praca, która talent zakopuje.\n\nCzasownik κρύπτω (ukryć) pada u Mateusza siedem razy w sześciu wierszach, a jedno z nich stawia obok tego miejsca obraz przeciwny: człowiek znajduje skarb ukryty w polu, ukrywa go i z radości idzie sprzedać wszystko, co ma, żeby kupić to pole (13,44). Ta sama czynność, ta sama ziemia — i dwie różne pobudki, bo tam jest radość, a tutaj, jak sługa sam powie, strach (25,25).\n\nRzeczownik ἀργύριον (srebro) pada u Mateusza w dziesięciu wierszach, a jego rozkład jest w tej księdze jednym z najcięższych: dwa razy w tej przypowieści, raz w nakazie misyjnym o niebraniu srebra w pas (10,9), pięć razy w opowiadaniu o trzydziestu srebrnikach Judasza (26,15; 27,3.5.6.9) i dwa razy o srebrze danym strażnikom grobu (28,12.15). Srebro jest zatem u Mateusza wyrazem dwóch rzeczy: powierzenia i zapłaty za wydanie. Osobno warto zauważyć dopełniacz: ukrył srebro τοῦ κυρίου αὐτοῦ (swojego pana), nie swoje. Opowiadanie przypomina w tym miejscu, czyją rzeczą jest talent."
+      ]
+     ]
+    },
+    {
+     "cs": 25,
+     "vs": 19,
+     "ce": 25,
+     "ve": 23,
+     "label": "w. 19–23",
+     "greek": "μετὰ δὲ πολὺν χρόνον ἔρχεται ὁ κύριος τῶν δούλων ἐκείνων καὶ συναίρει λόγον μετʼ αὐτῶν. καὶ προσελθὼν ὁ τὰ πέντε τάλαντα λαβὼν προσήνεγκεν ἄλλα πέντε τάλαντα λέγων· κύριε, πέντε τάλαντά μοι παρέδωκας· ἴδε ἄλλα πέντε τάλαντα ἐκέρδησα. ἔφη αὐτῷ ὁ κύριος αὐτοῦ· εὖ, δοῦλε ἀγαθὲ καὶ πιστέ, ἐπὶ ὀλίγα ἦς πιστός, ἐπὶ πολλῶν σε καταστήσω· εἴσελθε εἰς τὴν χαρὰν τοῦ κυρίου σου. προσελθὼν [δὲ] καὶ ὁ τὰ δύο τάλαντα εἶπεν· κύριε, δύο τάλαντά μοι παρέδωκας· ἴδε ἄλλα δύο τάλαντα ἐκέρδησα. ἔφη αὐτῷ ὁ κύριος αὐτοῦ· εὖ, δοῦλε ἀγαθὲ καὶ πιστέ, ἐπὶ ὀλίγα ἦς πιστός, ἐπὶ πολλῶν σε καταστήσω· εἴσελθε εἰς τὴν χαρὰν τοῦ κυρίου σου.",
+     "transl": "Po długim zaś czasie przychodzi pan owych sług i rozlicza się z nimi. I podszedłszy ten, który wziął pięć talentów, przyniósł drugie pięć talentów, mówiąc: Panie, pięć talentów mi przekazałeś; oto drugie pięć talentów zyskałem. Rzekł mu jego pan: Dobrze, sługo dobry i wierny; nad niewielu byłeś wierny, nad wieloma cię postawię. Wejdź do radości swojego pana. Podszedłszy zaś i ten z dwoma talentami, rzekł: Panie, dwa talenty mi przekazałeś; oto drugie dwa talenty zyskałem. Rzekł mu jego pan: Dobrze, sługo dobry i wierny; nad niewielu byłeś wierny, nad wieloma cię postawię. Wejdź do radości swojego pana.",
+     "units": [
+      [
+       "μετὰ δὲ πολὺν χρόνον ἔρχεται ὁ κύριος τῶν δούλων ἐκείνων καὶ συναίρει λόγον μετʼ αὐτῶν",
+       "Po długim zaś czasie przychodzi pan owych sług i rozlicza się z nimi",
+       "Zwrot μετὰ δὲ πολὺν χρόνον (po długim zaś czasie) jest w tej przypowieści odpowiednikiem zwłoki z przypowieści o pannach i trzeciego miejsca w tej mowie, gdzie opóźnienie jest nazwane wprost. Rzeczownik χρόνος pada u Mateusza w pięciu wierszach i trzy z nich dotyczą obliczania czasu przez Heroda (2,7.16), a dwa pozostałe stoją w tych dwóch przypowieściach (24,48 przez czasownik pokrewny; 25,19). Mateusz nie podaje, jak długi był czas — tak samo jak nie podał, o której straży przyjdzie złodziej.\n\nOba czasowniki tego wiersza stoją w czasie teraźniejszym: ἔρχεται (przychodzi) i συναίρει (rozlicza). Czas teraźniejszy w opowiadaniu o przeszłości jest w grece sposobem uwyraźnienia i w tym wierszu robi rzecz ważną: rachunek jest podany jako dziejący się, nie jako przyszły.\n\nZwrot συναίρω λόγον (rozliczyć się, dosłownie: zebrać rachunek) pada u Mateusza dwa razy i oba razy w przypowieściach o słudze i panu: raz w przypowieści o nielitościwym słudze, gdzie król chciał rozliczyć się ze swoimi sługami (18,23–24), i raz tutaj. Wyraz należy do języka urzędowego i oznacza zestawienie rachunków — nie sąd, lecz obrachunek.\n\nZestawienie obu przypowieści jest przy tym pouczające, bo pokazują one dwie strony tego samego urządzenia. W osiemnastym rozdziale rachunek odsłania dług nie do spłacenia i zostaje darowany; tutaj odsłania zysk i zostaje nagrodzony, a w trzecim przypadku odsłania brak zysku i zostaje ukarany. Ta sama czynność, trzy różne wyniki."
+      ],
+      [
+       "εὖ, δοῦλε ἀγαθὲ καὶ πιστέ, ἐπὶ ὀλίγα ἦς πιστός, ἐπὶ πολλῶν σε καταστήσω",
+       "Dobrze, sługo dobry i wierny; nad niewielu byłeś wierny, nad wieloma cię postawię",
+       "Pochwała jest u Mateusza jedyna w swoim rodzaju i powtórzona słowo w słowo przy dwóch sługach, co w jego księdze nie zdarza się nigdzie poza tym miejscem. Powtórzenie jest celowe: rachunek jest różny, a odpowiedź identyczna.\n\nPrzysłówek εὖ (dobrze) pada u Mateusza dwa razy i oba razy tutaj; w grece jest zwykłym wyrazem pochwały. Para przymiotników ἀγαθὲ καὶ πιστέ (dobry i wierny) odpowiada parze z przypowieści poprzedniej, gdzie sługa jest πιστὸς καὶ φρόνιμος (wierny i rozsądny, 24,45), i parze z wiersza dwudziestego szóstego, gdzie trzeci sługa jest πονηρὲ καὶ ὀκνηρέ (zły i gnuśny). Trzy pary tworzą w tych dwóch przypowieściach jeden szereg.\n\nPrzymiotnik ἀγαθός pada u Mateusza w dwunastu wierszach, a w wołaczu — tylko tutaj. Rzecz warto zestawić z rozmową z młodzieńcem, w której Jezus odrzuca ten przymiotnik wobec siebie: dlaczego pytasz mnie o dobro? Jeden jest dobry (19,16–17). Jedyny człowiek nazwany w tej księdze dobrym w drugiej osobie jest postacią przypowieści.\n\nZdanie ἐπὶ ὀλίγα ἦς πιστός (nad niewielu byłeś wierny) nazywa pięć talentów rzeczą małą i jest w tym opowiadaniu rozstrzygające dla miary: majątek przewyższający dorobek życia jest w ustach pana „niewielu\". Miara pana jest więc inna niż miara rachunku. Czasownik καθίστημι (postawić nad czymś) pada u Mateusza cztery razy i wszystkie cztery w tych dwóch przypowieściach (24,45.47; 25,21.23) — nagrodą za zarządzanie jest w nich zawsze szerszy zakres zarządzania, nigdy odpoczynek."
+      ],
+      [
+       "εἴσελθε εἰς τὴν χαρὰν τοῦ κυρίου σου",
+       "Wejdź do radości swojego pana",
+       "Druga część obietnicy jest jedyną nagrodą w tej przypowieści nazwaną po imieniu i nie jest nagrodą rzeczową. Radość, do której sługa ma wejść, jest radością pana — dopełniacz τοῦ κυρίου σου jest w tym zdaniu jedyną wskazówką, czyja ona jest.\n\nRzeczownik χαρά pada u Mateusza sześć razy i jego rozkład jest w tej księdze piękny: radość magów, gdy ujrzeli gwiazdę (2,10), radość, z jaką przyjmuje się słowo (13,20), radość człowieka, który znalazł skarb (13,44), dwa razy radość pana tutaj i radość kobiet wracających od grobu (28,8). Zwrot „wejść do radości\" nie ma w grece hellenistycznej odpowiednika utartego i jest najpewniej Mateuszowy.\n\nCzasownik εἰσέρχομαι wiąże tę przypowieść z poprzednią i obie z całą mową. Tam gotowe panny weszły z panem młodym na gody, a drzwi się zamknęły (25,10); tutaj sługa dobry ma wejść do radości pana; a w Kazaniu na Górze powiedziano, że nie każdy, kto mówi „Panie, panie\", wejdzie do królestwa niebios (7,21). Trzy razy ten sam czasownik i trzy razy ta sama różnica: ktoś wchodzi, a ktoś zostaje na dworze.\n\nWykładnia odczytywała ten zwrot przez ucztę, przez wesele i przez widzenie uszczęśliwiające, a w teologii łacińskiej stał się on jednym z miejsc, na których opiera się mowa o nagrodzie jako o uczestnictwie w życiu Boga, nie o zapłacie. Tekst żadnej z tych treści nie podaje — podaje dwa słowa: wejdź i radość pana."
+      ]
+     ]
+    },
+    {
+     "cs": 25,
+     "vs": 24,
+     "ce": 25,
+     "ve": 30,
+     "label": "w. 24–30",
+     "greek": "προσελθὼν δὲ καὶ ὁ τὸ ἓν τάλαντον εἰληφὼς εἶπεν· κύριε, ἔγνων σε ὅτι σκληρὸς εἶ ἄνθρωπος, θερίζων ὅπου οὐκ ἔσπειρας καὶ συνάγων ὅθεν οὐ διεσκόρπισας, καὶ φοβηθεὶς ἀπελθὼν ἔκρυψα τὸ τάλαντόν σου ἐν τῇ γῇ· ἴδε ἔχεις τὸ σόν. ἀποκριθεὶς δὲ ὁ κύριος αὐτοῦ εἶπεν αὐτῷ· πονηρὲ δοῦλε καὶ ὀκνηρέ, ᾔδεις ὅτι θερίζω ὅπου οὐκ ἔσπειρα καὶ συνάγω ὅθεν οὐ διεσκόρπισα; ἔδει σε οὖν βαλεῖν τὰ ἀργύριά μου τοῖς τραπεζίταις, καὶ ἐλθὼν ἐγὼ ἐκομισάμην ἂν τὸ ἐμὸν σὺν τόκῳ. ἄρατε οὖν ἀπʼ αὐτοῦ τὸ τάλαντον καὶ δότε τῷ ἔχοντι τὰ δέκα τάλαντα· τῷ γὰρ ἔχοντι παντὶ δοθήσεται καὶ περισσευθήσεται, τοῦ δὲ μὴ ἔχοντος καὶ ὃ ἔχει ἀρθήσεται ἀπʼ αὐτοῦ. καὶ τὸν ἀχρεῖον δοῦλον ἐκβάλετε εἰς τὸ σκότος τὸ ἐξώτερον· ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων.",
+     "transl": "Podszedłszy zaś i ten, który wziął jeden talent, rzekł: Panie, poznałem cię, że jesteś człowiek twardy: żniesz, gdzie nie posiałeś, i zbierasz, skąd nie rozsypałeś; i bojąc się, odszedłem i ukryłem twój talent w ziemi. Oto masz, co twoje. Odpowiadając zaś jego pan rzekł mu: Zły sługo i gnuśny! Wiedziałeś, że żnę, gdzie nie posiałem, i zbieram, skąd nie rozsypałem? Powinieneś więc był złożyć moje srebro u bankierów, a ja, przyszedłszy, odebrałbym swoje z odsetkiem. Weźcie więc od niego talent i dajcie temu, który ma dziesięć talentów. Każdemu bowiem, kto ma, będzie dane i będzie miał w nadmiarze; temu zaś, kto nie ma, i to, co ma, zostanie od niego zabrane. A niepotrzebnego sługę wyrzućcie w ciemność zewnętrzną. Tam będzie płacz i zgrzytanie zębów.",
+     "units": [
+      [
+       "κύριε, ἔγνων σε ὅτι σκληρὸς εἶ ἄνθρωπος, θερίζων ὅπου οὐκ ἔσπειρας καὶ συνάγων ὅθεν οὐ διεσκόρπισας",
+       "Panie, poznałem cię, że jesteś człowiek twardy: żniesz, gdzie nie posiałeś, i zbierasz, skąd nie rozsypałeś",
+       "Mowa trzeciego sługi zaczyna się od zdania o panu, nie o sobie, i to jest w jej budowie rzecz pierwsza: całe jego postępowanie zostaje wyprowadzone z jego wyobrażenia. Czasownik ἔγνων (poznałem) stoi w aoryście i brzmi jak orzeczenie o rzeczy ustalonej.\n\nPrzymiotnik σκληρός (twardy) pada u Mateusza raz i jest w tej księdze jedynym miejscem, w którym nazywa się kogoś twardym; rzeczownik złożony σκληροκαρδία (twardość serca) pada raz, o przyczynie przepisu o liście rozwodowym (19,8). Zdanie θερίζων ὅπου οὐκ ἔσπειρας (żniesz, gdzie nie posiałeś) jest przysłowiowe i opisuje tego, kto korzysta z cudzej pracy; podobne wyrażenia znane są z greckiej literatury przysłowiowej.\n\nCzasownik διασκορπίζω (rozsypywać) pada u Mateusza dwa razy i oba razy w tym samym zdaniu, raz w ustach sługi i raz w ustach pana (25,24.26). W grece rolniczej opisuje rozsypywanie ziarna, a w greckim brzmieniu Pism — rozproszenie stada i ludu (Ez 34,5–6; Za 13,7).\n\nRzecz najtrudniejszą trzeba nazwać wprost: pan tego zdania nie zaprzecza. Powtarza je w pytaniu i buduje na nim swoje rozstrzygnięcie. Jest to argument wyprowadzony z przesłanki przeciwnika, i nie orzeka o tym, czy przesłanka jest prawdziwa. Dlatego na tym wierszu nie wolno budować nauki o Bogu żnącym, gdzie nie posiał — a wolno zapisać to, co opowiadanie mówi: sługa postąpił dokładnie tak, jak wynikało z jego wyobrażenia o panu."
+      ],
+      [
+       "καὶ φοβηθεὶς ἀπελθὼν ἔκρυψα τὸ τάλαντόν σου ἐν τῇ γῇ· ἴδε ἔχεις τὸ σόν",
+       "i bojąc się, odszedłem i ukryłem twój talent w ziemi. Oto masz, co twoje",
+       "Pobudka jest nazwana jednym imiesłowem: φοβηθείς (bojąc się). Czasownik φοβέομαι pada u Mateusza w siedemnastu wierszach i jego przewaga jest w tej księdze po stronie zakazu — nie bójcie się, powiedziane jest Józefowi, uczniom i kobietom u grobu (1,20; 10,26.28.31; 14,27; 17,7; 28,5.10). Dwa razy natomiast strach jest przyczyną uczynku chybionego: Piotr widzi wiatr, boi się i zaczyna tonąć (14,30), a ten sługa boi się i zakopuje talent. W obu miejscach strach nie prowadzi do zła, lecz do bezczynności albo zapadnięcia.\n\nZdanie ἴδε ἔχεις τὸ σόν (oto masz, co twoje) jest w tym opowiadaniu zdaniem człowieka, który uważa rachunek za zamknięty. Nic nie zginęło i nic nie zostało sprzeniewierzone. Zarzut nie będzie dotyczył straty — i to jest w tej przypowieści najmocniejsze. Zaimek τὸ σόν (to, co twoje) stoi przy tym w opozycji do wiersza dwudziestego siódmego, gdzie pan mówi τὸ ἐμόν (to, co moje): obaj wiedzą, czyj jest talent, a różnią się tym, co z tego wynika.\n\nCzasownik κρύπτω i rzeczownik γῆ stoją razem w tej księdze jeszcze raz, w przypowieści o skarbie ukrytym w polu (13,44) — i tam czynność ta jest wstępem do sprzedania wszystkiego z radości. Zestawienie obu miejsc jest celowe i nie wymaga komentarza.\n\nOsobno warto zapisać, czego ten sługa nie zrobił: nie ukradł, nie przehulał, nie zaprzeczył, że talent jest pana, i nie uciekł. Przyszedł na rachunek i oddał powierzone w całości. Jeśli przypowieść ta kogoś opisuje, to nie łotra, lecz człowieka ostrożnego."
+      ],
+      [
+       "πονηρὲ δοῦλε καὶ ὀκνηρέ … ἔδει σε οὖν βαλεῖν τὰ ἀργύριά μου τοῖς τραπεζίταις",
+       "Zły sługo i gnuśny … Powinieneś więc był złożyć moje srebro u bankierów",
+       "Wołacz πονηρὲ δοῦλε (zły sługo) pada u Mateusza dwa razy i oba razy w przypowieściach o słudze i panu: raz w przypowieści o nielitościwym słudze, któremu darowano dług (18,32), i raz tutaj. Nigdzie więcej w tej księdze nikt nie jest tak nazwany w drugiej osobie.\n\nPrzymiotnik ὀκνηρός (gnuśny) pada raz i należy do języka ksiąg mądrościowych, gdzie gnuśny jest stałą postacią przeciwstawianą pracowitemu (Prz 6,6.9; 26,13–16). Postawiony obok πονηρός, tworzy parę odpowiadającą parze z pochwały: dobry i wierny wobec złego i gnuśnego.\n\nOdpowiedź pana jest zbudowana jako rachunek wyprowadzony z cudzego założenia: ᾔδεις ὅτι θερίζω ὅπου οὐκ ἔσπειρα (wiedziałeś, że żnę, gdzie nie posiałem?) — czyli jeśli mnie takim uważałeś, tym bardziej powinieneś był zrobić rzecz najmniejszą.\n\nTą najmniejszą rzeczą jest złożenie srebra u bankierów. Rzeczownik τραπεζίτης (bankier) pada w całym Nowym Testamencie raz i pochodzi od τράπεζα (stół); u Mateusza stoły wekslarzy zostają w świątyni przewrócone (21,12). Rzeczownik τόκος (odsetek) pada także raz i jest wobec prawa izraelskiego niewygodny, bo pobieranie odsetek od rodaka było zakazane (Wj 22,24; Kpł 25,36–37; Pwt 23,20). Zdanie pana nie jest jednak pochwałą lichwy — jest wyliczeniem najniższego progu, poniżej którego sługa zszedł. Czasownik κομίζω stoi w stronie środkowej, utartej w grece handlowej: odebrałbym swoje."
+      ],
+      [
+       "τῷ γὰρ ἔχοντι παντὶ δοθήσεται … τὸν ἀχρεῖον δοῦλον ἐκβάλετε εἰς τὸ σκότος τὸ ἐξώτερον",
+       "Każdemu bowiem, kto ma, będzie dane … niepotrzebnego sługę wyrzućcie w ciemność zewnętrzną",
+       "Zdanie o tym, kto ma, pada u Mateusza dwa razy i oba razy jako uzasadnienie dołączone do czegoś innego: raz jako wyjaśnienie, dlaczego jednym dane jest poznać tajemnice królestwa, a innym nie (13,12), i raz tutaj, jako uzasadnienie odebrania talentu. Łukasz podaje je dwa razy, Marek raz — czyli należy do najlepiej poświadczonych zdań tradycji. Czasownik περισσεύω (mieć w nadmiarze) stoi w obu miejscach Mateuszowych w tej samej formie strony biernej.\n\nPrzymiotnik ἀχρεῖος (nieużyteczny) pada u Mateusza raz i jest złożeniem przeczącym od χρεία (potrzeba). Zarzut wobec trzeciego sługi narasta zatem w trzech stopniach: zły, gnuśny, niepotrzebny — i żaden z nich nie dotyczy straty.\n\nW wierszu trzydziestym opowiadanie przechodzi z języka przypowieści w język sądu i szew ten jest widoczny. Dotąd mówiono o panu, sługach, talentach i bankierach; teraz pada zwrot τὸ σκότος τὸ ἐξώτερον (ciemność zewnętrzna), który u Mateusza pada trzy razy i zawsze w zdaniach o sądzie ostatecznym (8,12; 22,13; 25,30). Pan przypowieści nie wyrzuca sługi do ciemności zewnętrznej — tam wyrzuca się w tej księdze tych, którzy nie wchodzą na ucztę.\n\nRefren zamykający — ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων (tam będzie płacz i zgrzytanie zębów) — pada u Mateusza sześć razy (8,12; 13,42.50; 22,13; 24,51; 25,30) i to jest wystąpienie ostatnie. Mowa o rzeczach ostatnich zamyka tym refrenem dwie kolejne przypowieści, a potem go już nie użyje: opis sądu, który przyjdzie za chwilę, kończy się inaczej — karą wieczną i życiem wiecznym (25,46)."
+      ]
+     ]
+    }
+   ],
+   "refs": [
+    [
+     [
+      "section",
+      "Mt 1,22–23 → w. 1–5"
+     ],
+     "Mt",
+     1,
+     22,
+     1,
+     23,
+     "Mt 1,22–23",
+     "paralela",
+     "Oto panna pocznie i porodzi syna — pierwsze przytoczenie z formułą wypełnienia w tej Ewangelii i jedyne poza przypowieścią o pannach miejsce, w którym pada u Mateusza rzeczownik παρθένος."
+    ],
+    [
+     [
+      "section",
+      "Iz 7,14 → w. 1–5"
+     ],
+     "Iz",
+     7,
+     14,
+     7,
+     14,
+     "Iz 7,14",
+     "tlo",
+     "Oto panna pocznie — wiersz, z którego pochodzi przytoczenie z Mt 1,23 i greckie παρθένος w miejscu hebrajskiego alma."
+    ],
+    [
+     [
+      "section",
+      "Mt 8,34 → w. 1–5"
+     ],
+     "Mt",
+     8,
+     28,
+     8,
+     34,
+     "Mt 8,34",
+     "kontrast",
+     "Całe miasto wyszło naprzeciw Jezusowi i prosiło, żeby odszedł z ich granic — jedyne poza 25,1 wystąpienie rzeczownika ὑπάντησις u Mateusza. Wyjście naprzeciw kończy się tam prośbą o odejście."
+    ],
+    [
+     [
+      "section",
+      "Mt 22,1–14 → w. 1–5"
+     ],
+     "Mt",
+     22,
+     1,
+     22,
+     14,
+     "Mt 22,1–14",
+     "paralela",
+     "Przypowieść o uczcie królewskiej: tam wezwani nie przychodzą, a jeden wchodzi bez stroju weselnego i zostaje wyrzucony. Dwa opowiadania o godach, w których ktoś zostaje na dworze, i oba kończą się zdaniem o niewielu."
+    ],
+    [
+     [
+      "section",
+      "Mt 7,13–14 → w. 1–5"
+     ],
+     "Mt",
+     7,
+     13,
+     7,
+     14,
+     "Mt 7,13–14",
+     "paralela",
+     "Dwie bramy i dwie drogi — pierwszy z Mateuszowych podziałów dwójkowych, w których wynik jest opisany, a nie wyjaśniony."
+    ],
+    [
+     [
+      "section",
+      "Mt 7,24–27 → w. 1–5"
+     ],
+     "Mt",
+     7,
+     24,
+     7,
+     27,
+     "Mt 7,24–27",
+     "paralela",
+     "Mąż rozsądny na skale i mąż głupi na piasku — jedyne poza tą przypowieścią miejsce, w którym Mateusz stawia obok siebie φρόνιμος i μωρός, i zakończenie tej samej mowy, z której pochodzi „Panie, panie\"."
+    ],
+    [
+     [
+      "section",
+      "Mt 5,22 → w. 1–5"
+     ],
+     "Mt",
+     5,
+     22,
+     5,
+     22,
+     "Mt 5,22",
+     "kontrast",
+     "Kto powie swojemu bratu „głupcze\", podlega karze ognia — zakaz użycia tego samego przymiotnika, którym nazwane są pięć panien. Napięcie zapisano przy motywie; zakaz dotyczy obelgi wobec brata."
+    ],
+    [
+     [
+      "section",
+      "Mt 23,17 → w. 1–5"
+     ],
+     "Mt",
+     23,
+     16,
+     23,
+     17,
+     "Mt 23,17",
+     "paralela",
+     "Głupi i ślepi — drugie miejsce, w którym Jezus u Mateusza używa tego przymiotnika, i jedyne, w którym jest on wołaczem skierowanym do ludzi."
+    ],
+    [
+     [
+      "section",
+      "Mt 24,45–47 → w. 1–5"
+     ],
+     "Mt",
+     24,
+     45,
+     24,
+     47,
+     "Mt 24,45–47",
+     "paralela",
+     "Wierny i rozsądny sługa postawiony nad służbą domową — przypowieść poprzednia, z tym samym przymiotnikiem φρόνιμος i z tym samym czasownikiem καθίστημι, który wróci w pochwale sług z talentami."
+    ],
+    [
+     [
+      "section",
+      "Wj 27,20–21 → w. 1–5"
+     ],
+     "Wj",
+     27,
+     20,
+     27,
+     21,
+     "Wj 27,20–21",
+     "tlo",
+     "Oliwa czysta, wybita z oliwek, ma podtrzymywać światło w przybytku nieustannie — pierwsze i podstawowe użycie oliwy w Pismach, i jedyne, o którym mówi ta przypowieść."
+    ],
+    [
+     [
+      "section",
+      "Mt 13,48 → w. 1–5"
+     ],
+     "Mt",
+     13,
+     47,
+     13,
+     48,
+     "Mt 13,48",
+     "paralela",
+     "Dobre ryby zbiera się do naczyń — jedyne poza 25,4 wystąpienie rzeczownika ἀγγεῖον u Mateusza, również w przypowieści o podziale."
+    ],
+    [
+     [
+      "section",
+      "Mt 24,48–51 → w. 1–5"
+     ],
+     "Mt",
+     24,
+     48,
+     24,
+     51,
+     "Mt 24,48–51",
+     "paralela",
+     "Zły sługa mówi w swoim sercu: zwleka mój pan — jedyne poza 25,5 wystąpienie czasownika χρονίζω u Mateusza. Opóźnienie jest w obu przypowieściach założeniem, nie zarzutem."
+    ],
+    [
+     [
+      "section",
+      "Mt 8,24 → w. 1–5"
+     ],
+     "Mt",
+     8,
+     23,
+     8,
+     24,
+     "Mt 8,24",
+     "tlo",
+     "Jezus spał, gdy łodzią miotała burza — pierwsze z siedmiu wystąpień czasownika καθεύδω u Mateusza i dowód, że sen nie jest u niego sam w sobie naganny."
+    ],
+    [
+     [
+      "section",
+      "Mt 13,25 → w. 1–5"
+     ],
+     "Mt",
+     13,
+     24,
+     13,
+     25,
+     "Mt 13,25",
+     "tlo",
+     "Gdy ludzie spali, przyszedł nieprzyjaciel i nasiał chwastu — sen jako okoliczność, w której dzieje się rzecz zła, lecz nie jako wina śpiących."
+    ],
+    [
+     [
+      "section",
+      "Mk 13,33–37 → w. 1–5"
+     ],
+     "Mk",
+     13,
+     33,
+     13,
+     37,
+     "Mk 13,33–37",
+     "paralela",
+     "Marek kończy mowę porównaniem o odźwiernym i wylicza cztery straże nocy; przypowieści o dziesięciu pannach nie ma u niego ani u Łukasza."
+    ],
+    [
+     [
+      "section",
+      "Łk 12,35–38 → w. 1–5"
+     ],
+     "Łk",
+     12,
+     35,
+     12,
+     38,
+     "Łk 12,35–38",
+     "paralela",
+     "Niech będą przepasane wasze biodra i zapalone lampy, a wy jak ludzie czekający na pana, który wraca z godów. Najbliższy Łukaszowy odpowiednik obrazu, lecz bez panien, bez oliwy i bez drzwi zamkniętych."
+    ],
+    [
+     [
+      "section",
+      "Mt 24,42–44 → w. 6–13"
+     ],
+     "Mt",
+     24,
+     42,
+     24,
+     44,
+     "Mt 24,42–44",
+     "paralela",
+     "Pierwszy nakaz czuwania wraz z porównaniem o gospodarzu, który nie wie, o której straży przychodzi złodziej. Północ z 25,6 jest jedną z tych straży."
+    ],
+    [
+     [
+      "section",
+      "1 Tes 4,16–17 → w. 6–13"
+     ],
+     "1 Tes",
+     4,
+     16,
+     4,
+     17,
+     "1 Tes 4,16–17",
+     "rozwiniecie",
+     "Na dźwięk trąby Bożej umarli w Chrystusie powstaną, a my będziemy porwani na spotkanie Pana w powietrzu — jedyne poza Mt 25,6 wystąpienie rzeczownika ἀπάντησις w Nowym Testamencie."
+    ],
+    [
+     [
+      "section",
+      "Mt 12,18–21 → w. 6–13"
+     ],
+     "Mt",
+     12,
+     18,
+     12,
+     21,
+     "Mt 12,18–21",
+     "kontrast",
+     "Nie będzie się sprzeczał ani krzyczał, i nikt nie usłyszy jego głosu na ulicach — najdłuższe przytoczenie tej Ewangelii i jedyne poza 25,6 miejsce z tym rdzeniem. Jeden rdzeń opisuje milczenie przy przyjściu pierwszym i krzyk przy drugim."
+    ],
+    [
+     [
+      "section",
+      "Prz 13,9 → w. 6–13"
+     ],
+     "Prz",
+     13,
+     9,
+     13,
+     9,
+     "Prz 13,9",
+     "tlo",
+     "Światło sprawiedliwych świeci, a lampa bezbożnych gaśnie — pole wyobrażeń, z którego pochodzi zdanie „nasze lampy gasną\"."
+    ],
+    [
+     [
+      "section",
+      "Hi 18,5–6 → w. 6–13"
+     ],
+     "Hi",
+     18,
+     5,
+     18,
+     6,
+     "Hi 18,5–6",
+     "tlo",
+     "Zgaśnie światło bezbożnego i lampa nad nim przygaśnie — drugie miejsce tego samego obrazu w literaturze mądrościowej."
+    ],
+    [
+     [
+      "section",
+      "Mt 6,6 → w. 6–13"
+     ],
+     "Mt",
+     6,
+     5,
+     6,
+     6,
+     "Mt 6,6",
+     "kontrast",
+     "Wejdź do swojej izby, zamknij drzwi i módl się do Ojca w ukryciu — pierwsze z trzech wystąpień czasownika κλείω u Mateusza, i zamknięcie dobre."
+    ],
+    [
+     [
+      "section",
+      "Mt 23,13 → w. 6–13"
+     ],
+     "Mt",
+     23,
+     13,
+     23,
+     13,
+     "Mt 23,13",
+     "kontrast",
+     "Zamykacie królestwo niebios przed ludźmi: sami nie wchodzicie i wchodzącym nie pozwalacie — drugie zamknięcie, zrobione przez ludzi, i w tej księdze najcięższy zarzut wobec uczonych."
+    ],
+    [
+     [
+      "section",
+      "Mt 27,60 → w. 6–13"
+     ],
+     "Mt",
+     27,
+     59,
+     27,
+     60,
+     "Mt 27,60",
+     "tlo",
+     "Zatoczył wielki kamień na drzwi grobu — ostatnie z czterech wystąpień rzeczownika θύρα u Mateusza."
+    ],
+    [
+     [
+      "section",
+      "Mt 7,21–23 → w. 6–13"
+     ],
+     "Mt",
+     7,
+     21,
+     7,
+     23,
+     "Mt 7,21–23",
+     "paralela",
+     "Nie każdy, kto mi mówi „Panie, panie\", wejdzie do królestwa niebios — i wtedy oświadczę im: nigdy was nie poznałem. Jedyne poza 25,11 miejsca z podwójnym wołaczem κύριε κύριε u Mateusza i klamra spinająca pierwszą mowę tej księgi z ostatnią."
+    ],
+    [
+     [
+      "section",
+      "Mt 7,7–8 → w. 6–13"
+     ],
+     "Mt",
+     7,
+     7,
+     7,
+     8,
+     "Mt 7,7–8",
+     "kontrast",
+     "Kołaczcie, a będzie wam otworzone — obietnica z tej samej mowy i ten sam czasownik, którym panny na dworze proszą o otwarcie."
+    ],
+    [
+     [
+      "section",
+      "Łk 13,25–27 → w. 6–13"
+     ],
+     "Łk",
+     13,
+     25,
+     13,
+     27,
+     "Łk 13,25–27",
+     "paralela",
+     "Gdy gospodarz wstanie i zamknie drzwi, zaczniecie stać na dworze i kołatać, mówiąc: Panie, otwórz nam — a on odpowie: nie wiem, skąd jesteście. Łukaszowy odpowiednik tych dwóch wierszy, umieszczony w innym miejscu i bez panien."
+    ],
+    [
+     [
+      "section",
+      "Mt 24,36 → w. 6–13"
+     ],
+     "Mt",
+     24,
+     36,
+     24,
+     36,
+     "Mt 24,36",
+     "paralela",
+     "O owym dniu i godzinie nie wie nikt — pierwsze z trzech miejsc tej mowy, w których dzień i godzina stoją razem."
+    ],
+    [
+     [
+      "section",
+      "Mt 26,36–46 → w. 6–13"
+     ],
+     "Mt",
+     26,
+     36,
+     26,
+     46,
+     "Mt 26,36–46",
+     "rozwiniecie",
+     "Czuwajcie ze mną; nie mogliście jednej godziny czuwać. Trzy z sześciu wystąpień czasownika γρηγορέω u Mateusza i scena, w której nakaz powtórzony dwa razy w tej mowie zostaje złamany."
+    ],
+    [
+     [
+      "section",
+      "Mt 21,33 → w. 14–18"
+     ],
+     "Mt",
+     21,
+     33,
+     21,
+     34,
+     "Mt 21,33",
+     "paralela",
+     "Gospodarz zasadził winnicę, wykopał w niej tłocznię, oddał ją w dzierżawę i odjechał — ten sam czasownik odjazdu i ten sam czasownik kopania, które w 25,14.18 opisują zawiązkę i winę."
+    ],
+    [
+     [
+      "section",
+      "Łk 19,11–27 → w. 14–18"
+     ],
+     "Łk",
+     19,
+     11,
+     19,
+     27,
+     "Łk 19,11–27",
+     "paralela",
+     "Łukaszowa przypowieść o minach: dziesięciu sług, równe sumy, poselstwo obywateli przeciw królowi i powrót z wytraceniem przeciwników. Pytanie, czy to ta sama przypowieść w dwóch postaciach, pozostaje otwarte."
+    ],
+    [
+     [
+      "section",
+      "Mt 19,21 → w. 14–18"
+     ],
+     "Mt",
+     19,
+     21,
+     19,
+     22,
+     "Mt 19,21",
+     "paralela",
+     "Sprzedaj, co posiadasz, i rozdaj ubogim — pierwsze z trzech wystąpień imiesłowu τὰ ὑπάρχοντα u Mateusza."
+    ],
+    [
+     [
+      "section",
+      "Mt 18,23–25 → w. 14–18"
+     ],
+     "Mt",
+     18,
+     23,
+     18,
+     25,
+     "Mt 18,23–25",
+     "paralela",
+     "Król, który chciał rozliczyć się ze swoimi sługami, i dług dziesięciu tysięcy talentów — jedyne poza 25,19 wystąpienie zwrotu συναίρω λόγον u Mateusza i jedyne poza tą przypowieścią użycie talentu jako jednostki."
+    ],
+    [
+     [
+      "section",
+      "Mt 13,44 → w. 14–18"
+     ],
+     "Mt",
+     13,
+     44,
+     13,
+     44,
+     "Mt 13,44",
+     "kontrast",
+     "Człowiek znalazł skarb ukryty w polu, ukrył go i z radości poszedł sprzedać wszystko, co ma. Ta sama czynność i ta sama ziemia co w 25,18, a pobudka przeciwna: tam radość, tutaj strach."
+    ],
+    [
+     [
+      "section",
+      "Mt 26,15 → w. 14–18"
+     ],
+     "Mt",
+     26,
+     14,
+     26,
+     16,
+     "Mt 26,15",
+     "tlo",
+     "Trzydzieści srebrników obiecanych Judaszowi — jedno z pięciu miejsc, w których rzeczownik ἀργύριον oznacza u Mateusza zapłatę za wydanie. Ten sam wyraz w 25,18 oznacza powierzenie."
+    ],
+    [
+     [
+      "section",
+      "Mt 10,9 → w. 14–18"
+     ],
+     "Mt",
+     10,
+     9,
+     10,
+     10,
+     "Mt 10,9",
+     "tlo",
+     "Nie bierzcie złota ani srebra, ani miedzi w swoje pasy — jedyne wystąpienie rzeczownika ἀργύριον u Mateusza poza tą przypowieścią i poza opowiadaniem o wydaniu."
+    ],
+    [
+     [
+      "section",
+      "Mt 24,37 → w. 14–18"
+     ],
+     "Mt",
+     24,
+     37,
+     24,
+     39,
+     "Mt 24,37",
+     "paralela",
+     "Jak bowiem dni Noego, tak będzie przyjście Syna Człowieka — zdanie zbudowane tym samym ὥσπερ γάρ, które w 25,14 zostaje bez domknięcia."
+    ],
+    [
+     [
+      "section",
+      "Mt 11,20–23 → w. 14–18"
+     ],
+     "Mt",
+     11,
+     20,
+     11,
+     23,
+     "Mt 11,20–23",
+     "tlo",
+     "Miasta, w których dokonało się najwięcej czynów mocy — typowe u Mateusza użycie rzeczownika δύναμις, od którego 25,15 odbiega, bo znaczy tam zdolność."
+    ],
+    [
+     [
+      "section",
+      "Mt 18,23–35 → w. 19–23"
+     ],
+     "Mt",
+     18,
+     23,
+     18,
+     35,
+     "Mt 18,23–35",
+     "paralela",
+     "Przypowieść o nielitościwym słudze: ten sam obrachunek, ten sam wołacz „zły sługo\" i ten sam talent jako jednostka. W obu przypowieściach rachunek odsłania rzecz, której sługa nie brał pod uwagę."
+    ],
+    [
+     [
+      "section",
+      "Mt 19,16–17 → w. 19–23"
+     ],
+     "Mt",
+     19,
+     16,
+     19,
+     17,
+     "Mt 19,16–17",
+     "kontrast",
+     "Dlaczego pytasz mnie o dobro? Jeden jest dobry. Jezus odrzuca ten przymiotnik wobec siebie, a w 25,21.23 pada on w wołaczu wobec sługi — jedyny raz w tej księdze."
+    ],
+    [
+     [
+      "section",
+      "Mt 2,10 → w. 19–23"
+     ],
+     "Mt",
+     2,
+     9,
+     2,
+     10,
+     "Mt 2,10",
+     "tlo",
+     "Ujrzawszy gwiazdę, uradowali się radością bardzo wielką — pierwsze z sześciu wystąpień rzeczownika χαρά u Mateusza."
+    ],
+    [
+     [
+      "section",
+      "Mt 28,8 → w. 19–23"
+     ],
+     "Mt",
+     28,
+     8,
+     28,
+     8,
+     "Mt 28,8",
+     "paralela",
+     "Odeszły od grobu ze strachem i radością wielką — ostatnie wystąpienie rzeczownika χαρά w tej księdze."
+    ],
+    [
+     [
+      "section",
+      "Mt 7,21 → w. 19–23"
+     ],
+     "Mt",
+     7,
+     21,
+     7,
+     21,
+     "Mt 7,21",
+     "paralela",
+     "Nie każdy wejdzie do królestwa niebios, lecz ten, kto czyni wolę Ojca — ten sam czasownik wejścia, którym kończą się obie przypowieści tej perykopy."
+    ],
+    [
+     [
+      "section",
+      "Prz 6,6–11 → w. 24–30"
+     ],
+     "Prz",
+     6,
+     6,
+     6,
+     11,
+     "Prz 6,6–11",
+     "tlo",
+     "Idź do mrówki, gnuśny, przypatrz się jej drogom — stała postać ksiąg mądrościowych, od której pochodzi przymiotnik ὀκνηρός z wiersza dwudziestego szóstego."
+    ],
+    [
+     [
+      "section",
+      "Prz 26,13–16 → w. 24–30"
+     ],
+     "Prz",
+     26,
+     13,
+     26,
+     16,
+     "Prz 26,13–16",
+     "tlo",
+     "Gnuśny mówi: lew na drodze — obraz człowieka, który bezczynność tłumaczy niebezpieczeństwem, i najbliższa paralela mowy trzeciego sługi."
+    ],
+    [
+     [
+      "section",
+      "Mt 18,32 → w. 24–30"
+     ],
+     "Mt",
+     18,
+     32,
+     18,
+     34,
+     "Mt 18,32",
+     "paralela",
+     "Zły sługo, cały ten dług ci darowałem — jedyne poza 25,26 wystąpienie wołacza πονηρὲ δοῦλε u Mateusza."
+    ],
+    [
+     [
+      "section",
+      "Mt 14,28–31 → w. 24–30"
+     ],
+     "Mt",
+     14,
+     28,
+     14,
+     31,
+     "Mt 14,28–31",
+     "paralela",
+     "Piotr, widząc wiatr, ulągł się i zaczął tonąć — jedyne poza 25,25 miejsce u Mateusza, w którym strach jest przyczyną uczynku chybionego."
+    ],
+    [
+     [
+      "section",
+      "Mt 21,12 → w. 24–30"
+     ],
+     "Mt",
+     21,
+     12,
+     21,
+     13,
+     "Mt 21,12",
+     "kontrast",
+     "Przewrócił stoły wekslarzy — rzeczownik τράπεζα w jedynym miejscu tej księgi, w którym stoły finansowe są oceniane, i ocena jest przeciwna radzie pana z 25,27."
+    ],
+    [
+     [
+      "section",
+      "Wj 22,24 → w. 24–30"
+     ],
+     "Wj",
+     22,
+     24,
+     22,
+     26,
+     "Wj 22,24",
+     "tlo",
+     "Jeśli pożyczysz pieniędzy ubogiemu z mojego ludu, nie będziesz mu narzucał lichwy — pierwszy z trzech zakazów pobierania odsetek od rodaka."
+    ],
+    [
+     [
+      "section",
+      "Kpł 25,35–37 → w. 24–30"
+     ],
+     "Kpł",
+     25,
+     35,
+     25,
+     37,
+     "Kpł 25,35–37",
+     "tlo",
+     "Nie weźmiesz od brata odsetek ani lichwy, bój się Boga — drugi z zakazów i najmocniejszy w uzasadnieniu."
+    ],
+    [
+     [
+      "section",
+      "Pwt 23,20–21 → w. 24–30"
+     ],
+     "Pwt",
+     23,
+     20,
+     23,
+     21,
+     "Pwt 23,20–21",
+     "tlo",
+     "Od obcego możesz brać odsetki, od brata nie — zakaz w postaci rozróżniającej, która tłumaczy istnienie bankierów przyjmujących depozyty."
+    ],
+    [
+     [
+      "section",
+      "Mt 13,12 → w. 24–30"
+     ],
+     "Mt",
+     13,
+     10,
+     13,
+     12,
+     "Mt 13,12",
+     "paralela",
+     "Kto ma, temu będzie dane i będzie miał w nadmiarze; a kto nie ma, temu zabiorą i to, co ma — jedyne poza 25,29 wystąpienie tego zdania u Mateusza, tam jako wyjaśnienie, dlaczego mówi przypowieściami."
+    ],
+    [
+     [
+      "section",
+      "Mk 4,25 → w. 24–30"
+     ],
+     "Mk",
+     4,
+     24,
+     4,
+     25,
+     "Mk 4,25",
+     "paralela",
+     "Markowa postać tego samego zdania, umieszczona po przypowieści o siewcy; zdanie to należy do najlepiej poświadczonych w tradycji synoptycznej."
+    ],
+    [
+     [
+      "section",
+      "Łk 8,18; 19,26 → w. 24–30"
+     ],
+     "Łk",
+     8,
+     18,
+     8,
+     18,
+     "Łk 8,18; 19,26",
+     "paralela",
+     "Dwie Łukaszowe postacie tego samego zdania: raz po przypowieści o siewcy, raz na końcu przypowieści o minach — czyli w obu miejscach, w których ma je Mateusz."
+    ],
+    [
+     [
+      "section",
+      "Mt 8,11–12 → w. 24–30"
+     ],
+     "Mt",
+     8,
+     11,
+     8,
+     12,
+     "Mt 8,11–12",
+     "paralela",
+     "Synowie królestwa będą wyrzuceni na zewnątrz, w ciemność — pierwsze z trzech wystąpień zwrotu „ciemność zewnętrzna\" u Mateusza i pierwsze z sześciu wystąpień refrenu."
+    ],
+    [
+     [
+      "section",
+      "Mt 22,13 → w. 24–30"
+     ],
+     "Mt",
+     22,
+     13,
+     22,
+     13,
+     "Mt 22,13",
+     "paralela",
+     "Wyrzućcie go w ciemność zewnętrzną — drugie z trzech wystąpień tego zwrotu, również o człowieku, który był wewnątrz, a nie miał tego, co trzeba."
+    ],
+    [
+     [
+      "section",
+      "Mt 25,31–46 → w. 24–30"
+     ],
+     "Mt",
+     25,
+     31,
+     25,
+     46,
+     "Mt 25,31–46",
+     "rozwiniecie",
+     "Opis sądu, który następuje zaraz po tej perykopie i kończy mowę. Nie jest już przypowieścią i nie kończy się refrenem o płaczu, lecz zdaniem o karze wiecznej i życiu wiecznym."
+    ],
+    [
+     [
+      "section",
+      "Ez 34,5–6 → w. 24–30"
+     ],
+     "Ez",
+     34,
+     5,
+     34,
+     6,
+     "Ez 34,5–6",
+     "tlo",
+     "Owce rozproszyły się bez pasterza — miejsce, w którym czasownik διασκορπίζω opisuje w greckim brzmieniu Pism rozproszenie stada."
+    ]
+   ],
+   "patristic": [
+    [
+     "w. 1–5",
+     "św. Augustyn",
+     "Sermones",
+     "Serm. 93 (de decem virginibus)",
+     "Augustyn czyta dziesięć panien jako cały Kościół i podaje odczytanie, które przeszło do całej tradycji łacińskiej: pięć zmysłów powściąganych albo rozpuszczonych, stąd liczba pięć. Rzecz ta nie wynika z tekstu i warto to zapisać wprost. Trafniejsza jest jego uwaga o oliwie: pyta, czym jest to, czego nie można pożyczyć, i odpowiada, że chwałą własną żyć się nie da — oliwą jest to, czego się nie bierze od ludzi. Przy śnie wszystkich panien zauważa, że sen jest śmiercią, w której wszyscy zasypiają, a krzyk o północy — zmartwychwstaniem; odczytanie to jest w tradycji łacińskiej jednym z głównych. Locus wymaga sprawdzenia."
+    ],
+    [
+     "w. 1–5",
+     "św. Grzegorz Wielki",
+     "Homiliae in Evangelia",
+     "Hom. 12 (ad Mt 25,1–13)",
+     "Grzegorz czyta pięć panien rozsądnych i pięć głupich przez różnicę między czynem i pobudką: lampy mają wszystkie, czyli uczynki widoczne są u obu grup, a oliwa jest tym, czego nie widać — chwałą szukaną u Boga, nie u ludzi. Przy odmowie podkreśla, że nie jest ona nieuczynnością, lecz orzeczeniem o niemożliwości. Przy zamkniętych drzwiach zatrzymuje się nad tym, że panny nie zostały odprawione za zło, lecz za brak, i wyprowadza z tego naukę o rzeczach, których nie da się nadrobić. Locus wymaga sprawdzenia."
+    ],
+    [
+     "w. 6–13",
+     "św. Jan Chryzostom",
+     "Homiliae in Matthaeum",
+     "Hom. in Mt. 78",
+     "Chryzostom nie czyta oliwy przez zmysły ani przez chwałę, lecz przez jałmużnę: panny głupie zachowały dziewictwo i nie miały miłosierdzia, a dziewictwo bez miłosierdzia nie wprowadza na gody. Odczytanie to jest u niego stałe i wiąże tę przypowieść z opisem sądu, który stoi dwadzieścia wierszy dalej. Przy odmowie zauważa, że pokazuje ona, jak dalece każdy odpowiada za siebie, i że nikt nie zostanie zbawiony cudzą cnotą. Przy zdaniu „nie znam was\" podkreśla, że nie jest to niewiedza, lecz odrzucenie, i zestawia je z zakończeniem Kazania na Górze. Locus wymaga sprawdzenia."
+    ],
+    [
+     "w. 6–13",
+     "św. Hieronim",
+     "Commentariorum in Matthaeum libri IV",
+     "ks. IV (ad Mt 25,1–13)",
+     "Hieronim objaśnia obrzęd weselny praktycznie i zauważa, że panny nie są pannami młodymi, lecz towarzyszkami orszaku — co w dziejach wykładni jest uwagą rzadką i trafną. Przy oliwie odrzuca domysły i mówi, że chodzi o uczynki, bez których sama nazwa nie wystarcza. Przy zamknięciu drzwi zwraca uwagę na porę: po nocy nie ma już miejsca na zakupy, więc rada rozsądnych jest wyrzutem, nie wskazówką. Locus wymaga sprawdzenia."
+    ],
+    [
+     "w. 6–13",
+     "św. Hilary z Poitiers",
+     "Commentarius in Matthaeum",
+     "rozdz. 27",
+     "Hilary odnosi dziesięć panien do całości wierzących z obu ludów i czyta lampy jako światło wyznania, a oliwę jako owoc dobrych czynów. Jego uwaga osobna dotyczy krzyku o północy: zauważa, że nie podano, kto krzyczy, i nie dopisuje mówiącego. Przy drzwiach zamkniętych mówi, że czas pokuty kończy się z nadejściem, a nie z wyrokiem. Numeracja rozdziałów jego komentarza nie pokrywa się z rozdziałami Ewangelii; locus wymaga sprawdzenia."
+    ],
+    [
+     "w. 14–18",
+     "Orygenes",
+     "Commentarium in Matthaeum",
+     "Series veteris interpretationis (ad Mt 25,14–30)",
+     "Orygenes czyta talenty jako różne miary daru i zatrzymuje się nad zwrotem „wedle własnej możności\": nikomu nie dano więcej, niż może unieść, i dlatego nikt nie może zasłonić się nadmiarem. Przy słudze, który zakopał, zwraca uwagę na to, że oddał całość i że właśnie całość jest zarzutem — powierzone miało być użyte, nie przechowane. Przy srebrze ukrytym w ziemi podaje odczytanie, w którym ziemia jest troską o rzeczy ziemskie; odczytanie to nie wynika z tekstu, choć jest w tradycji trwałe. Materiał do tego rozdziału zachował się tylko w łacińskiej wersji szeregu i jego przypisanie wymaga ostrożności."
+    ],
+    [
+     "w. 19–23",
+     "św. Grzegorz Wielki",
+     "Homiliae in Evangelia",
+     "Hom. 9 (ad Mt 25,14–30)",
+     "Grzegorz czyta przypowieść jako naukę o różnorodności darów i o tym, że każdy odpowiada za swój, nie za cudzy. Jego sformułowanie o nagrodzie jest najtrafniejsze w całej katenie: ten, kto dobrze zarządzał małym, otrzymuje nie spoczynek, lecz więcej — bo w porządku łaski nagrodą jest większa służba. Przy wejściu do radości pana zauważa, że radość nie należy do sługi i że właśnie dlatego jest nagrodą, a nie zapłatą. Locus wymaga sprawdzenia."
+    ],
+    [
+     "w. 24–30",
+     "św. Tomasz z Akwinu",
+     "Super Evangelium S. Matthaei lectura",
+     "cap. XXV lect. 2",
+     "Tomasz rozbiera zarzut trzeciego sługi i stawia rozróżnienie, które jest w tym miejscu rozstrzygające: pan odpowiada z przesłanki sługi, nie potwierdza jej. Z tego wyprowadza regułę, że nie wolno z tego wiersza wnosić o Bogu, lecz wolno o człowieku, który Boga uważa za twardego. Przy zwrocie „wedle własnej możności\" opiera na nim naukę o różnej mierze łaski i o tym, że nikomu nie brakuje potrzebnego. Przy karze zauważa, że grzech trzeciego sługi jest grzechem zaniechania, i że właśnie dlatego przypowieść ta jest w nauce o grzechach zaniedbania miejscem podstawowym. Locus wymaga sprawdzenia."
+    ],
+    [
+     "w. 24–30",
+     "św. Chromacjusz z Akwilei",
+     "Tractatus in Matthaeum",
+     "traktat o talentach",
+     "Chromacjusz czyta talenty jako dary słowa i nauczania powierzone pasterzom i wyprowadza z przypowieści zobowiązanie do przekazywania, nie do przechowywania. Jego uwaga osobna dotyczy strachu: zauważa, że sługa nie kłamie, mówiąc, że się bał, i że strach wobec pana jest w tej przypowieści przedstawiony jako zły doradca, a nie jako cnota. Przypisanie i numeracja traktatów wymagają sprawdzenia; zachowany zbiór jest niepełny."
+    ]
+   ],
+   "textual": [
+    [
+     1,
+     "ἐξῆλθον εἰς ὑπάντησιν τοῦ νυμφίου",
+     "dopisana panna młoda i dwa wyrazy na spotkanie",
+     "Kodeks D, kodeks Θ, pierwsza rodzina i kilka minuskuł wraz z całą starą łaciną, Wulgatą, wersjami syryjskimi i przekładem środkowoegipskim mają τοῦ νυμφίου καὶ τῆς νύμφης (pana młodego i panny młodej); kodeks C ma τῷ νυμφίῳ w datywie. Przyjęte brzmienie bez panny młodej mają Sinaiticus, Vaticanus, kodeksy L, Washingtonianus, Z, 0249, trzynasta rodzina, minuskuła 33 i tekst większościowy. Osobno kodeksy D, L, Washingtonianus, Θ, trzynasta rodzina i minuskuła 33 mają ἀπάντησιν zamiast przyjętego ὑπάντησιν, a Sinaiticus, kodeks C i inne dopisują zaimek przy lampach.",
+     "Jest to najważniejszy wariant tej przypowieści i jedyny, który zmienia obraz. W przyjętym brzmieniu panna młoda nie występuje ani razu i panny wychodzą naprzeciw samemu panu młodemu — co w obrzędzie weselnym odpowiada wprowadzaniu go do domu panny młodej. Z dopisaną panną młodą obraz staje się inny: orszak wychodzi naprzeciw obojgu, czyli naprzeciw parze wracającej do domu pana młodego.\n\nKierunek zmiany jest jednoznaczny. Dopisanie jest uzupełnieniem obrazu, bo wesele bez panny młodej wydaje się niepełne; usunięcie byłoby niewytłumaczalne. Warto jednak zapisać, że brzmienie dłuższe ma Wulgata — obviam sponso et sponsae — czyli cały Zachód łaciński czytał tę przypowieść z panną młodą, co w wykładni alegorycznej miało następstwa: gdzie panna młoda jest, panny nie mogą być Kościołem jako oblubienicą, bo oblubienica już w obrazie stoi.\n\nRóżnica między ὑπάντησις i ἀπάντησις jest przy tym nieznaczna i oba wyrazy znaczą wyjście naprzeciw; drugi z nich stoi w przyjętym brzmieniu kilka wierszy dalej (25,6). Rozbieżność świadków jest tu najpewniej wynikiem uzgadniania obu wierszy."
+    ],
+    [
+     3,
+     "αἱ γὰρ μωραὶ λαβοῦσαι τὰς λαμπάδας αὐτῶν",
+     "zaimek przy lampach i przeniesione naczynia",
+     "Sinaiticus, kodeks L, kodeks Θ i minuskuła 700 wraz z łaciną opuszczają zaimek przy lampach; kodeks Z i pierwsza rodzina mają ἑαυτῶν (swoich); przyjęte αὐτῶν mają Vaticanus, kodeksy C, D, Washingtonianus, 0249, trzynasta rodzina i tekst większościowy. Osobno kodeks D i minuskuła 1424 dopisują w tym wierszu zwrot z wiersza następnego — ἐν τοῖς ἀγγείοις αὐτῶν (w swoich naczyniach).",
+     "Pierwsza rozbieżność jest czysto formalna, lecz warto zauważyć, że w tej przypowieści zaimki przy lampach i naczyniach rozchodzą się w rękopisach pięć razy. Wynika to z budowy opowiadania: ta sama rzecz jest wymieniana wielokrotnie i kopista musi za każdym razem rozstrzygnąć, czyja jest.\n\nDrugi wariant jest ciekawszy, bo przenosi naczynia do zdania o pannach głupich — czyli robi z nich osoby, które naczynia miały, lecz oliwy w nich nie miały. Zmiana jest niewielka, a jej skutek znaczny: w brzmieniu przyjętym panny głupie nie mają w ogóle zapasu, a w wariancie mają puste naczynia. Świadectwo jest wąskie i zachodnie, i warianty tego rodzaju są u kodeksu D częste, lecz jako odczytanie jest to wariant myślący."
+    ],
+    [
+     9,
+     "μήποτε οὐ μὴ ἀρκέσῃ ἡμῖν καὶ ὑμῖν",
+     "podwójne przeczenie zamienione na pojedyncze",
+     "Sinaiticus, kodeks A, kodeks L, kodeks Z, kodeks Θ, 0249 w części dającej się odczytać, trzynasta rodzina oraz minuskuły 33, 565, 579, 700, 1241 i 1424 wraz z lekcjonarzami mają οὐκ zamiast przyjętego οὐ μή; przyjęte brzmienie z podwójnym przeczeniem mają Vaticanus, kodeksy C, D, K, Washingtonianus, Δ, 0249, pierwsza rodzina i minuskuła 892 wraz z częścią tekstu większościowego.",
+     "Różnica dotyczy siły zdania i jest dla jego wykładni istotna. Przyjęte μήποτε οὐ μὴ ἀρκέσῃ łączy partykułę obawy z podwójnym przeczeniem wzmocnionym i jest wyrażeniem niemożliwości tak mocnym, że grecka składnia niewiele mocniejszych ma: z pewnością nie wystarczy. Wariant z pojedynczym οὐκ osłabia to do „chyba nie wystarczy\".\n\nKierunek zmiany jest zrozumiały: nawarstwienie trzech przeczeń jest szorstkie i kopista je upraszcza. Dla odczytania odmowy panien rozsądnych różnica waży jednak dużo. W brzmieniu przyjętym jest to orzeczenie o niemożliwości, nie wymówka — i tylko w tym brzmieniu odmowa nie jest odmową z nieuczynności."
+    ],
+    [
+     13,
+     "γρηγορεῖτε οὖν, ὅτι οὐκ οἴδατε τὴν ἡμέραν οὐδὲ τὴν ὥραν",
+     "dopisane zakończenie z poprzedniej perykopy",
+     "Kodeks C w trzeciej korekcie, kodeks H, trzynasta rodzina oraz minuskuły 579, 700 i 1424 w korekcie wraz z tekstem większościowym i częścią rękopisów Wulgaty dopisują na końcu wiersza: ἐν ᾗ ὁ υἱὸς τοῦ ἀνθρώπου ἔρχεται (w której Syn Człowieka przychodzi). Przyjęte brzmienie bez dopisku mają wszyscy główni świadkowie.",
+     "Dopisek jest przeniesieniem z wiersza czterdziestego czwartego poprzedniego rozdziału, gdzie zdanie to stoi w podobnym nakazie. Jego wtórność jest pewna, bo świadectwo jest późne i rodzinne.\n\nWarto go jednak zapisać, bo jest świadectwem czytania. Kopiści odczuwali oba nakazy czuwania jako jeden i uzupełniali je wzajemnie — czyli widzieli w rozdziale dwudziestym czwartym i dwudziestym piątym jedną mowę, a nie dwa bloki. Takie dopiski są w rękopisach Mateusza częste właśnie tam, gdzie zdania się powtarzają, i mówią więcej o czytelnikach niż o tekście."
+    ],
+    [
+     15,
+     "ἑκάστῳ κατὰ τὴν ἰδίαν δύναμιν, καὶ ἀπεδήμησεν. εὐθέως",
+     "gdzie postawić „zaraz\"",
+     "Sinaiticus w drugiej korekcie oraz kodeksy A, C, D, L, Washingtonianus, trzynasta rodzina i minuskuła 33 wraz z tekstem większościowym, Wulgatą i wersjami syryjskimi mają εὐθέως. πορευθεὶς δέ (zaraz. Poszedłszy zaś) — czyli przysłówek przy odjeździe; kodeks Θ, pierwsza rodzina i minuskuła 700 wraz z częścią starej łaciny mają . εὐθέως δὲ πορευθείς (. Zaraz zaś poszedłszy) — czyli przysłówek przy słudze. Przyjęte brzmienie, w pierwotnym zapisie Sinaiticusa i w Vaticanusie, nie ma w tym miejscu znaku przestankowego wcale, i wydania to zachowują.",
+     "Jest to rzadki przypadek, w którym wariant dotyczy nie wyrazów, lecz interpunkcji, i w którym wydanie krytyczne świadomie nie rozstrzyga. Najstarsze rękopisy znaków przestankowych w tym miejscu nie mają, więc przysłówek może należeć do zdania poprzedniego albo następnego — i obie możliwości były w starożytności odczytywane.\n\nRóżnica jest dla obrazu niemała. Jeśli εὐθέως należy do odjazdu, zdanie mówi: i odjechał zaraz — czyli nacisk pada na nagłość nieobecności pana. Jeśli należy do zdania następnego: zaraz poszedł ten, który wziął pięć talentów — nacisk pada na szybkość sługi, czyli na jego gotowość. Wulgata rozstrzyga pierwszym sposobem: et profectus est statim.\n\nRzecz warto zapisać, bo to drugie w tej mowie miejsce, w którym przysłówek εὐθέως rozstrzyga o czytaniu zdania; pierwszym jest początek poprzedniej perykopy (24,29)."
+    ],
+    [
+     18,
+     "ὤρυξεν γῆν καὶ ἔκρυψεν τὸ ἀργύριον",
+     "przypadek przy ziemi i mocniejszy czasownik ukrycia",
+     "Kodeks A, kodeks C w drugiej korekcie, kodeksy D, Washingtonianus, Θ, obie rodziny i tekst większościowy wraz z łaciną mają ἐν τῇ γῇ (w ziemi) z przyimkiem; pierwszy pisarz kodeksu C i minuskuła 700 mają τὴν γῆν w bierniku z rodzajnikiem; przyjęte γῆν bez rodzajnika mają Sinaiticus, Vaticanus, kodeks L i minuskuła 33. Osobno Washingtonianus, kodeks Θ, obie rodziny i tekst większościowy mają ἀπέκρυψεν (ukrył szczelnie) zamiast przyjętego ἔκρυψεν.",
+     "Pierwsza rozbieżność jest składniowa i jej kierunek jest widoczny: ὤρυξεν γῆν bez rodzajnika i bez przyimka znaczy dosłownie „wykopał ziemię\", czyli opisuje czynność kopania, nie miejsce ukrycia. Kopiści dopisują przyimek, bo zdanie brzmi im niezręcznie, a przy tym w wierszu dwudziestym piątym sam sługa mówi ἐν τῇ γῇ (w ziemi) — czyli wariant uzgadnia oba miejsca.\n\nDruga rozbieżność dotyczy przedrostka. ἀποκρύπτω jest mocniejsze i znaczy ukryć szczelnie, zasłonić; ἔκρυψεν jest zwykłym ukryciem i stoi także w przypowieści o skarbie (13,44). Przyjęte brzmienie zachowuje zatem ten sam czasownik w obu przypowieściach, a wariant go rozdziela — i to jest argument dodatkowy za brzmieniem przyjętym, bo zestawienie obu miejsc należy do Mateuszowego sposobu pisania."
+    ],
+    [
+     22,
+     "προσελθὼν [δὲ] καὶ ὁ τὰ δύο τάλαντα εἶπεν",
+     "spójnik i dopisany imiesłów przy drugim słudze",
+     "Pierwszy pisarz Sinaiticusa, Vaticanus i kilka świadków wraz z przekładem sahidyckim opuszczają spójnik δέ; mają go Sinaiticus w drugiej korekcie oraz kodeksy A, C, D, L, Washingtonianus, Θ, obie rodziny i minuskuła 33 wraz z łaciną. Wydania stawiają go w nawiasie. Osobno Sinaiticus, kodeks D i tekst większościowy wraz z całą łaciną dopisują λαβών (który wziął), czyli uzgadniają zdanie z wierszem dwudziestym.",
+     "Oba warianty dotyczą uzgadniania trzech równoległych zdań o trzech sługach. Mateusz buduje je niejednakowo: pierwszy i trzeci sługa są opisani imiesłowem „który wziął\", drugi — samym wyliczeniem talentów. Kopiści tę nierówność wyrównują, i to jest ich stały odruch przy opowiadaniach trójczłonowych.\n\nPrzyjęte brzmienie zachowuje nierówność, a jej zachowanie jest w tym opowiadaniu znaczące: drugi sługa jest opisany najkrócej i jego rachunek podany najzwięźlej, a pochwała przy nim pada ta sama, słowo w słowo. Skrót przy nim nie jest przeoczeniem, lecz sposobem pokazania, że przy tej samej odpowiedzi ilość nie waży."
+    ],
+    [
+     27,
+     "ἔδει σε οὖν βαλεῖν τὰ ἀργύριά μου τοῖς τραπεζίταις",
+     "liczba przy srebrze i szyk zdania o odebraniu",
+     "Sinaiticus w drugiej korekcie oraz kodeksy A, C, D, L, obie rodziny i minuskuła 33 wraz z częścią przekładów koptyjskich mają τὸ ἀργύριον w liczbie pojedynczej, uzgadniając z wierszem osiemnastym; czytanie to zna Klemens Aleksandryjski. Przyjętą liczbę mnogą τὰ ἀργύριά mają pierwszy pisarz Sinaiticusa, Vaticanus, Washingtonianus i kodeks Θ wraz z minuskułą 700 i wersją harkleńską. Osobno kodeks A, kodeks D, Washingtonianus, obie rodziny i tekst większościowy wraz z łaciną przestawiają wyrazy w zdaniu o odebraniu.",
+     "Liczba mnoga ἀργύρια znaczy w grece pieniądze jako monety, a liczba pojedyncza ἀργύριον — srebro jako kruszec albo sumę. Przyjęta liczba mnoga jest przez to w tym wierszu dokładniejsza: u bankierów składa się monety, nie bryłę srebra. Wariant z liczbą pojedynczą uzgadnia zdanie z wierszem osiemnastym, w którym sługa ukrył τὸ ἀργύριον.\n\nRzecz ta jest drobna, lecz pokazuje coś o samym opowiadaniu: ten sam majątek nazwany jest raz srebrem ukrytym, raz pieniędzmi, które mogły pracować. Mateusz zmienia liczbę wraz ze zmianą przeznaczenia, a kopiści to wyrównują. Świadectwo Klemensa Aleksandryjskiego umieszcza brzmienie krótsze w drugim wieku."
+    ],
+    [
+     29,
+     "τοῦ δὲ μὴ ἔχοντος καὶ ὃ ἔχει ἀρθήσεται ἀπʼ αὐτοῦ",
+     "dopisane „co mu się zdaje, że ma\"",
+     "Kodeks L, kodeks Δ oraz minuskuły 33, 892 i 1241 wraz z łaciną, wersją harkleńską i przekładem środkowoegipskim mają ὃ δοκεῖ ἔχειν (co mu się zdaje, że ma) zamiast przyjętego ὃ ἔχει (co ma); czytanie to zna Cyryl Jerozolimski. Osobno kodeks D, Washingtonianus i kilka innych wraz z peszittą opuszczają zaimek „wszystkiemu\" przy mającym.",
+     "Wariant jest harmonizacją ku Łukaszowi, który ma dokładnie to brzmienie (Łk 8,18), i zarazem złagodzeniem trudności rzeczowej: zdanie przyjęte mówi, że temu, kto nie ma, zabierze się i to, co ma — czyli zawiera sprzeczność pozorną, bo nie można zabrać temu, kto nie ma. Dopisek ją usuwa: nie ma nic, a tylko mu się zdaje.\n\nRzecz warto zapisać, bo brzmienie dłuższe weszło do Wulgaty — et quod videtur habere, auferetur ab eo — czyli cały Zachód czytał ten wiersz w postaci złagodzonej, a kaznodziejstwo łacińskie budowało na nim naukę o pozornym posiadaniu. Tekst krytyczny tej pomocy nie ma: sprzeczność pozorna należy do samego zdania i jest w nim celowa, bo zdanie nie jest orzeczeniem o majątku, lecz o powierzonym, które nie było własnością."
+    ]
+   ],
+   "sections": [
+    {
+     "type": "kontekst",
+     "title": "Kontekst historyczny, językowy, kulturowy i religijny",
+     "children": [
+      [
+       "Obrzęd weselny w Galilei pierwszego wieku",
+       "Przypowieść o dziesięciu pannach jest zrozumiała tylko przy znajomości obrzędu, do którego się odwołuje, a obrzęd ten różni się od weselnego obyczaju europejskiego w każdym istotnym punkcie.\n\nZaślubiny żydowskie składały się z dwóch odrębnych czynności, oddzielonych zwykle rokiem. Pierwsza to kidduszin — zaręczyny prawne, po których para była małżeństwem w rozumieniu prawa, lecz jeszcze nie mieszkała razem; zerwanie wymagało listu rozwodowego. Druga to nissuin — wprowadzenie panny młodej do domu pana młodego, czyli wesele właściwe, z orszakiem, ucztą i siedmioma dniami świętowania.\n\nOrszak był czynnością nocną i to jest dla przypowieści rozstrzygające. Pan młody przychodził po pannę młodą do domu jej ojca, a towarzystwo z pochodniami wychodziło mu naprzeciw i wprowadzało go, potem zaś cały orszak odprowadzał parę. Opóźnienia były zwyczajne i miały przyczynę praktyczną: do ostatniej chwili targowano się między rodzinami o dary i o wysokość posagu, a opóźnienie pana młodego uchodziło za rzecz naturalną.\n\nPanny z przypowieści nie są pannami młodymi. Są towarzyszkami orszaku, dziewczętami z sąsiedztwa, których zadaniem było świecić i wprowadzać. Ta jedna rzecz usuwa z przypowieści całą alegorię, w której panny są duszami zaślubionymi Chrystusowi — choć właśnie ta alegoria stała się w dziejach wykładni odczytaniem głównym. Panna młoda w przyjętym brzmieniu nie występuje ani razu; część świadków ją dopisuje i Wulgata ją ma, co rozbiera się w nocie tekstualnej. Loci rabiniczne o obrzędzie wymagają sprawdzenia."
+      ],
+      [
+       "Talent: miara, nie moneta",
+       "Talent nie jest monetą i nikt nigdy nie trzymał w ręku „jednego talenta\" jako pieniądza. Jest to odważnik: największa jednostka wagi w systemie greckim i w systemie Pism, licząca sześć tysięcy drachm albo trzy tysiące sykli, czyli około trzydziestu czterech kilogramów srebra. Hebrajski odpowiednik, kikkar, mierzy w Pismach złoto na przybytek, daninę państw i okupy (Wj 38,24–27; 1 Krl 9,14; 2 Krl 5,5).\n\nPrzełożenie tego na pracę jest przy czytaniu przypowieści konieczne. Robotnik rolny zarabiał denara dziennie (20,2), a jeden talent odpowiadał mniej więcej sześciu tysiącom denarów — czyli wynagrodzeniu za kilkanaście lat pracy bez przerwy. Pięć talentów to dorobek kilku pokoleń.\n\nWynikają z tego dwie rzeczy, które zmieniają odczytanie całości. Pierwsza: trzeci sługa nie dostał drobnostki i jego położenie nie jest położeniem pokrzywdzonego. Dostał majątek przewyższający to, co mógłby zarobić przez całe życie. Druga: zdanie pana ἐπὶ ὀλίγα ἦς πιστός (nad niewielu byłeś wierny) nazywa pięć talentów rzeczą małą — czyli miara pana jest rozmyślnie inna niż miara rachunku, i to jest w przypowieści celowe.\n\nMateusz używa tej jednostki jeszcze raz, w przypowieści o nielitościwym słudze, gdzie dług wynosi dziesięć tysięcy talentów (18,24) — sumę przekraczającą roczne dochody rzymskiej prowincji. Obie przypowieści posługują się więc talentem dla wielkości nieprawdopodobnych. Przeliczenia wymagają sprawdzenia."
+      ],
+      [
+       "Depozyt, przechowanie i odsetki",
+       "Trzy czynności z tej przypowieści — przechowanie, obrót i depozyt bankierski — były w pierwszym wieku rzeczami codziennymi i prawnie uregulowanymi, a ich znajomość rozstrzyga o tym, czy sługa postąpił rozsądnie.\n\nZakopanie pieniędzy w ziemi było sposobem przechowywania powszechnym i uznanym. W piśmiennictwie rabinicznym przechowawca, który zakopał powierzone pieniądze w ziemi, uchodził za wolnego od odpowiedzialności w razie straty, podczas gdy ten, kto je obracał, odpowiadał. Trzeci sługa wybrał zatem drogę najbezpieczniejszą prawnie — i to jest w jego osądzeniu rzecz najtrudniejsza.\n\nObrót pieniędzmi powierzonymi przez pana był z kolei zwyczajnym zajęciem niewolników zaufanych. Niewolnik nie miał własności, lecz mógł zarządzać majątkiem pana, prowadzić handel i zawierać umowy w jego imieniu; w gospodarstwach rzymskich był to stan rzeczy normalny i w prawie opisany przez pojęcie peculium.\n\nDepozyt u bankierów był rozwiązaniem trzecim i najprostszym. τραπεζῖται przy stołach przyjmowali pieniądze na przechowanie i obracali nimi, wypłacając część zysku. Prawo izraelskie zakazywało pobierania odsetek od rodaka (Wj 22,24; Kpł 25,36–37; Pwt 23,20), więc praktyka omijała zakaz przez spółki i przez obrót prowadzony wobec obcych. Zdanie pana z wiersza dwudziestego siódmego mówi językiem tej praktyki, nie językiem prawa — i jest w opowiadaniu wymienione jako próg najniższy, nie jako rada gospodarcza. Loci prawne i rabiniczne wymagają sprawdzenia."
+      ],
+      [
+       "Dzieje alegorezy: czym miała być oliwa",
+       "Pytanie, czym jest oliwa, jest w dziejach wykładni tej przypowieści pytaniem głównym i odpowiedzi było kilka, a każda pociągała za sobą inne odczytanie całości. Warto je wyliczyć, bo pokazują, jak alegoreza pracuje.\n\nChryzostom odpowiada: jałmużna. Panny głupie zachowały dziewictwo i nie miały miłosierdzia, a dziewictwo bez miłosierdzia na gody nie wprowadza. Odczytanie to wiąże przypowieść z opisem sądu, który stoi dwadzieścia wierszy dalej, i jest z całym rozdziałem spójne.\n\nGrzegorz Wielki odpowiada: chwała szukana u Boga, nie u ludzi. Lampy mają wszystkie, czyli uczynki widoczne są u obu grup; oliwa jest tym, czego nie widać — pobudką. Odczytanie to jest subtelne i w tradycji łacińskiej stało się głównym.\n\nAugustyn dokłada odczytanie przez pięć zmysłów, których liczba miałaby objaśniać liczbę panien. Nie wynika ono z tekstu i trzeba to zapisać wprost, choć przeszło do kaznodziejstwa na wiele wieków.\n\nPóźniejsza tradycja dopisała jeszcze kilka: oliwa jako łaska uświęcająca, jako Duch Święty, jako wiara, jako dobre czyny. Każda z tych odpowiedzi jest teologicznie możliwa i żadna nie stoi w tekście.\n\nRzecz, którą trzeba powiedzieć na końcu, dotyczy metody. Przypowieść mówi o oliwie jedną rzecz: że jej nie można pożyczyć w chwili, gdy jest potrzebna. Tożsamość oliwy jest w niej niedopowiedziana rozmyślnie, bo ciężar leży na nieprzekazywalności, nie na substancji. Alegoreza, która ten brak zapełnia, odpowiada na pytanie, którego przypowieść nie zadaje."
+      ]
+     ],
+     "body": null
+    },
+    {
+     "type": "teologia",
+     "title": "Obserwacje teologiczne i filozoficzne w duchu tomistycznym",
+     "children": [
+      [
+       "Nieprzekazywalność: co można zrobić za kogoś, a czego nie",
+       "Odmowa panien rozsądnych jest w tej przypowieści jedynym miejscem, które formułuje naukę wprost, i nauka ta brzmi: jest coś, czego w chwili rozstrzygającej nie da się przekazać. Trzeba ją postawić obok tego, co w tej samej Ewangelii przekazać wolno i trzeba.\n\nMateusz mówi o rzeczach wymienialnych szeroko i stanowczo. Trzeba przebaczać siedemdziesiąt siedem razy (18,22). Trzeba karmić głodnego, odziewać nagiego i odwiedzać uwięzionego, a kto to robi, robi to Chrystusowi (25,35–40). Trzeba nosić cudze ciężary w tym sensie, w jakim nakazuje mu to cała mowa o wspólnocie. Jedno i drugie stoi w tej samej księdze i nie jest sprzeczne, bo dotyczy rzeczy innego rodzaju.\n\nRozróżnienie, które to porządkuje, jest w języku scholastycznym rozróżnieniem między tym, co można komuś dać, i tym, czym można tylko być. Jałmużnę można dać; wiarę, w której się ją daje, trzeba mieć. Pokarm można podzielić; gotowość, z jaką się dzieli, jest nieprzenośna. Modlitwa wstawiennicza jest w tym porządku pomocą rzeczywistą, a nie zastępstwem: nikt nie wierzy za kogoś.\n\nZ tego wynika, dlaczego ta przypowieść musi stać właśnie przed opisem sądu, a nie po nim. Opis sądu powie, że los rozstrzyga się na rzeczach, które się robi dla innych; przypowieść o pannach mówi uprzednio, że robienie tych rzeczy nie da się odłożyć ani pożyczyć. Bez pierwszej druga brzmiałaby jak rachunek; bez drugiej pierwsza brzmiałaby jak zachęta do troski wyłącznie o siebie."
+      ],
+      [
+       "Wedle własnej możności: miara daru i miara rachunku",
+       "Zwrot ἑκάστῳ κατὰ τὴν ἰδίαν δύναμιν (każdemu wedle jego własnej możności) jest najbardziej wyzyskiwanym teologicznie zdaniem tej przypowieści i trzeba oddzielić to, co w nim stoi, od tego, co z niego wyprowadzono.\n\nStoi w nim: powierzenie jest nierówne, a nierówność ma podstawę w nierównej zdolności przyjmującego. Zdanie to usuwa z przypowieści zarzut niesprawiedliwości i usuwa zarazem odczytanie, w którym od każdego wymaga się tyle samo — bo rachunek dwóch pierwszych sług jest różny, a pochwała przy obu pada słowo w słowo.\n\nWyprowadzono z niego naukę o różnej mierze łaski i o tym, że nikomu nie brakuje tego, co jest mu potrzebne do zbawienia. Wyprowadzenie to jest uprawnione jako rozwinięcie, lecz nie jest w zdaniu zawarte: zdanie mówi o mierze powierzonego, nie o uzdolnieniu wewnętrznym, i nie orzeka, skąd pochodzi δύναμις sługi.\n\nRzecz, która wynika wprost, dotyczy rachunku. Trzeci sługa nie jest rozliczany wedle pięciu talentów. Jest rozliczany wedle jednego — i to jest w przypowieści rzecz sprawiedliwa. Jego własny zarzut nie dotyczy przy tym nierówności i warto to zauważyć: nie mówi, że dostał mniej, lecz że pan jest twardy.\n\nPozostaje różnica miar, która jest w tym opowiadaniu najpiękniejsza i najrzadziej dostrzegana. Pięć talentów nazwane jest przez pana „niewielu\", a nagrodą za wierność nad niewielu jest postawienie nad wieloma. Jeśli dorobek kilku pokoleń jest w jego oczach rzeczą małą, to wielkość, o której mówi, nie jest wielkością tego samego rodzaju."
+      ],
+      [
+       "Grzech zaniechania: sługa, który nic nie zrobił",
+       "Przypowieść o talentach jest w teologii moralnej miejscem podstawowym dla pojęcia grzechu zaniechania i warto zobaczyć, dlaczego.\n\nTrzeci sługa nie zrobił nic złego w znaczeniu uczynku. Nie ukradł, nie przehulał, nie zaprzeczył, że talent należy do pana, nie uciekł i nie skłamał. Przyszedł na rachunek i oddał powierzone w całości. Wedle prawa postąpił bezpiecznie, a wedle rozsądku — ostrożnie. Jego zarzut narasta w trzech stopniach i żaden z nich nie dotyczy czynu: zły, gnuśny, niepotrzebny.\n\nZaniechanie jest w tym opowiadaniu grzechem, bo powierzenie nakłada zobowiązanie czynne. Rzecz powierzona nie jest rzeczą do przechowania — i to pan mówi wprost, bo gani nie stratę, a bezczynność. W języku scholastycznym mówi się tu o grzechu przez zaniechanie, czyli o niewykonaniu tego, do czego zobowiązuje stan i urząd; przypowieść pokazuje go w postaci czystej, bo oczyszcza położenie sługi z wszystkich innych win.\n\nWniosek jest ostrzejszy, niż bywa wypowiadany. Jeśli zaniechanie jest w tej przypowieści grzechem, to ostrożność wobec powierzonego nie jest cnotą neutralną. Można zgubić wszystko, nie robiąc nic — i opowiadanie to nie mówi, że sługa stracił mniej niż inni, lecz że stracił wszystko.\n\nOsobno trzeba zapisać granicę tej nauki. Przypowieść nie ocenia ludzi wedle wielkości owocu; dwóch sług z różnym wynikiem dostaje tę samą pochwałę. Ocenia wedle tego, czy powierzone zostało użyte. Rozróżnienie między owocem i użyciem jest w tym opowiadaniu całą jego sprawiedliwością."
+      ],
+      [
+       "Strach jako obraz Boga",
+       "Trzeci sługa podaje swoją pobudkę i jest to jedyna pobudka wypowiedziana w tej przypowieści: φοβηθείς (bojąc się). Przed nią stoi zdanie o panie: poznałem cię, że jesteś człowiek twardy. Kolejność jest w opowiadaniu znacząca — najpierw wyobrażenie, potem strach, potem bezczynność.\n\nPan tego wyobrażenia nie zaprzecza. Powtarza je w pytaniu i buduje na nim rozstrzygnięcie: jeśli mnie takim uważałeś, tym bardziej powinieneś był zrobić rzecz najmniejszą. Jest to argument z cudzego założenia i nie orzeka, czy założenie jest prawdziwe. Trzeba to powiedzieć wprost, bo na tym wierszu budowano niekiedy naukę o Bogu żnącym, gdzie nie posiał — a wiersz na to nie pozwala.\n\nTo, co opowiadanie mówi, jest natomiast twardsze niż każda nauka o Bogu, którą z niego wyciągano: wyobrażenie o panu było źródłem postępowania sługi i zostało mu przedstawione jako rachunek. Człowiek, który Boga uważa za twardego, postępuje tak, jak z tego wyobrażenia wynika — i wedle tego postępowania jest sądzony.\n\nStrach jest w tej księdze przy tym rzeczą rozdwojoną i warto zestawić miejsca. Osiem razy pada u Mateusza zakaz: nie bójcie się — do Józefa, do uczniów, do kobiet u grobu (1,20; 10,26.28.31; 14,27; 17,7; 28,5.10). Dwa razy strach jest przyczyną uczynku chybionego: Piotr widzi wiatr, boi się i zaczyna tonąć (14,30), a ten sługa boi się i zakopuje talent. Raz natomiast nakazany jest strach inny: bójcie się tego, kto może duszę i ciało zatracić (10,28). Przypowieść nie mówi więc, że bać się nie wolno — mówi, kogo sługa się bał."
+      ],
+      [
+       "Panie, panie: klamra pierwszej i ostatniej mowy",
+       "Podwójny wołacz κύριε κύριε (Panie, panie) pada u Mateusza trzy razy: dwa razy w zakończeniu Kazania na Górze (7,21.22) i raz w tej perykopie (25,11). Nigdzie więcej. Ta jedna liczba wystarcza, żeby zobaczyć, co Mateusz zbudował.\n\nPierwsza mowa tej Ewangelii kończy się ostrzeżeniem, że wołanie „Panie, panie\" nie wystarczy do wejścia, bo liczy się czynienie woli Ojca, i że w owym dniu wielu powoła się na rzeczy czynione w jego imieniu — prorokowanie, wyrzucanie złych duchów, czyny mocy — a odpowiedź będzie brzmiała: nigdy was nie poznałem (7,21–23). Ostatnia mowa powtarza to samo w postaci opowiadania: panny wołają „Panie, panie, otwórz nam\", a odpowiedź brzmi: nie znam was (25,11–12).\n\nKlamra jest w tej księdze rozmyślna i ma następstwa dla całości. Pierwsza i piąta mowa mówią o tym samym, a między nimi stoi wszystko, co Ewangelia opowiada. Mateusz zamyka zatem nauczanie Jezusa tym samym ostrzeżeniem, którym je otwarł — i oba razy ostrzeżenie dotyczy ludzi, którzy są wewnątrz, nie poza.\n\nCzasownik „znać\" jest w obu miejscach użyty w znaczeniu semickim. Znać kogoś znaczy w Pismach uznawać, wybierać i przyznawać się do niego; nie znać znaczy nie uznawać. Odpowiedź nie jest więc orzeczeniem o braku wiadomości i wykładnia, która ją tak czyta, musi potem tłumaczyć, jak Bóg może czegoś nie wiedzieć. Pytanie to w tekście nie powstaje.\n\nOsobno warto zapisać rzecz, która w obu miejscach jest ta sama i najcięższa: odrzuceni powołują się na coś własnego. Tam na czyny, tutaj na przynależność do orszaku. W żadnym z tych dwóch miejsc nie powołują się na niego."
+      ]
+     ],
+     "body": null
+    },
+    {
+     "type": "autor_ludzki",
+     "title": "Autor ludzki: kim jest i co chce przekazać",
+     "body": "Ta perykopa jest w znacznej części własnością Mateusza i dlatego widać w niej jego pracę wyraźniej niż gdzie indziej.\n\nPierwsza rzecz: przypowieści o dziesięciu pannach nie ma nikt. Nie ma jej Marek, nie ma jej Łukasz, nie ma jej żadne znane źródło. Jest to u Mateusza jedna z kilku przypowieści wyłącznych — obok chwastu, skarbu, perły, sieci i dwóch synów — i wszystkie one mają u niego tę samą budowę: podział dwójkowy, próba i rozstrzygnięcie.\n\nDruga: przypowieść o talentach ma u Łukasza odpowiednik tak odmienny, że pytanie o ich stosunek pozostaje otwarte. U Łukasza jest dziesięciu sług, równe sumy po jednej minie, poselstwo obywateli przeciw królowi i powrót, przy którym przeciwnicy zostają wytraceni (Łk 19,11–27). Mina to jedna sześćdziesiąta talentu, więc sumy są u niego małe; Mateusz powierza majątki. U Łukasza przypowieść odpowiada na oczekiwanie, że królestwo zaraz się objawi; u Mateusza — na pytanie o czuwanie. Jeśli to jedna przypowieść, to różnice są redakcyjne po obu stronach; jeśli dwie, Mateusz swoją zbudował wokół nierówności powierzenia.\n\nTrzecia: zestawienie. Mateusz kładzie obok siebie trzy przypowieści o czekaniu i czwarty tekst, który przypowieścią nie jest, i porządkuje je wedle narastania. Sługa wierny i zły (24,45–51) mówi o postępowaniu w czasie zwłoki. Panny mówią o zapasie, którego nie da się pożyczyć. Talenty mówią o użyciu powierzonego. Opis sądu (25,31–46) mówi, na czym to wszystko polega: na nakarmieniu, odzianiu i odwiedzeniu. Porządek idzie od tego, co się robi, przez to, co trzeba mieć, do tego, co się czyni z powierzonym, i kończy się wyliczeniem rzeczy najzwyklejszych.\n\nCzwarta: słownictwo. Obie przypowieści tej perykopy wiążą się z poprzednią czterema wyrazami, które u Mateusza padają prawie wyłącznie w tych trzech opowiadaniach — χρονίζω (24,48; 25,5), καθίστημι (24,45.47; 25,21.23), πιστός (24,45; 25,21.23) i φρόνιμος (24,45; 25,2.4.8.9). Nie jest to zbieg: Mateusz zbudował z czterech tekstów jedną mowę i zszył je powtórzeniami.\n\nPiąta: refren. Oba zakończenia — udział z obłudnikami i ciemność zewnętrzna — są u niego formułami stałymi, a nie treścią tych przypowieści. Refren o płaczu i zgrzytaniu zębów pada w tej księdze sześć razy i w 25,30 ostatni.",
+     "children": []
+    },
+    {
+     "type": "autor_bozy",
+     "title": "Autor Boży: co Duch Święty chce przekazać",
+     "body": "Obie przypowieści mówią o czymś, co się ma i czego nie da się pokazać. Panny mają lampy wszystkie; różni je zapas, którego nie widać, dopóki lampy się nie dopalą. Sługom powierzono majątki; różni ich to, co zrobili, a nie to, co dostali. W jednym i drugim opowiadaniu rzecz rozstrzygająca jest ukryta aż do chwili rachunku.\n\nStąd wniosek, który z tej perykopy wychodzi i który jest w niej Boży, nie ludzki: nie ma stanu, który by wystarczał. Przynależność do orszaku nie wystarczy. Lampa nie wystarczy. Oddanie powierzonego w całości nie wystarczy. Wołanie „Panie, panie\" nie wystarczy — i to jest w tej księdze powiedziane dwa razy, raz na początku nauczania i raz na końcu.\n\nJest w tym jednak rzecz druga i trzeba ją postawić obok pierwszej, bo inaczej perykopa ta brzmi jak groźba. Pan nie wymaga od nikogo więcej, niż powierzył. Dwóch sług z różnym wynikiem dostaje tę samą pochwałę, słowo w słowo. Miara jest nierówna, bo możność jest nierówna, a odpowiedź jest jedna. Nie ma w tych przypowieściach porównywania między sługami i nie ma nagrody za wielkość — jest nagroda za użycie.\n\nTrzecia rzecz jest najcichsza. Nagroda nazwana w tej perykopie po imieniu nie jest rzeczą: εἴσελθε εἰς τὴν χαρὰν τοῦ κυρίου σου (wejdź do radości swojego pana). Nie powiedziano „otrzymasz radość\", a „wejdź do radości\" — i radość ta należy do pana, nie do sługi. Jest to jedno z nielicznych miejsc tej Ewangelii, w których nagroda jest opisana jako uczestnictwo, a nie jako zapłata.\n\nOstatnia rzecz dotyczy strachu. Ten, kto Boga uważa za twardego, postępuje tak, jak z tego wynika — i wedle tego postępowania jest sądzony. Przypowieść nie mówi, że sługa miał złe wyobrażenie; mówi, że wyobrażenie było źródłem bezczynności. Z fałszywego obrazu Boga nie wynika w tej księdze błąd w nauce. Wynika zakopany talent.",
+     "children": []
+    },
+    {
+     "type": "odniesienia",
+     "title": "Sieć odniesień biblijnych",
+     "body": "Ani jednego przytoczenia. Jest to w tej Ewangelii rzecz rzadka i warta zapisania: dwie przypowieści o rozstrzygnięciu ostatecznym nie przywołują ani jednego wiersza Pism formułą, a prawie wszystkie ich związki są albo z wnętrzem tej księgi, albo z realiami obyczaju.\n\nPole pierwsze i najgęstsze jest wewnątrzmateuszowe. Panna z proroctwa Emmanuela (1,23) i panny z orszaku; dwie drogi i dwa domy z Kazania na Górze (7,13–14.24–27); „Panie, panie\" i „nigdy was nie poznałem\" (7,21–23); wyjście naprzeciw Gadareńczyków (8,34); naczynia z przypowieści o sieci (13,48); skarb ukryty w polu z radości (13,44); zdanie o tym, kto ma (13,12); obrachunek i zły sługa z przypowieści o długu (18,23–35); mienie młodzieńca (19,21); jeden dobry (19,16–17); winnica wydzierżawiona i opuszczona (21,33); przewrócone stoły (21,12); uczta królewska i ciemność zewnętrzna (22,1–14); zamykanie królestwa (23,13); cztery wyrazy spinające te przypowieści z przypowieścią o wiernym słudze (24,45–51); i Getsemani, w którym nakaz czuwania zostaje złamany (26,36–46).\n\nPole drugie jest mądrościowe i dotyczy drugiej przypowieści: gnuśny z Księgi Przysłów (Prz 6,6–11; 26,13–16) oraz gasnąca lampa bezbożnego (Prz 13,9; Hi 18,5–6), która stoi najbliżej zdania panien o lampach.\n\nPole trzecie jest prawne i obejmuje trzy zakazy pobierania odsetek od rodaka (Wj 22,24; Kpł 25,36–37; Pwt 23,20–21) — bez nich zdania pana o bankierach i odsetku nie da się właściwie odczytać.\n\nPole czwarte jest obrzędowe i kultowe: oliwa podtrzymująca światło w przybytku nieustannie (Wj 27,20–21) oraz talent jako największa jednostka wagi w Pismach (Wj 38,24–27).\n\nOsobno stoją odniesienia nowotestamentalne, w których obrazy tej perykopy są już utarte: spotkanie Pana w powietrzu (1 Tes 4,17), zamknięte drzwi i „nie wiem, skąd jesteście\" u Łukasza (Łk 13,25–27) oraz czekanie z zapalonymi lampami na pana wracającego z godów (Łk 12,35–38).",
+     "children": [
+      [
+       "Mt 1,22–23 → w. 1–5",
+       "Oto panna pocznie i porodzi syna — pierwsze przytoczenie z formułą wypełnienia w tej Ewangelii i jedyne poza przypowieścią o pannach miejsce, w którym pada u Mateusza rzeczownik παρθένος."
+      ],
+      [
+       "Iz 7,14 → w. 1–5",
+       "Oto panna pocznie — wiersz, z którego pochodzi przytoczenie z Mt 1,23 i greckie παρθένος w miejscu hebrajskiego alma."
+      ],
+      [
+       "Mt 8,34 → w. 1–5",
+       "Całe miasto wyszło naprzeciw Jezusowi i prosiło, żeby odszedł z ich granic — jedyne poza 25,1 wystąpienie rzeczownika ὑπάντησις u Mateusza. Wyjście naprzeciw kończy się tam prośbą o odejście."
+      ],
+      [
+       "Mt 22,1–14 → w. 1–5",
+       "Przypowieść o uczcie królewskiej: tam wezwani nie przychodzą, a jeden wchodzi bez stroju weselnego i zostaje wyrzucony. Dwa opowiadania o godach, w których ktoś zostaje na dworze, i oba kończą się zdaniem o niewielu."
+      ],
+      [
+       "Mt 7,13–14 → w. 1–5",
+       "Dwie bramy i dwie drogi — pierwszy z Mateuszowych podziałów dwójkowych, w których wynik jest opisany, a nie wyjaśniony."
+      ],
+      [
+       "Mt 7,24–27 → w. 1–5",
+       "Mąż rozsądny na skale i mąż głupi na piasku — jedyne poza tą przypowieścią miejsce, w którym Mateusz stawia obok siebie φρόνιμος i μωρός, i zakończenie tej samej mowy, z której pochodzi „Panie, panie\"."
+      ],
+      [
+       "Mt 5,22 → w. 1–5",
+       "Kto powie swojemu bratu „głupcze\", podlega karze ognia — zakaz użycia tego samego przymiotnika, którym nazwane są pięć panien. Napięcie zapisano przy motywie; zakaz dotyczy obelgi wobec brata."
+      ],
+      [
+       "Mt 23,17 → w. 1–5",
+       "Głupi i ślepi — drugie miejsce, w którym Jezus u Mateusza używa tego przymiotnika, i jedyne, w którym jest on wołaczem skierowanym do ludzi."
+      ],
+      [
+       "Mt 24,45–47 → w. 1–5",
+       "Wierny i rozsądny sługa postawiony nad służbą domową — przypowieść poprzednia, z tym samym przymiotnikiem φρόνιμος i z tym samym czasownikiem καθίστημι, który wróci w pochwale sług z talentami."
+      ],
+      [
+       "Wj 27,20–21 → w. 1–5",
+       "Oliwa czysta, wybita z oliwek, ma podtrzymywać światło w przybytku nieustannie — pierwsze i podstawowe użycie oliwy w Pismach, i jedyne, o którym mówi ta przypowieść."
+      ],
+      [
+       "Mt 13,48 → w. 1–5",
+       "Dobre ryby zbiera się do naczyń — jedyne poza 25,4 wystąpienie rzeczownika ἀγγεῖον u Mateusza, również w przypowieści o podziale."
+      ],
+      [
+       "Mt 24,48–51 → w. 1–5",
+       "Zły sługa mówi w swoim sercu: zwleka mój pan — jedyne poza 25,5 wystąpienie czasownika χρονίζω u Mateusza. Opóźnienie jest w obu przypowieściach założeniem, nie zarzutem."
+      ],
+      [
+       "Mt 8,24 → w. 1–5",
+       "Jezus spał, gdy łodzią miotała burza — pierwsze z siedmiu wystąpień czasownika καθεύδω u Mateusza i dowód, że sen nie jest u niego sam w sobie naganny."
+      ],
+      [
+       "Mt 13,25 → w. 1–5",
+       "Gdy ludzie spali, przyszedł nieprzyjaciel i nasiał chwastu — sen jako okoliczność, w której dzieje się rzecz zła, lecz nie jako wina śpiących."
+      ],
+      [
+       "Mk 13,33–37 → w. 1–5",
+       "Marek kończy mowę porównaniem o odźwiernym i wylicza cztery straże nocy; przypowieści o dziesięciu pannach nie ma u niego ani u Łukasza."
+      ],
+      [
+       "Łk 12,35–38 → w. 1–5",
+       "Niech będą przepasane wasze biodra i zapalone lampy, a wy jak ludzie czekający na pana, który wraca z godów. Najbliższy Łukaszowy odpowiednik obrazu, lecz bez panien, bez oliwy i bez drzwi zamkniętych."
+      ],
+      [
+       "Mt 24,42–44 → w. 6–13",
+       "Pierwszy nakaz czuwania wraz z porównaniem o gospodarzu, który nie wie, o której straży przychodzi złodziej. Północ z 25,6 jest jedną z tych straży."
+      ],
+      [
+       "1 Tes 4,16–17 → w. 6–13",
+       "Na dźwięk trąby Bożej umarli w Chrystusie powstaną, a my będziemy porwani na spotkanie Pana w powietrzu — jedyne poza Mt 25,6 wystąpienie rzeczownika ἀπάντησις w Nowym Testamencie."
+      ],
+      [
+       "Mt 12,18–21 → w. 6–13",
+       "Nie będzie się sprzeczał ani krzyczał, i nikt nie usłyszy jego głosu na ulicach — najdłuższe przytoczenie tej Ewangelii i jedyne poza 25,6 miejsce z tym rdzeniem. Jeden rdzeń opisuje milczenie przy przyjściu pierwszym i krzyk przy drugim."
+      ],
+      [
+       "Prz 13,9 → w. 6–13",
+       "Światło sprawiedliwych świeci, a lampa bezbożnych gaśnie — pole wyobrażeń, z którego pochodzi zdanie „nasze lampy gasną\"."
+      ],
+      [
+       "Hi 18,5–6 → w. 6–13",
+       "Zgaśnie światło bezbożnego i lampa nad nim przygaśnie — drugie miejsce tego samego obrazu w literaturze mądrościowej."
+      ],
+      [
+       "Mt 6,6 → w. 6–13",
+       "Wejdź do swojej izby, zamknij drzwi i módl się do Ojca w ukryciu — pierwsze z trzech wystąpień czasownika κλείω u Mateusza, i zamknięcie dobre."
+      ],
+      [
+       "Mt 23,13 → w. 6–13",
+       "Zamykacie królestwo niebios przed ludźmi: sami nie wchodzicie i wchodzącym nie pozwalacie — drugie zamknięcie, zrobione przez ludzi, i w tej księdze najcięższy zarzut wobec uczonych."
+      ],
+      [
+       "Mt 27,60 → w. 6–13",
+       "Zatoczył wielki kamień na drzwi grobu — ostatnie z czterech wystąpień rzeczownika θύρα u Mateusza."
+      ],
+      [
+       "Mt 7,21–23 → w. 6–13",
+       "Nie każdy, kto mi mówi „Panie, panie\", wejdzie do królestwa niebios — i wtedy oświadczę im: nigdy was nie poznałem. Jedyne poza 25,11 miejsca z podwójnym wołaczem κύριε κύριε u Mateusza i klamra spinająca pierwszą mowę tej księgi z ostatnią."
+      ],
+      [
+       "Mt 7,7–8 → w. 6–13",
+       "Kołaczcie, a będzie wam otworzone — obietnica z tej samej mowy i ten sam czasownik, którym panny na dworze proszą o otwarcie."
+      ],
+      [
+       "Łk 13,25–27 → w. 6–13",
+       "Gdy gospodarz wstanie i zamknie drzwi, zaczniecie stać na dworze i kołatać, mówiąc: Panie, otwórz nam — a on odpowie: nie wiem, skąd jesteście. Łukaszowy odpowiednik tych dwóch wierszy, umieszczony w innym miejscu i bez panien."
+      ],
+      [
+       "Mt 24,36 → w. 6–13",
+       "O owym dniu i godzinie nie wie nikt — pierwsze z trzech miejsc tej mowy, w których dzień i godzina stoją razem."
+      ],
+      [
+       "Mt 26,36–46 → w. 6–13",
+       "Czuwajcie ze mną; nie mogliście jednej godziny czuwać. Trzy z sześciu wystąpień czasownika γρηγορέω u Mateusza i scena, w której nakaz powtórzony dwa razy w tej mowie zostaje złamany."
+      ],
+      [
+       "Mt 21,33 → w. 14–18",
+       "Gospodarz zasadził winnicę, wykopał w niej tłocznię, oddał ją w dzierżawę i odjechał — ten sam czasownik odjazdu i ten sam czasownik kopania, które w 25,14.18 opisują zawiązkę i winę."
+      ],
+      [
+       "Łk 19,11–27 → w. 14–18",
+       "Łukaszowa przypowieść o minach: dziesięciu sług, równe sumy, poselstwo obywateli przeciw królowi i powrót z wytraceniem przeciwników. Pytanie, czy to ta sama przypowieść w dwóch postaciach, pozostaje otwarte."
+      ],
+      [
+       "Mt 19,21 → w. 14–18",
+       "Sprzedaj, co posiadasz, i rozdaj ubogim — pierwsze z trzech wystąpień imiesłowu τὰ ὑπάρχοντα u Mateusza."
+      ],
+      [
+       "Mt 18,23–25 → w. 14–18",
+       "Król, który chciał rozliczyć się ze swoimi sługami, i dług dziesięciu tysięcy talentów — jedyne poza 25,19 wystąpienie zwrotu συναίρω λόγον u Mateusza i jedyne poza tą przypowieścią użycie talentu jako jednostki."
+      ],
+      [
+       "Mt 13,44 → w. 14–18",
+       "Człowiek znalazł skarb ukryty w polu, ukrył go i z radości poszedł sprzedać wszystko, co ma. Ta sama czynność i ta sama ziemia co w 25,18, a pobudka przeciwna: tam radość, tutaj strach."
+      ],
+      [
+       "Mt 26,15 → w. 14–18",
+       "Trzydzieści srebrników obiecanych Judaszowi — jedno z pięciu miejsc, w których rzeczownik ἀργύριον oznacza u Mateusza zapłatę za wydanie. Ten sam wyraz w 25,18 oznacza powierzenie."
+      ],
+      [
+       "Mt 10,9 → w. 14–18",
+       "Nie bierzcie złota ani srebra, ani miedzi w swoje pasy — jedyne wystąpienie rzeczownika ἀργύριον u Mateusza poza tą przypowieścią i poza opowiadaniem o wydaniu."
+      ],
+      [
+       "Mt 24,37 → w. 14–18",
+       "Jak bowiem dni Noego, tak będzie przyjście Syna Człowieka — zdanie zbudowane tym samym ὥσπερ γάρ, które w 25,14 zostaje bez domknięcia."
+      ],
+      [
+       "Mt 11,20–23 → w. 14–18",
+       "Miasta, w których dokonało się najwięcej czynów mocy — typowe u Mateusza użycie rzeczownika δύναμις, od którego 25,15 odbiega, bo znaczy tam zdolność."
+      ],
+      [
+       "Mt 18,23–35 → w. 19–23",
+       "Przypowieść o nielitościwym słudze: ten sam obrachunek, ten sam wołacz „zły sługo\" i ten sam talent jako jednostka. W obu przypowieściach rachunek odsłania rzecz, której sługa nie brał pod uwagę."
+      ],
+      [
+       "Mt 19,16–17 → w. 19–23",
+       "Dlaczego pytasz mnie o dobro? Jeden jest dobry. Jezus odrzuca ten przymiotnik wobec siebie, a w 25,21.23 pada on w wołaczu wobec sługi — jedyny raz w tej księdze."
+      ],
+      [
+       "Mt 2,10 → w. 19–23",
+       "Ujrzawszy gwiazdę, uradowali się radością bardzo wielką — pierwsze z sześciu wystąpień rzeczownika χαρά u Mateusza."
+      ],
+      [
+       "Mt 28,8 → w. 19–23",
+       "Odeszły od grobu ze strachem i radością wielką — ostatnie wystąpienie rzeczownika χαρά w tej księdze."
+      ],
+      [
+       "Mt 7,21 → w. 19–23",
+       "Nie każdy wejdzie do królestwa niebios, lecz ten, kto czyni wolę Ojca — ten sam czasownik wejścia, którym kończą się obie przypowieści tej perykopy."
+      ],
+      [
+       "Prz 6,6–11 → w. 24–30",
+       "Idź do mrówki, gnuśny, przypatrz się jej drogom — stała postać ksiąg mądrościowych, od której pochodzi przymiotnik ὀκνηρός z wiersza dwudziestego szóstego."
+      ],
+      [
+       "Prz 26,13–16 → w. 24–30",
+       "Gnuśny mówi: lew na drodze — obraz człowieka, który bezczynność tłumaczy niebezpieczeństwem, i najbliższa paralela mowy trzeciego sługi."
+      ],
+      [
+       "Mt 18,32 → w. 24–30",
+       "Zły sługo, cały ten dług ci darowałem — jedyne poza 25,26 wystąpienie wołacza πονηρὲ δοῦλε u Mateusza."
+      ],
+      [
+       "Mt 14,28–31 → w. 24–30",
+       "Piotr, widząc wiatr, ulągł się i zaczął tonąć — jedyne poza 25,25 miejsce u Mateusza, w którym strach jest przyczyną uczynku chybionego."
+      ],
+      [
+       "Mt 21,12 → w. 24–30",
+       "Przewrócił stoły wekslarzy — rzeczownik τράπεζα w jedynym miejscu tej księgi, w którym stoły finansowe są oceniane, i ocena jest przeciwna radzie pana z 25,27."
+      ],
+      [
+       "Wj 22,24 → w. 24–30",
+       "Jeśli pożyczysz pieniędzy ubogiemu z mojego ludu, nie będziesz mu narzucał lichwy — pierwszy z trzech zakazów pobierania odsetek od rodaka."
+      ],
+      [
+       "Kpł 25,35–37 → w. 24–30",
+       "Nie weźmiesz od brata odsetek ani lichwy, bój się Boga — drugi z zakazów i najmocniejszy w uzasadnieniu."
+      ],
+      [
+       "Pwt 23,20–21 → w. 24–30",
+       "Od obcego możesz brać odsetki, od brata nie — zakaz w postaci rozróżniającej, która tłumaczy istnienie bankierów przyjmujących depozyty."
+      ],
+      [
+       "Mt 13,12 → w. 24–30",
+       "Kto ma, temu będzie dane i będzie miał w nadmiarze; a kto nie ma, temu zabiorą i to, co ma — jedyne poza 25,29 wystąpienie tego zdania u Mateusza, tam jako wyjaśnienie, dlaczego mówi przypowieściami."
+      ],
+      [
+       "Mk 4,25 → w. 24–30",
+       "Markowa postać tego samego zdania, umieszczona po przypowieści o siewcy; zdanie to należy do najlepiej poświadczonych w tradycji synoptycznej."
+      ],
+      [
+       "Łk 8,18; 19,26 → w. 24–30",
+       "Dwie Łukaszowe postacie tego samego zdania: raz po przypowieści o siewcy, raz na końcu przypowieści o minach — czyli w obu miejscach, w których ma je Mateusz."
+      ],
+      [
+       "Mt 8,11–12 → w. 24–30",
+       "Synowie królestwa będą wyrzuceni na zewnątrz, w ciemność — pierwsze z trzech wystąpień zwrotu „ciemność zewnętrzna\" u Mateusza i pierwsze z sześciu wystąpień refrenu."
+      ],
+      [
+       "Mt 22,13 → w. 24–30",
+       "Wyrzućcie go w ciemność zewnętrzną — drugie z trzech wystąpień tego zwrotu, również o człowieku, który był wewnątrz, a nie miał tego, co trzeba."
+      ],
+      [
+       "Mt 25,31–46 → w. 24–30",
+       "Opis sądu, który następuje zaraz po tej perykopie i kończy mowę. Nie jest już przypowieścią i nie kończy się refrenem o płaczu, lecz zdaniem o karze wiecznej i życiu wiecznym."
+      ],
+      [
+       "Ez 34,5–6 → w. 24–30",
+       "Owce rozproszyły się bez pasterza — miejsce, w którym czasownik διασκορπίζω opisuje w greckim brzmieniu Pism rozproszenie stada."
+      ]
+     ]
+    },
+    {
+     "type": "recepcja",
+     "title": "Znaczenie w historii i liturgii Kościoła",
+     "children": [
+      [
+       "Panny mądre i głupie w sztuce i w śpiewie",
+       "Przypowieść o dziesięciu pannach należy do najczęściej przedstawianych scen Ewangelii w sztuce średniowiecznej i jej obecność w architekturze jest osobnym świadectwem recepcji. Figury panien mądrych i głupich stoją po dwóch stronach portali w katedrach niemieckich i francuskich — w Magdeburgu, Strasburgu, Erfurcie, Fryburgu, Reims — i są rozpoznawalne wedle jednego szczegółu: panny mądre trzymają pochodnie w górze, głupie odwróconymi w dół. W Magdeburgu rzeźby panien z około połowy trzynastego wieku są przy tym jednym ze najbardziej znanych dzieł gotyku niemieckiego, uznawanym za przykład rzeźby zdolnej do oddania wewnętrznego stanu postaci.\n\nUmieszczenie ich przy wejściu nie jest ozdobą: portal jest miejscem wchodzenia, a przypowieść kończy się zamknięciem drzwi. Zamknięte drzwi bywają w tych przedstawieniach osobnym motywem, obok pary orszaków.\n\nŚpiew niesie tę przypowieść równie trwale. Chorał Philippa Nicolaia z roku tysiąc pięćset dziewięćdziesiątego dziewiątego — Wachet auf, ruft uns die Stimme (Obudźcie się, woła nas głos) — jest wprost jej opracowaniem, z krzykiem o północy, z lampami i z godami; Jan Sebastian Bach oparł na nim kantatę, która stała się jedną z jego najbardziej znanych. Chorał ten wszedł do śpiewników protestanckich i na stałe związał tę przypowieść z czuwaniem adwentowym.\n\nW liturgii łacińskiej Mt 25,1–13 jest Ewangelią wspólną dziewic i tą drogą wszedł do pamięci Kościoła najgłębiej — przez co przypowieść o towarzyszkach orszaku stała się tekstem o dziewictwie konsekrowanym, choć o nim nie mówi. Sigla i datowania wymagają sprawdzenia."
+      ],
+      [
+       "Kariera wyrazu „talent\" i etyka pracy",
+       "Przypowieść o talentach zostawiła ślad, jakiego nie zostawiła żadna inna: jej nazwa stała się w językach europejskich wyrazem na wrodzony dar. Polski „talent\", angielskie talent, niemieckie Talent, francuskie talent — wszystkie pochodzą z tego opowiadania przez łacinę kościelną, a przejście od jednostki wagi do zdolności dokonało się w średniowieczu właśnie przez jego wykładnię: skoro talenty są darami powierzonymi wedle możności, to „talent\" jest tym, co kto ma.\n\nWarto zapisać, że w samym opowiadaniu talent zdolnością nie jest. Jest cudzym majątkiem, a zdolność nazywa się w nim inaczej — δύναμις, i to ona jest miarą, wedle której talenty rozdzielono. Nowożytny wyraz powstał więc z pomylenia dwóch rzeczy, które przypowieść rozróżnia.\n\nDruga kariera tej przypowieści jest poważniejsza i sporna. W sporze o początki etyki pracy przypowieść o talentach, obok zdania o tym, kto ma, bywała przytaczana jako jedno ze źródeł nowożytnej pochwały pomnażania. Max Weber w rozprawie o etyce protestanckiej uczynił z pracowitości jako znaku wybrania jeden z filarów swojej tezy, a przypowieść ta należy do tekstów, na których kaznodziejstwo purytańskie taką pracowitość opierało. Teza Webera jest przedmiotem sporu i nie da się z niej wyprowadzać wykładni Mateusza; da się natomiast zapisać, że ten tekst był w ten sposób używany.\n\nLiterackim śladem najbardziej znanym jest sonet Johna Miltona o własnej ślepocie, w którym poeta pisze o „jednym talencie, którego ukrycie jest śmiercią\", i rozważa, czym jest służba, gdy narzędzie zostało odjęte. Wiersz ten jest w dziejach recepcji tej przypowieści świadectwem osobnym: czyta ją nie jako wezwanie do pomnażania, lecz jako pytanie o to, co robi ten, kto nie może. Datowania i brzmienia wymagają sprawdzenia."
+      ],
+      [
+       "Liturgia",
+       "Mszał rzymski czyta Mt 25,1–13 w trzydziestą drugą niedzielę zwykłą roku pierwszego, a Mt 25,14–30 w trzydziestą trzecią — czyli obie przypowieści padają w dwóch ostatnich tygodniach roku liturgicznego, bezpośrednio przed uroczystością Chrystusa Króla i przed Adwentem. Umieszczenie to jest wierne mowie, z której pochodzą.\n\nMt 25,1–13 jest nadto Ewangelią wspólną dziewic i w tej roli weszło do liturgii konsekracji dziewic oraz do wielu formularzy o świętych niewiastach. Zdanie z wiersza szóstego — ecce sponsus venit, exite obviam ei (oto pan młody przychodzi, wyjdźcie mu naprzeciw) — należy do antyfon tego formularza.\n\nPochwała z wiersza dwudziestego pierwszego — euge serve bone et fidelis (dobrze, sługo dobry i wierny) — jest w liturgii łacińskiej jednym z najczęściej używanych wersetów o świętych pasterzach i wyznawcach, a w muzyce kościelnej należy do tekstów najczęściej opracowywanych.\n\nOsobno warto zapisać, że zwrot „wejdź do radości swojego pana\" wszedł do formularzy pogrzebowych i do inskrypcji nagrobnych, a w tradycji wschodniej do modlitw za zmarłych. Przydziały dni, siglów i brzmienia antyfon wymagają sprawdzenia."
+      ]
+     ],
+     "body": null
+    },
+    {
+     "type": "patrystyka",
+     "title": "Komentarze Ojców Kościoła (catena patrum)",
+     "body": "Tradycja pracowała nad tą perykopą w czterech miejscach, a w jednym z nich zostawiła rozbieżność, którą warto zachować.\n\nPierwsze miejsce to oliwa. Odpowiedzi są trzy i każda pociąga za sobą inne odczytanie całości. Chryzostom: jałmużna — dziewictwo bez miłosierdzia na gody nie wprowadza, i odczytanie to wiąże przypowieść z opisem sądu dwadzieścia wierszy dalej. Grzegorz Wielki: chwała szukana u Boga, nie u ludzi — lampy, czyli uczynki widoczne, mają obie grupy, a oliwą jest pobudka. Augustyn dokłada odczytanie przez pięć zmysłów, które z tekstu nie wynika. Rozbieżność ta jest w katenie cenniejsza niż zgoda, bo pokazuje, że tekst tożsamości oliwy nie podaje.\n\nDrugie miejsce to sen wszystkich panien, i tu Augustyn daje odczytanie, które przeszło do całej tradycji łacińskiej: sen jest śmiercią, w której zasypiają wszyscy, a krzyk o północy — zmartwychwstaniem. Odczytanie to godzi przypowieść z nakazem czuwania, bo czyni ze snu rzecz nieuchronną, nie zaniedbanie.\n\nTrzecie miejsce to odmowa. Chryzostom i Grzegorz zgodnie czytają ją nie jako nieuczynność, lecz jako orzeczenie o niemożliwości, i Chryzostom wyciąga z tego wniosek najostrzejszy: nikt nie zostanie zbawiony cudzą cnotą. Hieronim dokłada uwagę rzeczową, rzadką w tej katenie: panny nie są pannami młodymi, lecz towarzyszkami orszaku.\n\nCzwarte miejsce to trzeci sługa. Orygenes czyta jego winę przez to, że oddał całość — powierzone miało być użyte, nie przechowane. Grzegorz Wielki formułuje najtrafniej naukę o nagrodzie: w porządku łaski nagrodą jest większa służba. Tomasz rozbiera zarzut o twardości pana i stawia rozróżnienie rozstrzygające: pan odpowiada z przesłanki sługi, nie potwierdza jej. Chromacjusz zauważa rzecz, której nie ma u innych: sługa nie kłamie, mówiąc, że się bał.\n\nCzego w katenie nie ma: nikt ze starożytnych nie czyta tych przypowieści jako nauki o pomnażaniu majątku ani o pracowitości jako znaku wybrania. Odczytania takie są nowożytne i omówiono je w sekcji o recepcji.",
+     "children": []
+    },
+    {
+     "type": "zakonczenie",
+     "title": "Zakończenie: intencja całości",
+     "body": "Dziesięć panien wyszło naprzeciw panu młodemu i wszystkie zasnęły. Trzech sług dostało majątki i jeden zakopał swój w ziemi. Obie przypowieści kończą się tak samo: ktoś wchodzi, a ktoś zostaje na dworze.\n\nRzeczy, które rozstrzygają, są w obu zwyczajne do rozczarowania. Oliwa w naczyniu. Pieniądz oddany bankierowi. Nie ma w tych opowiadaniach ani jednego czynu wielkiego, ani jednego wyznania, ani jednego cudu — a jest zapas i jest użycie powierzonego. Pierwsza mowa tej Ewangelii mówiła to samo: nie każdy, kto mówi „Panie, panie\", wejdzie do królestwa niebios, lecz ten, kto czyni wolę Ojca.\n\nPomiędzy tą pierwszą mową i tą ostatnią Mateusz postawił trzy razy ten sam podwójny wołacz i dwa razy tę samą odmowę: nigdy was nie poznałem, nie znam was. Jest to w tej księdze klamra najmocniejsza, jaką zbudował, i spina nauczanie Jezusa od pierwszej mowy do piątej.\n\nTrzeci sługa jest w obu przypowieściach postacią, nad którą trzeba się zatrzymać najdłużej, bo jest najbliżej. Nie ukradł i nie przehulał. Powierzone oddał w całości. Jego jedynym błędem było to, że z wyobrażenia o panu wyprowadził wniosek — i postąpił wedle niego. Wyobrażenie było źródłem bezczynności, a bezczynność okazała się stratą wszystkiego.\n\nOstatnie zdanie tej perykopy jest refrenem, który pada w tej księdze szósty i ostatni raz. Potem mowa przestaje opowiadać i przechodzi do opisu sądu, w którym nie będzie już ani oliwy, ani talentów, ani drzwi — a tylko głodny, nagi i uwięziony. Dwie przypowieści o rzeczach nieprzekazywalnych i o powierzonym prowadzą zatem dokładnie tam: do rzeczy, które się robi dla kogoś innego.",
+     "children": []
+    },
+    {
+     "type": "nota",
+     "title": "Nota warsztatowa",
+     "body": "Rzeczy świadomie nierozstrzygnięte.\n\nPierwsza: tożsamość oliwy. Podano cztery odczytania starożytne i kilka późniejszych, i zapisano, że tekst żadnego nie podaje. Nie wybrano, bo wybór zamyka pytanie, którego przypowieść nie zadaje.\n\nDruga: panna młoda w wierszu pierwszym. Przyjęte brzmienie jej nie ma, Wulgata i świadkowie zachodni ją mają. Podano oba brzmienia wraz z następstwem dla alegorii i uznano brzmienie krótsze za pierwotne, lecz zapisano, czym jest dłuższe dla dziejów wykładni zachodniej.\n\nTrzecia: miejsce przysłówka εὐθέως w wierszu piętnastym. Wydania krytyczne nie rozstrzygają i tu także nie rozstrzygnięto.\n\nCzwarta: stosunek przypowieści o talentach do Łukaszowej przypowieści o minach. Podano różnice i zapisano, że pytanie o jedność obu pozostaje w literaturze otwarte.\n\nPiąta: czy zdanie o twardym panie jest w przypowieści prawdziwe. Podano, że pan go nie zaprzecza i że buduje na nim argument z cudzego założenia; nie rozstrzygnięto, bo rozstrzygnięcie wymagałoby stanowiska w sprawie, na ile pan przypowieści jest obrazem Boga.\n\nSzósta: realia obrzędu weselnego i rachuby talentu podano wedle opracowań, nie wedle źródeł. Przeliczenia na dni pracy są przybliżone.\n\nSiódma: loci rabiniczne o zakopywaniu depozytu, o lampie sabatowej i o kidduszin podano z pamięci i bez numerów traktatów, których nie kojarzę pewnie.\n\nÓsma: teza Maxa Webera o etyce protestanckiej jest przedmiotem sporu w literaturze i przytoczono ją wyłącznie jako świadectwo użytku tej przypowieści, nie jako ustalenie.\n\nDziewiąta: przypisania i datowania w sekcji o sztuce — rzeźby panien w Magdeburgu, Strasburgu i Erfurcie, chorał Nicolaia i kantata Bacha — podano z pamięci i wymagają sprawdzenia.\n\nLoci patrystyczne — Augustyn Serm. 93, Grzegorz Wielki Hom. 9 i 12, Chryzostom Hom. 78, Hieronim ks. IV, Hilary rozdz. 27, Orygenes w łacińskiej wersji szeregu, Tomasz cap. XXV lect. 2, Chromacjusz bez numeru traktatu — podano wedle numeracji standardowej i wymagają sprawdzenia przy źródłach.",
+     "children": []
+    }
+   ],
+   "citations": [
+    [
+     "św. Augustyn",
+     "Serm. 93 (de decem virginibus)",
+     [
+      "section",
+      "Dzieje alegorezy: czym miała być oliwa"
+     ],
+     "Augustyn czyta oliwę jako to, czego się nie bierze od ludzi: chwałą własną żyć się nie da. Dokłada przy tym odczytanie przez pięć zmysłów, które z tekstu nie wynika, a które przeszło do kaznodziejstwa na wiele wieków. Locus wymaga sprawdzenia.",
+     "Sermones"
+    ],
+    [
+     "św. Augustyn",
+     "Serm. 93",
+     [
+      "unit",
+      "w. 1–5",
+      2
+     ],
+     "Przy śnie wszystkich panien Augustyn podaje odczytanie, które przeszło do całej tradycji łacińskiej: sen jest śmiercią, w której zasypiają wszyscy, a krzyk o północy — zmartwychwstaniem. Godzi ono przypowieść z nakazem czuwania, bo czyni ze snu rzecz nieuchronną. Locus wymaga sprawdzenia.",
+     "Sermones"
+    ],
+    [
+     "św. Grzegorz Wielki",
+     "Hom. in Ev. 12",
+     [
+      "section",
+      "Dzieje alegorezy: czym miała być oliwa"
+     ],
+     "Grzegorz czyta oliwę jako chwałę szukaną u Boga, nie u ludzi: lampy, czyli uczynki widoczne, mają obie grupy, a oliwą jest pobudka. Odczytanie to stało się w tradycji łacińskiej głównym. Locus wymaga sprawdzenia.",
+     "Homiliae in Evangelia"
+    ],
+    [
+     "św. Grzegorz Wielki",
+     "Hom. in Ev. 9",
+     [
+      "unit",
+      "w. 19–23",
+      2
+     ],
+     "Przy nagrodzie Grzegorz formułuje zasadę najtrafniejszą w całej katenie: w porządku łaski nagrodą jest większa służba, a nie spoczynek. Przy wejściu do radości pana zauważa, że radość nie należy do sługi i że właśnie dlatego jest nagrodą, nie zapłatą. Locus wymaga sprawdzenia.",
+     "Homiliae in Evangelia"
+    ],
+    [
+     "św. Jan Chryzostom",
+     "Hom. in Mt. 78",
+     [
+      "section",
+      "Dzieje alegorezy: czym miała być oliwa"
+     ],
+     "Chryzostom czyta oliwę jako jałmużnę: panny głupie zachowały dziewictwo i nie miały miłosierdzia, a dziewictwo bez miłosierdzia na gody nie wprowadza. Odczytanie to wiąże przypowieść z opisem sądu dwadzieścia wierszy dalej. Locus wymaga sprawdzenia.",
+     "Homiliae in Matthaeum"
+    ],
+    [
+     "św. Jan Chryzostom",
+     "Hom. in Mt. 78",
+     [
+      "section",
+      "Nieprzekazywalność: co można zrobić za kogoś, a czego nie"
+     ],
+     "Przy odmowie panien rozsądnych Chryzostom wyciąga wniosek najostrzejszy w całej katenie: nikt nie zostanie zbawiony cudzą cnotą. Odmowa nie jest u niego nieuczynnością, lecz orzeczeniem o niemożliwości. Locus wymaga sprawdzenia.",
+     "Homiliae in Matthaeum"
+    ],
+    [
+     "św. Hieronim",
+     "Comm. in Mt. IV (ad 25,1–13)",
+     [
+      "section",
+      "Obrzęd weselny w Galilei pierwszego wieku"
+     ],
+     "Hieronim zauważa, że panny nie są pannami młodymi, lecz towarzyszkami orszaku — uwaga w dziejach wykładni rzadka i trafna, bo usuwa podstawę alegorii o duszach zaślubionych. Przy radzie rozsądnych zwraca uwagę na porę: po nocy nie ma już miejsca na zakupy. Locus wymaga sprawdzenia.",
+     "Commentariorum in Matthaeum libri IV"
+    ],
+    [
+     "św. Hilary z Poitiers",
+     "In Mt. 27",
+     [
+      "unit",
+      "w. 6–13",
+      0
+     ],
+     "Hilary zauważa, że przy krzyku o północy nie podano, kto krzyczy, i nie dopisuje mówiącego. Przy drzwiach zamkniętych mówi, że czas pokuty kończy się z nadejściem, a nie z wyrokiem. Numeracja rozdziałów jego komentarza nie pokrywa się z rozdziałami Ewangelii; locus wymaga sprawdzenia.",
+     "Commentarius in Matthaeum"
+    ],
+    [
+     "Orygenes",
+     "Series vet. interpr. (ad 25,14–30)",
+     [
+      "section",
+      "Grzech zaniechania: sługa, który nic nie zrobił"
+     ],
+     "Orygenes czyta winę trzeciego sługi przez to, że oddał całość: powierzone miało być użyte, nie przechowane. Zatrzymuje się przy zwrocie „wedle własnej możności\" i wyprowadza z niego, że nikomu nie dano więcej, niż może unieść. Materiał zachował się tylko w łacińskiej wersji szeregu; przypisanie wymaga ostrożności.",
+     "Commentarium in Matthaeum"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "Super Mt. cap. XXV lect. 2",
+     [
+      "section",
+      "Strach jako obraz Boga"
+     ],
+     "Tomasz stawia rozróżnienie rozstrzygające dla wiersza dwudziestego szóstego: pan odpowiada z przesłanki sługi, nie potwierdza jej. Z tego wyprowadza regułę, że nie wolno z tego wiersza wnosić o Bogu, lecz wolno o człowieku, który Boga uważa za twardego. Locus wymaga sprawdzenia.",
+     "Super Evangelium S. Matthaei lectura"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "Super Mt. cap. XXV lect. 2",
+     [
+      "section",
+      "Grzech zaniechania: sługa, który nic nie zrobił"
+     ],
+     "Przy karze Tomasz zauważa, że grzech trzeciego sługi jest grzechem zaniechania, i na tym opiera się późniejsze użycie tej przypowieści w nauce o grzechach zaniedbania. Locus wymaga sprawdzenia.",
+     "Super Evangelium S. Matthaei lectura"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "STh I-II, q. 112 a. 4",
+     [
+      "section",
+      "Wedle własnej możności: miara daru i miara rachunku"
+     ],
+     "Nauka o różnej mierze łaski udzielanej poszczególnym ludziom opiera się między innymi na zwrocie „każdemu wedle jego własnej możności\". Zdanie Mateuszowe mówi jednak o mierze powierzonego, nie o uzdolnieniu wewnętrznym; wyprowadzenie jest rozwinięciem, nie znaczeniem. Sigla wymagają sprawdzenia.",
+     "Summa Theologiae"
+    ],
+    [
+     "św. Chromacjusz z Akwilei",
+     "Tract. in Mt. (o talentach)",
+     [
+      "unit",
+      "w. 24–30",
+      1
+     ],
+     "Chromacjusz zauważa, czego nie ma u innych: sługa nie kłamie, mówiąc, że się bał, a strach wobec pana jest w tej przypowieści przedstawiony jako zły doradca, nie jako cnota. Przypisanie i numeracja traktatów wymagają sprawdzenia.",
+     "Tractatus in Matthaeum"
+    ],
+    [
+     "J. Jeremias",
+     "o przypowieściach kryzysu",
+     [
+      "section",
+      "Obrzęd weselny w Galilei pierwszego wieku"
+     ],
+     "Jeremias opiera odczytanie przypowieści o pannach na realiach obrzędu weselnego i uznaje opóźnienie pana młodego za szczegół wzięty z życia, nie za obraz; odczytanie przez dwa przyjścia nazywa wtórnym wobec pierwotnego sensu kryzysu.",
+     "Die Gleichnisse Jesu"
+    ],
+    [
+     "C. H. Dodd",
+     "o przypowieściach królestwa",
+     [
+      "section",
+      "Nieprzekazywalność: co można zrobić za kogoś, a czego nie"
+     ],
+     "Dodd czyta obie przypowieści tej perykopy jako teksty o rozstrzygnięciu, które już się dokonuje, nie o odległej przyszłości, i zwraca uwagę, że ich nauka dotyczy postępowania teraz, a nie obliczania chwili.",
+     "The Parables of the Kingdom"
+    ],
+    [
+     "A. Jülicher",
+     "o granicach alegorezy",
+     [
+      "section",
+      "Dzieje alegorezy: czym miała być oliwa"
+     ],
+     "Jülicher postawił zasadę, która w dziejach badań nad przypowieściami jest punktem zwrotnym: przypowieść ma jeden punkt porównania, a wykładnia, która każdemu szczegółowi przypisuje znaczenie, dopisuje do tekstu. Przy oliwie z Mt 25 zasada ta jest najostrzej widoczna.",
+     "Die Gleichnisreden Jesu"
+    ],
+    [
+     "U. Luz",
+     "ad Mt 25,1–30",
+     [
+      "section",
+      "Talent: miara, nie moneta"
+     ],
+     "Komentarz Luza podkreśla wielkość powierzonych sum i wynikającą z niej zmianę odczytania: trzeci sługa nie jest pokrzywdzony, a pochwała nazywająca pięć talentów „niewielu\" jest celową różnicą miar.",
+     "Das Evangelium nach Matthäus"
+    ],
+    [
+     "R. T. France",
+     "ad Mt 25,14–30",
+     [
+      "section",
+      "Grzech zaniechania: sługa, który nic nie zrobił"
+     ],
+     "France czyta przypowieść jako naukę o odpowiedzialności za powierzone i zwraca uwagę, że zarzut wobec trzeciego sługi nie dotyczy straty ani nieudanego obrotu, lecz bezczynności — czyli że przypowieść ocenia użycie, nie wynik.",
+     "The Gospel of Matthew (NICNT)"
+    ],
+    [
+     "A. Paciorek",
+     "ad Mt 25,1–13",
+     [
+      "section",
+      "Panny mądre i głupie w sztuce i w śpiewie"
+     ],
+     "Komentarz polski zestawia realia obrzędu weselnego z dziejami odczytania przypowieści jako tekstu o dziewictwie konsekrowanym i zauważa, że to drugie wynika z użytku liturgicznego, nie z obrazu.",
+     "Ewangelia według świętego Mateusza (Nowy Komentarz Biblijny)"
+    ],
+    [
+     "B. M. Metzger",
+     "ad Mt 25,1",
+     [
+      "unit",
+      "w. 1–5",
+      0
+     ],
+     "Komentarz tekstualny uznaje dopisanie panny młodej za wtórne uzupełnienie obrazu i zwraca uwagę, że brzmienie dłuższe ma całą tradycję łacińską, w tym Wulgatę — co objaśnia jego siłę w wykładni zachodniej.",
+     "A Textual Commentary on the Greek New Testament"
+    ],
+    [
+     "P. Nicolai",
+     "Wachet auf (1599)",
+     [
+      "section",
+      "Panny mądre i głupie w sztuce i w śpiewie"
+     ],
+     "Chorał Nicolaia jest wprost opracowaniem tej przypowieści — z krzykiem o północy, z lampami i z godami — i przez kantatę Bacha związał ją na stałe z czuwaniem adwentowym w tradycji protestanckiej. Datowania wymagają sprawdzenia.",
+     "Wachet auf, ruft uns die Stimme"
+    ],
+    [
+     "J. Milton",
+     "Sonet XIX",
+     [
+      "section",
+      "Kariera wyrazu „talent\" i etyka pracy"
+     ],
+     "Milton pisze o „jednym talencie, którego ukrycie jest śmiercią\", i rozważa, czym jest służba, gdy narzędzie zostało odjęte. Jest to świadectwo recepcji osobne: przypowieść czytana nie jako wezwanie do pomnażania, lecz jako pytanie o tego, kto nie może. Brzmienia wymagają sprawdzenia.",
+     "Sonnet XIX (When I consider how my light is spent)"
+    ],
+    [
+     "M. Weber",
+     "o pracowitości jako znaku wybrania",
+     [
+      "section",
+      "Kariera wyrazu „talent\" i etyka pracy"
+     ],
+     "W sporze o początki nowożytnej etyki pracy przypowieść o talentach należy do tekstów, na których kaznodziejstwo purytańskie opierało pochwałę pomnażania. Teza Webera jest przedmiotem sporu i przytacza się ją wyłącznie jako świadectwo użytku, nie jako ustalenie.",
+     "Die protestantische Ethik und der Geist des Kapitalismus"
+    ],
+    [
+     "Kościół katolicki",
+     "Lekcjonarz, XXXII i XXXIII niedziela zwykła, rok A",
+     [
+      "section",
+      "Liturgia"
+     ],
+     "Obie przypowieści padają w dwóch ostatnich tygodniach roku liturgicznego, przed uroczystością Chrystusa Króla; Mt 25,1–13 jest nadto Ewangelią wspólną dziewic. Przydziały dni i siglów wymagają sprawdzenia.",
+     "Missale Romanum"
+    ],
+    [
+     "Kościół katolicki",
+     "KKK 546; 1936–1937",
+     [
+      "section",
+      "Wedle własnej możności: miara daru i miara rachunku"
+     ],
+     "Katechizm przywołuje przypowieści jako wezwanie do rozstrzygnięcia i mówi o nierówności darów jako o wezwaniu do wzajemnej służby, nie o niesprawiedliwości. Sigla wymagają sprawdzenia.",
+     "Catechismus Catholicae Ecclesiae"
+    ],
+    [
+     "Józef Flawiusz",
+     "Ant. Iud.",
+     [
+      "section",
+      "Talent: miara, nie moneta"
+     ],
+     "Dane o talencie jako jednostce wagi i o sumach podatkowych w Judei dają miarę, wedle której można ocenić wielkość powierzonych sum. Sigla wymagają sprawdzenia.",
+     "Antiquitates Iudaicae"
+    ]
+   ],
+   "theme_links": [
+    [
+     "παρθένος: od proroctwa Emmanuela do orszaku",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "παρθένος: od proroctwa Emmanuela do orszaku",
+     [
+      "unit",
+      "w. 1–5",
+      0
+     ]
+    ],
+    [
+     "παρθένος: od proroctwa Emmanuela do orszaku",
+     [
+      "section",
+      "Obrzęd weselny w Galilei pierwszego wieku"
+     ]
+    ],
+    [
+     "pięć i pięć: podział od pierwszego zdania",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "pięć i pięć: podział od pierwszego zdania",
+     [
+      "unit",
+      "w. 1–5",
+      1
+     ]
+    ],
+    [
+     "μωρός: wyraz zakazany w 5,22 i użyty w 25,2",
+     [
+      "unit",
+      "w. 1–5",
+      1
+     ]
+    ],
+    [
+     "oliwa, której nie można pożyczyć",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "oliwa, której nie można pożyczyć",
+     [
+      "unit",
+      "w. 6–13",
+      1
+     ]
+    ],
+    [
+     "oliwa, której nie można pożyczyć",
+     [
+      "section",
+      "Dzieje alegorezy: czym miała być oliwa"
+     ]
+    ],
+    [
+     "oliwa, której nie można pożyczyć",
+     [
+      "section",
+      "Nieprzekazywalność: co można zrobić za kogoś, a czego nie"
+     ]
+    ],
+    [
+     "zasnęły wszystkie: sen, który nie dzieli",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "zasnęły wszystkie: sen, który nie dzieli",
+     [
+      "unit",
+      "w. 1–5",
+      2
+     ]
+    ],
+    [
+     "krzyk o północy bez mówiącego",
+     [
+      "unit",
+      "w. 6–13",
+      0
+     ]
+    ],
+    [
+     "ἐκλείσθη ἡ θύρα: trzy drzwi tej księgi",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "ἐκλείσθη ἡ θύρα: trzy drzwi tej księgi",
+     [
+      "unit",
+      "w. 6–13",
+      2
+     ]
+    ],
+    [
+     "κύριε κύριε i οὐκ οἶδα ὑμᾶς: klamra z Kazania na Górze",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "κύριε κύριε i οὐκ οἶδα ὑμᾶς: klamra z Kazania na Górze",
+     [
+      "unit",
+      "w. 6–13",
+      2
+     ]
+    ],
+    [
+     "κύριε κύριε i οὐκ οἶδα ὑμᾶς: klamra z Kazania na Górze",
+     [
+      "section",
+      "Panie, panie: klamra pierwszej i ostatniej mowy"
+     ]
+    ],
+    [
+     "talent jako majątek, nie drobnostka",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "talent jako majątek, nie drobnostka",
+     [
+      "unit",
+      "w. 14–18",
+      1
+     ]
+    ],
+    [
+     "talent jako majątek, nie drobnostka",
+     [
+      "section",
+      "Talent: miara, nie moneta"
+     ]
+    ],
+    [
+     "κατὰ τὴν ἰδίαν δύναμιν: miara powierzenia",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "κατὰ τὴν ἰδίαν δύναμιν: miara powierzenia",
+     [
+      "unit",
+      "w. 14–18",
+      1
+     ]
+    ],
+    [
+     "κατὰ τὴν ἰδίαν δύναμιν: miara powierzenia",
+     [
+      "section",
+      "Wedle własnej możności: miara daru i miara rachunku"
+     ]
+    ],
+    [
+     "ukryte w ziemi: skarb z radości i talent ze strachu",
+     [
+      "unit",
+      "w. 14–18",
+      2
+     ]
+    ],
+    [
+     "ukryte w ziemi: skarb z radości i talent ze strachu",
+     [
+      "section",
+      "Depozyt, przechowanie i odsetki"
+     ]
+    ],
+    [
+     "pan twardy: zdanie, którego nikt nie zaprzecza",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "pan twardy: zdanie, którego nikt nie zaprzecza",
+     [
+      "unit",
+      "w. 24–30",
+      0
+     ]
+    ],
+    [
+     "pan twardy: zdanie, którego nikt nie zaprzecza",
+     [
+      "section",
+      "Strach jako obraz Boga"
+     ]
+    ],
+    [
+     "wejdź do radości swojego pana",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "wejdź do radości swojego pana",
+     [
+      "unit",
+      "w. 19–23",
+      2
+     ]
+    ],
+    [
+     "temu, kto ma, będzie dane: zdanie powiedziane dwa razy",
+     [
+      "unit",
+      "w. 24–30",
+      3
+     ]
+    ],
+    [
+     "temu, kto ma, będzie dane: zdanie powiedziane dwa razy",
+     [
+      "section",
+      "Kariera wyrazu „talent\" i etyka pracy"
+     ]
+    ],
+    [
+     "ciemność zewnętrzna i Mateuszowy refren",
+     [
+      "unit",
+      "w. 24–30",
+      3
+     ]
+    ],
+    [
+     "γρηγορεῖτε: nakaz mowy i jego złamanie w Getsemani",
+     [
+      "unit",
+      "w. 6–13",
+      3
+     ]
+    ],
+    [
+     "zły sługa bije współsługi",
+     [
+      "unit",
+      "w. 24–30",
+      2
+     ]
+    ],
+    [
+     "człowiek bez stroju weselnego",
+     [
+      "unit",
+      "w. 6–13",
+      2
+     ]
+    ],
+    [
+     "uczta u Mateusza i uczta u Łukasza",
+     [
+      "unit",
+      "w. 1–5",
+      0
+     ]
+    ],
+    [
+     "πολλοὶ κλητοί, ὀλίγοι ἐκλεκτοί",
+     [
+      "unit",
+      "w. 1–5",
+      1
+     ]
+    ],
+    [
+     "zamykanie królestwa i jeden nawrócony",
+     [
+      "unit",
+      "w. 6–13",
+      2
+     ]
+    ],
+    [
+     "skarb i perła: dwie przypowieści o sprzedaniu wszystkiego",
+     [
+      "unit",
+      "w. 14–18",
+      2
+     ]
+    ]
+   ],
+   "revision_note": "Perykopa pięćdziesiąta trzecia, Mt 25,1–30, dziesięć panien i talenty: pięć bloków, siedemnaście jednostek analizy, pięćdziesiąt osiem odniesień biblijnych, dziewięć not tekstualnych, dwadzieścia sześć przytoczeń z dzieł, dziewięć głosów kateny, czternaście nowych motywów i osiem powiązań z motywami perykop wcześniejszych, piętnaście leksemów, cztery terminy semickie, trzy nowe dzieła (Weber, Milton, Nicolai). Status: w_opracowaniu.\n\nOsie analizy: ὁμοιωθήσεται w czasie przyszłym jako jedyna taka formuła przypowieści u Mateusza; παρθένος cztery razy, z czwartym wystąpieniem w przytoczeniu o Emmanuelu (1,23); ὑπάντησις dwa razy, z Gadareńczykami proszącymi o odejście (8,34); panna młoda nieobecna w przyjętym brzmieniu i dopisana przez Wulgatę; podział podany w czasie przeszłym niedokonanym, czyli wynik przed próbą; μωρός siedem razy, w tym w zakazie z 5,22; φρόνιμος siedem razy, zawsze jako cnota przewidywania; λαμπάς pięć razy i wszystkie tutaj, przy nieobecności λύχνος; ἔλαιον trzy razy, od tego samego rdzenia co Góra Oliwna, z której mowa jest wygłoszona; χρονίζω dwa razy jako założenie obu przypowieści (24,48; 25,5); καθεύδω siedem razy, od snu Jezusa w łodzi do snu uczniów w Getsemani, i sen, który nie dzieli panien; νυστάζω, κραυγή, σβέννυμι, ἀρκέω, ἀγγεῖον i ἀπάντησις jako wyrazy jednorazowe; μήποτε οὐ μὴ ἀρκέσῃ jako najmocniejsze wyrażenie niemożliwości, nie odmowa z nieuczynności; rada niewykonalna o północy jako pokazanie, że wyjścia nie ma; κλείω trzy razy — izba modlitwy, zamykane królestwo, zamknięte drzwi; θύρα cztery razy, do drzwi grobu; κύριε κύριε trzy razy w całej księdze (7,21.22; 25,11) i dwie odmowy przez nieznajomość, czyli klamra pierwszej i piątej mowy.\n\nDalej: ὥσπερ γάρ bez domknięcia, jak w 24,37; ἀποδημέω trzy razy, z winnicą z 21,33; παραδίδωμι w trzydziestu jeden wierszach, z trzema w tej przypowieści i resztą o wydaniu na śmierć; τάλαντον jako odważnik trzydziestu czterech kilogramów, czyli wynagrodzenie kilkunastu lat pracy, i najmniejsza suma jako majątek; ἑκάστῳ κατὰ τὴν ἰδίαν δύναμιν jako jedyne objaśnienie nierówności i jedyne u Mateusza użycie δύναμις w znaczeniu zdolności; εὐθέως bez znaku przestankowego i interpunkcja nierozstrzygnięta przez wydania; ὀρύσσω dwa razy, z tłocznią z 21,33; κρύπτω z ziemią w 13,44 i tutaj — raz z radości, raz ze strachu; zakopanie jako postępowanie prawnie bezpieczne; ἀργύριον w dziesięciu wierszach, z powierzeniem tutaj i z trzydziestoma srebrnikami w opowiadaniu o wydaniu; συναίρω λόγον tylko w 18,23 i 25,19; εὖ dwa razy; ἀγαθός w wołaczu jedyny raz, wobec 19,17; καθίστημι cztery razy w dwóch przypowieściach; ἐπὶ ὀλίγα o pięciu talentach jako celowa różnica miar; χαρά sześć razy, z dwiema cudzymi; σκληρός raz i niezaprzeczony, czyli argument z cudzego założenia; φοβηθείς jako jedyna wypowiedziana pobudka, wobec ośmiu zakazów „nie bójcie się\"; πονηρὲ δοῦλε tylko w 18,32 i 25,26; ὀκνηρός z języka ksiąg mądrościowych; τραπεζίτης i τόκος wobec zakazu odsetek i wobec przewróconych stołów z 21,12; zdanie o tym, kto ma, dwa razy u Mateusza (13,12; 25,29); ἀχρεῖος jako trzeci stopień zarzutu; i refren o płaczu po raz szósty i ostatni.\n\nLoci patrystyczne — Augustyn Serm. 93, Grzegorz Wielki Hom. in Ev. 9 i 12, Chryzostom Hom. in Mt. 78, Hieronim ks. IV, Hilary rozdz. 27, Orygenes w łacińskiej wersji szeregu, Tomasz Super Mt. cap. XXV lect. 2 oraz Summa I-II q. 112, Chromacjusz bez numeru traktatu — podano wedle numeracji standardowej i wymagają sprawdzenia przy źródłach (Źródła Myśli Teologicznej, PSP, Migne). Sprawdzenia wymagają też: loci rabiniczne o kidduszin, o zakopywaniu depozytu i o lampie sabatowej, przeliczenia talentu na dni pracy, sigla Flawiusza, datowanie i przypisania rzeźb panien w Magdeburgu, Strasburgu i Erfurcie, datowanie chorału Nicolaia i kantaty Bacha, brzmienie sonetu Miltona, sigla katechizmowe oraz przydziały dni i siglów w lekcjonarzu. Rzeczy świadomie nierozstrzygnięte wyliczono w nocie warsztatowej: tożsamość oliwy, panna młoda w wierszu pierwszym, miejsce przysłówka εὐθέως, stosunek do Łukaszowej przypowieści o minach, prawdziwość zdania o twardym panu, realia i przeliczenia, loci rabiniczne, teza Webera oraz przypisania w sekcji o sztuce."
+  }
+ ]
+}
