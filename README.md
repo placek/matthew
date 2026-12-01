@@ -392,7 +392,7 @@ członami. Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 52 | Mt 24,29–51 | Adventus Filii hominis et vigilantia (Przyjście Syna Człowieczego i czujność) | `przyjscie.json` | w_opracowaniu |
 | 53 | Mt 25,1–30 | Decem virgines et talenta (Dziesięć panien i talenty) | `panny.json` | w_opracowaniu |
 | 54 | Mt 25,31–46 | Iudicium ultimum: oves et haedi (Sąd Ostateczny: owce i kozły) | `owce.json` | w_opracowaniu |
-| 55 | Mt 26,1–16 | Unctio in Bethania et proditio Iudae (Namaszczenie w Betanii i zdrada Judasza) | `namaszczenie.json` | — |
+| 55 | Mt 26,1–16 | Unctio in Bethania et proditio Iudae (Namaszczenie w Betanii i zdrada Judasza) | `namaszczenie.json` | w_opracowaniu |
 | 56 | Mt 26,17–35 | Cena Domini (Ostatnia Wieczerza) | `wieczernik.json` | — |
 | 57 | Mt 26,36–56 | Gethsemani et captio (Getsemani i pojmanie) | `getsemani.json` | — |
 | 58 | Mt 26,57–75 | Coram Synedrio et negatio Petri (Przed Sanhedrynem i zaparcie się Piotra) | `sanhedryn.json` | — |
