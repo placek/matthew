@@ -47,7 +47,8 @@ SOURCES = tools/egzegeza_mateusza_build.py data/schema.sql \
           data/znak.json \
           data/cezarea.json \
           data/zapowiedz.json \
-          data/przemienienie.json
+          data/przemienienie.json \
+          data/epileptyk.json
 BUILD   = tools/egzegeza_mateusza_build.py
 APP     = browser/app.py
 EXPORT  = tools/export_pericope.py
