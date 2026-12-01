@@ -288,7 +288,7 @@ Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | # | Siglum | Tytuł | Plik danych | Status |
 |---|---|---|---|---|
 | 36 | Mt 16,21–28 | Pierwsza zapowiedź męki i warunki naśladowania | `zapowiedz.json` | w_opracowaniu |
-| 37 | Mt 17,1–13 | Przemienienie | `przemienienie.json` | — |
+| 37 | Mt 17,1–13 | Przemienienie | `przemienienie.json` | w_opracowaniu |
 | 38 | Mt 17,14–27 | Epileptyk, druga zapowiedź i podatek na świątynię | `epileptyk.json` | — |
 | 39 | Mt 18,1–14 | Najmniejszy w Królestwie i zgubiona owca | `najmniejszy.json` | — |
 | 40 | Mt 18,15–35 | Upomnienie braterskie i nielitościwy dłużnik | `upomnienie.json` | — |
