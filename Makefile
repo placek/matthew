@@ -73,7 +73,8 @@ SOURCES = tools/egzegeza_mateusza_build.py data/schema.sql \
           data/biada.json \
           data/zburzenie.json \
           data/przyjscie.json \
-          data/panny.json
+          data/panny.json \
+          data/owce.json
 BUILD   = tools/egzegeza_mateusza_build.py
 APP     = browser/app.py
 EXPORT  = tools/export_pericope.py
