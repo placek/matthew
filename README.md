@@ -294,7 +294,7 @@ Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 40 | Mt 18,15–35 | Upomnienie braterskie i nielitościwy dłużnik | `upomnienie.json` | w_opracowaniu |
 | 41 | Mt 19,1–15 | Nierozerwalność małżeństwa, bezżeństwo i dzieci | `malzenstwo.json` | w_opracowaniu |
 | 42 | Mt 19,16–30 | Bogaty młodzieniec i nagroda | `bogaty.json` | w_opracowaniu |
-| 43 | Mt 20,1–16 | Robotnicy w winnicy | `robotnicy.json` | — |
+| 43 | Mt 20,1–16 | Robotnicy w winnicy | `robotnicy.json` | w_opracowaniu |
 | 44 | Mt 20,17–34 | Trzecia zapowiedź, synowie Zebedeusza i niewidomi | `zebedeusz.json` | — |
 | 45 | Mt 21,1–17 | Wjazd do Jerozolimy i oczyszczenie świątyni | `wjazd.json` | — |
 | 46 | Mt 21,18–32 | Figowiec, pytanie o władzę i dwaj synowie | `figowiec.json` | — |
