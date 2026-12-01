@@ -28,12 +28,20 @@ tools/
   export_pericope.py      regeneruje Markdown perykopy z bazy
   export_typst.py         baza → Typst → PDF
   export_site.py          baza → site/ (wersja statyczna dla GitHub Pages)
+  format_spans.py         warstwa formatowania tekstu (tabela spans w db.sqlite)
+  czytaj_blocks.py        wspólny model bloków tekstu do czytania
+  export_czytaj_typst.py  tekst do czytania → Typst → ewangelia-mateusza.pdf
+  export_czytaj_epub.py   tekst do czytania → ewangelia-mateusza.epub
+  epub_filter.lua         filtr pandoc dla egzegeza.epub (wycina Notę warsztatową)
   rgreekl.py              enkoder ligatur RGreekL
 browser/
   app.py                  backend (serwer + API, biblioteka standardowa)
   index.html              interfejs przeglądarki
+  czytaj.html             podstrona: cała Ewangelia jako tekst do czytania
 db.sqlite                 źródło tekstu Ewangelii (greka, polski, Wulgata, aparat)
-Makefile                  make build | serve | export | site | typst | pdf | tekst | clean
+                          oraz warstwa formatowania (spans)
+Makefile                  make build | serve | export | site | typst | pdf | epub
+                          | czytaj | spans | tekst | clean
 ```
 
 ## Źródło tekstu: `db.sqlite`
@@ -122,6 +130,81 @@ przeglądarka wykorzystuje warstwy `words` oraz `commentaries`:
 - **aparat** — wpisy z `commentaries` przypięte do wersetów bloku; znaki
   aparatu (`°`, `⸀`, `⸂`…) są podświetlone również wewnątrz greki interlinii, więc
   widać, do którego słowa odnosi się dana nota.
+
+## Formatowanie tekstu: tabela `spans`
+
+Warstwa „Biblii czytelniczej" — akapity, dialogi, cytaty ze Starego Testamentu,
+wiersze poezji — leży w `db.sqlite` jako tabela `spans`. Adnotacje są
+**rozpiętościami nad siatką słów** `(book, chapter, verse, position)`, tą samą,
+na której stoją interlinia, `red` i sigla aparatu NA28. Kotwica to trójka
+`(rozdział, werset, pozycja)`, zakresy są domknięte; pozycje w wersecie mogą mieć
+luki, więc porównujemy krotki. Jedna warstwa obsługuje przeglądarkę, Typst i ePUB.
+
+| `kind` | zakres | znaczenie |
+|---|---|---|
+| `akapit` | punkt | nowy akapit **przed** słowem kotwicy |
+| `strofa` | punkt | przerwa strofy w tekście poetyckim |
+| `wiersz` | zakres | jeden wiersz poezji (np. cytaty z proroków w formułach wypełnienia) |
+| `mowa` | zakres | wypowiedź; `speaker` = mówiący, mowy się zagnieżdżają. Wypowiedzi Jezusa są wyprowadzone z `red` (`note='z red'`) |
+| `cytat` | zakres | cytat ze Starego Testamentu: `ref` (numeracja hebrajska, np. `Iz 7,14`), `relation` = `cytat` albo `aluzja` |
+| `komentarz` | zakres | wtrącenie narratora tłumaczące coś czytelnikowi (np. `ὅ ἐστιν μεθερμηνευόμενον` — co jest przetłumaczone — w Mt 1,23) |
+| `wersaliki` | zakres | słowa składane wielkimi literami. Wielkie litery stosuje API (interlinia, kolumna grecka, ligatury); dane w `words` zostają nietknięte |
+
+Narzędzie `tools/format_spans.py`: `init` (tabela), `seed-red`, `seed-bloki`,
+`check` (kotwice istnieją w `words`), `lint` (częściowe nakładanie się spanów),
+`tekst 5,1-16` (tekst do czytania przy adnotowaniu) i `show 1,23`
+(słowa ze spanami). Jako biblioteka daje `dodaj()` i kotwice podawane tekstem
+słowa: `fs.slowo(1, 23, "ἰδοὺ")`. `FS_DB=kopia.sqlite` pozwala próbować na kopii.
+`make spans` przepuszcza oba zasiewy i obie kontrole.
+
+Dwa zasiewy są **wyprowadzane z danych, nie zgadywane**, i każdy stempluje swoje
+wiersze, więc ponowne uruchomienie kasuje wyłącznie własne i nie tyka adnotacji
+pisanych z ręki:
+
+- `seed-red` → **140 wypowiedzi Jezusa** (`mowa`/Jezus, `note='z red'`) z ciągów
+  `red=1` w `words`, czyli z *verba Christi* naniesionych w `db.sqlite`;
+- `seed-bloki` → **245 akapitów** (`note='z bloków'`) z podziału warstwy I: każdy
+  blok komentarza (`w. 1–4`) zaczyna akapit na pierwszym słowie swojego pierwszego
+  wersetu. Podział bloków jest decyzją egzegety i stoi w `data/*.json`, więc akapity
+  idą za nią, a nie za domysłem. Działa tylko tam, gdzie egzegeza już jest —
+  dziś Mt 1,1–21,17.
+
+Pozostałych rodzajów (`cytat`, `wiersz`, `komentarz`, `strofa`, `wersaliki`)
+żadne zasiewanie nie daje: te adnotuje się z ręki.
+
+**Uwaga o uczciwości.** Granice cytatów ST i przypisanie mówców poza `red` są
+pracą redakcyjną z pamięci, nie odczytem typografii NA28 — przed publikacją
+wymagają sprawdzenia w wydaniu. Tabela jest w `db.sqlite`, nie w `data/*.json`,
+więc nie odtwarza jej `make build`; zmiany w niej oglądaj jako zmiany pliku
+binarnego.
+
+## Tekst do czytania: PDF i ePUB
+
+Cała Ewangelia z formatowaniem ze `spans` (jak na `czytaj.html`) jest też do
+pobrania jako **`ewangelia-mateusza.pdf`** i **`ewangelia-mateusza.epub`** — linki
+w nagłówku `czytaj.html` (chowają się same, gdy pliku nie ma). `make czytaj`
+składa oba; CI robi to przy wdrożeniu, a `tools/export_site.py` kopiuje je do
+`site/`. Wydania pokrywają tyle, ile pokrywa egzegeza (dziś 21 rozdziałów),
+bo biorą dane z `/api/czytanie`.
+
+- **PDF** (Typst, A5): `tools/export_czytaj_typst.py` → `ewangelia.typ` →
+  `typst compile --font-path .`. Greka krojem RGreekL z ligaturami (z korektą
+  odstępu po glifach złożonych, jak w sekcji o ligaturach), strona tytułowa,
+  legenda i spis perykop; **u dołu numer strony, u góry adres tekstu widocznego
+  na stronie** (`Mt 5,1–16`, a przy przejściu przez granicę rozdziału
+  `Mt 4,23 – 5,2`). Adres liczy się ze znaczników `<vs>`: każdy werset ma
+  niewidoczny znacznik początku i końca, a nagłówek bierze pierwszy i ostatni
+  znacznik na stronie — bez odwołania do położeń, więc nie zależy od układu.
+- **ePUB** (EPUB 3, bez pandoc): `tools/export_czytaj_epub.py`. Rozdział = plik,
+  spis treści z rozdziałami i perykopami, osadzony krój New Athena Unicode.
+  **Bez ligatur RGreekL** — czytniki różnie obsługują osadzone kroje, a zakodowany
+  tekst to znaki łacińskie, które bez kroju wyglądają jak bełkot.
+- Wspólny model bloków (akapity, wiersze, klasy słów) to `tools/czytaj_blocks.py`,
+  odpowiednik logiki z `czytaj.html`; oba eksporty z niego korzystają.
+
+Osobno stoi **ePUB całej egzegezy** (`egzegeza.epub`, `make epub`): pandoc składa
+go z eksportu Markdown, a `tools/epub_filter.lua` wycina sekcję „Nota warsztatowa"
+— tak samo jak przeglądarka i PDF.
 
 ## Warstwy schematu
 
@@ -236,85 +319,88 @@ parze rozdział-werset, nie po samym rozdziale. Pięć wielkich mów (Mt 5–7;
 (i stało się, gdy skończył Jezus), rozkłada się wewnątrz tych części; mowy
 dłuższe są dzielone po wewnętrznych szwach, nie po równej liczbie wersetów.
 
-Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
+Tytuły perykop są **łacińskie, z polskim tłumaczeniem w nawiasie** — tak jak
+`motto`. Pole `title` w `data/*.json` trzyma całość; przeglądarka wyszarza nawias
+i spycha go do drugiej linii, a `czytaj.html` pozwala przełączać się między
+członami. Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 
 ### Osoba Mesjasza (Mt 1,1–4,16)
 
 | # | Siglum | Tytuł | Plik danych | Status |
 |---|---|---|---|---|
-| 1 | Mt 1,1–17 | Rodowód Jezusa Chrystusa | `rodowod.json` | w_opracowaniu |
-| 2 | Mt 1,18–25 | Narodzenie Jezusa i imię Emmanuel | `narodzenie.json` | w_opracowaniu |
-| 3 | Mt 2,1–12 | Magowie ze Wschodu | `magowie.json` | w_opracowaniu |
-| 4 | Mt 2,13–23 | Ucieczka do Egiptu, rzeź niewiniątek i Nazaret | `egipt.json` | w_opracowaniu |
-| 5 | Mt 3,1–12 | Jan Chrzciciel na pustyni | `chrzciciel.json` | w_opracowaniu |
-| 6 | Mt 3,13–17 | Chrzest Jezusa | `chrzest.json` | w_opracowaniu |
-| 7 | Mt 4,1–16 | Kuszenie na pustyni i powrót do Galilei | `kuszenie.json` | w_opracowaniu |
+| 1 | Mt 1,1–17 | Liber generationis Iesu Christi (Rodowód Jezusa Chrystusa) | `rodowod.json` | w_opracowaniu |
+| 2 | Mt 1,18–25 | Nativitas Iesu et nomen Emmanuel (Narodzenie Jezusa i imię Emmanuel) | `narodzenie.json` | w_opracowaniu |
+| 3 | Mt 2,1–12 | Magi ab Oriente (Magowie ze Wschodu) | `magowie.json` | w_opracowaniu |
+| 4 | Mt 2,13–23 | Fuga in Aegyptum, caedes innocentium et Nazareth (Ucieczka do Egiptu, rzeź niewiniątek i Nazaret) | `egipt.json` | w_opracowaniu |
+| 5 | Mt 3,1–12 | Ioannes Baptista in deserto (Jan Chrzciciel na pustyni) | `chrzciciel.json` | w_opracowaniu |
+| 6 | Mt 3,13–17 | Baptismus Iesu (Chrzest Jezusa) | `chrzest.json` | w_opracowaniu |
+| 7 | Mt 4,1–16 | Tentatio in deserto et reditus in Galilaeam (Kuszenie na pustyni i powrót do Galilei) | `kuszenie.json` | w_opracowaniu |
 
 ### Głoszenie Królestwa (Mt 4,17–16,20)
 
 | # | Siglum | Tytuł | Plik danych | Status |
 |---|---|---|---|---|
-| 8 | Mt 4,17–25 | Początek nauczania i pierwsi uczniowie | `poczatek.json` | w_opracowaniu |
-| 9 | Mt 5,1–16 | Błogosławieństwa, sól i światło | `blogoslawienstwa.json` | w_opracowaniu |
-| 10 | Mt 5,17–48 | Wypełnienie Prawa i antytezy | `prawo.json` | w_opracowaniu |
-| 11 | Mt 6,1–18 | Jałmużna, modlitwa Pańska i post | `sprawiedliwosc.json` | w_opracowaniu |
-| 12 | Mt 6,19–34 | Skarb w niebie i troska o życie | `skarb.json` | w_opracowaniu |
-| 13 | Mt 7,1–12 | Nie sądźcie; proście | `sad.json` | w_opracowaniu |
-| 14 | Mt 7,13–29 | Ciasna brama, owoce i dom na skale | `brama.json` | w_opracowaniu |
-| 15 | Mt 8,1–17 | Trędowaty, sługa setnika i teściowa Piotra | `uzdrowienia.json` | w_opracowaniu |
-| 16 | Mt 8,18–27 | Koszt naśladowania i burza na jeziorze | `nasladowanie.json` | w_opracowaniu |
-| 17 | Mt 8,28 – 9,8 | Opętani z Gadary i paralityk | `gadareni.json` | w_opracowaniu |
-| 18 | Mt 9,9–17 | Powołanie Mateusza, post i nowe wino | `mateusz.json` | w_opracowaniu |
-| 19 | Mt 9,18–34 | Córka przełożonego, krwotok, niewidomi i niemy | `corka.json` | w_opracowaniu |
-| 20 | Mt 9,35 – 10,15 | Żniwo, wybór Dwunastu i mowa misyjna | `zniwo.json` | w_opracowaniu |
-| 21 | Mt 10,16–42 | Prześladowania, wyznanie i miecz | `przesladowania.json` | w_opracowaniu |
-| 22 | Mt 11,1–19 | Posłowie Chrzciciela i świadectwo o nim | `poslowie.json` | w_opracowaniu |
-| 23 | Mt 11,20–30 | Biada miastom i jarzmo łagodne | `jarzmo.json` | w_opracowaniu |
-| 24 | Mt 12,1–21 | Spory o szabat i Sługa Pański | `szabat.json` | w_opracowaniu |
-| 25 | Mt 12,22–50 | Beelzebul, znak Jonasza i prawdziwa rodzina | `beelzebul.json` | w_opracowaniu |
-| 26 | Mt 13,1–23 | Przypowieść o siewcy i cel przypowieści | `siewca.json` | w_opracowaniu |
-| 27 | Mt 13,24–43 | Chwast, ziarno gorczycy i zaczyn | `chwast.json` | w_opracowaniu |
-| 28 | Mt 13,44–52 | Skarb, perła, sieć i nowe ze starym | `perla.json` | w_opracowaniu |
-| 29 | Mt 13,53 – 14,12 | Odrzucenie w Nazarecie i śmierć Chrzciciela | `nazaret.json` | w_opracowaniu |
-| 30 | Mt 14,13–21 | Rozmnożenie chlebów | `rozmnozenie.json` | w_opracowaniu |
-| 31 | Mt 14,22–36 | Kroczenie po jeziorze | `chodzenie.json` | w_opracowaniu |
-| 32 | Mt 15,1–20 | Tradycja starszych i to, co czyni nieczystym | `tradycja.json` | w_opracowaniu |
-| 33 | Mt 15,21–39 | Kananejka i drugie rozmnożenie | `kananejka.json` | w_opracowaniu |
-| 34 | Mt 16,1–12 | Żądanie znaku i kwas faryzeuszów | `znak.json` | w_opracowaniu |
-| 35 | Mt 16,13–20 | Wyznanie Piotra w Cezarei Filipowej | `cezarea.json` | w_opracowaniu |
+| 8 | Mt 4,17–25 | Initium praedicationis et primi discipuli (Początek nauczania i pierwsi uczniowie) | `poczatek.json` | w_opracowaniu |
+| 9 | Mt 5,1–16 | Beatitudines, sal et lux (Błogosławieństwa, sól i światło) | `blogoslawienstwa.json` | w_opracowaniu |
+| 10 | Mt 5,17–48 | Adimpletio Legis et antitheses (Wypełnienie Prawa i antytezy) | `prawo.json` | w_opracowaniu |
+| 11 | Mt 6,1–18 | Eleemosyna, oratio dominica et ieiunium (Jałmużna, modlitwa Pańska i post) | `sprawiedliwosc.json` | w_opracowaniu |
+| 12 | Mt 6,19–34 | Thesaurus in caelo et sollicitudo vitae (Skarb w niebie i troska o życie) | `skarb.json` | w_opracowaniu |
+| 13 | Mt 7,1–12 | Nolite iudicare; petite (Nie sądźcie; proście) | `sad.json` | w_opracowaniu |
+| 14 | Mt 7,13–29 | Porta angusta, fructus et domus supra petram (Ciasna brama, owoce i dom na skale) | `brama.json` | w_opracowaniu |
+| 15 | Mt 8,1–17 | Leprosus, puer centurionis et socrus Petri (Trędowaty, sługa setnika i teściowa Piotra) | `uzdrowienia.json` | w_opracowaniu |
+| 16 | Mt 8,18–27 | Pretium sequendi et tempestas in mari (Koszt naśladowania i burza na jeziorze) | `nasladowanie.json` | w_opracowaniu |
+| 17 | Mt 8,28 – 9,8 | Daemoniaci Gadarenorum et paralyticus (Opętani z Gadary i paralityk) | `gadareni.json` | w_opracowaniu |
+| 18 | Mt 9,9–17 | Vocatio Matthaei, ieiunium et vinum novum (Powołanie Mateusza, post i nowe wino) | `mateusz.json` | w_opracowaniu |
+| 19 | Mt 9,18–34 | Filia archisynagogi, haemorrhoissa, caeci et mutus (Córka przełożonego, krwotok, niewidomi i niemy) | `corka.json` | w_opracowaniu |
+| 20 | Mt 9,35 – 10,15 | Messis, electio Duodecim et sermo missionis (Żniwo, wybór Dwunastu i mowa misyjna) | `zniwo.json` | w_opracowaniu |
+| 21 | Mt 10,16–42 | Persecutiones, confessio et gladius (Prześladowania, wyznanie i miecz) | `przesladowania.json` | w_opracowaniu |
+| 22 | Mt 11,1–19 | Legati Baptistae et testimonium de eo (Posłowie Chrzciciela i świadectwo o nim) | `poslowie.json` | w_opracowaniu |
+| 23 | Mt 11,20–30 | Vae civitatibus et iugum suave (Biada miastom i jarzmo łagodne) | `jarzmo.json` | w_opracowaniu |
+| 24 | Mt 12,1–21 | Controversiae de sabbato et Servus Domini (Spory o szabat i Sługa Pański) | `szabat.json` | w_opracowaniu |
+| 25 | Mt 12,22–50 | Beelzebub, signum Ionae et vera cognatio (Beelzebul, znak Jonasza i prawdziwa rodzina) | `beelzebul.json` | w_opracowaniu |
+| 26 | Mt 13,1–23 | Parabola seminantis et finis parabolarum (Przypowieść o siewcy i cel przypowieści) | `siewca.json` | w_opracowaniu |
+| 27 | Mt 13,24–43 | Zizania, granum sinapis et fermentum (Chwast, ziarno gorczycy i zaczyn) | `chwast.json` | w_opracowaniu |
+| 28 | Mt 13,44–52 | Thesaurus, margarita, sagena et nova cum veteribus (Skarb, perła, sieć i nowe ze starym) | `perla.json` | w_opracowaniu |
+| 29 | Mt 13,53 – 14,12 | Repudiatio in patria et mors Baptistae (Odrzucenie w Nazarecie i śmierć Chrzciciela) | `nazaret.json` | w_opracowaniu |
+| 30 | Mt 14,13–21 | Multiplicatio panum (Rozmnożenie chlebów) | `rozmnozenie.json` | w_opracowaniu |
+| 31 | Mt 14,22–36 | Ambulatio super mare (Kroczenie po jeziorze) | `chodzenie.json` | w_opracowaniu |
+| 32 | Mt 15,1–20 | Traditio seniorum et quod coinquinat hominem (Tradycja starszych i to, co czyni nieczystym) | `tradycja.json` | w_opracowaniu |
+| 33 | Mt 15,21–39 | Mulier Chananaea et altera multiplicatio (Kananejka i drugie rozmnożenie) | `kananejka.json` | w_opracowaniu |
+| 34 | Mt 16,1–12 | Petitio signi et fermentum pharisaeorum (Żądanie znaku i kwas faryzeuszów) | `znak.json` | w_opracowaniu |
+| 35 | Mt 16,13–20 | Confessio Petri apud Caesaream Philippi (Wyznanie Piotra w Cezarei Filipowej) | `cezarea.json` | w_opracowaniu |
 
 ### Męka i zmartwychwstanie (Mt 16,21–28,20)
 
 | # | Siglum | Tytuł | Plik danych | Status |
 |---|---|---|---|---|
-| 36 | Mt 16,21–28 | Pierwsza zapowiedź męki i warunki naśladowania | `zapowiedz.json` | w_opracowaniu |
-| 37 | Mt 17,1–13 | Przemienienie | `przemienienie.json` | w_opracowaniu |
-| 38 | Mt 17,14–27 | Epileptyk, druga zapowiedź i podatek na świątynię | `epileptyk.json` | w_opracowaniu |
-| 39 | Mt 18,1–14 | Najmniejszy w Królestwie i zgubiona owca | `najmniejszy.json` | w_opracowaniu |
-| 40 | Mt 18,15–35 | Upomnienie braterskie i nielitościwy dłużnik | `upomnienie.json` | w_opracowaniu |
-| 41 | Mt 19,1–15 | Nierozerwalność małżeństwa, bezżeństwo i dzieci | `malzenstwo.json` | w_opracowaniu |
-| 42 | Mt 19,16–30 | Bogaty młodzieniec i nagroda | `bogaty.json` | w_opracowaniu |
-| 43 | Mt 20,1–16 | Robotnicy w winnicy | `robotnicy.json` | w_opracowaniu |
-| 44 | Mt 20,17–34 | Trzecia zapowiedź, synowie Zebedeusza i niewidomi | `zebedeusz.json` | w_opracowaniu |
-| 45 | Mt 21,1–17 | Wjazd do Jerozolimy i oczyszczenie świątyni | `wjazd.json` | w_opracowaniu |
-| 46 | Mt 21,18–32 | Figowiec, pytanie o władzę i dwaj synowie | `figowiec.json` | — |
-| 47 | Mt 21,33–46 | Przewrotni rolnicy | `winnica.json` | — |
-| 48 | Mt 22,1–14 | Uczta królewska | `uczta.json` | — |
-| 49 | Mt 22,15–46 | Podatek, zmartwychwstanie, przykazanie i Syn Dawida | `pytania.json` | — |
-| 50 | Mt 23,1–39 | Biada uczonym w Piśmie i faryzeuszom | `biada.json` | — |
-| 51 | Mt 24,1–28 | Zburzenie świątyni i wielkie utrapienie | `zburzenie.json` | — |
-| 52 | Mt 24,29–51 | Przyjście Syna Człowieczego i czujność | `przyjscie.json` | — |
-| 53 | Mt 25,1–30 | Dziesięć panien i talenty | `panny.json` | — |
-| 54 | Mt 25,31–46 | Sąd Ostateczny: owce i kozły | `owce.json` | — |
-| 55 | Mt 26,1–16 | Namaszczenie w Betanii i zdrada Judasza | `namaszczenie.json` | — |
-| 56 | Mt 26,17–35 | Ostatnia Wieczerza | `wieczernik.json` | — |
-| 57 | Mt 26,36–56 | Getsemani i pojmanie | `getsemani.json` | — |
-| 58 | Mt 26,57–75 | Przed Sanhedrynem i zaparcie się Piotra | `sanhedryn.json` | — |
-| 59 | Mt 27,1–26 | Koniec Judasza i proces przed Piłatem | `pilat.json` | — |
-| 60 | Mt 27,27–56 | Ukrzyżowanie i śmierć | `golgota.json` | — |
-| 61 | Mt 27,57–66 | Pogrzeb i straż u grobu | `pogrzeb.json` | — |
-| 62 | Mt 28,1–15 | Pusty grób i przekupieni strażnicy | `grob.json` | — |
-| 63 | Mt 28,16–20 | Rozesłanie uczniów | `rozeslanie.json` | — |
+| 36 | Mt 16,21–28 | Prima praedictio passionis et conditiones sequendi (Pierwsza zapowiedź męki i warunki naśladowania) | `zapowiedz.json` | w_opracowaniu |
+| 37 | Mt 17,1–13 | Transfiguratio (Przemienienie) | `przemienienie.json` | w_opracowaniu |
+| 38 | Mt 17,14–27 | Lunaticus, altera praedictio et didrachma templi (Epileptyk, druga zapowiedź i podatek na świątynię) | `epileptyk.json` | w_opracowaniu |
+| 39 | Mt 18,1–14 | Minimus in Regno et ovis perdita (Najmniejszy w Królestwie i zgubiona owca) | `najmniejszy.json` | w_opracowaniu |
+| 40 | Mt 18,15–35 | Correctio fraterna et debitor immisericors (Upomnienie braterskie i nielitościwy dłużnik) | `upomnienie.json` | w_opracowaniu |
+| 41 | Mt 19,1–15 | Indissolubilitas matrimonii, caelibatus et pueri (Nierozerwalność małżeństwa, bezżeństwo i dzieci) | `malzenstwo.json` | w_opracowaniu |
+| 42 | Mt 19,16–30 | Adulescens dives et merces (Bogaty młodzieniec i nagroda) | `bogaty.json` | w_opracowaniu |
+| 43 | Mt 20,1–16 | Operarii in vinea (Robotnicy w winnicy) | `robotnicy.json` | w_opracowaniu |
+| 44 | Mt 20,17–34 | Tertia praedictio, filii Zebedaei et caeci (Trzecia zapowiedź, synowie Zebedeusza i niewidomi) | `zebedeusz.json` | w_opracowaniu |
+| 45 | Mt 21,1–17 | Ingressus Hierosolymam et purgatio templi (Wjazd do Jerozolimy i oczyszczenie świątyni) | `wjazd.json` | w_opracowaniu |
+| 46 | Mt 21,18–32 | Ficus arefacta, quaestio de potestate et duo filii (Figowiec, pytanie o władzę i dwaj synowie) | `figowiec.json` | — |
+| 47 | Mt 21,33–46 | Agricolae iniqui (Przewrotni rolnicy) | `winnica.json` | — |
+| 48 | Mt 22,1–14 | Nuptiae regis (Uczta królewska) | `uczta.json` | — |
+| 49 | Mt 22,15–46 | Census, resurrectio, mandatum maximum et Filius David (Podatek, zmartwychwstanie, przykazanie i Syn Dawida) | `pytania.json` | — |
+| 50 | Mt 23,1–39 | Vae scribis et pharisaeis (Biada uczonym w Piśmie i faryzeuszom) | `biada.json` | — |
+| 51 | Mt 24,1–28 | Eversio templi et tribulatio magna (Zburzenie świątyni i wielkie utrapienie) | `zburzenie.json` | — |
+| 52 | Mt 24,29–51 | Adventus Filii hominis et vigilantia (Przyjście Syna Człowieczego i czujność) | `przyjscie.json` | — |
+| 53 | Mt 25,1–30 | Decem virgines et talenta (Dziesięć panien i talenty) | `panny.json` | — |
+| 54 | Mt 25,31–46 | Iudicium ultimum: oves et haedi (Sąd Ostateczny: owce i kozły) | `owce.json` | — |
+| 55 | Mt 26,1–16 | Unctio in Bethania et proditio Iudae (Namaszczenie w Betanii i zdrada Judasza) | `namaszczenie.json` | — |
+| 56 | Mt 26,17–35 | Cena Domini (Ostatnia Wieczerza) | `wieczernik.json` | — |
+| 57 | Mt 26,36–56 | Gethsemani et captio (Getsemani i pojmanie) | `getsemani.json` | — |
+| 58 | Mt 26,57–75 | Coram Synedrio et negatio Petri (Przed Sanhedrynem i zaparcie się Piotra) | `sanhedryn.json` | — |
+| 59 | Mt 27,1–26 | Exitus Iudae et processus coram Pilato (Koniec Judasza i proces przed Piłatem) | `pilat.json` | — |
+| 60 | Mt 27,27–56 | Crucifixio et mors (Ukrzyżowanie i śmierć) | `golgota.json` | — |
+| 61 | Mt 27,57–66 | Sepultura et custodia sepulcri (Pogrzeb i straż u grobu) | `pogrzeb.json` | — |
+| 62 | Mt 28,1–15 | Sepulcrum vacuum et custodes corrupti (Pusty grób i przekupieni strażnicy) | `grob.json` | — |
+| 63 | Mt 28,16–20 | Missio discipulorum (Rozesłanie uczniów) | `rozeslanie.json` | — |
 
 ## Aplikacja webowa
 
@@ -353,6 +439,15 @@ czyta — od tekstu do szczegółu:
    *noty tekstualne* przypisane do jego wersetów
 5. **Odniesienia i motywy** — tabela odniesień biblijnych i motywy przekrojowe
 
+Między tekstem a komentarzem stoi część **„Tekst do czytania"**: greka NA28 słowo
+po słowie złożona wedle warstwy `spans` — akapity, słowa Jezusa czerwienią, inni
+mówcy osobnym kolorem (nazwa w dymku), cytaty ze Starego Testamentu pogrubieniem
+i z odsyłaczem, wtrącenia narratora przygaszone. Perykopa bez spanów tej części
+nie dostaje. Cała Ewangelia w tym samym składzie leży na osobnej podstronie
+**`czytaj.html`** (link „Czytaj" w nagłówku, lokalnie też `/czytaj`): nawigacja po
+rozdziałach, przełączniki warstw, tytuły łacińskie albo polskie, wielkość czcionki,
+ligatury i klikalne sigla NA28 z notą aparatu. Wybory pamięta `localStorage`.
+
 Do tego: lewa kolumna z listą perykop pogrupowaną w trzy części Ewangelii,
 przyklejony spis części (podświetla sekcję, którą właśnie czytasz), górne
 przyciski *Leksykon* i *Motywy*, tryb ciemny wedle ustawień systemu, układ
@@ -362,7 +457,8 @@ leksykon); kliknięcie wyniku otwiera perykopę. Grekę i „ł" wpisuj w pełny
 zapisie.
 
 **Punkty API** (przydatne przy własnych narzędziach):
-`/api/pericopes`, `/api/pericope?id=N`, `/api/search?q=…`, `/api/lexicon`, `/api/themes`
+`/api/pericopes`, `/api/pericope?id=N`, `/api/search?q=…`, `/api/lexicon`,
+`/api/themes`, `/api/czytanie` (cała Ewangelia do czytania: słowa, spany, aparat)
 — wszystkie zwracają JSON.
 
 ## Kroje greckie i ligatury RGreekL
@@ -378,6 +474,28 @@ RGreekL nie przyjmuje Unicode: tekst trzeba zakodować na znaki z zakresów
 do API jako `greek_rgreekl` — lista odcinków `{lig, text}`. Odcinki `lig=false`
 to nawiasy edytorskie, które muszą zostać poza krojem ligaturowym, bo ten
 font mapuje `( )` na przydechy, a `[ ]` na litery.
+
+Strona `czytaj.html` też idzie ligaturami (przełącznik „ligatury" w nagłówku).
+Serwer koduje słowo po słowie (`segmenty_slowa` w `app.py`; wynik jest identyczny
+z kodowaniem całego wersetu — sprawdzone na wszystkich 1068 wersetach) i oddaje
+segmenty z prefiksem: `s` znak aparatu (przycisk, zostaje Unicode), `l` greka
+zakodowana dla RGreekL, `n` nawiasy edytorskie poza krojem ligaturowym.
+
+**Odstępy po glifach.** Glify złożone `ǝ` (U+01DD) i `Ʈ` mają w kroju RGreekL
+ok. 0,3 / 0,24 em pustego miejsca po prawej (pozostałe — poniżej 0,16 em,
+proporcjonalnie do szerokości), co daje widoczną dziurę w słowie. Kroju nie wolno
+modyfikować, więc odstęp po tych dwóch glifach jest skracany w układzie:
+`margin-right` w `index.html` i `czytaj.html` (`LUZ`) oraz `#h(-0.26em)` w Typst
+(`RGREEKL_LUZ` w `tools/export_typst.py`). Przy zmianie kroju trzeba je zmierzyć
+od nowa.
+
+**Łamanie wierszy.** Zakodowany tekst to zwykłe znaki łacińskie (`/`, `)`, `~`,
+`-`…), więc przeglądarka i Typst widzą w nim miejsca łamania i dzielą słowa
+w środku. Dlatego wszędzie, gdzie idzie tekst ligaturowy, **słowo jest jednostką
+nierozdzielną**: w HTML `white-space: nowrap` na słowie (`.gw` w głównej
+aplikacji, `.cw` na `czytaj.html`) i `hyphens: none` na `.lig`, a w Typst każde
+słowo w `#box` z `hyphenate: false` (globalnie dokument ma `hyphenate: true`
+dla polskiego).
 
 Silnik i krój **leżą w repozytorium**, bo GitHub Actions buduje stronę i PDF
 z samego checkoutu. Trzymane obok repo były dla runnera niewidoczne i ligatury
@@ -403,12 +521,17 @@ albo uzyskać zgodę autora. `newathu.ttf` ma własne, odrębne warunki.
 GitHub Pages nie uruchomi Pythona, więc przeglądarkę publikuje się w wersji
 statycznej: `make site` woła `tools/export_site.py`, który importuje
 `browser/app.py` i zamienia każdy endpoint API w plik JSON w `site/api/`
-(perykopy, leksykon, motywy oraz `szukaj.json` — indeks dla wyszukiwarki
-działającej wtedy po stronie przeglądarki, bez FTS5). Kopiowany
-`index.html` dostaje atrybut `data-static` i sam przełącza się na pliki.
+(perykopy, leksykon, motywy, `czytanie.json` dla `czytaj.html` oraz
+`szukaj.json` — indeks dla wyszukiwarki działającej wtedy po stronie
+przeglądarki, bez FTS5). Kopiowane `index.html` i `czytaj.html` dostają atrybut
+`data-static` i same przełączają się na pliki; do `site/` wchodzą też złożone
+wydania (`egzegeza.pdf`, `egzegeza.epub`, `ewangelia-mateusza.pdf`, `.epub`),
+jeśli istnieją.
 
 Publikacją zajmuje się workflow `.github/workflows/pages.yml`: przy każdym
-pushu na `master` buduje bazę, generuje `site/` i wdraża na Pages.
+pushu na `master` buduje bazę, składa PDF (typst) i oba ePUB-y (pandoc
+dla egzegezy, własny zapis dla tekstu do czytania), generuje `site/` i wdraża
+na Pages.
 Jednorazowo trzeba włączyć w repozytorium:
 **Settings → Pages → Build and deployment → Source: „GitHub Actions"**.
 

@@ -83,10 +83,16 @@ Klucze obowiązkowe: `pericope`, `intro`, `blocks`, `sections`, `refs`,
 (renderowana jako podsekcja „Struktura całości" sekcji I), `section_viii`
 (wstrzeliwana przed dwie ostatnie sekcje), `citations`, `revision_note`.
 
+Tytuł perykopy jest **łaciński, z polskim tłumaczeniem w nawiasie** — tak samo
+jak `motto` (konwencja z CLAUDE.md: każde wyrażenie łacińskie dostaje polski
+odpowiednik). Łaciński człon weź z tabeli delimitacji w `README.md`; jest tam
+dla wszystkich 63 perykop. Tytuł służy za klucz w eksporcie Typst, więc nie
+zmieniaj go po złożeniu PDF bez przebudowy.
+
 ```jsonc
 {
  "pericope": {"cs": 5, "vs": 1, "ce": 5, "ve": 16,
-              "title": "Błogosławieństwa, sól i światło",
+              "title": "Beatitudines, sal et lux (Błogosławieństwa, sól i światło)",
               "motto": "Beati pauperes spiritu (Szczęśliwi biedni duchem)",
               "status": "w_opracowaniu", "position": 9},
 
@@ -207,7 +213,14 @@ dokładnie to formatowanie, inaczej diff obejmie cały plik zamiast zmienionego
 make build                                               # baza od zera z data/*.json
 python3 tools/export_pericope.py <id> /tmp/kontrola.md   # obejrzyj swoją perykopę
 make export                                              # regeneracja egzegeza_mateusz1.md
+make spans                                               # akapity nowej perykopy w db.sqlite
 ```
+
+`make spans` dolicza akapity z bloków warstwy I świeżo dopisanej perykopy do
+tabeli `spans` w `db.sqlite` — stamtąd bierze je część „Tekst do czytania",
+podstrona `czytaj.html` i oba wydania z `make czytaj`. Zasiew jest idempotentny
+i nie tyka adnotacji pisanych z ręki; `db.sqlite` trzeba potem **commitować**
+razem z plikiem danych, bo `make build` go nie odtwarza.
 
 Walidatora nie ma. Build łapie jedno: rozjazd etykiet bloków kończy się
 `KeyError` (`patristic`, `refs` z kotwicą `unit`, `theme_links` z kotwicą

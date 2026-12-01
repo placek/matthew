@@ -29,8 +29,15 @@ tools/morphgnt_import.py      # morfologia MorphGNT na words.morphology
 tools/export_pericope.py      # baza -> Markdown (pojedyncza perykopa albo 'all')
 tools/export_typst.py         # baza -> Typst -> PDF
 tools/export_site.py          # baza -> site/ (statyczna wersja dla GitHub Pages)
-browser/app.py + browser/index.html   # przeglądarka webowa (localhost:8008)
-Makefile                      # build, serve, export, site, typst, pdf, tekst, clean
+tools/format_spans.py         # warstwa formatowania tekstu (tabela spans w db.sqlite)
+tools/czytaj_blocks.py        # wspólny model bloków tekstu do czytania
+tools/export_czytaj_typst.py, export_czytaj_epub.py
+                              # tekst do czytania (ze spans) -> PDF (Typst) i ePUB
+tools/epub_filter.lua         # filtr pandoc dla egzegeza.epub (wycina Notę warsztatową)
+browser/app.py + browser/index.html + browser/czytaj.html
+                              # przeglądarka webowa (localhost:8008)
+Makefile                      # build, serve, export, site, typst, pdf, epub,
+                              #   czytaj, spans, tekst, clean
 README.md                     # dokumentacja techniczna i delimitacja 63 perykop
 SKILL.md                      # procedura dodania perykopy (skill „perykopa")
 NOWA_KSIEGA.md                # jak postawić takie repozytorium dla innej księgi
@@ -120,6 +127,12 @@ Nie inwestuj w sekcję „Nota warsztatowa": `browser/index.html`
 i `export_typst.py` ją filtrują, więc nie widać jej ani w przeglądarce, ani
 w PDF — wchodzi tylko do eksportu Markdown.
 
+**Tytuły perykop** są łacińskie, z polskim tłumaczeniem w nawiasie
+(`Ingressus Hierosolymam et purgatio templi (Wjazd do Jerozolimy i oczyszczenie
+świątyni)`) — tak jak `motto`. Pole `title` w `data/*.json` trzyma całość;
+interfejs wyszarza nawias, a `czytaj.html` pozwala przełączać członami.
+Łacińskie tytuły wszystkich 63 perykop stoją w tabeli delimitacji w `README.md`.
+
 **Typografia.** Polskie cudzysłowy `„…"`, gdzie znak zamykający jest
 **zwykłym ASCII `"`**, nie `”`. Półpauza w zakresach: `w. 6–8`, `Mt 5,1–12`.
 Em-pauza `—` dla wtrąceń. Kursywa Markdown dla terminów łacińskich.
@@ -201,6 +214,16 @@ się od SBLGNT, więc kod byłby wymysłem. Nie uzupełniaj ich ręcznie.
 tekst krytyczny; `tools/db_tekst_build.py` przecina łaciński w. 14 przed
 *dicens:* i przesuwa resztę rozdziału. Jeśli kiedyś podmienisz moduł
 Wulgaty, sprawdź to miejsce — poza Mt 17 numeracje się pokrywają.
+
+**Warstwa `spans` nie wraca z `make build`.** Formatowanie tekstu do czytania
+(akapity, mowy, cytaty ST, poezja) leży w `db.sqlite` jako tabela `spans`, więc
+`make build` jej nie odtwarza — `db.sqlite` jest commitowany jako plik binarny.
+`make spans` przepuszcza dwa zasiewy wyprowadzone z danych: `seed-red` (mowy
+Jezusa z kolumny `red`, `note='z red'`) i `seed-bloki` (akapity z podziału bloków
+warstwy I, `note='z bloków'`). Każdy kasuje tylko swoje wiersze, więc adnotacje
+pisane z ręki przeżywają ponowne zasianie. Cytatów ST, wierszy poezji i wtrąceń
+narratora **nie zgaduj z pamięci bez ostrzeżenia** — to ta sama zasada, co przy
+loci patrystycznych.
 
 **Liturgia mieszka w prozie.** Recepcja liturgiczna jest podsekcją sekcji
 VII, nie osobną tabelą — `liturgical_use` usunięto ze schematu w Janie
