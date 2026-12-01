@@ -65,7 +65,8 @@ SOURCES = tools/egzegeza_mateusza_build.py data/schema.sql \
           data/bogaty.json \
           data/robotnicy.json \
           data/zebedeusz.json \
-          data/wjazd.json
+          data/wjazd.json \
+          data/figowiec.json
 BUILD   = tools/egzegeza_mateusza_build.py
 APP     = browser/app.py
 EXPORT  = tools/export_pericope.py

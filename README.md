@@ -383,7 +383,7 @@ członami. Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 43 | Mt 20,1–16 | Operarii in vinea (Robotnicy w winnicy) | `robotnicy.json` | w_opracowaniu |
 | 44 | Mt 20,17–34 | Tertia praedictio, filii Zebedaei et caeci (Trzecia zapowiedź, synowie Zebedeusza i niewidomi) | `zebedeusz.json` | w_opracowaniu |
 | 45 | Mt 21,1–17 | Ingressus Hierosolymam et purgatio templi (Wjazd do Jerozolimy i oczyszczenie świątyni) | `wjazd.json` | w_opracowaniu |
-| 46 | Mt 21,18–32 | Ficus arefacta, quaestio de potestate et duo filii (Figowiec, pytanie o władzę i dwaj synowie) | `figowiec.json` | — |
+| 46 | Mt 21,18–32 | Ficus arefacta, quaestio de potestate et duo filii (Figowiec, pytanie o władzę i dwaj synowie) | `figowiec.json` | w_opracowaniu |
 | 47 | Mt 21,33–46 | Agricolae iniqui (Przewrotni rolnicy) | `winnica.json` | — |
 | 48 | Mt 22,1–14 | Nuptiae regis (Uczta królewska) | `uczta.json` | — |
 | 49 | Mt 22,15–46 | Census, resurrectio, mandatum maximum et Filius David (Podatek, zmartwychwstanie, przykazanie i Syn Dawida) | `pytania.json` | — |
