@@ -400,7 +400,7 @@ członami. Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 60 | Mt 27,27–56 | Crucifixio et mors (Ukrzyżowanie i śmierć) | `golgota.json` | w_opracowaniu |
 | 61 | Mt 27,57–66 | Sepultura et custodia sepulcri (Pogrzeb i straż u grobu) | `pogrzeb.json` | w_opracowaniu |
 | 62 | Mt 28,1–15 | Sepulcrum vacuum et custodes corrupti (Pusty grób i przekupieni strażnicy) | `grob.json` | w_opracowaniu |
-| 63 | Mt 28,16–20 | Missio discipulorum (Rozesłanie uczniów) | `rozeslanie.json` | — |
+| 63 | Mt 28,16–20 | Missio discipulorum (Rozesłanie uczniów) | `rozeslanie.json` | w_opracowaniu |
 
 ## Aplikacja webowa
 

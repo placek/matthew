@@ -78,24 +78,35 @@ Delimitacja 63 perykop została **zatwierdzona 27 XI 2026** i stoi w `README.md`
 granicę wolno przesunąć tylko po uzgodnieniu. **Wprowadzenie jest napisane** —
 `data/wprowadzenie.json`, 7 sekcji i 21 podsekcji, 28 wierszy `intro_section`.
 
-`PHASES` w `tools/egzegeza_mateusza_build.py` jest jeszcze pustą listą: żadnej
-perykopy nie ma. Kolejność robót wedle `NOWA_KSIEGA.md`: delimitacja ✓ →
-Wprowadzenie ✓ → **pierwsza perykopa jako wzorzec** → reszta po jednej →
-przekroje (motywy, leksykon) na końcu → recenzja przy źródłach.
+**Wszystkie 63 perykopy są napisane** — `PHASES` w
+`tools/egzegeza_mateusza_build.py` ma sześćdziesiąt trzy pliki, od `rodowod.json`
+(Mt 1,1–17) do `rozeslanie.json` (Mt 28,16–20). Baza po `make build` liczy
+331 bloków warstwy I, 1722 jednostki analizy, 5151 wierszy sekcji, 1368
+leksemów, 308 terminów semickich, 726 motywów z 2962 powiązaniami, 3804
+odniesienia biblijne, 1176 przytoczeń z 196 dzieł, 402 głosy kateny i 728 not
+tekstualnych. Wszystkie perykopy mają status `w_opracowaniu`.
 
-Następny krok to perykopa 1 (`rodowod.json`, Mt 1,1–17). Ona ustala miarę
-gęstości dla sześćdziesięciu dwóch następnych, więc nie zaczynaj masowej
-produkcji przed jej domknięciem. Pierwszy plik danych musi wnieść także
-`meta` z kluczem `projekt` i `books` z wierszem Mateusza — patrz `SKILL.md`.
+Kolejność robót wedle `NOWA_KSIEGA.md`: delimitacja ✓ → Wprowadzenie ✓ →
+perykopa wzorcowa ✓ → reszta po jednej ✓ → **przekroje (motywy, leksykon)** →
+recenzja przy źródłach.
+
+Następny krok to zatem nie pisanie perykop, lecz dwie rzeczy. Pierwsza:
+przekroje — przegląd 726 motywów i 1368 leksemów pod kątem dubletów
+znaczeniowych (build łapie tylko dublety dosłowne) oraz spójności siatki
+powiązań. Druga: recenzja przy źródłach, wiersz po wierszu w
+`data/REVIEW_LOG.md` — przede wszystkim loci patrystyczne, które w całej bazie
+pisane są z pamięci, oraz sigla, datowania i brzmienia przytoczeń. Każda
+perykopa ma w nocie warsztatowej wyliczone, co w niej wymaga sprawdzenia.
 
 **Perykopy pisze harmonogram w chmurze.** Repozytorium jest na GitHubie
 (`placek/matthew`) i dwie rutyny Claude Code commitują prosto na `master`:
 
-- `Mateusz — perykopa 1 (wzorzec)` — jednorazowa, pisze perykopę 1 i gaśnie;
-- `Mateusz — kolejna perykopa (co 6 h)` — cykliczna i **włączona**, bierze
-  z tabeli delimitacji w `README.md` pierwszą perykopę bez pliku danych, pisze
-  ją i wypycha. Chodzi o 01:46, 07:46, 13:46 i 19:46 (czas warszawski) i gaśnie
-  sama, gdy wszystkie 63 mają pliki — zgłasza wtedy `KOMPLET` i nic nie pisze.
+- `Mateusz — perykopa 1 (wzorzec)` — jednorazowa, swoje zrobiła i zgasła;
+- `Mateusz — kolejna perykopa (co 6 h)` — cykliczna, brała z tabeli delimitacji
+  w `README.md` pierwszą perykopę bez pliku danych, pisała ją i wypychała.
+  Chodziła o 01:46, 07:46, 13:46 i 19:46 (czas warszawski) i gaśnie sama, gdy
+  wszystkie 63 mają pliki — od domknięcia bazy zgłasza `KOMPLET` i nic nie
+  pisze. Można ją wyłączyć.
 
 Stąd dwie konsekwencje dla pracy lokalnej: **zrób `git pull` przed każdą
 sesją**, bo historia rośnie bez ciebie, i nie pisz perykopy, która może być
