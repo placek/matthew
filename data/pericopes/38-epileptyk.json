@@ -1,0 +1,2990 @@
+{
+ "books": [],
+ "verses": {
+  "chapter": 17,
+  "items": [
+   [
+    14,
+    "Καὶ ἐλθόντων πρὸς τὸν ὄχλον προσῆλθεν αὐτῷ ἄνθρωπος γονυπετῶν αὐτὸν",
+    "A gdy przyszli do tłumu, podszedł do niego człowiek, padając przed nim na kolana"
+   ],
+   [
+    15,
+    "καὶ λέγων· κύριε, ἐλέησόν μου τὸν υἱόν, ὅτι σεληνιάζεται καὶ κακῶς πάσχει· πολλάκις γὰρ πίπτει εἰς τὸ πῦρ καὶ πολλάκις εἰς τὸ ὕδωρ.",
+    "i mówiąc: Panie, ulituj się nad moim synem, bo cierpi na epilepsję i ciężko się ma; często bowiem wpada w ogień i często w wodę."
+   ],
+   [
+    16,
+    "καὶ προσήνεγκα αὐτὸν τοῖς μαθηταῖς σου, καὶ οὐκ ἠδυνήθησαν αὐτὸν θεραπεῦσαι.",
+    "I przyprowadziłem go do twoich uczniów, a nie mogli go uzdrowić."
+   ],
+   [
+    17,
+    "ἀποκριθεὶς δὲ ὁ Ἰησοῦς εἶπεν· ὦ γενεὰ ἄπιστος καὶ διεστραμμένη, ἕως πότε μεθʼ ὑμῶν ἔσομαι; ἕως πότε ἀνέξομαι ὑμῶν; φέρετέ μοι αὐτὸν ὧδε.",
+    "Odpowiadając, Jezus powiedział: O pokolenie niewierne i przewrotne! Jak długo będę z wami? Jak długo będę was znosił? Przynieście mi go tutaj."
+   ],
+   [
+    18,
+    "καὶ ἐπετίμησεν αὐτῷ ὁ Ἰησοῦς καὶ ἐξῆλθεν ἀπʼ αὐτοῦ τὸ δαιμόνιον καὶ ἐθεραπεύθη ὁ παῖς ἀπὸ τῆς ὥρας ἐκείνης.",
+    "I skarcił go Jezus, i wyszedł z niego demon, a chłopiec został uzdrowiony od tej godziny."
+   ],
+   [
+    19,
+    "Τότε προσελθόντες οἱ μαθηταὶ τῷ Ἰησοῦ κατʼ ἰδίαν εἶπον· διὰ τί ἡμεῖς οὐκ ἠδυνήθημεν ἐκβαλεῖν αὐτό;",
+    "Wtedy uczniowie, podszedłszy do Jezusa na osobności, powiedzieli: Dlaczego my nie mogliśmy go wyrzucić?"
+   ],
+   [
+    20,
+    "ὁ δὲ λέγει αὐτοῖς· διὰ τὴν ὀλιγοπιστίαν ὑμῶν· ἀμὴν γὰρ λέγω ὑμῖν, ἐὰν ἔχητε πίστιν ὡς κόκκον σινάπεως, ἐρεῖτε τῷ ὄρει τούτῳ· μετάβα ἔνθεν ἐκεῖ, καὶ μεταβήσεται· καὶ οὐδὲν ἀδυνατήσει ὑμῖν.",
+    "On zaś mówi im: Z powodu waszej małowierności. Amen bowiem mówię wam: jeśli będziecie mieć wiarę jak ziarno gorczycy, powiecie tej górze: przejdź stąd tam — i przejdzie; i nic nie będzie dla was niemożliwe."
+   ],
+   [
+    22,
+    "Συστρεφομένων δὲ αὐτῶν ἐν τῇ Γαλιλαίᾳ εἶπεν αὐτοῖς ὁ Ἰησοῦς· μέλλει ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοσθαι εἰς χεῖρας ἀνθρώπων,",
+    "A gdy zbierali się w Galilei, powiedział im Jezus: Syn Człowieka ma zostać wydany w ręce ludzi,"
+   ],
+   [
+    23,
+    "καὶ ἀποκτενοῦσιν αὐτόν, καὶ τῇ τρίτῃ ἡμέρᾳ ἐγερθήσεται. καὶ ἐλυπήθησαν σφόδρα.",
+    "i zabiją go, a trzeciego dnia zostanie wzbudzony. I bardzo się zasmucili."
+   ],
+   [
+    24,
+    "Ἐλθόντων δὲ αὐτῶν εἰς Καφαρναοὺμ προσῆλθον οἱ τὰ δίδραχμα λαμβάνοντες τῷ Πέτρῳ καὶ εἶπαν· ὁ διδάσκαλος ὑμῶν οὐ τελεῖ τὰ δίδραχμα;",
+    "A gdy przyszli do Kafarnaum, podeszli do Piotra ci, którzy pobierają didrachmę, i powiedzieli: Czy wasz Nauczyciel nie płaci didrachmy?"
+   ],
+   [
+    25,
+    "λέγει· ναί. καὶ ἐλθόντα εἰς τὴν οἰκίαν προέφθασεν αὐτὸν ὁ Ἰησοῦς λέγων· τί σοι δοκεῖ, Σίμων; οἱ βασιλεῖς τῆς γῆς ἀπὸ τίνων λαμβάνουσιν τέλη ἢ κῆνσον; ἀπὸ τῶν υἱῶν αὐτῶν ἢ ἀπὸ τῶν ἀλλοτρίων;",
+    "Mówi: Tak. A gdy wszedł do domu, Jezus go uprzedził, mówiąc: Jak ci się zdaje, Szymonie? Królowie ziemi od kogo pobierają cło albo pogłówne? Od swoich synów czy od obcych?"
+   ],
+   [
+    26,
+    "εἰπόντος δέ· ἀπὸ τῶν ἀλλοτρίων, ἔφη αὐτῷ ὁ Ἰησοῦς· ἄρα γε ἐλεύθεροί εἰσιν οἱ υἱοί.",
+    "A gdy powiedział: Od obcych — rzekł mu Jezus: Zatem synowie są wolni."
+   ],
+   [
+    27,
+    "ἵνα δὲ μὴ σκανδαλίσωμεν αὐτούς, πορευθεὶς εἰς θάλασσαν βάλε ἄγκιστρον καὶ τὸν ἀναβάντα πρῶτον ἰχθὺν ἆρον, καὶ ἀνοίξας τὸ στόμα αὐτοῦ εὑρήσεις στατῆρα· ἐκεῖνον λαβὼν δὸς αὐτοῖς ἀντὶ ἐμοῦ καὶ σοῦ.",
+    "Ale żebyśmy ich nie zgorszyli, idź nad morze, zarzuć haczyk, weź pierwszą rybę, która wyjdzie, i otwórz jej pyszczek — znajdziesz stater; weź go i daj im za mnie i za siebie."
+   ]
+  ]
+ },
+ "lexemes": [
+  [
+   "γονυπετέω",
+   "gonypeteo",
+   "czasownik",
+   "padać na kolana — dwa wystąpienia i ich zestawienie jest w tej księdze ostre. W 17,14 ojciec epileptyka pada na kolana, prosząc o litość dla syna. W 27,29 żołnierze, wplótłszy wieniec z ciernia i wkładając mu trzcinę w prawą rękę, padają przed nim na kolana i szydzą: witaj, królu żydowski. Czasownik jest złożeniem rzeczownika γόνυ (kolano) z czasownikiem πίπτω (padać) i oznacza postawę prośby albo hołdu. Dwa jego wystąpienia u Mateusza dają zatem ten sam gest w dwóch znaczeniach przeciwnych: raz jako prośbę, raz jako wyszydzenie"
+  ],
+  [
+   "πολλάκις",
+   "pollakis",
+   "przysłówek",
+   "wielokrotnie, często — dwa wystąpienia i oba w jednym wierszu (17,15). Przysłówek pada w opisie ojca: często wpada w ogień i często w wodę. Powtórzenie jest po grecku naciskiem i ma w tej scenie znaczenie rzeczowe — opisuje stan trwały, nie jednorazowy napad. Marek ma w miejscu równoległym opis znacznie dłuższy, z pianą, zgrzytaniem zębów i drętwieniem (Mk 9,18.20.26); Mateusz skraca go do dwóch zdań i zachowuje ten jeden przysłówek, powtórzony"
+  ],
+  [
+   "ἄπιστος",
+   "apistos",
+   "przymiotnik",
+   "niewierny, niewierzący — jedno wystąpienie (17,17) i w całej Ewangelii jedyne. Przymiotnik jest zaprzeczeniem rzeczownika πίστις (wiara) i stoi w wołaczu, w zdaniu skierowanym do pokolenia, nie do pojedynczego człowieka. Mateusz ma na brak wiary trzy różne wyrazy i rozdziela je konsekwentnie: ἀπιστία (niewiara) pada raz i o mieszkańcach Nazaretu (13,58), ὀλιγόπιστος (małowierny) cztery razy i zawsze o uczniach albo o słuchaczach Kazania, a διστάζω (wątpić) dwa razy. Ten przymiotnik jest zatem u niego czwartym wyrazem tego pola i jedynym, który pada w wołaczu"
+  ],
+  [
+   "διαστρέφω",
+   "diastrepho",
+   "czasownik",
+   "przewracać, wykręcać, odwodzić — jedno wystąpienie (17,17), w imiesłowie biernym. Czasownik jest złożeniem przyimka διά z στρέφω (obracać) i oznacza wykrzywienie czegoś z właściwego kształtu; w Septuagincie pada w pieśni Mojżesza o pokoleniu przewrotnym i wykrętnym (Pwt 32,5). Zwrot γενεὰ ἄπιστος καὶ διεστραμμένη (pokolenie niewierne i przewrotne) jest właśnie z tej pieśni wzięty, choć Mateusz nie podaje formuły przytoczenia; Paweł użyje tego samego określenia o swoim pokoleniu (Flp 2,15)"
+  ],
+  [
+   "ἀνέχομαι",
+   "anechomai",
+   "czasownik",
+   "znosić, wytrzymywać — jedno wystąpienie (17,17). Czasownik oznacza cierpliwe znoszenie kogoś albo czegoś i w listach Pawłowych jest wyrazem wezwania do wzajemnej wyrozumiałości (Ef 4,2; Kol 3,13). Pytanie ἕως πότε ἀνέξομαι ὑμῶν (jak długo będę was znosił) jest przy tym w Septuagincie formułą skargi Bożej i prorockiej — tak pyta Bóg o lud na pustyni (Lb 14,27) i tak skarży się prorok. Jest to u Mateusza jedyne miejsce, w którym Jezus mówi o własnej cierpliwości jako o rzeczy mającej koniec"
+  ],
+  [
+   "ὀλιγοπιστία",
+   "oligopistia",
+   "rzeczownik",
+   "małowierność — jedno wystąpienie (17,20) i w całym Nowym Testamencie jedyne. Rzeczownik jest utworzony od przymiotnika ὀλιγόπιστος (małej wiary), padającego u Mateusza cztery razy (6,30; 8,26; 14,31; 16,8), i jest jego własnym wyrazem. Rzecz warto zapisać dokładnie: Mateusz nazywa tu przyczyną bezsilności uczniów nie brak wiary, lecz jej małość — i w tym samym zdaniu dodaje, że wystarczyłoby jej tyle, ile ziarna gorczycy. Część świadków ma w tym miejscu ἀπιστία (niewiara), co osobno opisano w notach tekstualnych i co zmieniałoby zarzut w inny"
+  ],
+  [
+   "ἀδυνατέω",
+   "adynateo",
+   "czasownik",
+   "być niemożliwym — jedno wystąpienie (17,20). Czasownik jest zaprzeczeniem rdzenia δύναμαι (móc) i w grece bezosobowej znaczy „nie będzie niemożliwe\"; w Septuagincie pada w zdaniu, że dla Boga nie ma rzeczy niemożliwej (Rdz 18,14), i w zapowiedzi anielskiej u Łukasza (Łk 1,37). Zdanie οὐδὲν ἀδυνατήσει ὑμῖν (nic nie będzie dla was niemożliwe) przypisuje zatem uczniom to, co Pismo orzeka o Bogu — i jest to w tej księdze zdanie najmocniejsze o skutkach wiary. Rzecz jest nadto zbudowana na przeciwstawieniu wobec wiersza szesnastego, gdzie οὐκ ἠδυνήθησαν (nie mogli) opisuje ich bezsilność"
+  ],
+  [
+   "συστρέφω",
+   "systrepho",
+   "czasownik",
+   "zbierać się, skupiać razem — jedno wystąpienie (17,22), w imiesłowie biernym. Czasownik jest złożeniem przyimka σύν (z) z στρέφω (obracać) i oznacza zgromadzenie się w jedno miejsce; w Dziejach Apostolskich pada o zebraniu chrustu przez Pawła (Dz 28,3). Zwrot συστρεφομένων αὐτῶν (gdy się zbierali) jest po grecku niezwyczajny i część świadków zamienia go na zwyklejsze „gdy przebywali\" albo „gdy wracali\", co osobno opisano w notach tekstualnych. Druga zapowiedź męki pada zatem u Mateusza przy zgromadzeniu się uczniów, nie w drodze — a Marek podaje, że szli przez Galileę i że Jezus nie chciał, aby ktoś wiedział (Mk 9,30)"
+  ],
+  [
+   "δίδραχμον",
+   "didrachmon",
+   "rzeczownik",
+   "didrachma, moneta dwudrachmowa — dwa wystąpienia i oba w jednym wierszu (17,24). Jest to kwota podatku świątynnego, który Prawo nakłada na każdego mężczyznę od dwudziestego roku życia w wysokości pół sykla (Wj 30,13–15); dwie drachmy greckie odpowiadały właśnie pół sykla, bo sykl liczono jako cztery drachmy. Podatek zbierano raz w roku, w miesiącu adar, a traktat miszniczny o syklach opisuje cały ten obrzęd. Rzeczownik pada u Mateusza tylko w tym miejscu i w żadnej innej Ewangelii nie występuje — cała ta perykopa jest jego własna"
+  ],
+  [
+   "προφθάνω",
+   "prophthano",
+   "czasownik",
+   "uprzedzić, wyprzedzić kogoś — jedno wystąpienie (17,25) i w całym Nowym Testamencie jedyne. Czasownik jest złożeniem przyimka πρό (przed) z φθάνω (dotrzeć, wyprzedzić) i oznacza odezwanie się pierwszym, zanim drugi zacznie. Mateusz używa go o Jezusie, który uprzedza Piotra wchodzącego do domu: zadaje pytanie, zanim Piotr zdąży opowiedzieć o rozmowie z poborcami. Jest to w tej scenie szczegół rzeczowy, bo zakłada, że Jezus wie o rozmowie, której nie słyszał"
+  ],
+  [
+   "κῆνσος",
+   "kensos",
+   "rzeczownik",
+   "pogłówne, podatek osobisty — trzy wystąpienia i ich rozkład wiąże tę perykopę ze sporem o podatek dla cesarza. W 17,25 pada w pytaniu Jezusa o to, od kogo królowie ziemi pobierają cło albo pogłówne. W 22,17 i 22,19 pada w pytaniu faryzeuszów, czy wolno płacić pogłówne cesarzowi, oraz w polecaniu pokazania monety. Rzeczownik jest łaciński — *census* — i wszedł do greki jako wyraz techniczny podatku rzymskiego pobieranego od osób; w Judei został wprowadzony po roku 6 i był przedmiotem oporu, bo oznaczał uznanie panowania. Mateusz zestawia zatem podatek świątynny z podatkiem cesarskim, i jest to zestawienie zrobione samym wyrazem"
+  ],
+  [
+   "ἀλλότριος",
+   "allotrios",
+   "przymiotnik",
+   "obcy, należący do kogoś innego — dwa wystąpienia i oba w tej perykopie (17,25.26). Przymiotnik jest przeciwieństwem ἴδιος (własny) i oznacza tego, kto nie należy do domu; w grece prawniczej dotyczy cudzej własności. Zdanie Jezusa opiera się na rozróżnieniu domowników i obcych: królowie pobierają daniny nie od swoich synów, lecz od obcych — a wniosek brzmi, że synowie są wolni. Rzecz warto zapisać dokładnie, bo rozumowanie jest tu prawnicze, nie moralne"
+  ],
+  [
+   "ἐλεύθερος",
+   "eleutheros",
+   "przymiotnik",
+   "wolny — jedno wystąpienie (17,26) i w całej Ewangelii jedyne. Przymiotnik oznacza w grece człowieka wolnego w przeciwstawieniu do niewolnika, a w zwrotach prawniczych zwolnienie z ciężaru; o taki właśnie sens chodzi tutaj, bo mowa o wolności od daniny. Mateusz nie ma ani tego przymiotnika, ani rzeczownika ἐλευθερία (wolność) w żadnym innym miejscu, a cała nauka o wolności jest u niego wypowiedziana przez to jedno zdanie i przez zrzeczenie się jej w następnym wierszu"
+  ],
+  [
+   "ἄγκιστρον",
+   "ankistron",
+   "rzeczownik",
+   "haczyk wędkarski — jedno wystąpienie (17,27) i w całym Nowym Testamencie jedyne. Rzeczownik oznacza wędkę z haczykiem, czyli narzędzie połowu pojedynczej ryby, w odróżnieniu od sieci, którymi łowiono na jeziorze zarobkowo; Mateusz ma na sieci trzy różne rzeczowniki (4,18.20; 13,47). Rzecz jest w tej scenie znacząca, bo polecenie dotyczy jednej ryby, nie połowu — a połów wędką na jeziorze Genezaret był zajęciem ubocznym, nie rzemiosłem"
+  ],
+  [
+   "στατήρ",
+   "stater",
+   "rzeczownik",
+   "stater, moneta czterodrachmowa — jedno wystąpienie (17,27) i w całym Nowym Testamencie jedyne. Moneta ta odpowiadała jednemu syklowi, czyli dokładnie dwóm didrachmom — a zatem podatkowi za dwie osoby. Rachunek jest w tej scenie ścisły i stanowi jej ostatnie słowo: δὸς αὐτοῖς ἀντὶ ἐμοῦ καὶ σοῦ (daj im za mnie i za siebie). Mateusz jest w Nowym Testamencie jedynym pisarzem, który podaje nazwy obu tych monet, i jedynym, u którego cała ta scena się znajduje"
+  ],
+  [
+   "ἀντί",
+   "anti",
+   "przyimek",
+   "zamiast, w zamian za — pięć wystąpień i dwa z nich są w tej księdze rozstrzygające. W 5,38 pada dwukrotnie w przytoczeniu prawa odwetu — oko za oko, ząb za ząb. W 17,27 kończy polecenie o staterze: daj im za mnie i za siebie. W 20,28 stoi w zdaniu o okupie: Syn Człowieka przyszedł dać swoje życie λύτρον ἀντὶ πολλῶν (jako okup za wielu). Piąte wystąpienie jest w drugim rozdziale, o Archelaosie panującym w miejsce ojca (2,22). Przyimek ten niesie zatem u Mateusza zamianę i zastępstwo, a jego dwa ostatnie wystąpienia dotyczą płacenia za kogoś"
+  ]
+ ],
+ "semitic": [
+  [
+   "מַחֲצִית הַשֶּׁקֶל",
+   "machacit ha-szekel",
+   "hbr",
+   "połowa sykla — danina nałożona przez Prawo na każdego mężczyznę od dwudziestego roku życia przy spisie ludu, jako okup za życie i na służbę przybytku; bogaty nie miał dać więcej, a ubogi mniej (Wj 30,13–15). Pierwotnie była to opłata jednorazowa przy spisie, a jej wysokość Pismo podaje dwukrotnie i wylicza z niej liczbę mężów (Wj 38,25–26). W czasach Drugiej Świątyni stała się daniną roczną: Nehemiasz zobowiązuje lud do trzeciej części sykla (Ne 10,33), a za Heroda i później pobierano pół sykla, czyli dwie drachmy. Zbierano ją w miesiącu adar, a traktat miszniczny o syklach opisuje sposób zbierania, wymiany monet i przeznaczenie wpływów na ofiary publiczne. Po roku 70 Rzym przekierował tę daninę na świątynię Jowisza Kapitolińskiego jako *fiscus Iudaicus* — i to jest tło, które dla czytelnika Mateusza po tej dacie czyniło całą perykopę drażliwą. Sigla miszniczne i datowania wymagają sprawdzenia"
+  ],
+  [
+   "בֶּקַע",
+   "beka",
+   "hbr",
+   "beka — jednostka wagi równa połowie sykla, czyli dokładnie kwocie daniny świątynnej; Pismo używa jej przy rachunku srebra zebranego od sześciuset trzech tysięcy pięciuset mężów (Wj 38,26) oraz przy darze dla Rebeki (Rdz 24,22). Odważniki z napisem bekaʿ znaleziono w wykopaliskach jerozolimskich, co potwierdza, że była to jednostka używana w obrocie, nie rachunkowa. Rzecz jest dla Mt 17,24 pomocna, bo pokazuje, że kwota didrachmy nie była w tej kulturze abstrakcją: miała własną nazwę i własny odważnik. Datowania i sigla wymagają sprawdzenia"
+  ]
+ ],
+ "lexeme_semitic": [
+  [
+   "δίδραχμον",
+   "machacit ha-szekel",
+   "Didrachma z Mt 17,24 odpowiada połowie sykla, czyli daninie nałożonej przez Prawo na każdego mężczyznę od dwudziestego roku życia (Wj 30,13–15); w czasach Drugiej Świątyni była to opłata roczna, zbierana w miesiącu adar."
+  ],
+  [
+   "στατήρ",
+   "beka",
+   "Stater odpowiadał jednemu syklowi, czyli dwóm bekom, a beka to połowa sykla — dokładnie kwota daniny za jedną osobę. Rachunek z Mt 17,27 jest zatem ścisły: jedna moneta za dwie osoby."
+  ]
+ ],
+ "occurrences": [
+  [
+   "γονυπετέω",
+   14,
+   "γονυπετῶν"
+  ],
+  [
+   "πολλάκις",
+   15,
+   "πολλάκις"
+  ],
+  [
+   "ἄπιστος",
+   17,
+   "ἄπιστος"
+  ],
+  [
+   "διαστρέφω",
+   17,
+   "διεστραμμένη"
+  ],
+  [
+   "ἀνέχομαι",
+   17,
+   "ἀνέξομαι"
+  ],
+  [
+   "ὀλιγοπιστία",
+   20,
+   "ὀλιγοπιστίαν"
+  ],
+  [
+   "ἀδυνατέω",
+   20,
+   "ἀδυνατήσει"
+  ],
+  [
+   "συστρέφω",
+   22,
+   "Συστρεφομένων"
+  ],
+  [
+   "δίδραχμον",
+   24,
+   "δίδραχμα"
+  ],
+  [
+   "προφθάνω",
+   25,
+   "προέφθασεν"
+  ],
+  [
+   "κῆνσος",
+   25,
+   "κῆνσον"
+  ],
+  [
+   "ἀλλότριος",
+   25,
+   "ἀλλοτρίων"
+  ],
+  [
+   "ἀλλότριος",
+   26,
+   "ἀλλοτρίων"
+  ],
+  [
+   "ἐλεύθερος",
+   26,
+   "ἐλεύθεροι"
+  ],
+  [
+   "ἄγκιστρον",
+   27,
+   "ἄγκιστρον"
+  ],
+  [
+   "στατήρ",
+   27,
+   "στατῆρα"
+  ],
+  [
+   "ἀντί",
+   27,
+   "ἀντί"
+  ]
+ ],
+ "works": [
+  [
+   "Filon Aleksandryjski",
+   "De specialibus legibus",
+   "O prawach szczegółowych",
+   "I",
+   "jewish"
+  ],
+  [
+   "Swetoniusz",
+   "De vita Caesarum",
+   "Żywoty cezarów",
+   "ok. 120",
+   "other"
+  ]
+ ],
+ "themes": [
+  [
+   "didrachma i połowa sykla: danina, która stała się roczna",
+   "Rzeczownik δίδραχμον (didrachma) pada w Nowym Testamencie tylko dwa razy i oba razy w Mt 17,24. Jest to równowartość połowy sykla, a Prawo nakłada tę kwotę na każdego mężczyznę od dwudziestego roku życia przy spisie ludu, jako okup za życie i na służbę przybytku, i z naciskiem dodaje, że bogaty nie ma dać więcej, a ubogi mniej (Wj 30,13–15). Pierwotnie była to opłata jednorazowa i Pismo wylicza z niej liczbę mężów (Wj 38,25–26); Nehemiasz zobowiązuje lud do trzeciej części sykla rocznie (Ne 10,33), a w czasach Drugiej Świątyni ustaliła się praktyka rocznej połowy sykla, zbieranej w miesiącu adar. Traktat miszniczny o syklach opisuje sposób zbierania, wymianę monet obcych i przeznaczenie wpływów na ofiary publiczne. Istotne jest przy tym, że danina nie była podatkiem państwowym: szła na ołtarz, nie do skarbca króla — i to czyni pytanie poborców pytaniem o pobożność, nie o lojalność. Po roku 70 Rzym przekierował ją na świątynię Jowisza Kapitolińskiego jako *fiscus Iudaicus*, więc czytelnik Mateusza po tej dacie czytał tę scenę już przez podwójną soczewkę. Sigla miszniczne i datowania wymagają sprawdzenia przy źródłach."
+  ],
+  [
+   "stater za dwóch: rachunek ostatniego wiersza",
+   "Moneta στατήρ (stater) pada w Nowym Testamencie raz, w Mt 17,27, i odpowiada jednemu syklowi, czyli dokładnie dwóm didrachmom. Rachunek wiersza jest przez to ścisły i stanowi jego ostatnie słowo: δὸς αὐτοῖς ἀντὶ ἐμοῦ καὶ σοῦ (daj im za mnie i za siebie) — jedna moneta za dwie osoby, bez reszty i bez nadwyżki. Mateusz jest jedynym pisarzem Nowego Testamentu, który podaje nazwy obu monet, i jedynym, u którego znajduje się ta scena. Warto zapisać, czego w tekście nie ma: nie ma opisu połowu, nie ma zdania, że Piotr poszedł, nie ma stwierdzenia, że monetę znalazł. Opowiadanie kończy się na polecaniu, a wykonanie zostaje poza kadrem — co jest u Mateusza przy cudach rzadkie i co w tej perykopie każe uwagę przenieść z monety na rozumowanie, które do niej doprowadziło."
+  ],
+  [
+   "κῆνσος: danina świątynna obok cesarskiej",
+   "Rzeczownik κῆνσος (pogłówne) jest latynizmem — greka przejęła rzymskie *census* jako wyraz techniczny podatku osobistego — i pada u Mateusza trzy razy: w 17,25, gdzie Jezus pyta Piotra, od kogo królowie ziemi pobierają cło albo pogłówne, oraz w 22,17 i 22,19, w pytaniu faryzeuszów o to, czy wolno płacić pogłówne cesarzowi. Rozkład tych trzech wystąpień wiąże dwie scenki, których nic poza wyrazem nie łączy: podatek na świątynię i podatek dla Rzymu. W Judei pogłówne wprowadzono po roku 6, przy spisie Kwiryniusza, i było ono przedmiotem oporu aż do powstania, bo jego zapłacenie znaczyło uznanie panowania. Mateusz zestawia zatem obie daniny i w obu scenach wychodzi od pytania o to, komu co się należy. Odpowiedzi są jednak różnej budowy: w rozdziale siedemnastym Jezus wywodzi wolność i zrzeka się jej, w dwudziestym drugim rozdziela porządki. Wspólne jest tylko to, że ani razu nie odmawia zapłaty."
+  ],
+  [
+   "wiersz dwudziesty pierwszy: czego nie ma w tekście krytycznym",
+   "Po zdaniu o wierze jak ziarno gorczycy znaczna część świadków niesie wiersz: τοῦτο δὲ τὸ γένος οὐκ ἐκπορεύεται εἰ μὴ ἐν προσευχῇ καὶ νηστείᾳ (ten zaś rodzaj nie wychodzi inaczej, jak przez modlitwę i post). Nestle-Aland go nie ma, bo opuszczają go najstarsi świadkowie obu typów tekstu — Sinaiticus w pierwszej ręce, Vaticanus, kodeks 0281, minuskuły 33 i 579 — wraz z syryjskimi starymi i koptyjskimi. Mają go natomiast korektor Sinaiticusa, Efremicus, Bezae, kodeks L, Washingtonianus, obie rodziny minuskułowe i tekst większościowy, a także łacina i Peszitta. Rozstrzygnięcie jest przy tym wyjątkowo łatwe: Mk 9,29 niesie zdanie o modlitwie w miejscu równoległym, więc dopisanie go u Mateusza wyjaśnia się harmonizacją, a opuszczenie nie wyjaśnia się niczym. Rzecz warto jednak zapisać dokładnie, bo ma skutek teologiczny: w tekście krytycznym odpowiedź na pytanie uczniów ma jedną przyczynę — małowierność — i żadnej recepty ascetycznej. Numeracja wierszy w wydaniach zachowuje puste miejsce po numerze dwudziestym, więc rozdział siedemnasty liczy u Mateusza dwadzieścia siedem wierszy, z których jednego nie ma."
+  ],
+  [
+   "ὀλιγοπιστία zamiast ἀπιστίας: zarzut zmniejszony",
+   "Rzeczownik ὀλιγοπιστία (małowierność) pada w całym Nowym Testamencie raz, w Mt 17,20, i jest własnym wyrazem Mateusza, utworzonym od przymiotnika ὀλιγόπιστος (małej wiary), który u niego pada cztery razy i zawsze o uczniach albo o słuchaczach Kazania (6,30; 8,26; 14,31; 16,8). Część świadków ma w tym miejscu ἀπιστία (niewiara) i różnica nie jest ozdobna: niewiara byłaby zarzutem o brak, małowierność jest zarzutem o miarę. Za drugim czytaniem stoi harmonizacja ze słowem skierowanym do pokolenia w wierszu siedemnastym, gdzie pada przymiotnik ἄπιστος (niewierny); za pierwszym stoją najstarsi świadkowie oraz to, że Mateusz w zdaniach o uczniach konsekwentnie mówi o małości wiary, nie o jej braku. Zdanie następne potwierdza tę miarę od drugiej strony: wystarczyłoby jej tyle, ile ziarna gorczycy. Zarzut i pocieszenie stoją więc w jednym wierszu i są z tego samego rachunku."
+  ],
+  [
+   "οὐδὲν ἀδυνατήσει: co Pismo orzeka o Bogu",
+   "Zdanie καὶ οὐδὲν ἀδυνατήσει ὑμῖν (i nic nie będzie dla was niemożliwe) jest w tej Ewangelii najmocniejszym zdaniem o skutkach wiary, i to z powodu składni, nie z powodu emfazy. Czasownik ἀδυνατέω (być niemożliwym) pada w Septuagincie w pytaniu zadanym Abrahamowi: czy jest dla Boga rzecz niemożliwa (Rdz 18,14), i w zapowiedzi anielskiej u Łukasza (Łk 1,37) — orzeka się nim zatem o Bogu. Tutaj orzeka się o uczniach, i to w drugiej osobie liczby mnogiej. Rzecz jest nadto zbudowana na przeciwstawieniu wobec skargi ojca z wiersza szesnastego: οὐκ ἠδυνήθησαν (nie mogli), mówi ojciec o uczniach, a oni sami powtarzają ten czasownik w pytaniu (w. 19). Ten sam rdzeń pada więc trzy razy w pięciu wierszach: dwa razy o bezsilności, raz o tym, co bezsilność znosi."
+  ],
+  [
+   "pokolenie niewierne i przewrotne: pieśń Mojżesza bez formuły",
+   "Wołacz ὦ γενεὰ ἄπιστος καὶ διεστραμμένη (o pokolenie niewierne i przewrotne) jest u Mateusza jedynym miejscem, w którym Jezus mówi o własnej cierpliwości jako o rzeczy mającej koniec. Oba przymiotniki są wzięte z pieśni Mojżesza o pokoleniu przewrotnym i wykrętnym (Pwt 32,5 wedle Septuaginty), a następne pytanie — ἕως πότε ἀνέξομαι ὑμῶν (jak długo będę was znosił) — ma kształt skargi Bożej na lud pustyni (Lb 14,27) i prorockich pytań „jak długo\". Mateusz nie podaje przy tym żadnej formuły przytoczenia, choć w tej księdze używa ich dziesięć razy: aluzja działa przez sam dobór wyrazów. Wynika z tego rzecz, której scena nie mówi wprost: ten, kto tak przemawia, zajmuje w tym zdaniu miejsce mówiącego z pieśni, a nie miejsce Mojżesza. Słowo pada nadto dwa wiersze po zejściu z góry przemienienia i tuż po obietnicy, że nic nie będzie niemożliwe — sąsiedztwo chwały i skargi jest tu Mateuszowym porządkiem, nie przypadkiem."
+  ],
+  [
+   "γονυπετέω: ten sam gest w prośbie i w szyderstwie",
+   "Czasownik γονυπετέω (padać na kolana) pada u Mateusza dwa razy. W 17,14 ojciec epileptyka pada na kolana przed Jezusem i mówi: ulituj się nad moim synem. W 27,29 żołnierze, po wplecieniu wieńca z ciernia i wciśnięciu trzciny w prawą rękę, padają przed nim na kolana i wołają: witaj, królu żydowski. Jest to zatem ten sam gest w dwóch znaczeniach przeciwnych — prośby i wyszydzenia — a Mateusz nie ma na niego innego wyrazu, więc zestawienie jest po grecku widoczne. Warto przy tym zauważyć, że wśród licznych proszących tej Ewangelii na kolana pada tylko ten jeden; inni przychodzą, wołają, składają pokłon (προσκυνέω) albo chwytają za stopy. Gest ten jest więc u Mateusza rzadki i obciążony, a jego drugie wystąpienie wywraca pierwsze."
+  ],
+  [
+   "ἀντί: zamiast mnie, zamiast ciebie, zamiast wielu",
+   "Przyimek ἀντί (zamiast) pada u Mateusza pięć razy. Dwa z nich są w przytoczeniu prawa odwetu: ὀφθαλμὸν ἀντὶ ὀφθαλμοῦ καὶ ὀδόντα ἀντὶ ὀδόντος (oko za oko i ząb za ząb, 5,38). Jedno dotyczy Archelaosa panującego w miejsce ojca (2,22). Pozostałe dwa są rozstrzygające i stoją w zdaniach o płaceniu za kogoś: δὸς αὐτοῖς ἀντὶ ἐμοῦ καὶ σοῦ (daj im za mnie i za siebie, 17,27) oraz δοῦναι τὴν ψυχὴν αὐτοῦ λύτρον ἀντὶ πολλῶν (dać swoje życie jako okup za wielu, 20,28). Nie należy z tego robić typologii, której tekst nie buduje: stater nie jest okupem i Mateusz nie łączy obu zdań żadnym sygnałem. Rzecz jest subtelniejsza i warto ją zapisać ostrożnie — w tej księdze ten sam przyimek stoi przy pierwszej i jedynej zapłacie, którą Jezus poleca wnieść za siebie, i przy zdaniu o oddaniu życia za wielu, a oba padają w drodze do Jerozolimy, w odstępie trzech rozdziałów."
+  ],
+  [
+   "synowie wolni, a jednak płacący",
+   "Rozumowanie z Mt 17,25–26 jest prawnicze, nie moralne, i to warto zapisać dokładnie. Jezus pyta nie o to, czy wolno płacić, lecz od kogo królowie ziemi pobierają daniny: od swoich synów czy od obcych (ἀλλότριοι). Odpowiedź Piotra jest oczywista, a wniosek brzmi: ἄρα γε ἐλεύθεροί εἰσιν οἱ υἱοί (zatem synowie są wolni). Danina idzie na świątynię, czyli na dom Ojca, więc Syn jest od niej wolny z tytułu synostwa — a liczba mnoga „synowie\" obejmuje też tego, do kogo Jezus mówi. Wiersz następny tej wolności nie odwołuje, lecz z niej rezygnuje: ἵνα δὲ μὴ σκανδαλίσωμεν αὐτούς (ale żebyśmy ich nie zgorszyli). Zapłata zostaje więc wniesiona nie jako obowiązek, lecz jako zrzeczenie się prawa — i jest to w tej księdze pierwsze miejsce, gdzie wolność zostaje użyta przez to, że nie zostaje użyta. Paweł postawi tę samą rzecz jako zasadę w sprawie mięsa ofiarnego i własnego utrzymania (1 Kor 8,9.13; 9,12)."
+  ],
+  [
+   "druga zapowiedź: cztery części skrócone do trzech",
+   "Mt 17,22–23 jest drugą z trzech zapowiedzi męki i w zestawieniu z pierwszą (16,21) i trzecią (20,18–19) widać, co Mateusz w niej zrobił. Pierwsza wymienia miejsce (Jerozolima), sprawców (starsi, arcykapłani i uczeni) oraz cztery czyny: musi odejść, wiele wycierpieć, zostać zabity i trzeciego dnia zostać wzbudzony. Druga jest najkrótsza: ma zostać wydany w ręce ludzi, zabiją go, trzeciego dnia zostanie wzbudzony — bez miejsca i bez nazwania sprawców, za to z czasownikiem παραδίδωμι (wydać), który w tej księdze pada trzydzieści jeden razy i będzie wyrazem całej męki, od Judasza do Piłata. Trzecia dołoży narody, wyszydzenie, biczowanie i ukrzyżowanie. Zapowiedzi rosną zatem w szczegółach, a nie w stanowczości, i tylko środkowa kończy się reakcją uczniów: ἐλυπήθησαν σφόδρα (bardzo się zasmucili). Po pierwszej Piotr zaprotestował, po trzeciej synowie Zebedeusza poprosili o trony — smutek jest z tych trzech odpowiedzi najbliższy rzeczy."
+  ],
+  [
+   "ἐλεύθερος: jedyna wolność tej Ewangelii",
+   "Przymiotnik ἐλεύθερος (wolny) pada u Mateusza raz, w 17,26, a rzeczownika ἐλευθερία (wolność) nie ma u niego wcale. Cała nauka tej księgi o wolności jest zatem zawarta w jednym zdaniu o synach nieobłożonych daniną — i natychmiast zrównoważona przez polecenie zapłaty. To rozłożenie jest dla Mateusza charakterystyczne: nie buduje on pojęć, lecz stawia je w scenie, a wolność pojawia się u niego nie jako hasło, lecz jako wniosek z pytania o podatki. Dla porównania warto zauważyć, gdzie ten wyraz w Nowym Testamencie pracuje: u Pawła i w Liście Jakuba jest terminem teologicznym (Rz 6,20; Ga 4,26; 1 Kor 9,1; Jk 1,25), u Jana zaś przedmiotem sporu o potomstwo Abrahama (J 8,33.36). Mateusz nie wchodzi w ten język ani razu — poza tym jednym wierszem."
+  ],
+  [
+   "ἄγκιστρον: jedna ryba, nie połów",
+   "Rzeczownik ἄγκιστρον (haczyk) pada w Nowym Testamencie raz, w Mt 17,27. Jest to narzędzie połowu pojedynczej ryby, a nie rzemiosła: na jeziorze Genezaret łowiono sieciami, na które Mateusz ma trzy osobne wyrazy — ἀμφίβληστρον (sieć rzucana, 4,18), δίκτυα (sieci, 4,20) i σαγήνη (niewód, 13,47). Polecenie dotyczy więc jednej ryby, pierwszej, która wyjdzie, i to szczegół składniowy, nie obrazowy: τὸν ἀναβάντα πρῶτον ἰχθύν (pierwszą rybę, która wyjdzie). Scena jest u Mateusza jedyną, w której połów ma znaczenie rachunkowe, a nie obrazowe — rybacy z czwartego rozdziału mieli zostać rybakami ludzi, a tu rybak zostaje posłany po monetę. Niczego poza tym tekst o rybie nie mówi; starożytne i nowożytne próby wskazania gatunku noszącego błyszczące przedmioty w pysku są domysłem i nie mają w tej scenie oparcia."
+  ]
+ ],
+ "pericopes": [
+  {
+   "pericope": {
+    "cs": 17,
+    "vs": 14,
+    "ce": 17,
+    "ve": 27,
+    "title": "Lunaticus, altera praedictio et didrachma templi (Epileptyk, druga zapowiedź i podatek na świątynię)",
+    "motto": "Ergo liberi sunt filii (Zatem synowie są wolni)",
+    "status": "in_progress",
+    "position": 38
+   },
+   "intro": "Trzy scenki po zejściu z góry, połączone nie tematem, lecz drogą: uzdrowienie chłopca, którego uczniowie nie potrafili uzdrowić, druga zapowiedź męki i rozmowa o didrachmie w Kafarnaum. Mateusz prowadzi tu całą sekwencję na jednym napięciu — między tym, co uczniom przyrzeczono, a tym, czego nie umieją — i rozwiązuje je dwukrotnie: raz zdaniem o wierze jak ziarno gorczycy, raz monetą wystarczającą dokładnie na dwie osoby.\n\nPierwsza scena jest u Marka dwa razy dłuższa (Mk 9,14–29) i ma w sobie dialog o wierze ojca wraz ze słynnym „wierzę, zaradź memu niedowiarstwu\". Mateusz wycina wszystko poza szkieletem i przesuwa ciężar: pytanie nie dotyczy wiary ojca, lecz bezsilności uczniów, a odpowiedź nazywa ją ὀλιγοπιστία (małowierność) — rzeczownikiem, którego nie ma nigdzie więcej w Nowym Testamencie. Ten sam rdzeń δύναμαι (móc) pada w tych pięciu wierszach trzy razy: dwa razy o tym, czego nie mogli, raz o tym, że nic nie będzie niemożliwe.\n\nDruga scena jest najkrótszą z trzech zapowiedzi męki i jedyną, po której uczniowie nie protestują ani nie proszą o nic — tylko się smucą. Trzecia nie ma odpowiednika u żadnego innego ewangelisty i jest wśród opowiadań Mateusza osobliwa: jedyna, w której Jezus prowadzi rozumowanie prawnicze, jedyna, w której wyprowadzona z niego wolność zostaje natychmiast odłożona, i jedyna, w której cud zostaje polecony, a jego wykonania tekst nie podaje.\n\nTło całości jest rachunkowe i warto je mieć od początku: didrachma to połowa sykla, danina z Wj 30,13–15, zbierana w czasach Drugiej Świątyni raz w roku, w adar; stater to sykl, czyli dwie didrachmy. Ostatnie słowa perykopy — ἀντὶ ἐμοῦ καὶ σοῦ (za mnie i za siebie) — są zatem dokładnym rachunkiem, nie figurą.",
+   "structure": "Trzy scenki, z których pierwsza dzieli się na opowiadanie i na jego wyjaśnienie na osobności. Pierwsza (w. 14–16) jest prośbą ojca i skargą na uczniów. Druga (w. 17–18) naganą skierowaną do pokolenia i samym uzdrowieniem, podanym w jednym zdaniu. Trzecia (w. 19–20) pytaniem uczniów i odpowiedzią o małowierności oraz o ziarnie gorczycy. Czwarta (w. 22–23) drugą zapowiedzią męki i smutkiem. Piąta (w. 24–27) rozmową o didrachmie.\n\nSpoiwem jest tu powtarzane przejście z tłumu na osobność i z powrotem. Scena pierwsza dzieje się przed tłumem (πρὸς τὸν ὄχλον, w. 14), druga wciąż przy nim, trzecia κατ᾽ ἰδίαν (na osobności, w. 19) — tym samym zwrotem, którym rozpoczęło się wejście na górę przemienienia (17,1). Czwarta pada przy zgromadzeniu się uczniów w Galilei, piąta w domu, po tym, jak rozmowa zaczęła się na ulicy i bez obecności Jezusa.\n\nNumeracja wymaga osobnej uwagi: tekst krytyczny nie ma wiersza dwudziestego pierwszego, bo zdanie o modlitwie i poście jest harmonizacją z Mk 9,29 i opuszczają je najstarsi świadkowie. Wydania zachowują jednak puste miejsce po numerze, więc rozdział liczy dwadzieścia siedem wierszy, z których jeden nie istnieje.\n\nTrzy scenki różnią się tym, kto w nich pyta, a budowa całości to właśnie porządkuje. Pyta ojciec („nie mogli go uzdrowić\"), pytają uczniowie („dlaczego my nie mogliśmy\"), pytają poborcy („czy wasz Nauczyciel nie płaci\") — i tylko w ostatniej scenie pytanie zostaje odwrócone: zapytany odpowiada własnym pytaniem, a odpowiedź na nie wydobywa z pytającego.",
+   "blocks": [
+    {
+     "cs": 17,
+     "vs": 14,
+     "ce": 17,
+     "ve": 16,
+     "label": "w. 14–16",
+     "greek": "Καὶ ἐλθόντων πρὸς τὸν ὄχλον προσῆλθεν αὐτῷ ἄνθρωπος γονυπετῶν αὐτὸν καὶ λέγων· κύριε, ἐλέησόν μου τὸν υἱόν, ὅτι σεληνιάζεται καὶ κακῶς πάσχει· πολλάκις γὰρ πίπτει εἰς τὸ πῦρ καὶ πολλάκις εἰς τὸ ὕδωρ. καὶ προσήνεγκα αὐτὸν τοῖς μαθηταῖς σου, καὶ οὐκ ἠδυνήθησαν αὐτὸν θεραπεῦσαι.",
+     "transl": "A gdy przyszli do tłumu, podszedł do niego człowiek, padając przed nim na kolana i mówiąc: Panie, ulituj się nad moim synem, bo cierpi na epilepsję i ciężko się ma; często bowiem wpada w ogień i często w wodę. I przyprowadziłem go do twoich uczniów, a nie mogli go uzdrowić.",
+     "units": [
+      [
+       "Καὶ ἐλθόντων πρὸς τὸν ὄχλον",
+       "A gdy przyszli do tłumu",
+       "Zdanie łączy tę scenę z poprzednią przez sam ruch: schodzący z góry przychodzą do tłumu. Mateusz nie podaje przy tym, co Marek podaje obszernie — że tłum był wzburzony, że uczeni spierali się z uczniami i że zbiegli się na widok Jezusa (Mk 9,14–15). Zostaje samo przybycie. Rzeczownik ὄχλος (tłum) pada u Mateusza około pięćdziesięciu razy i jest u niego wyrazem miejsca, w którym Jezus naucza i uzdrawia, przeciwstawionego osobności (κατ᾽ ἰδίαν); ta perykopa przechodzi przez obie strony tego przeciwstawienia dwukrotnie. Warto zauważyć, że greka ma tu imiesłów bez podmiotu — ἐλθόντων (gdy przyszli) — i część świadków poprawia go na liczbę pojedynczą, co osobno opisano w notach tekstualnych."
+      ],
+      [
+       "προσῆλθεν αὐτῷ ἄνθρωπος γονυπετῶν αὐτόν",
+       "podszedł do niego człowiek, padając przed nim na kolana",
+       "Czasownik γονυπετέω (padać na kolana) pada u Mateusza dwa razy i oba jego wystąpienia są warte zestawienia. Tutaj jest gestem ojca proszącego o litość dla syna; w 27,29 żołnierze, po wplecieniu wieńca z ciernia, padają przed Jezusem na kolana i wołają: witaj, królu żydowski. Ten sam gest służy zatem raz prośbie, raz szyderstwu, a Mateusz nie ma na niego innego wyrazu. Wśród licznych proszących tej Ewangelii na kolana pada przy tym tylko ten jeden człowiek — inni przychodzą, wołają, składają pokłon (προσκυνέω) albo chwytają za stopy. Rzeczownik ἄνθρωπος (człowiek) bez żadnego określenia jest u Mateusza zwykłym sposobem wprowadzenia osoby bezimiennej; Marek i Łukasz mają w tej scenie to samo i żaden nie podaje imienia ojca."
+      ],
+      [
+       "κύριε, ἐλέησόν μου τὸν υἱόν, ὅτι σεληνιάζεται καὶ κακῶς πάσχει",
+       "Panie, ulituj się nad moim synem, bo cierpi na epilepsję i ciężko się ma",
+       "Wezwanie ἐλέησον (ulituj się) pada u Mateusza pięć razy i cztery z nich dodają tytuł Syna Dawida: dwaj niewidomi z rozdziału dziewiątego (9,27), Kananejka (15,22) i dwaj niewidomi pod Jerychem (20,30.31). To jest zatem jedyne wołanie o litość w tej księdze bez tego tytułu — i jedyne, w którym prośba dotyczy wprost drugiej osoby, nie proszącego: Kananejka prosi o córkę, lecz mówi ἐλέησόν με (ulituj się nade mną), ten ojciec mówi ἐλέησόν μου τὸν υἱόν (ulituj się nad moim synem). Czasownik σεληνιάζομαι (chorować na epilepsję) jest dosłownie „być pod wpływem księżyca\" (σελήνη — księżyc) i w całym Nowym Testamencie pada tylko u Mateusza, dwa razy (4,24; 17,15); starożytna medycyna wiązała napady z fazami księżyca, a traktat Hipokratejski o chorobie świętej spiera się z poglądem, że przypadłość ta ma pochodzenie boskie. Mateusz używa wyrazu potocznego, nie diagnozy — tak jak polskie „padaczka\" nie orzeka o przyczynie."
+      ],
+      [
+       "καὶ προσήνεγκα αὐτὸν τοῖς μαθηταῖς σου, καὶ οὐκ ἠδυνήθησαν αὐτὸν θεραπεῦσαι",
+       "I przyprowadziłem go do twoich uczniów, a nie mogli go uzdrowić",
+       "Czasownik προσφέρω (przyprowadzić, przynieść) jest u Mateusza wyrazem przynoszenia chorych do Jezusa: przynoszą mu wszystkich cierpiących (4,24), opętanych (8,16), głuchoniemego (9,32), wszystkich chorych z okolicy (14,35). Tutaj pada jedyny raz o przyprowadzeniu do uczniów — i jedyny raz kończy się niepowodzeniem. Rzecz jest ostra, bo w dziesiątym rozdziale Jezus dał Dwunastu władzę nad duchami nieczystymi oraz nad każdą chorobą (10,1), a oni z niej skorzystali. Dopowiedzenie οὐκ ἠδυνήθησαν (nie mogli) wraca w pytaniu samych uczniów (w. 19) i zostaje odwrócone w obietnicy (w. 20): ten sam rdzeń δύναμαι (móc) pada w tych sześciu wierszach trzy razy i jest osią całej sceny. Warto zauważyć, czego skarga ojca nie zawiera: żadnego zarzutu wobec Jezusa i żadnej prośby o wiarę dla siebie — to u Marka mówi ojciec, nie tutaj."
+      ]
+     ]
+    },
+    {
+     "cs": 17,
+     "vs": 17,
+     "ce": 17,
+     "ve": 18,
+     "label": "w. 17–18",
+     "greek": "ἀποκριθεὶς δὲ ὁ Ἰησοῦς εἶπεν· ὦ γενεὰ ἄπιστος καὶ διεστραμμένη, ἕως πότε μεθʼ ὑμῶν ἔσομαι; ἕως πότε ἀνέξομαι ὑμῶν; φέρετέ μοι αὐτὸν ὧδε. καὶ ἐπετίμησεν αὐτῷ ὁ Ἰησοῦς καὶ ἐξῆλθεν ἀπʼ αὐτοῦ τὸ δαιμόνιον καὶ ἐθεραπεύθη ὁ παῖς ἀπὸ τῆς ὥρας ἐκείνης.",
+     "transl": "Odpowiadając, Jezus powiedział: O pokolenie niewierne i przewrotne! Jak długo będę z wami? Jak długo będę was znosił? Przynieście mi go tutaj. I skarcił go Jezus, i wyszedł z niego demon, a chłopiec został uzdrowiony od tej godziny.",
+     "units": [
+      [
+       "ὦ γενεὰ ἄπιστος καὶ διεστραμμένη",
+       "O pokolenie niewierne i przewrotne",
+       "Oba przymiotniki są wzięte z pieśni Mojżesza, gdzie Septuaginta mówi o pokoleniu przewrotnym i wykrętnym (Pwt 32,5), a Mateusz nie dodaje żadnej formuły przytoczenia — choć w tej księdze używa ich dziesięć razy. Aluzja działa samym doborem wyrazów i ma skutek, którego scena nie wypowiada wprost: tak mówi w pieśni Bóg o ludzie, nie Mojżesz o Bogu. Przymiotnik ἄπιστος (niewierny) pada u Mateusza raz jeden; na brak wiary ma on bowiem cztery osobne wyrazy i rozdziela je konsekwentnie — ἀπιστία (niewiara) o mieszkańcach Nazaretu (13,58), ὀλιγόπιστος (małowierny) zawsze o uczniach, διστάζω (wątpić) dwa razy, i ten przymiotnik tutaj, o pokoleniu. Rzecz warto zapisać dokładnie, bo nagana nie jest skierowana do uczniów: pada w wołaczu i obejmuje tłum, ojca i ich razem, a dopiero na osobności zostanie im powiedziane, co z tego dotyczy ich samych."
+      ],
+      [
+       "ἕως πότε μεθʼ ὑμῶν ἔσομαι; ἕως πότε ἀνέξομαι ὑμῶν;",
+       "Jak długo będę z wami? Jak długo będę was znosił?",
+       "Zwrot ἕως πότε (jak długo) pada u Mateusza raz jeden, w tym wierszu, i to dwukrotnie. Jest to formuła skargi: tak pyta Bóg o lud na pustyni (Lb 14,27), tak woła psalmista i prorok. Drugi czasownik, ἀνέχομαι (znosić), pada u Mateusza również raz i jest jedynym miejscem, w którym Jezus mówi o własnej cierpliwości jako o rzeczy mającej koniec. Najważniejszy jest tu jednak rozkład zwrotu μεθ᾽ ὑμῶν (z wami), który w tej księdze pada trzy razy. Tutaj w pytaniu, jak długo jeszcze. W 26,29, że będzie pił nowe wino z nimi w królestwie Ojca. W 28,20, ostatnimi słowami Ewangelii: oto ja jestem z wami przez wszystkie dni, do końca wieku. Pytanie o kres obecności i obietnica obecności bez kresu są więc u Mateusza wypowiedziane tym samym zwrotem, a między nimi stoi krzyż."
+      ],
+      [
+       "φέρετέ μοι αὐτὸν ὧδε",
+       "Przynieście mi go tutaj",
+       "Rozkaz jest jednozdaniowy i zmienia czasownik: ojciec powiedział προσήνεγκα (przyprowadziłem) o drodze do uczniów, Jezus mówi φέρετε (przynieście) o drodze do siebie. Przysłówek ὧδε (tutaj) jest przy tym u Mateusza wyrazem obecności w jednym konkretnym miejscu i pada w zdaniach rozstrzygających — od „są tu niektórzy\" (16,28) do „nie ma go tu\" przy grobie (28,6). Warto zauważyć prostotę składni: nagana i rozkaz są dwoma zdaniami obok siebie, bez żadnego przejścia, i następne zdanie jest już uzdrowieniem. Mateusz nie podaje ani krzyku chłopca, ani rzucenia go na ziemię, ani pytania o czas trwania choroby, ani dialogu o wierze ojca — wszystko to jest u Marka (Mk 9,20–24)."
+      ],
+      [
+       "καὶ ἐπετίμησεν αὐτῷ ὁ Ἰησοῦς … ἐθεραπεύθη ὁ παῖς ἀπὸ τῆς ὥρας ἐκείνης",
+       "I skarcił go Jezus … chłopiec został uzdrowiony od tej godziny",
+       "Całe uzdrowienie zajmuje jedno zdanie i trzy czasowniki: skarcił, wyszedł, został uzdrowiony. Czasownik ἐπιτιμάω (skarcić) pada u Mateusza sześć razy, a dwa jego wystąpienia stoją blisko siebie i odwrotnie do siebie: w 16,22 Piotr zaczyna karcić Jezusa, tutaj Jezus karci demona. Zaimek αὐτῷ jest przy tym dwuznaczny — gramatycznie może odnosić się do chłopca albo do demona — a następne zdanie rozstrzyga: wyszedł z niego demon. Formuła ἀπὸ τῆς ὥρας ἐκείνης (od tej godziny) pada u Mateusza trzy razy i w dwóch pozostałych miejscach kończy uzdrowienia dokonane przez słowo i na odległość: kobiety z krwotokiem (9,22) i córki Kananejki (15,28). Jest to zatem jego własna formuła natychmiastowości, a nie opis czasu; rzeczownik παῖς (chłopiec, dziecko, także służący) pada u niego osiem razy i jest tym samym wyrazem, którym nazwany jest sługa setnika (8,6.8.13)."
+      ]
+     ]
+    },
+    {
+     "cs": 17,
+     "vs": 19,
+     "ce": 17,
+     "ve": 20,
+     "label": "w. 19–20",
+     "greek": "Τότε προσελθόντες οἱ μαθηταὶ τῷ Ἰησοῦ κατʼ ἰδίαν εἶπον· διὰ τί ἡμεῖς οὐκ ἠδυνήθημεν ἐκβαλεῖν αὐτό; ὁ δὲ λέγει αὐτοῖς· διὰ τὴν ὀλιγοπιστίαν ὑμῶν· ἀμὴν γὰρ λέγω ὑμῖν, ἐὰν ἔχητε πίστιν ὡς κόκκον σινάπεως, ἐρεῖτε τῷ ὄρει τούτῳ· μετάβα ἔνθεν ἐκεῖ, καὶ μεταβήσεται· καὶ οὐδὲν ἀδυνατήσει ὑμῖν.",
+     "transl": "Wtedy uczniowie, podszedłszy do Jezusa na osobności, powiedzieli: Dlaczego my nie mogliśmy go wyrzucić? On zaś mówi im: Z powodu waszej małowierności. Amen bowiem mówię wam: jeśli będziecie mieć wiarę jak ziarno gorczycy, powiecie tej górze: przejdź stąd tam — i przejdzie; i nic nie będzie dla was niemożliwe.",
+     "units": [
+      [
+       "Τότε προσελθόντες οἱ μαθηταὶ τῷ Ἰησοῦ κατʼ ἰδίαν",
+       "Wtedy uczniowie, podszedłszy do Jezusa na osobności",
+       "Zwrot κατ᾽ ἰδίαν (na osobności) pada u Mateusza sześć razy i dwa z nich są w tym rozdziale: w 17,1 o wejściu trzech na górę, tutaj o pytaniu Dwunastu. Pozostałe cztery dotyczą odejścia Jezusa na miejsce puste (14,13), modlitwy samego na górze (14,23), wzięcia Dwunastu na stronę w drodze do Jerozolimy (20,17) i pytania o znaki końca (24,3). Jest to zatem u niego wyraz nauczania zastrzeżonego dla uczniów, a ta scena jest pierwszą po przemienieniu, gdzie taka osobność służy nie objawieniu, lecz wyjaśnieniu porażki. Przysłówek τότε (wtedy) jest u Mateusza spoiwem narracyjnym padającym blisko dziewięćdziesięciu razy i tu nie znaczy nic więcej niż następstwo."
+      ],
+      [
+       "διὰ τί ἡμεῖς οὐκ ἠδυνήθημεν ἐκβαλεῖν αὐτό;",
+       "Dlaczego my nie mogliśmy go wyrzucić?",
+       "Zaimek ἡμεῖς (my) jest w grece zbędny, bo osobę niesie już końcówka czasownika, więc jego postawienie jest naciskiem: my, którzy dostaliśmy władzę. Czasownik ἐκβάλλω (wyrzucać) jest u Mateusza wyrazem technicznym egzorcyzmu i pada tak w zdaniach rozstrzygających: o wyrzucaniu demonów przez Belzebuba (12,24.27), o wyrzucaniu ich Duchem Bożym (12,28), o tych, którzy w dniu sądu powiedzą, że wyrzucali demony w jego imię (7,22). Powtórzenie tego samego czasownika, którym opisano porażkę ojca, jest w tej scenie wyrazem całej trudności: oni rozpoznają, że chodzi o możność, a nie o metodę. Nie pytają: co zrobiliśmy źle, lecz: dlaczego nie mogliśmy."
+      ],
+      [
+       "διὰ τὴν ὀλιγοπιστίαν ὑμῶν",
+       "Z powodu waszej małowierności",
+       "Rzeczownik ὀλιγοπιστία (małowierność) pada w całym Nowym Testamencie raz i jest własnym wyrazem Mateusza, urobionym od przymiotnika ὀλιγόπιστος (małej wiary), który u niego pada cztery razy i zawsze wobec uczniów albo słuchaczy Kazania (6,30; 8,26; 14,31; 16,8). Odpowiedź jest zatem zarzutem o miarę wiary, nie o jej brak — i tym się różni od nagany z wiersza siedemnastego, skierowanej do pokolenia i mówiącej o niewierności. Część świadków zamienia tu małowierność na ἀπιστία (niewiara), co osobno opisano w notach tekstualnych i co zmieniałoby zarzut w inny. Rzecz warto trzymać przy zdaniu następnym: skoro wystarczyłoby wiary jak ziarno gorczycy, to zarzut dotyczy ilości tak małej, że samo jej nazwanie jest już pocieszeniem."
+      ],
+      [
+       "ἐὰν ἔχητε πίστιν ὡς κόκκον σινάπεως",
+       "jeśli będziecie mieć wiarę jak ziarno gorczycy",
+       "Oba rzeczowniki — κόκκος (ziarno) i σίναπι (gorczyca) — padają u Mateusza dwa razy i oba razy razem: w przypowieści o królestwie, które jest jak ziarno gorczycy, najmniejsze ze wszystkich nasion (13,31–32), i tutaj. Porównanie jest więc u niego wyrazem rzeczy najmniejszej, a nie rzeczy rosnącej: w przypowieści nacisk pada na wzrost, tutaj na rozmiar. Gorczyca czarna (*Brassica nigra*) daje nasiona około milimetra, a w przysłowiach rabinicznych drobina gorczycy jest jednostką rzeczy najdrobniejszej, używaną w sporach o miary rytualne. Ta sama obietnica wraca w rozdziale dwudziestym pierwszym, przy drzewie figowym, już bez gorczycy, a za to z górą rzucaną w morze (21,21)."
+      ],
+      [
+       "ἐρεῖτε τῷ ὄρει τούτῳ· μετάβα ἔνθεν ἐκεῖ … καὶ οὐδὲν ἀδυνατήσει ὑμῖν",
+       "powiecie tej górze: przejdź stąd tam … i nic nie będzie dla was niemożliwe",
+       "Zaimek τούτῳ (tej) wskazuje górę obecną w zasięgu wzroku — tę samą, z której właśnie zeszli. Obraz przesuwania góry jest w judaizmie określeniem rzeczy niemożliwej, a w literaturze rabinicznej „wyrywaczami gór\" nazywano uczonych rozwiązujących najtrudniejsze spory; Pismo zaś mówi o górze rozdzielającej się na dwoje w dniu Pańskim (Za 14,4). Mateusz powtórzy tę obietnicę w innej postaci przy drzewie figowym: powiecie tej górze, podnieś się i wrzuć się w morze (21,21). Zamknięcie jest przy tym mocniejsze niż sam obraz: czasownik ἀδυνατέω (być niemożliwym) służy w Septuagincie orzekaniu o Bogu — czy jest dla Boga rzecz niemożliwa (Rdz 18,14) — a tutaj zostaje orzeczony o uczniach, w drugiej osobie liczby mnogiej, i stoi dokładnie przeciw temu, co o nich powiedziano w wierszu szesnastym. Paweł obróci to zdanie w ostrzeżenie: choćbym miał wiarę tak wielką, że bym góry przenosił, a miłości bym nie miał, byłbym niczym (1 Kor 13,2)."
+      ]
+     ]
+    },
+    {
+     "cs": 17,
+     "vs": 22,
+     "ce": 17,
+     "ve": 23,
+     "label": "w. 22–23",
+     "greek": "Συστρεφομένων δὲ αὐτῶν ἐν τῇ Γαλιλαίᾳ εἶπεν αὐτοῖς ὁ Ἰησοῦς· μέλλει ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοσθαι εἰς χεῖρας ἀνθρώπων, καὶ ἀποκτενοῦσιν αὐτόν, καὶ τῇ τρίτῃ ἡμέρᾳ ἐγερθήσεται. καὶ ἐλυπήθησαν σφόδρα.",
+     "transl": "A gdy zbierali się w Galilei, powiedział im Jezus: Syn Człowieka ma zostać wydany w ręce ludzi, i zabiją go, a trzeciego dnia zostanie wzbudzony. I bardzo się zasmucili.",
+     "units": [
+      [
+       "Συστρεφομένων δὲ αὐτῶν ἐν τῇ Γαλιλαίᾳ",
+       "A gdy zbierali się w Galilei",
+       "Czasownik συστρέφω (zbierać się razem) pada u Mateusza raz jeden i jest po grecku na tyle niezwyczajny, że większość świadków zamienia go na zwyklejsze „gdy przebywali\" albo „gdy wracali\"; rzecz opisano osobno w notach tekstualnych. Druga zapowiedź pada zatem przy zgromadzeniu się uczniów, nie w drodze — a Marek w miejscu równoległym podaje, że szli przez Galileę i że Jezus nie chciał, by ktokolwiek wiedział (Mk 9,30). Wzmianka o Galilei jest tu ostatnią przed opuszczeniem jej w 19,1; od tego miejsca aż do Jerozolimy droga prowadzi przez Judeę za Jordanem. Galilea wróci dopiero w zapowiedzi spotkania po zmartwychwstaniu (26,32; 28,7.10) i w ostatniej scenie księgi (28,16) — i warto to zapisać, bo Mateusz kończy tam, gdzie kończy się tu nauczanie."
+      ],
+      [
+       "μέλλει ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοσθαι εἰς χεῖρας ἀνθρώπων",
+       "Syn Człowieka ma zostać wydany w ręce ludzi",
+       "Zdanie jest zbudowane na zderzeniu dwóch tych samych rzeczowników: Syn ἀνθρώπου (Człowieka) ma być wydany w ręce ἀνθρώπων (ludzi). Po grecku brzmi to ostrzej niż po polsku, bo wyraz jest jeden i stoi dwa razy w jednym wierszu. Czasownik παραδίδωμι (wydać) pada u Mateusza trzydzieści jeden razy i jest wyrazem całej męki — od wydania przez Judasza (26,15–16) przez wydanie Piłatowi (27,2) do wydania na ukrzyżowanie (27,26); tutaj pada o niej pierwszy raz. Czasownik μέλλω (mieć coś czynić) pada siedem razy i dwa jego wystąpienia są w tym rozdziale: o Synu Człowieka, który ma cierpieć od tych samych, od których cierpiał Eliasz (17,12), i tutaj. Strona bierna jest przy tym nierozstrzygnięta: nie powiedziano, kto wydaje — i Mateusz nie powie tego aż do Getsemani."
+      ],
+      [
+       "καὶ ἀποκτενοῦσιν αὐτόν, καὶ τῇ τρίτῃ ἡμέρᾳ ἐγερθήσεται",
+       "i zabiją go, a trzeciego dnia zostanie wzbudzony",
+       "Zwrot τῇ τρίτῃ ἡμέρᾳ (trzeciego dnia) pada we wszystkich trzech zapowiedziach męki (16,21; 17,23; 20,19) i ani razu nie brzmi tak, jak u Marka, który ma μετὰ τρεῖς ἡμέρας (po trzech dniach). Różnica jest rachunkowa i Mateusz trzyma ją konsekwentnie; część świadków w tym miejscu dopisuje jednak brzmienie Markowe, co opisano w notach tekstualnych. Czasownik stoi w stronie biernej — ἐγερθήσεται (zostanie wzbudzony) — i tak samo jest w dwóch pozostałych zapowiedziach; Mateusz nie używa w nich czasownika ἀνίστημι (powstać), choć część świadków go tu wprowadza, a składnia bierna wskazuje na działanie Ojca, nie na własny czyn Syna. Zestawienie dwóch czasowników w jednym wierszu — zabiją go, zostanie wzbudzony — oddaje stronę czynną sprawcom, a bierną zmartwychwstaniu."
+      ],
+      [
+       "καὶ ἐλυπήθησαν σφόδρα",
+       "I bardzo się zasmucili",
+       "Zdanie jest własnym dodatkiem Mateusza: ani Marek, ani Łukasz nie podają reakcji uczniów po drugiej zapowiedzi, a Marek mówi tylko, że nie rozumieli słowa i bali się zapytać (Mk 9,32). Jest to nadto jedyna z trzech zapowiedzi, po której uczniowie nie protestują i nie proszą o nic: po pierwszej Piotr sprzeciwił się wprost (16,22), po trzeciej synowie Zebedeusza poprosili o dwa trony (20,20–21). Zwrot ἐλυπήθησαν σφόδρα (bardzo się zasmucili) pada u Mateusza jeszcze raz, w przypowieści o nielitościwym dłużniku, o współsługach widzących, co się stało (18,31), a w odmianie imiesłowowej przy Ostatniej Wieczerzy, gdy słyszą o zdradzie (26,22). Czasownik λυπέω (smucić) pada u niego siedem razy i dwa z nich dotyczą samego Jezusa w Getsemani (26,37–38) — smutek nie jest więc u Mateusza wadą, lecz tutaj po raz pierwszy jest właściwą odpowiedzią. Część świadków to zdanie opuszcza, co osobno opisano w notach."
+      ]
+     ]
+    },
+    {
+     "cs": 17,
+     "vs": 24,
+     "ce": 17,
+     "ve": 27,
+     "label": "w. 24–27",
+     "greek": "Ἐλθόντων δὲ αὐτῶν εἰς Καφαρναοὺμ προσῆλθον οἱ τὰ δίδραχμα λαμβάνοντες τῷ Πέτρῳ καὶ εἶπαν· ὁ διδάσκαλος ὑμῶν οὐ τελεῖ τὰ δίδραχμα; λέγει· ναί. καὶ ἐλθόντα εἰς τὴν οἰκίαν προέφθασεν αὐτὸν ὁ Ἰησοῦς λέγων· τί σοι δοκεῖ, Σίμων; οἱ βασιλεῖς τῆς γῆς ἀπὸ τίνων λαμβάνουσιν τέλη ἢ κῆνσον; ἀπὸ τῶν υἱῶν αὐτῶν ἢ ἀπὸ τῶν ἀλλοτρίων; εἰπόντος δέ· ἀπὸ τῶν ἀλλοτρίων, ἔφη αὐτῷ ὁ Ἰησοῦς· ἄρα γε ἐλεύθεροί εἰσιν οἱ υἱοί. ἵνα δὲ μὴ σκανδαλίσωμεν αὐτούς, πορευθεὶς εἰς θάλασσαν βάλε ἄγκιστρον καὶ τὸν ἀναβάντα πρῶτον ἰχθὺν ἆρον, καὶ ἀνοίξας τὸ στόμα αὐτοῦ εὑρήσεις στατῆρα· ἐκεῖνον λαβὼν δὸς αὐτοῖς ἀντὶ ἐμοῦ καὶ σοῦ.",
+     "transl": "A gdy przyszli do Kafarnaum, podeszli do Piotra ci, którzy pobierają didrachmę, i powiedzieli: Czy wasz Nauczyciel nie płaci didrachmy? Mówi: Tak. A gdy wszedł do domu, Jezus go uprzedził, mówiąc: Jak ci się zdaje, Szymonie? Królowie ziemi od kogo pobierają cło albo pogłówne? Od swoich synów czy od obcych? A gdy powiedział: Od obcych — rzekł mu Jezus: Zatem synowie są wolni. Ale żebyśmy ich nie zgorszyli, idź nad morze, zarzuć haczyk, weź pierwszą rybę, która wyjdzie, i otwórz jej pyszczek — znajdziesz stater; weź go i daj im za mnie i za siebie.",
+     "units": [
+      [
+       "Ἐλθόντων δὲ αὐτῶν εἰς Καφαρναούμ",
+       "A gdy przyszli do Kafarnaum",
+       "Kafarnaum pada u Mateusza cztery razy i to jest ostatnie: miasto, w którym Jezus zamieszkał po opuszczeniu Nazaretu (4,13), w którym uzdrowił sługę setnika (8,5) i któremu zapowiedział zejście do Hadesu (11,23). Wzmianka jest zatem pożegnaniem z miejscem i warto to zestawić z poprzednim wierszem, gdzie Galilea padła ostatni raz przed drogą do Jerozolimy. Mateusz nazwał to miasto wcześniej „własnym miastem\" Jezusa (9,1) — a podatek świątynny pobierano w miejscu zamieszkania, więc poborcy pytają go tam, gdzie był zapisany. Wykopaliska w Kafarnaum odsłoniły dzielnicę mieszkalną z pierwszego wieku, a pod bazyliką ośmioboczną dom otaczany czcią od drugiego lub trzeciego wieku; datowania wymagają sprawdzenia."
+      ],
+      [
+       "προσῆλθον οἱ τὰ δίδραχμα λαμβάνοντες τῷ Πέτρῳ",
+       "podeszli do Piotra ci, którzy pobierają didrachmę",
+       "Poborcy nie są urzędnikami rzymskimi i nie są celnikami (τελῶναι), choć czasownik użyty o nich jest ten sam, który w grece opisuje pobieranie daniny: są to zbierający daninę świątynną, czyli ludzie wysłani przez Jerozolimę albo działający przy miejscowej synagodze. Rzeczownik δίδραχμον (didrachma) pada w Nowym Testamencie tylko w tym wierszu, dwa razy, i oznacza połowę sykla — kwotę nałożoną przez Prawo na każdego mężczyznę od dwudziestego roku życia, z zastrzeżeniem, że bogaty nie ma dać więcej, a ubogi mniej (Wj 30,13–15). Rzecz warto zapisać dokładnie: pytanie nie dotyczy podatku państwowego, więc nie jest pytaniem o lojalność polityczną, lecz o przynależność do kultu. Zwraca też uwagę adres: pytają Piotra, nie Jezusa — i cała dalsza rozmowa będzie między Jezusem a Piotrem, bez poborców."
+      ],
+      [
+       "ὁ διδάσκαλος ὑμῶν οὐ τελεῖ τὰ δίδραχμα;",
+       "Czy wasz Nauczyciel nie płaci didrachmy?",
+       "Pytanie zaczyna się od przeczenia οὐ, co po grecku oczekuje odpowiedzi twierdzącej — a więc nie jest oskarżeniem, lecz upewnieniem się: płaci przecież, prawda? Czasownik τελέω pada u Mateusza siedem razy i w pięciu z nich znaczy „skończyć\", domykając pięć wielkich mów formułą καὶ ἐγένετο ὅτε ἐτέλεσεν ὁ Ἰησοῦς (i stało się, gdy skończył Jezus); w 10,23 dotyczy skończenia obchodzenia miast Izraela. To jedyne miejsce, gdzie ma znaczenie podatkowe „zapłacić\". Tytuł ὁ διδάσκαλος ὑμῶν (wasz Nauczyciel) jest w ustach osób trzecich zwykłym określeniem Jezusa (9,11; 26,18), a liczba mnoga „wasz\" traktuje Piotra jako przedstawiciela grupy — tego właśnie uczepi się pytanie, które Jezus zada mu w domu, zbudowane na rozróżnieniu swoich i obcych. Przedimek przy drugiej didrachmie jest niepewny i opuszczają go najstarsi świadkowie, co osobno opisano w notach."
+      ],
+      [
+       "λέγει· ναί. καὶ ἐλθόντα εἰς τὴν οἰκίαν προέφθασεν αὐτὸν ὁ Ἰησοῦς",
+       "Mówi: Tak. A gdy wszedł do domu, Jezus go uprzedził",
+       "Odpowiedź Piotra to jedno słowo i jest ona, jak jego wyznanie w Cezarei, poprawna co do faktu, lecz przedwczesna co do podstawy: Jezus płacił — ale nie z tytułu, który Piotr przyjmuje. Czasownik προφθάνω (uprzedzić) pada w całym Nowym Testamencie raz i oznacza odezwanie się pierwszym, zanim drugi zacznie mówić. Mateusz zakłada więc, że Jezus wie o rozmowie, której nie słyszał, i robi to bez żadnej uwagi narratora — jak w 9,4 i 12,25, gdzie Jezus zna myśli. Dom w Kafarnaum pojawia się w tej Ewangelii kilka razy jako miejsce rozmów na osobności (9,28; 13,36) i w 8,14 jest nazwany domem Piotra; składnia wiersza jest tu zresztą niejasna co do tego, kto wchodzi, i świadkowie podają pięć różnych rozwiązań, co opisano w notach."
+      ],
+      [
+       "τί σοι δοκεῖ, Σίμων;",
+       "Jak ci się zdaje, Szymonie?",
+       "Imię Σίμων pada u Mateusza dziewięć razy, ale w odniesieniu do apostoła tylko cztery (4,18; 10,2; 16,16.17) — reszta to Szymon Kananejczyk, Szymon brat Jezusa z opinii nazarejczyków, Szymon trędowaty i Szymon Cyrenejczyk. To wystąpienie jest ostatnim, w którym apostoł zostaje tak nazwany, i jedynym, w którym imię stoi samo w wołaczu: w Cezarei padło pełne Σίμων Βαριωνᾶ (Szymonie, synu Jonasza, 16,17), po czym nastąpiło nadanie imienia Piotr. Narrator w tym samym zdaniu nazywa go Piotrem, a Jezus mówi mu: Szymonie — i warto zauważyć, że to samo rozwarstwienie wróci u Łukasza i Jana w scenach, gdzie Piotr zostaje sprowadzony do siebie samego (Łk 22,31; J 21,15). Zwrot τί σοι δοκεῖ (jak ci się zdaje) jest u Mateusza wprowadzeniem pytania, na które odpowiedź jest oczywista i obciążająca odpowiadającego (18,12; 21,28; 22,17.42)."
+      ],
+      [
+       "οἱ βασιλεῖς τῆς γῆς ἀπὸ τίνων λαμβάνουσιν τέλη ἢ κῆνσον;",
+       "Królowie ziemi od kogo pobierają cło albo pogłówne?",
+       "Dwa rzeczowniki są wyrazami technicznymi rzymskiej skarbowości: τέλη to opłaty pośrednie — cła, myta, podatki od obrotu, pobierane przez celników — a κῆνσος jest latynizmem od *census* i oznacza podatek osobisty, pogłówne. Drugi pada u Mateusza trzy razy i dwa pozostałe to pytanie faryzeuszów, czy wolno płacić pogłówne cesarzowi (22,17.19) — a zatem ten sam wyraz spina daninę świątynną ze sporem o zapłatę Rzymowi. W Judei pogłówne wprowadzono po roku 6, przy spisie Kwiryniusza, i było przedmiotem oporu aż do powstania. Zwrot οἱ βασιλεῖς τῆς γῆς (królowie ziemi) pada u Mateusza raz, a w Psalmie drugim jest określeniem tych, którzy zbierają się przeciw Panu i jego pomazańcowi (Ps 2,2); rzeczownik w liczbie mnogiej pada u niego jeszcze dwa razy, o królach, przed którymi uczniowie będą stawiani (10,18), i o pałacach królewskich (11,8)."
+      ],
+      [
+       "ἀπὸ τῶν υἱῶν αὐτῶν ἢ ἀπὸ τῶν ἀλλοτρίων;",
+       "Od swoich synów czy od obcych?",
+       "Rozróżnienie jest prawnicze, nie moralne: przymiotnik ἀλλότριος (obcy) jest przeciwieństwem ἴδιος (własny) i w grece prawniczej dotyczy tego, co należy do kogoś innego; pada u Mateusza dwa razy i oba w tej perykopie. Odpowiedź Piotra jest oczywista — żadne panowanie starożytne nie opodatkowywało rodziny panującego — a Jezus wyprowadza z niej wniosek jednym zdaniem: ἄρα γε ἐλεύθεροί εἰσιν οἱ υἱοί (zatem synowie są wolni). Danina idzie na świątynię, czyli na dom Ojca, więc wolny jest Syn — a liczba mnoga obejmuje też tego, do kogo mówi. Przymiotnik ἐλεύθερος (wolny) pada u Mateusza raz jeden i rzeczownika ἐλευθερία (wolność) nie ma u niego wcale: cała nauka tej księgi o wolności jest w tym jednym zdaniu, i zostanie zrównoważona w następnym. Świadkowie podają w tym miejscu pięć różnych redakcji wymiany zdań, a jedna minuskuła dopisuje nawet drugie pytanie i polecenie zapłaty — co opisano w notach tekstualnych."
+      ],
+      [
+       "ἵνα δὲ μὴ σκανδαλίσωμεν αὐτούς … δὸς αὐτοῖς ἀντὶ ἐμοῦ καὶ σοῦ",
+       "Ale żebyśmy ich nie zgorszyli … daj im za mnie i za siebie",
+       "Czasownik σκανδαλίζω (zgorszyć, doprowadzić do upadku) pada u Mateusza trzynaście razy, lecz tylko tutaj w pierwszej osobie liczby mnogiej — i tylko tutaj ten, kto mógłby zgorszyć, dobrowolnie tego nie czyni. Wolność nie zostaje więc odwołana, lecz odłożona: zapłata jest zrzeczeniem się prawa, nie uznaniem obowiązku. Paweł postawi tę samą rzecz jako zasadę przy mięsie ofiarnym i własnym utrzymaniu (1 Kor 8,9.13; 9,12). Rzeczownik ἄγκιστρον (haczyk) pada w Nowym Testamencie raz i oznacza połów pojedynczej ryby, nie rzemiosło — Mateusz ma na sieci trzy osobne wyrazy (4,18.20; 13,47). Moneta στατήρ (stater) odpowiada syklowi, czyli dwóm didrachmom, a więc daninie za dwie osoby, i rachunek domyka całą perykopę: ἀντὶ ἐμοῦ καὶ σοῦ (za mnie i za siebie). Przyimek ἀντί (zamiast) pada u Mateusza pięć razy i jego ostatnie wystąpienie jest w zdaniu o okupie za wielu (20,28). Warto na koniec zapisać, czego tekst nie mówi: nie mówi, że Piotr poszedł, że złowił rybę i że monetę znalazł. Opowiadanie kończy się na polecaniu."
+      ]
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "context",
+     "title": "Kontekst historyczny, językowy, kulturowy i religijny",
+     "body": null,
+     "children": [
+      [
+       "Epilepsja w starożytności: księżyc, demon i choroba",
+       "Czasownik σεληνιάζομαι (chorować na epilepsję) jest urobiony od rzeczownika σελήνη (księżyc) i niesie pogląd, że napady wiążą się z fazami księżyca; łacina ma na to *lunaticus*, a polszczyzna dawna „miesięcznik\". W całym Nowym Testamencie pada tylko u Mateusza i tylko dwa razy (4,24; 17,15). Medycyna grecka traktowała przypadłość jako chorobę ciała: traktat Hipokratejski o chorobie świętej otwiera się sporem z poglądem, że jest ona bardziej boska niż inne, i wywodzi ją z mózgu, a Areteusz i Galen opisują napady bez odniesień demonologicznych. Źródła żydowskie i magiczne idą drogą przeciwną i wiążą ją z duchem; teksty z Qumran znają egzorcyzmy nad chorymi, a późniejsze zaklęcia aramejskie wymieniają przypadłości napadowe wśród dzieł demonów. Mateusz łączy oba języki bez żadnego wyjaśnienia: ojciec używa wyrazu potocznego o księżycu, a narrator mówi, że wyszedł demon. Nie należy z tego robić ani diagnozy, ani jej zaprzeczenia — ewangelista nie wypowiada się o przyczynie, lecz podaje, co powiedziano i co się stało. Datowania i sigla wymagają sprawdzenia."
+      ],
+      [
+       "Danina świątynna: pół sykla, adar i traktat o syklach",
+       "Danina z Wj 30,13–16 była pierwotnie opłatą przy spisie ludu, a jej celem Pismo nazywa okup za życie i służbę przybytku. Praktyka Drugiej Świątyni zmieniła ją w daninę roczną: Nehemiasz zobowiązuje lud do trzeciej części sykla (Ne 10,33), a w czasach herodiańskich pobierano pół sykla, czyli dwie drachmy attyckie. Mówi o tym Filon, wyliczając pierwociny i daniny posyłane do Jerozolimy, i Flawiusz, który opisuje wielkość skarbca świątynnego i dary diaspory. Traktat miszniczny o syklach podaje szczegóły obrzędu: ogłoszenia w pierwszym dniu adar, stoliki wymiany monet w świątyni i na prowincji, dopłatę za wymianę oraz przeznaczenie wpływów na ofiary publiczne. Spory o samą daninę są przy tym poświadczone: wspólnota z Qumran, wedle jednego z fragmentów, utrzymywała, że danina należy się raz w życiu, nie co rok, a kapłani jerozolimscy wedle tradycji rabinicznej uważali siebie za od niej wolnych — co stanowi najbliższą paralelę do rozumowania z Mt 17,25–26. Sigla miszniczne i qumrańskie wymagają sprawdzenia przy źródłach."
+      ],
+      [
+       "Pogłówne cesarskie i fiscus Iudaicus",
+       "Rzeczownik κῆνσος jest latynizmem od *census* i oznacza podatek osobisty — to on był w Judei przedmiotem oporu od spisu Kwiryniusza po roku 6, który Flawiusz łączy z powstaniem Judy Galilejczyka i początkiem stronnictwa dążącego do zbrojnej niezawisłości. Mateusz używa tego wyrazu trzy razy i dwa pozostałe to pytanie o zapłatę cesarzowi (22,17.19), więc zestawienie obu danin jest u niego zrobione samym doborem słowa. Po upadku Jerozolimy sprawa stała się jeszcze gęstsza: Rzym przekierował daninę świątynną na odbudowę świątyni Jowisza Kapitolińskiego, a podatek ten — znany jako *fiscus Iudaicus* — pobierano od wszystkich Żydów w cesarstwie. Swetoniusz opisuje, z jaką surowością ściągano go pod Domicjanem, i podaje przykład sądowego dochodzenia pochodzenia. Dla pierwszych czytelników Mateusza perykopa o didrachmie czytała się więc podwójnie: jako wspomnienie daniny na świątynię, która już nie istniała, i jako pytanie o to, czy płacić daninę, która zmieniła adresata. Datowania i sigla wymagają sprawdzenia."
+      ],
+      [
+       "Dwie monety: didrachma, stater i rachunek za dwóch",
+       "Sykl liczono w obrocie jako cztery drachmy, więc połowa sykla to dwie drachmy, czyli didrachma, a sykl to tetradrachma, zwana w tym wierszu στατήρ (stater). Kwota z Mt 17,27 jest zatem dokładnie podwójną daniną, a polecenie „daj im za mnie i za siebie\" jest rachunkiem, nie figurą. Monety używane do zapłaty to zagadnienie osobne: tradycja rabiniczna wymaga sykli tyryjskich, bijanych w czystszym srebrze niż monety rzymskie, a konieczność wymiany jest podstawą obecności wymieniających pieniądze w świątyni — tych samych, których Jezus wyrzuci cztery rozdziały dalej (21,12). Mateusz jest przy tym jedynym pisarzem Nowego Testamentu, który podaje nazwy obu monet; jest też jedynym, który w rodowodzie i w przypowieściach operuje jednostkami pieniężnymi na tak szeroką skalę — od kodrantesa do dziesięciu tysięcy talentów. Datowania i sigla wymagają sprawdzenia."
+      ],
+      [
+       "Pokolenie niewierne: pieśń Mojżesza jako język nagany",
+       "Nagana z wiersza siedemnastego jest zbudowana z pieśni Mojżesza, i warto zobaczyć, jak ciasno: Septuaginta mówi tam o pokoleniu przewrotnym i wykrętnym (Pwt 32,5), a kilka wierszy dalej o synach, w których nie ma wiary (Pwt 32,20). Oba przymiotniki z Mt 17,17 — niewierny i przewrotny — stoją więc w tym samym miejscu Pisma. Pieśń ta była w judaizmie Drugiej Świątyni tekstem o wysokiej pozycji: czytano ją w świątyni w cyklu szabatowym, a jej słownictwo wraca w literaturze qumrańskiej tam, gdzie mowa o pokoleniu niewiernym. Formuła „jak długo\" należy do tego samego rejestru i jest w Pismie skargą — Boga na lud (Lb 14,27) albo człowieka do Boga (Ps 6,4; Ha 1,2). Mateusz zestawia te dwa języki i nie komentuje tego ani słowem; wnioskowanie o tym, kto w tym zdaniu zajmuje czyje miejsce, pozostawia czytelnikowi. Sigla liturgiczne i qumrańskie wymagają sprawdzenia."
+      ],
+      [
+       "Przesuwanie góry: przysłowie, uczeni i dzień Pański",
+       "Obraz przesuwania góry ma w kulturze żydowskiej dwa gniazda. Pierwsze jest przysłowiowe: w literaturze rabinicznej mianem „wyrywacza gór\" nazywano uczonego rozwiązującego spory nierozwiązywalne, a wyrażenie to jest pochwałą ostrości rozumu. Drugie jest prorockie i mocniejsze: Góra Oliwna rozdziela się na dwoje w dniu Pańskim (Za 14,4), a wzgórza topnieją przed Panem w teofaniach. Mateusz ma ten obraz dwa razy — tutaj z gorczycą, a przy drzewie figowym z górą rzucaną w morze (21,21) — i oba razy w zdaniach o wierze uczniów, nie o końcu świata. Rzecz warto zapisać ostrożnie: nie ma w tej księdze ani jednej opowieści o przesunięciu góry, a obietnica pozostaje niewykorzystana. Odpowiedź tradycji na tę rozbieżność była dwojaka — od Orygenesa wykładnia duchowa (góra to przeszkoda albo moc nieprzyjazna), a u Chryzostoma uwaga, że apostołowie czynili rzeczy większe, choć tej właśnie nie uczynili. Sigla rabiniczne wymagają sprawdzenia."
+      ],
+      [
+       "Dom w Kafarnaum i archeologia miasta",
+       "Kafarnaum było osadą rybacką nad północnym brzegiem jeziora, przy drodze celnej, z urzędem poborcy (9,9) i z garnizonem albo oddziałem pomocniczym, na co wskazuje obecność setnika (8,5). Wykopaliska odsłoniły dzielnicę mieszkalną z bazaltowych domów o wspólnych dziedzińcach i dachach z gałęzi i gliny — takie, jaki trzeba rozebrać, by opuścić nosze (Mk 2,4) — oraz synagogę z białego kamienia, późniejszą o kilka stuleci, wzniesioną na czarnych fundamentach starszej budowli. Pod ośmioboczną bazyliką bizantyjską znaleziono dom otaczany czcią od drugiego albo trzeciego wieku, z tynkiem pokrytym graffiti, utożsamiany w tradycji z domem Piotra; ostrożność wymaga powiedzenia, że utożsamienie to jest wnioskiem z czci, nie ze inskrypcji imiennej. Dla tej perykopy ważne jest tylko tyle, że „dom\", do którego Jezus wchodzi w 17,25, ma u Mateusza stałe miejsce w narracji (8,14; 9,28; 13,36) i jest miejscem rozmów osobnych. Datowania i sigla wymagają sprawdzenia."
+      ]
+     ]
+    },
+    {
+     "type": "theology",
+     "title": "Obserwacje teologiczne i filozoficzne w duchu tomistycznym",
+     "body": null,
+     "children": [
+      [
+       "Dlaczego małość wiary odbiera możność",
+       "Odpowiedź Jezusa nie mówi, że uczniom zabrakło techniki, lecz że zabrakło miary wiary — a z tego wynika pytanie o to, czym wiara jest w porządku działania. Tomasz odpowiada, że wiara jest sprawnością władzy poznawczej, przez którą rozum przylega do prawdy pierwszej z poruszenia woli i z łaski; nie jest zatem natężeniem uczucia ani pewnością psychologiczną, lecz trwałą dyspozycją do przyjmowania za prawdę tego, co Bóg objawia. Jeśli tak, to „mała wiara\" nie oznacza słabego uczucia, lecz niedostateczne przylgnięcie — przylgnięcie zachwiane przez to, co widać. Władza wyrzucania demonów została uczniom dana (10,1), a dar nie został odwołany; zabrakło tego, co po stronie narzędzia warunkuje użycie narzędzia. Rozróżnienie jest tu konieczne i warto je zapisać ściśle: nie wiara czyni cud, lecz Bóg; wiara jest tym, bez czego ten, komu dano narzędzie, nim nie włada. Dlatego zarzut i pocieszenie są w jednym wierszu, a nie w dwóch: miara, o którą chodzi, jest wielkości ziarna."
+      ],
+      [
+       "Granice zdania „nic nie będzie dla was niemożliwe\"",
+       "Zdanie to brzmi bezwarunkowo i wykładnia musi powiedzieć, czego nie znaczy. Nie znaczy, że wierzący może wszystko, co pomyśli, bo wszechmoc jest własnością Boga i nie podlega przeniesieniu; w porządku przyczyn stworzenie pozostaje przyczyną narzędną i działa tylko tyle, ile zostało mu udzielone. Nie znaczy też, że miarą wiary jest skuteczność — gdyby tak było, nieuzdrowienie byłoby zawsze dowodem winy, a tego ta księga nie mówi ani razu. Tomasz, mówiąc o łasce czynienia cudów, nazywa ją darem udzielanym nie dla doskonałości tego, komu go dano, lecz dla pożytku innych, i właśnie to rozróżnienie chroni zdanie Mateusza od obu nadużyć: cud należy do porządku znaku, a znak jest dla wiary innych. Pozostaje wtedy sens dosłowny i mocny: temu, kto przylega do Boga, nic nie jest niemożliwe ze strony Boga. Niemożliwość może mieszkać w rzeczy albo w zamiarze, nie w tym, do kogo się przylega. Paweł dopowiada, co z tym zdaniem zrobić: wiara przenosząca góry bez miłości jest niczym (1 Kor 13,2)."
+      ],
+      [
+       "Smutek jako odpowiedź właściwa",
+       "Druga zapowiedź kończy się zdaniem o smutku uczniów i jest to w tej Ewangelii jedyna reakcja na zapowiedź męki, której Jezus nie koryguje. Po pierwszej Piotr sprzeciwił się i usłyszał słowo najostrzejsze w całej księdze; po trzeciej synowie Zebedeusza poprosili o trony i usłyszeli, że nie wiedzą, o co proszą. Smutek nie dostaje odpowiedzi — i to milczenie jest teologicznie znaczące. W porządku tomistycznym smutek jest namiętnością odnoszącą się do zła obecnego i sam w sobie nie jest ani cnotą, ani wadą; staje się dobry, gdy jego przedmiot jest prawdziwym złem i gdy miara odpowiada rzeczy. Tak właśnie jest tutaj: zapowiedziano śmierć, więc smutek dotyczy rzeczy prawdziwej, a nie urojonej. Mateusz dopowie to w Getsemani, gdzie tym samym czasownikiem opisze stan samego Jezusa (26,37–38). Z tego wynika rzecz praktyczna: wiara nie polega na nieodczuwaniu tego, co jest złem, lecz na tym, że odczuwanie nie staje się sprzeciwem."
+      ],
+      [
+       "Wolność synów i jej dobrowolne zawieszenie",
+       "Wywód z wierszy dwudziestego piątego i szóstego jest prawniczy: skoro królowie pobierają daniny od obcych, a nie od swoich synów, to synowie są wolni. Danina idzie na świątynię, czyli na dom Ojca, więc wolność wynika z synostwa. Dalej jednak następuje coś, czego sama prawniczość nie obejmuje: wolność zostaje zawieszona, by nikogo nie zgorszyć. W języku tomistycznym rzecz ta należy do sprawiedliwości i do roztropności zarazem — prawo pozostaje prawem, lecz korzystanie z prawa jest aktem, który roztropność może odłożyć, jeśli szkoda duchowa drugiego przeważa pożytek z korzystania. Tomasz omawia to przy zgorszeniu, rozróżniając zgorszenie czynne od biernego i wskazując, że rzeczy niekonieczne wolno zaniechać ze względu na słabego, a rzeczy koniecznych nie wolno. Zapłata didrachmy należy do pierwszych: nie jest sprawą prawdy, lecz pieniądza. Ta sama zasada pozwoli Pawłowi powiedzieć, że ma prawo do utrzymania i z niego nie korzysta (1 Kor 9,12)."
+      ],
+      [
+       "Czyj to dom: świątynia w porządku synostwa",
+       "Rozumowanie o wolności synów zakłada przesłankę, której nikt w scenie nie wypowiada: że świątynia jest domem Ojca tego, kto mówi. Przesłanka ta jest u Mateusza przygotowana — głos z obłoku nazwał go Synem umiłowanym dwadzieścia wierszy wcześniej (17,5), a w sporze o szabat padło zdanie, że jest tu większy niż świątynia (12,6). Jeśli tak, to perykopa o didrachmie nie jest o podatkach, lecz o tożsamości, a moneta jest jej ostatnim i najprostszym argumentem. Zwraca uwagę, że dowód przebiega od strony prawa własności, nie od strony godności: nie „jestem większy\", lecz „synowie są wolni\". Chrystologia jest tu więc wyprowadzona z porządku domu, a nie z porządku chwały — i to jest Mateuszowe, bo w tej księdze królestwo jest domem Ojca, a Syn w nim mieszka, zanim zostanie w nim zabity. Wniosek obejmuje nadto Piotra, co znaczy, że wolność synostwa nie jest w tej scenie przywilejem jednostkowym."
+      ],
+      [
+       "Cud polecony, lecz nieopowiedziany",
+       "Perykopa kończy się polecaniem, a nie wykonaniem: nie powiedziano, że Piotr poszedł, że złowił rybę i że monetę znalazł. Jest to wśród cudów Mateusza osobliwość, bo wszystkie pozostałe mają zapis skutku, często z formułą o godzinie albo o natychmiastowości. Z tego wynika ostrożność w wykładni: tekst nie podaje cudu jako faktu opowiedzianego, lecz jako polecenie, którego treścią jest zapłata. Dawni komentatorzy zauważali przy tym, że cud ten jest jedynym, w którym Jezus czyni coś dla siebie — i właśnie dlatego jest zarazem jedynym, który służy wyłącznie temu, żeby nikogo nie urazić. Jeśli szukać w tym porządku teologicznego, to brzmi on tak: władza nad stworzeniem zostaje użyta nie do tego, by uchylić się od daniny, lecz by ją zapłacić. Rzecz warto trzymać przy całości rozdziału: ten, którego szaty jaśniały jak światło, nie ma dwóch drachm."
+      ]
+     ]
+    },
+    {
+     "type": "human_author",
+     "title": "Autor ludzki: kim jest i co chce przekazać",
+     "body": "Trzy scenki tej perykopy pokazują pracę Mateusza w trzech różnych trybach, i to czyni ją dla pytania o autora wyjątkowo przejrzystą. Pierwsza jest skróceniem Marka o połowę, druga skróceniem o kilka słów z dodaniem jednego zdania własnego, trzecia nie ma u nikogo odpowiednika.\n\nSkrócenie pierwszej sceny nie jest zabiegiem stylistycznym. Marek ma tam spór uczonych z uczniami, pytanie o czas trwania choroby, drgawki chłopca na widok Jezusa, dialog o wierze ojca i słowa „wierzę, zaradź memu niedowiarstwu\", a na końcu odpowiedź, że ten rodzaj nie wychodzi inaczej, jak przez modlitwę (Mk 9,14–29). Mateusz usuwa z tego wszystko, co dotyczy ojca, i zostawia to, co dotyczy uczniów — a potem na ich pytanie odpowiada własnym rzeczownikiem ὀλιγοπιστία (małowierność), którego nie ma nigdzie więcej w Nowym Testamencie i który jest urobiony od jego własnego przymiotnika ὀλιγόπιστος (małej wiary). Przesunięcie jest dokładne i konsekwentne: w tej księdze problemem uczniów nie jest brak wiary, lecz jej miara, i nie leczy się go ascezą, tylko wiarą wielkości ziarna.\n\nDruga scena zyskuje jedno zdanie: καὶ ἐλυπήθησαν σφόδρα (i bardzo się zasmucili). Marek mówi, że nie rozumieli i bali się zapytać, Łukasz, że słowo było dla nich zakryte; Mateusz podaje uczucie, nie niewiedzę. Ten sam zwrot pada u niego w przypowieści o nielitościwym dłużniku (18,31) i przy Ostatniej Wieczerzy (26,22), a sam czasownik dwa razy o Jezusie w Getsemani (26,37–38) — jest to więc jego własny wyraz i jego własna miara reakcji na rzeczy nieodwracalne.\n\nTrzecia scena jest u niego jedyna i jedyna w całej literaturze ewangelicznej. Wszystko w niej należy do spraw, którymi Mateusz zajmuje się częściej niż pozostali: podatek i monety, Prawo i to, co z niego wynika dla Jezusa, Piotr jako ten, przez którego zadaje się pytania grupie, świątynia i czyj to dom, i wreszcie zgorszenie — temat, któremu poświęci większość następnego rozdziału. Jest to nadto jego ulubiona budowa: pytanie zadane przez osoby trzecie, odpowiedź przez pytanie zwrotne i wniosek wyprowadzony z odpowiedzi pytanego. Tak samo postąpi w sporze o pogłówne dla cesarza (22,17–21) i w pytaniu o Syna Dawida (22,41–45).\n\nPytanie o adresata narzuca się tu mocniej niż zwykle. Danina świątynna miała znaczenie tylko dla tych, którzy ją płacili, a po roku 70 miała znaczenie jeszcze ostrzejsze, bo Rzym przekierował ją na świątynię Jowisza Kapitolińskiego. Wspólnota, dla której opłacało się zapisać zdanie „zatem synowie są wolni\" wraz z polecaniem zapłaty, była wspólnotą żydowską w sporze o swoje miejsce — wolną wedle rozumienia, lecz płacącą wedle roztropności. To zgadza się ze wszystkim, co o pierwszym czytelniku tej Ewangelii wiadomo z innych stron: że znał Prawo, że nie potrzebował tłumaczenia wyrazu „didrachma\" i że miał powód, aby pytać, co z niego dla niego wynika.\n\nWarto na koniec zapisać rzecz zastanawiającą: najkrótsza z trzech zapowiedzi męki stoi dokładnie między opowiadaniem o bezsilności uczniów i o rybie z monetą w pyszczku. Mateusz nie łączy tych scen żadnym zdaniem przechodnim i nie tłumaczy, dlaczego stoją razem. Jeśli coś je spina, to tylko kolejność drogi i to, że we wszystkich trzech ktoś czegoś nie może — uczniowie uzdrowić, uczniowie znieść zapowiedzi, Jezus zapłacić inaczej niż z ryby.",
+     "children": []
+    },
+    {
+     "type": "divine_author",
+     "title": "Autor Boży: co Duch Święty chce przekazać",
+     "body": null,
+     "children": [
+      [
+       "Nie technika, lecz miara",
+       "Pytanie uczniów jest pytaniem o metodę: dlaczego nam nie wyszło. Odpowiedź nie dotyczy metody. W tekście krytycznym nie ma ani słowa o modlitwie i poście — zdanie o nich dopisała późniejsza ręka z Marka — i zostaje sama miara wiary. Z tego wynika rzecz dla całej księgi: władza przekazana uczniom nie działa jak narzędzie odłączone od tego, kto je dał."
+      ],
+      [
+       "Pytanie o kres i obietnica bez kresu",
+       "„Jak długo będę z wami\" jest w tej księdze jedynym zdaniem o cierpliwości mającej koniec, a ten sam zwrot — μεθ᾽ ὑμῶν (z wami) — pada w jej ostatnich słowach: jestem z wami przez wszystkie dni, do końca wieku. Między skargą i obietnicą stoi krzyż, i to on jest różnicą. Pytanie zostaje więc odpowiedziane nie zapewnieniem, lecz wydarzeniem."
+      ],
+      [
+       "Smutek, którego nie poprawiono",
+       "Po pierwszej zapowiedzi Piotr sprzeciwił się i usłyszał słowo najostrzejsze w księdze; po trzeciej poproszono o trony. Po tej padł smutek — i Jezus nie odpowiedział nic. Milczenie jest tu nauką: nie każda reakcja na zapowiedź męki wymaga poprawienia, a ta, która dotyczy rzeczy prawdziwej, jest już blisko zrozumienia."
+      ],
+      [
+       "Wolność, która się nie upiera",
+       "Wniosek „zatem synowie są wolni\" zostaje wypowiedziany i nie zostaje odwołany. Zostaje zawieszony — dla tych, którzy by się zgorszyli. Jest to w tej Ewangelii pierwszy raz, kiedy wolność zostaje użyta przez to, że nie zostaje użyta, i jedyny, kiedy Jezus mówi o sobie w pierwszej osobie liczby mnogiej jako o tym, kto mógłby kogoś zgorszyć."
+      ],
+      [
+       "Ten, który jaśniał, nie ma dwóch drachm",
+       "Siedemnasty rozdział zaczyna się szatami białymi jak światło, a kończy monetą, której trzeba poszukać w pyszczku ryby. Zestawienie jest Mateuszowe i nie zostaje skomentowane. Władza nad stworzeniem pojawia się tu raz jeden i służy wyłącznie temu, żeby zapłacić daninę, od której płacący jest wolny."
+      ],
+      [
+       "Za mnie i za siebie",
+       "Ostatnie słowa perykopy obejmują dwóch, a rachunek jest ścisły: jedna moneta, dwie daniny. Przyimek ἀντί (zamiast) wróci w tej księdze raz, w zdaniu o okupie za wielu (20,28). Tekst nie łączy obu miejsc żadnym sygnałem i wykładnia nie powinna ich zrównywać — wolno jednak zapisać, że pierwsze i ostatnie płacenie za kogoś pada u Mateusza w drodze do Jerozolimy."
+      ]
+     ]
+    },
+    {
+     "type": "references",
+     "title": "Sieć odniesień biblijnych",
+     "body": "Ani jednej formuły wypełnienia i ani jednego przytoczenia wprowadzonego formułą — a przy tym jedna aluzja gęsta jak cytat: oba przymiotniki nagany z wiersza siedemnastego stoją w pieśni Mojżesza (Pwt 32,5.20), i stoją tam o pokoleniu oraz o synach bez wiary. Pięć pól.\n\nPierwsze pole jest synoptyczne i w tej perykopie najważniejsze, bo pokazuje pracę redakcji: Marek ma scenę epileptyka dwa razy dłuższą (Mk 9,14–29), z dialogiem o wierze ojca i z odpowiedzią o modlitwie, której Mateusz nie ma. Drugie pole jest polem skargi: pieśń Mojżesza, pytanie z Księgi Liczb (Lb 14,27), psalmowe „jak długo\" i dwa odbicia tego języka w Nowym Testamencie (Flp 2,15; Dz 2,40).\n\nTrzecie pole dotyczy wiary i możności: cztery wystąpienia Mateuszowego przymiotnika o małej wierze, jedyna u niego „niewiara\" (13,58), zdanie o tym, co niemożliwe dla Boga (Rdz 18,14; Łk 1,37; Hi 42,2), gorczyca z trzynastego rozdziału i góra z dwudziestego pierwszego (13,31–32; 21,21). Czwarte pole jest polem trzech zapowiedzi i ich wzajemnych różnic (16,21; 20,18–19; 26,2.45), wraz z czwartą pieśnią o słudze (Iz 53,6.12) i rachubą trzeciego dnia.\n\nPiąte pole jest skarbowe i prawne: danina z Wj 30,11–16 wraz z rachunkiem bek (Wj 38,25–26), jej dzieje po wygnaniu (Ne 10,33; 2 Krn 24,6.9), pogłówne cesarskie (22,15–22), królowie ziemi z Psalmu drugiego i dom Ojca (J 2,16; Mt 12,6), a na końcu dwa miejsca Pawłowe o zrzeczeniu się prawa (1 Kor 8,9.13; 9,12).",
+     "children": [
+      [
+       "Mk 9,14–18 → w. 14–16",
+       "Marek podaje całą scenerię, której Mateusz nie ma: wzburzony tłum, spór uczonych z uczniami, zdumienie na widok Jezusa i jego pytanie o przedmiot sporu. Opis choroby jest u niego dłuższy — duch rzuca chłopca na ziemię, ten się pieni i zgrzyta zębami, i drętwieje."
+      ],
+      [
+       "Łk 9,37–40 → w. 14–16",
+       "Łukasz jest najbliższy Mateuszowi w skróceniu, dodaje jednak, że chłopiec był jedynakiem, i nazywa przypadłość duchem, który go porywa."
+      ],
+      [
+       "Mt 17,1–13 → w. 14–16",
+       "Scena następuje bezpośrednio po zejściu z góry przemienienia; trzech, którzy tam byli, wraca do dziewięciu, którzy tymczasem nie zdołali uzdrowić chłopca."
+      ],
+      [
+       "Mt 4,24 → w. 14–16",
+       "Jedyne poza tą perykopą wystąpienie czasownika σεληνιάζομαι (chorować na epilepsję) w całym Nowym Testamencie: wśród przynoszonych do Jezusa wyliczeni są opętani, epileptycy i paralitycy."
+      ],
+      [
+       "Mt 10,1 → w. 14–16",
+       "Jezus dał Dwunastu władzę nad duchami nieczystymi, aby je wyrzucali, oraz nad każdą chorobą i słabością — i to zdanie czyni skargę ojca ostrą."
+      ],
+      [
+       "Mt 10,8 → w. 14–16",
+       "Polecenie wysłania zawiera wprost wyrzucanie demonów, a rozdział jedenasty nie podaje, by którykolwiek z Dwunastu zawiódł."
+      ],
+      [
+       "Mt 9,27 → w. 14–16",
+       "Pierwsze z czterech wołań ἐλέησον (ulituj się) połączonych z tytułem Syna Dawida; w tej perykopie tytułu nie ma."
+      ],
+      [
+       "Mt 15,22 → w. 14–16",
+       "Kananejka prosi o córkę, lecz mówi ἐλέησόν με (ulituj się nade mną); ojciec epileptyka mówi ἐλέησόν μου τὸν υἱόν (ulituj się nad moim synem) — jedyne wołanie o litość wprost dla drugiej osoby."
+      ],
+      [
+       "Mt 20,30–31 → w. 14–16",
+       "Dwaj niewidomi pod Jerychem wołają dwukrotnie i oba razy z tytułem Syna Dawida."
+      ],
+      [
+       "Mt 27,29 → w. 14–16",
+       "Drugie i ostatnie wystąpienie czasownika γονυπετέω (padać na kolana): żołnierze padają przed Jezusem na kolana, szydząc — ten sam gest co u ojca, w znaczeniu przeciwnym."
+      ],
+      [
+       "Mt 8,6.13 → w. 14–16",
+       "Rzeczownik παῖς (chłopiec, służący) jest u Mateusza tym samym wyrazem dla sługi setnika i dla syna z tej perykopy; oba uzdrowienia dokonują się słowem."
+      ],
+      [
+       "Mt 8,16 → w. 14–16",
+       "Czasownik προσφέρω (przynosić) jest u Mateusza wyrazem przynoszenia chorych do Jezusa; w 17,16 pada jedyny raz o przyprowadzeniu do uczniów i jedyny raz kończy się niepowodzeniem."
+      ],
+      [
+       "Mt 14,35 → w. 14–16",
+       "Mieszkańcy okolicy przynoszą do niego wszystkich chorych — ten sam czasownik, ten sam skutek, przeciwny wynik."
+      ],
+      [
+       "Mk 9,21–24 → w. 14–16",
+       "U Marka pada tu dialog o wierze ojca, zakończony zdaniem: wierzę, zaradź mojemu niedowiarstwu. Mateusz nie ma z tego ani słowa i cały ciężar przenosi na wiarę uczniów."
+      ],
+      [
+       "Mk 9,19 → w. 17–18",
+       "Marek ma tę samą naganę, lecz krótszą: pokolenie niewierne, jak długo będę z wami, jak długo będę was znosił — bez przymiotnika „przewrotne\"."
+      ],
+      [
+       "Pwt 32,5 → w. 17–18",
+       "Pieśń Mojżesza mówi o pokoleniu przewrotnym i wykrętnym; Septuaginta ma tu imiesłów od tego samego czasownika διαστρέφω, który stoi w Mt 17,17."
+      ],
+      [
+       "Pwt 32,20 → w. 17–18",
+       "Kilka wierszy dalej ta sama pieśń mówi o synach, w których nie ma wiary — po grecku υἱοὶ οἷς οὐκ ἔστιν πίστις. Oba przymiotniki z nagany Jezusa stoją więc w jednym miejscu Pisma."
+      ],
+      [
+       "Lb 14,27 → w. 17–18",
+       "Pytanie „jak długo będę znosił\" jest w Pięcioksięgu skargą Boga na zgromadzenie szemrzące na pustyni; formuła pada tam w tej samej budowie."
+      ],
+      [
+       "Ps 6,4 → w. 17–18",
+       "Zwrot ἕως πότε (jak długo) jest w psalmach stałą formułą skargi, zwykle skierowanej do Boga; tutaj zostaje odwrócony i wypowiedziany przez niego."
+      ],
+      [
+       "Flp 2,15 → w. 17–18",
+       "Paweł nazywa swoje pokolenie przewrotnym i wykrętnym tymi samymi dwoma przymiotnikami z pieśni Mojżesza."
+      ],
+      [
+       "Dz 2,40 → w. 17–18",
+       "Piotr w dniu Pięćdziesiątnicy wzywa do ocalenia się od tego pokolenia wykrętnego — ta sama formuła w ustach tego, kto słyszał naganę."
+      ],
+      [
+       "Mt 12,39 → w. 17–18",
+       "Mateusz ma na pokolenie kilka określeń ujemnych: złe i cudzołożne (12,39; 16,4), niewierne i przewrotne (17,17), to pokolenie, na które przyjdzie wszystko (23,36)."
+      ],
+      [
+       "Mt 11,16 → w. 17–18",
+       "Pokolenie porównane do dzieci na rynku, które nie przyjęły ani postu Jana, ani wesela Syna Człowieka."
+      ],
+      [
+       "Mt 26,29 → w. 17–18",
+       "Drugie z trzech wystąpień zwrotu μεθ᾽ ὑμῶν (z wami): obietnica picia nowego wina w królestwie Ojca."
+      ],
+      [
+       "Mt 28,20 → w. 17–18",
+       "Ostatnie słowa Ewangelii: oto ja jestem z wami przez wszystkie dni, do końca wieku. Ten sam zwrot, którym tutaj pada pytanie o kres — i w tej księdze jego domknięcie."
+      ],
+      [
+       "Mt 16,22 → w. 17–18",
+       "Piotr zaczyna karcić Jezusa — czasownik ἐπιτιμάω w kierunku odwrotnym niż tutaj, pięć scen wcześniej."
+      ],
+      [
+       "Mt 9,22 → w. 17–18",
+       "Pierwsze z trzech wystąpień formuły ἀπὸ τῆς ὥρας ἐκείνης (od tej godziny): uzdrowienie kobiety z krwotokiem."
+      ],
+      [
+       "Mt 15,28 → w. 17–18",
+       "Drugie wystąpienie tej formuły: córka Kananejki uzdrowiona na odległość, samym słowem."
+      ],
+      [
+       "Mt 8,29 → w. 17–18",
+       "U Mateusza demony rozpoznają Jezusa i odzywają się; tutaj demon nie mówi nic, a całe wyrzucenie zajmuje jedno zdanie."
+      ],
+      [
+       "Mt 12,22 → w. 17–18",
+       "Mateusz zwykle podaje przy uzdrowieniach reakcję tłumu; w tej scenie jej nie ma, bo uwaga przechodzi natychmiast na uczniów."
+      ],
+      [
+       "Mk 9,28–29 → w. 19–20",
+       "U Marka uczniowie pytają o to samo, lecz odpowiedź jest inna: ten rodzaj nie wychodzi inaczej, jak przez modlitwę. To zdanie zostało u Mateusza dopisane przez część świadków jako wiersz dwudziesty pierwszy, którego tekst krytyczny nie ma."
+      ],
+      [
+       "Łk 17,6 → w. 19–20",
+       "Łukasz ma to samo porównanie wiary do ziarna gorczycy, lecz z drzewem sykomory wyrywanym i przesadzanym w morze, nie z górą."
+      ],
+      [
+       "Mt 13,31–32 → w. 19–20",
+       "Jedyne poza tą perykopą wystąpienie zwrotu κόκκος σινάπεως (ziarno gorczycy): królestwo jest jak najmniejsze z nasion, które wyrasta. Tam nacisk pada na wzrost, tutaj na rozmiar."
+      ],
+      [
+       "Mt 21,21–22 → w. 19–20",
+       "Ta sama obietnica wraca przy drzewie figowym, już bez gorczycy: jeśli będziecie mieć wiarę i nie zwątpicie, powiecie tej górze, podnieś się i wrzuć się w morze."
+      ],
+      [
+       "Mt 6,30 → w. 19–20",
+       "Pierwsze z czterech wystąpień przymiotnika ὀλιγόπιστος (małowierny), od którego Mateusz urobił rzeczownik padający tylko w 17,20."
+      ],
+      [
+       "Mt 8,26 → w. 19–20",
+       "Małowierność uczniów na jeziorze; po niej następuje uciszenie burzy tym samym czasownikiem ἐπιτιμάω, którym tutaj skarcony zostaje demon."
+      ],
+      [
+       "Mt 14,31 → w. 19–20",
+       "Piotr tonący słyszy: małowierny, czemu zwątpiłeś."
+      ],
+      [
+       "Mt 16,8 → w. 19–20",
+       "Czwarte wystąpienie: małowierni, czemu rozprawiacie o tym, że nie macie chlebów — dwie scenki przed tą perykopą."
+      ],
+      [
+       "Mt 13,58 → w. 19–20",
+       "Jedyne u Mateusza wystąpienie rzeczownika ἀπιστία (niewiara), i to o mieszkańcach Nazaretu, nie o uczniach — co odróżnia oba zarzuty i waży przy ocenie wariantu w 17,20."
+      ],
+      [
+       "Rdz 18,14 → w. 19–20",
+       "Czy jest dla Boga rzecz niemożliwa — Septuaginta ma tu czasownik ἀδυνατέω, który w Mt 17,20 zostaje orzeczony o uczniach."
+      ],
+      [
+       "Łk 1,37 → w. 19–20",
+       "U Boga nie ma rzeczy niemożliwej — ten sam czasownik w zapowiedzi anielskiej."
+      ],
+      [
+       "Hi 42,2 → w. 19–20",
+       "Hiob wyznaje, że dla Boga nic nie jest niemożliwe; zdanie Mt 17,20 przenosi to orzeczenie na tych, którzy wierzą."
+      ],
+      [
+       "Za 14,4 → w. 19–20",
+       "Góra Oliwna rozdziela się na dwoje w dniu Pańskim — obraz przesuwania góry ma w Pismie podstawę eschatologiczną, nie przysłowiową."
+      ],
+      [
+       "1 Kor 13,2 → w. 19–20",
+       "Paweł obraca tę obietnicę w ostrzeżenie: choćbym miał wiarę tak wielką, że bym góry przenosił, a miłości bym nie miał, byłbym niczym."
+      ],
+      [
+       "Mt 7,22 → w. 19–20",
+       "W dniu sądu niektórzy powiedzą, że w jego imię wyrzucali demony — czasownik ἐκβάλλω jest u Mateusza wyrazem technicznym egzorcyzmu i tym samym, którym uczniowie opisują swoją porażkę."
+      ],
+      [
+       "Mt 12,28 → w. 19–20",
+       "Jeśli Duchem Bożym wyrzucam demony, to przyszło do was królestwo Boże — miara, wobec której mierzona jest bezsilność z wiersza dziewiętnastego."
+      ],
+      [
+       "Mt 17,1 → w. 19–20",
+       "Zwrot κατ᾽ ἰδίαν (na osobności) pada w tym rozdziale dwa razy: przy wejściu trzech na górę i przy tym pytaniu Dwunastu."
+      ],
+      [
+       "Mk 9,30–32 → w. 22–23",
+       "Marek podaje, że szli przez Galileę i że Jezus nie chciał, by ktokolwiek wiedział; po zapowiedzi mówi, że nie rozumieli słowa i bali się zapytać. Mateusz zamienia to na jedno zdanie o smutku."
+      ],
+      [
+       "Łk 9,43–45 → w. 22–23",
+       "Łukasz dodaje, że słowo było dla nich zakryte, aby go nie pojęli, i że bali się pytać."
+      ],
+      [
+       "Mt 16,21 → w. 22–23",
+       "Pierwsza zapowiedź: Jerozolima, trzy grupy sprawców i cztery czyny, z których ostatni w stronie biernej. Druga jest od niej krótsza o miejsce i o sprawców."
+      ],
+      [
+       "Mt 20,18–19 → w. 22–23",
+       "Trzecia zapowiedź jest najdłuższa: dołoży arcykapłanów i uczonych, wydanie narodom, wyszydzenie, biczowanie i ukrzyżowanie."
+      ],
+      [
+       "Mt 26,2 → w. 22–23",
+       "Ostatnia zapowiedź przed męką wiąże wydanie z Paschą i podaje wreszcie rodzaj śmierci: na ukrzyżowanie."
+      ],
+      [
+       "Mt 26,45 → w. 22–23",
+       "W Getsemani zdanie wraca z jednym wyrazem zmienionym: Syn Człowieka jest wydawany w ręce grzeszników. Tutaj stały „ręce ludzi\"."
+      ],
+      [
+       "Iz 53,6.12 → w. 22–23",
+       "Septuaginta czwartej pieśni o słudze ma czasownik παραδίδωμι (wydać) dwukrotnie, i to on jest u Mateusza wyrazem całej męki, padającym trzydzieści jeden razy."
+      ],
+      [
+       "Dn 7,13–14 → w. 22–23",
+       "Tytuł Syna Człowieka jest u Daniela związany z panowaniem i chwałą; Mateusz używa go w zapowiedziach męki, czyli w zdaniach o rzeczy przeciwnej."
+      ],
+      [
+       "Mt 17,12 → w. 22–23",
+       "Dziesięć wierszy wcześniej, przy rozmowie o Eliaszu, ten sam czasownik μέλλω (mieć coś czynić) w zdaniu o Synu Człowieka, który ma cierpieć od tych samych ludzi."
+      ],
+      [
+       "Oz 6,2 → w. 22–23",
+       "Trzeciego dnia powstaniemy — jedyne miejsce w Pismie hebrajskim z tą rachubą; jego związek z formułą zapowiedzi jest sporny i nie należy go przedstawiać jako pewnego."
+      ],
+      [
+       "1 Kor 15,4 → w. 22–23",
+       "Najstarsze wyznanie Pawłowe ma „trzeciego dnia wedle Pism\", tę samą rachubę, którą trzyma Mateusz we wszystkich trzech zapowiedziach."
+      ],
+      [
+       "Mt 18,31 → w. 22–23",
+       "Drugie wystąpienie zwrotu ἐλυπήθησαν σφόδρα (bardzo się zasmucili), w przypowieści o nielitościwym dłużniku, o współsługach widzących postępek."
+      ],
+      [
+       "Mt 26,22 → w. 22–23",
+       "Przy Ostatniej Wieczerzy uczniowie są „bardzo zasmuceni\", słysząc o zdradzie — ta sama para wyrazów w odmianie imiesłowowej."
+      ],
+      [
+       "Mt 26,37–38 → w. 22–23",
+       "W Getsemani czasownik λυπέω zostaje użyty o samym Jezusie; smutek nie jest więc u Mateusza wadą."
+      ],
+      [
+       "Mt 19,1 → w. 22–23",
+       "Opuszczenie Galilei: od tego wiersza droga prowadzi przez Judeę za Jordanem do Jerozolimy. Wzmianka z 17,22 jest ostatnią przed tym przejściem."
+      ],
+      [
+       "Mt 28,16 → w. 22–23",
+       "Ewangelia kończy się w Galilei, na górze, gdzie Jezus kazał im czekać — i ten powrót jest jednym z Mateuszowych spięć całości."
+      ],
+      [
+       "Wj 30,11–16 → w. 24–27",
+       "Prawo nakłada połowę sykla na każdego mężczyznę od dwudziestego roku życia jako okup za życie i na służbę namiotu spotkania, z zastrzeżeniem, że bogaty nie ma dać więcej, a ubogi mniej. Didrachma z Mt 17,24 jest dokładnie tą kwotą."
+      ],
+      [
+       "Wj 38,25–26 → w. 24–27",
+       "Pismo wylicza zebrane srebro i podaje jednostkę: po jednej bece, czyli połowie sykla, od głowy sześciuset trzech tysięcy pięciuset mężów."
+      ],
+      [
+       "Ne 10,33 → w. 24–27",
+       "Po powrocie z wygnania lud zobowiązuje się do trzeciej części sykla rocznie na służbę domu Bożego — pierwszy ślad zamiany daniny jednorazowej na roczną."
+      ],
+      [
+       "2 Krn 24,6.9 → w. 24–27",
+       "Joasz przypomina o daninie Mojżesza nakładanej na Izraela na namiot świadectwa — świadectwo, że danina ta była w dziejach królestwa pobierana nieregularnie."
+      ],
+      [
+       "Mt 22,15–22 → w. 24–27",
+       "Pytanie o pogłówne dla cesarza: ten sam rzeczownik κῆνσος, ta sama budowa — pytanie postawione publicznie i odpowiedź przez pytanie zwrotne. Tam Jezus rozdziela porządki, tutaj wyprowadza wolność i z niej rezygnuje."
+      ],
+      [
+       "Mt 4,13 → w. 24–27",
+       "Jezus zamieszkał w Kafarnaum po opuszczeniu Nazaretu — a podatek świątynny pobierano w miejscu zamieszkania."
+      ],
+      [
+       "Mt 9,1 → w. 24–27",
+       "Mateusz nazywa Kafarnaum „własnym miastem\" Jezusa; z czterech wzmianek o tym mieście ta w 17,24 jest ostatnią."
+      ],
+      [
+       "Mt 11,23 → w. 24–27",
+       "Temu samemu miastu zapowiedziane zostało zejście do Hadesu; perykopa o didrachmie jest sceną pożegnalną."
+      ],
+      [
+       "Mt 8,14 → w. 24–27",
+       "Dom w Kafarnaum jest u Mateusza domem Piotra; rozmowa o didrachmie toczy się tam, gdzie wcześniej uzdrowiona została jego teściowa."
+      ],
+      [
+       "Mt 16,16–18 → w. 24–27",
+       "W Cezarei Piotr został nazwany pełnym imieniem Σίμων Βαριωνᾶ (Szymon, syn Jonasza) i otrzymał nowe imię; w 17,25 Jezus mówi mu „Szymonie\" — ostatni raz w tej księdze."
+      ],
+      [
+       "Ps 2,2 → w. 24–27",
+       "Zwrot οἱ βασιλεῖς τῆς γῆς (królowie ziemi) jest w psalmie określeniem tych, którzy zbierają się przeciw Panu i jego pomazańcowi; u Mateusza pada raz jeden, w tym pytaniu."
+      ],
+      [
+       "Mt 10,18 → w. 24–27",
+       "Uczniowie będą stawiani przed królami i wielkorządcami; to drugie z trzech wystąpień rzeczownika w liczbie mnogiej."
+      ],
+      [
+       "Mt 12,6 → w. 24–27",
+       "Jest tu większy niż świątynia — zdanie o sporze o szabat, które daje temu wywodowi podstawę: wolność synów od daniny na świątynię wynika z tego, czyj to dom."
+      ],
+      [
+       "J 2,16 → w. 24–27",
+       "Nie czyńcie domu mego Ojca domem handlu — Jan nazywa świątynię domem Ojca wprost, a na tym nazwaniu opiera się w milczeniu wywód z Mt 17,25–26."
+      ],
+      [
+       "Mt 17,5 → w. 24–27",
+       "Głos z obłoku nazwał go Synem umiłowanym dwadzieścia wierszy wcześniej; wywód o synach wolnych od daniny stoi na tym właśnie tytule."
+      ],
+      [
+       "Mt 21,12–13 → w. 24–27",
+       "Oczyszczenie świątyni jest następnym miejscem, gdzie Jezus mówi o niej jako o domu — i gdzie wyrzuca wymieniających monety, czyli tych, u których wymieniano walutę na daninę."
+      ],
+      [
+       "Mt 24,1–2 → w. 24–27",
+       "Zapowiedź zburzenia świątyni; dla czytelnika Mateusza po roku 70 danina z tej perykopy była już przekierowana na świątynię Jowisza Kapitolińskiego."
+      ],
+      [
+       "Mt 18,6–7 → w. 24–27",
+       "Następny rozdział jest w tej księdze głównym miejscem o gorszeniu; polecenie zapłaty w 17,27 jest jego najbliższym poprzednikiem i jedynym, gdzie Jezus mówi o sobie w liczbie mnogiej jako o mogącym zgorszyć."
+      ],
+      [
+       "1 Kor 8,9.13 → w. 24–27",
+       "Paweł stawia jako zasadę to, co tutaj jest czynem: wolny nie korzysta z wolności, jeśli miałaby ona być komuś kamieniem potknięcia."
+      ],
+      [
+       "1 Kor 9,12 → w. 24–27",
+       "Mamy prawo do utrzymania, lecz z niego nie korzystamy, aby nie czynić przeszkody Ewangelii — zrzeczenie się prawa w tej samej budowie myślowej."
+      ],
+      [
+       "Mt 20,28 → w. 24–27",
+       "Ostatnie z pięciu wystąpień przyimka ἀντί (zamiast): dać swoje życie jako okup za wielu. Zestawienie z „za mnie i za siebie\" jest u Mateusza milczące i nie należy robić z niego typologii, której tekst nie buduje."
+      ],
+      [
+       "Mt 5,38 → w. 24–27",
+       "Dwa z pięciu wystąpień tego przyimka są w przytoczeniu prawa odwetu: oko za oko, ząb za ząb."
+      ],
+      [
+       "Mt 10,9–10 → w. 24–27",
+       "Wysłanym nie wolno brać ze sobą ani złota, ani srebra, ani miedzi; brak pieniędzy w tej grupie jest u Mateusza przedstawiony jako zasada, nie jako przypadek — i to tłumaczy, dlaczego moneta musi być znaleziona."
+      ],
+      [
+       "Mt 14,17–19 → w. 24–27",
+       "Ryby są u Mateusza przedmiotem rozmnożenia i połowu; tutaj jedyny raz przedmiotem rachunku, bo liczy się nie ryba, lecz to, co ma w pyszczku."
+      ]
+     ]
+    },
+    {
+     "type": "reception",
+     "title": "Znaczenie w historii i liturgii Kościoła",
+     "body": null,
+     "children": [
+      [
+       "Didrachma w sporze o wolność Kościoła od podatków",
+       "Zdanie „zatem synowie są wolni\" miało w średniowieczu łacińskim karierę, której tekst nie przewidywał: posłużyło jako argument za wolnością duchownych od świadczeń na rzecz władzy świeckiej. Rozumowanie przebiegało przez analogię — jeśli Syn jest wolny od daniny na dom Ojca, to tym bardziej słudzy tego domu są wolni od daniny na rzecz władcy — i pojawia się w sporach o opodatkowanie dóbr kościelnych, aż po konflikt Bonifacego VIII z Filipem Pięknym na przełomie trzynastego i czternastego wieku. Tomasz postępuje przy tym ostrożniej niż polemiści: w komentarzu do tego miejsca kładzie nacisk na dobrowolność zapłaty i na uniknięcie zgorszenia, nie na immunitet. Warto powiedzieć wprost, czego w tekście nie ma — nie ma w nim żadnej grupy wolnej od daniny poza synami, a liczba mnoga obejmuje Piotra, czyli ucznia, nie urzędnika. Wykładnia immunitetowa jest zatem rozszerzeniem, nie odczytaniem; datowania i sigla wymagają sprawdzenia."
+      ],
+      [
+       "Ryba ze staterem: sztuka, przysłowie i nazwa gatunku",
+       "Scena z monetą w pyszczku ryby weszła do ikonografii późno i skromnie, głównie w cyklach życia Piotra; najgłośniejszym jej przedstawieniem jest fresk Masaccia w kaplicy Brancacci we Florencji, gdzie zapłata didrachmy została rozłożona na trzy momenty jednej ściany. W mowie potocznej zostawiła ślad w nazwie gatunkowej: ryba zwana po polsku amnonem, a po angielsku „rybą świętego Piotra\" (*Sarotherodon galilaeus*), bierze imię od tej perykopy, choć gatunek ten nosi w pysku ikrę, nie monety. Objaśnienia przyrodnicze — że chodzi o rybę zbierającą błyszczące przedmioty — pojawiają się w literaturze nowożytnej i są próbą uczynienia opowieści prawdopodobną; Mateusz nie podaje gatunku i o połowie nie mówi nic. Datowania i atrybucje wymagają sprawdzenia."
+      ],
+      [
+       "Wiersz, którego nie ma, w dziejach ascezy",
+       "Zdanie o modlitwie i poście, dopisane w Mt 17,21 z Mk 9,29, odegrało w dziejach duchowości rolę znacznie większą niż jego pozycja tekstowa na to pozwalała. Przez całe średniowiecze i czasy nowożytne było podstawowym tekstem o poście jako narzędziu walki z demonami, weszło do rytuałów egzorcyzmu i do reguł zakonnych, a w przekładach ustalonych na tekście większościowym — od Wulgaty klementyńskiej po Biblię Króla Jakuba — stoi jako pełnoprawny wiersz. Wydania krytyczne od dziewiętnastego wieku je usuwają, a numeracja zachowuje po nim puste miejsce. Rzecz warto zapisać bez triumfu: usunięcie wiersza nie jest usunięciem nauki o poście, która w tej księdze stoi osobno i mocno (6,16–18; 9,14–15), lecz przywróceniem odpowiedzi, którą Mateusz dał — a dał małowierność, nie ascezę."
+      ],
+      [
+       "Liturgia",
+       "W układzie dni powszednich obecnego lekcjonarza rzymskiego pierwsza scena czytana jest w sobotę osiemnastego tygodnia okresu zwykłego (Mt 17,14–20), a druga i trzecia razem w poniedziałek dziewiętnastego tygodnia (Mt 17,22–27) — zestawienie zapowiedzi męki z daniną na świątynię jest zatem w liturgii zachowane. Przemienienie, z którym perykopa ta graniczy, ma własne święto szóstego sierpnia i czyta się je w drugą niedzielę Wielkiego Postu, więc zejście z góry zostaje od niego liturgicznie odcięte. W tradycjach wschodnich scena epileptyka czytana jest w cyklu po Pięćdziesiątnicy, a słowa o wierze jak ziarno gorczycy weszły do troparionów o pokorze i do modlitw przed egzorcyzmem — tam zwykle wraz z wierszem dwudziestym pierwszym, którego wydania krytyczne nie mają. Zdanie „nic nie będzie dla was niemożliwe\" należy nadto do stałego repertuaru formuł profesji zakonnej i poświęcenia. Sigla lekcjonarza i przydziały dni wymagają sprawdzenia przy księgach liturgicznych."
+      ]
+     ]
+    },
+    {
+     "type": "patristics",
+     "title": "Komentarze Ojców Kościoła (catena patrum)",
+     "body": "Trzy scenki tej perykopy były przez Ojców komentowane bardzo nierówno, i warto to powiedzieć na wstępie. Epileptyk i zdanie o ziarnie gorczycy mają obfitą literaturę — Chryzostom poświęca im całą homilię, Orygenes rozwija je w wykładni duchowej, Hieronim i Hilary wracają do nagany skierowanej do pokolenia. Perykopa o didrachmie jest natomiast komentowana rzadko i zwięźle, u Hieronima paroma zdaniami, u Chryzostoma w połowie homilii, i to dopiero scholastyka potraktowała ją jako osobne zagadnienie. Ojcowie greccy zajmują się przy tym głównie pytaniem, dlaczego Jezus płaci, skoro jest wolny; łacińscy — pytaniem, kto jest tu synem, a kto obcym.\n\nDwa punkty zbiegają się u wszystkich. Pierwszy: nagana z wiersza siedemnastego nie jest skierowana do uczniów, lecz do pokolenia — i ten wniosek wyciąga tradycja jednogłośnie, chroniąc apostołów od zarzutu niewierności i odsyłając go do tłumu. Drugi: zapłata didrachmy jest aktem dobrowolnym i jej powodem jest uniknięcie zgorszenia, nie obowiązek; nikt z Ojców nie czyta tej scenki jako nauki o podatkach.\n\nKateny poniżej są parafrazami myśli, nie cytatami, a loci podano wedle numeracji standardowej i wymagają sprawdzenia przy źródłach.",
+     "children": []
+    },
+    {
+     "type": "conclusion",
+     "title": "Zakończenie: intencja całości",
+     "body": "Trzy scenki, które nic poza drogą nie łączy, a przy uważnym czytaniu mają jedną osnowę: trzy razy ktoś czegoś nie może. Uczniowie nie mogą uzdrowić chłopca, choć dostali władzę. Uczniowie nie mogą znieść zapowiedzi i smucą się. Jezus nie może zapłacić inaczej niż z ryby, bo grupa nie ma dwóch drachm.\n\nMateusz odpowiada na pierwszą niemożność zdaniem o ziarnie gorczycy — i jest to w tej księdze najmocniejsze zdanie o wierze, bo orzeka o uczniach to, co Pismo orzeka o Bogu: nic nie będzie niemożliwe. Na drugą nie odpowiada w ogóle; smutek zostaje bez poprawienia, a odpowiedzią będzie trzeci dzień. Na trzecią odpowiada monetą, która starcza dokładnie na dwóch.\n\nOstatnia scena jest przy tym najosobliwsza i warto na niej skończyć. Wywód o wolności synów jest prawniczy i nie do podważenia: królowie nie opodatkowują własnych dzieci, danina idzie na dom Ojca, więc Syn jest wolny. Wniosek zostaje wypowiedziany i w tej samej chwili odłożony — żeby nikogo nie zgorszyć. Rozdział, który zaczął się szatami białymi jak światło i głosem nazywającym go Synem umiłowanym, kończy się więc tym, że Syn płaci daninę, od której wolność właśnie wykazał. Nic w tej księdze nie mówi wprost, że to zestawienie jest zamierzone; wszystko w jej budowie mówi, że nie jest przypadkowe.",
+     "children": []
+    },
+    {
+     "type": "note",
+     "title": "Nota warsztatowa",
+     "body": "Czego ta perykopa nie rozstrzyga i czego nie należy w niej rozstrzygać za nią.\n\n**Wiersz dwudziesty pierwszy.** Tekst krytyczny go nie ma i podstawa tego wyboru jest mocna, ale nie jest to rozstrzygnięcie co do samej nauki o poście — tę Mateusz ma osobno (6,16–18; 9,14–15). Nie należy zatem z opuszczenia wiersza wyprowadzać wniosku, że post jest w tej księdze nieistotny.\n\n**Wariant w wierszu dwudziestym.** Przyjąłem ὀλιγοπιστία (małowierność) za świadkami najstarszymi, lecz ἀπιστία (niewiara) ma za sobą tekst większościowy i całą łacinę. Różnica jest teologicznie realna i wykładnia, która na niej stoi, stoi na wyborze tekstowym — powiedziano to w tekście, a nie ukryto w przypisie.\n\n**Przesuwanie góry.** Nie wiadomo, czy zdanie to jest przysłowiem przejętym, czy obrazem własnym, ani czy „ta góra\" wskazuje górę przemienienia. Przyjąłem, że wskazuje, bo zaimek jest bliski, lecz jest to odczytanie, nie dowód; ani jedna opowieść tej księgi nie przedstawia przesunięcia góry.\n\n**Rachunek monet.** Równoważność didrachmy z połową sykla i statera z syklem jest w literaturze przyjęta powszechnie, ale kursy srebra w pierwszym wieku były zmienne i lokalne. Nie należy z rachunku „jedna moneta za dwóch\" robić argumentu numizmatycznego.\n\n**ἀντί w 17,27 i 20,28.** Zestawienie tych dwóch miejsc zapisałem jako obserwację o rozkładzie wyrazu, nie jako typologię. Mateusz nie łączy ich żadnym sygnałem i czytanie statera jako figury okupu jest dopowiedzeniem tradycji, nie tekstu.\n\n**Loci patrystyczne.** Numeracja homilii Chryzostoma (57 i 58), księgi komentarza Hieronima, rozdziały Hilarego i tomy Orygenesa podane są wedle numeracji standardowej i wymagają sprawdzenia przy źródłach — Źródła Myśli Teologicznej, PSP, Migne. Sam przydział myśli do homilii jest pamięciowy i w kilku miejscach może być o jedną jednostkę przesunięty.\n\n**Sigla pozabiblijne.** Traktat miszniczny o syklach, miejsca u Flawiusza i Filona, Swetoniusz o fiscus Iudaicus, wyrażenie o wyrywaczach gór w Talmudzie oraz fragment qumrański o jednorazowości daniny — wszystkie te sigla wymagają sprawdzenia. Przydział dni w lekcjonarzu rzymskim i wschodnim również.\n\n**Archeologia Kafarnaum.** Utożsamienie domu pod bazyliką ośmioboczną z domem Piotra jest wnioskiem z czci okazywanej temu miejscu, nie z inskrypcji imiennej; datowania wymagają sprawdzenia.\n\n**Czego nie ma w tekście.** Nie podano, czy Piotr poszedł, czy złowił rybę i czy znalazł monetę. Cała wykładnia tej scenki jako cudu opiera się na założeniu, że polecenie zostało wykonane — założeniu rozsądnym, lecz w tekście niewypowiedzianym.",
+     "children": []
+    }
+   ],
+   "refs": [
+    [
+     [
+      "section",
+      "Mk 9,14–18 → w. 14–16"
+     ],
+     "Mk",
+     9,
+     14,
+     9,
+     18,
+     "Mk 9,14–18",
+     "parallel",
+     "Marek podaje całą scenerię, której Mateusz nie ma: wzburzony tłum, spór uczonych z uczniami, zdumienie na widok Jezusa i jego pytanie o przedmiot sporu. Opis choroby jest u niego dłuższy — duch rzuca chłopca na ziemię, ten się pieni i zgrzyta zębami, i drętwieje."
+    ],
+    [
+     [
+      "section",
+      "Łk 9,37–40 → w. 14–16"
+     ],
+     "Łk",
+     9,
+     37,
+     9,
+     40,
+     "Łk 9,37–40",
+     "parallel",
+     "Łukasz jest najbliższy Mateuszowi w skróceniu, dodaje jednak, że chłopiec był jedynakiem, i nazywa przypadłość duchem, który go porywa."
+    ],
+    [
+     [
+      "section",
+      "Mt 17,1–13 → w. 14–16"
+     ],
+     "Mt",
+     17,
+     1,
+     17,
+     13,
+     "Mt 17,1–13",
+     "background",
+     "Scena następuje bezpośrednio po zejściu z góry przemienienia; trzech, którzy tam byli, wraca do dziewięciu, którzy tymczasem nie zdołali uzdrowić chłopca."
+    ],
+    [
+     [
+      "section",
+      "Mt 4,24 → w. 14–16"
+     ],
+     "Mt",
+     4,
+     24,
+     4,
+     24,
+     "Mt 4,24",
+     "background",
+     "Jedyne poza tą perykopą wystąpienie czasownika σεληνιάζομαι (chorować na epilepsję) w całym Nowym Testamencie: wśród przynoszonych do Jezusa wyliczeni są opętani, epileptycy i paralitycy."
+    ],
+    [
+     [
+      "section",
+      "Mt 10,1 → w. 14–16"
+     ],
+     "Mt",
+     10,
+     1,
+     10,
+     1,
+     "Mt 10,1",
+     "contrast",
+     "Jezus dał Dwunastu władzę nad duchami nieczystymi, aby je wyrzucali, oraz nad każdą chorobą i słabością — i to zdanie czyni skargę ojca ostrą."
+    ],
+    [
+     [
+      "section",
+      "Mt 10,8 → w. 14–16"
+     ],
+     "Mt",
+     10,
+     8,
+     10,
+     8,
+     "Mt 10,8",
+     "background",
+     "Polecenie wysłania zawiera wprost wyrzucanie demonów, a rozdział jedenasty nie podaje, by którykolwiek z Dwunastu zawiódł."
+    ],
+    [
+     [
+      "section",
+      "Mt 9,27 → w. 14–16"
+     ],
+     "Mt",
+     9,
+     27,
+     9,
+     27,
+     "Mt 9,27",
+     "compare",
+     "Pierwsze z czterech wołań ἐλέησον (ulituj się) połączonych z tytułem Syna Dawida; w tej perykopie tytułu nie ma."
+    ],
+    [
+     [
+      "section",
+      "Mt 15,22 → w. 14–16"
+     ],
+     "Mt",
+     15,
+     22,
+     15,
+     22,
+     "Mt 15,22",
+     "compare",
+     "Kananejka prosi o córkę, lecz mówi ἐλέησόν με (ulituj się nade mną); ojciec epileptyka mówi ἐλέησόν μου τὸν υἱόν (ulituj się nad moim synem) — jedyne wołanie o litość wprost dla drugiej osoby."
+    ],
+    [
+     [
+      "section",
+      "Mt 20,30–31 → w. 14–16"
+     ],
+     "Mt",
+     20,
+     30,
+     20,
+     31,
+     "Mt 20,30–31",
+     "compare",
+     "Dwaj niewidomi pod Jerychem wołają dwukrotnie i oba razy z tytułem Syna Dawida."
+    ],
+    [
+     [
+      "section",
+      "Mt 27,29 → w. 14–16"
+     ],
+     "Mt",
+     27,
+     29,
+     27,
+     29,
+     "Mt 27,29",
+     "contrast",
+     "Drugie i ostatnie wystąpienie czasownika γονυπετέω (padać na kolana): żołnierze padają przed Jezusem na kolana, szydząc — ten sam gest co u ojca, w znaczeniu przeciwnym."
+    ],
+    [
+     [
+      "section",
+      "Mt 8,6.13 → w. 14–16"
+     ],
+     "Mt",
+     8,
+     6,
+     8,
+     13,
+     "Mt 8,6.13",
+     "compare",
+     "Rzeczownik παῖς (chłopiec, służący) jest u Mateusza tym samym wyrazem dla sługi setnika i dla syna z tej perykopy; oba uzdrowienia dokonują się słowem."
+    ],
+    [
+     [
+      "section",
+      "Mt 8,16 → w. 14–16"
+     ],
+     "Mt",
+     8,
+     16,
+     8,
+     16,
+     "Mt 8,16",
+     "background",
+     "Czasownik προσφέρω (przynosić) jest u Mateusza wyrazem przynoszenia chorych do Jezusa; w 17,16 pada jedyny raz o przyprowadzeniu do uczniów i jedyny raz kończy się niepowodzeniem."
+    ],
+    [
+     [
+      "section",
+      "Mt 14,35 → w. 14–16"
+     ],
+     "Mt",
+     14,
+     35,
+     14,
+     35,
+     "Mt 14,35",
+     "background",
+     "Mieszkańcy okolicy przynoszą do niego wszystkich chorych — ten sam czasownik, ten sam skutek, przeciwny wynik."
+    ],
+    [
+     [
+      "section",
+      "Mk 9,21–24 → w. 14–16"
+     ],
+     "Mk",
+     9,
+     21,
+     9,
+     24,
+     "Mk 9,21–24",
+     "contrast",
+     "U Marka pada tu dialog o wierze ojca, zakończony zdaniem: wierzę, zaradź mojemu niedowiarstwu. Mateusz nie ma z tego ani słowa i cały ciężar przenosi na wiarę uczniów."
+    ],
+    [
+     [
+      "section",
+      "Mk 9,19 → w. 17–18"
+     ],
+     "Mk",
+     9,
+     19,
+     9,
+     19,
+     "Mk 9,19",
+     "parallel",
+     "Marek ma tę samą naganę, lecz krótszą: pokolenie niewierne, jak długo będę z wami, jak długo będę was znosił — bez przymiotnika „przewrotne\"."
+    ],
+    [
+     [
+      "section",
+      "Pwt 32,5 → w. 17–18"
+     ],
+     "Pwt",
+     32,
+     5,
+     32,
+     5,
+     "Pwt 32,5",
+     "allusion",
+     "Pieśń Mojżesza mówi o pokoleniu przewrotnym i wykrętnym; Septuaginta ma tu imiesłów od tego samego czasownika διαστρέφω, który stoi w Mt 17,17."
+    ],
+    [
+     [
+      "section",
+      "Pwt 32,20 → w. 17–18"
+     ],
+     "Pwt",
+     32,
+     20,
+     32,
+     20,
+     "Pwt 32,20",
+     "allusion",
+     "Kilka wierszy dalej ta sama pieśń mówi o synach, w których nie ma wiary — po grecku υἱοὶ οἷς οὐκ ἔστιν πίστις. Oba przymiotniki z nagany Jezusa stoją więc w jednym miejscu Pisma."
+    ],
+    [
+     [
+      "section",
+      "Lb 14,27 → w. 17–18"
+     ],
+     "Lb",
+     14,
+     27,
+     14,
+     27,
+     "Lb 14,27",
+     "allusion",
+     "Pytanie „jak długo będę znosił\" jest w Pięcioksięgu skargą Boga na zgromadzenie szemrzące na pustyni; formuła pada tam w tej samej budowie."
+    ],
+    [
+     [
+      "section",
+      "Ps 6,4 → w. 17–18"
+     ],
+     "Ps",
+     6,
+     4,
+     6,
+     4,
+     "Ps 6,4",
+     "background",
+     "Zwrot ἕως πότε (jak długo) jest w psalmach stałą formułą skargi, zwykle skierowanej do Boga; tutaj zostaje odwrócony i wypowiedziany przez niego."
+    ],
+    [
+     [
+      "section",
+      "Flp 2,15 → w. 17–18"
+     ],
+     "Flp",
+     2,
+     15,
+     2,
+     15,
+     "Flp 2,15",
+     "compare",
+     "Paweł nazywa swoje pokolenie przewrotnym i wykrętnym tymi samymi dwoma przymiotnikami z pieśni Mojżesza."
+    ],
+    [
+     [
+      "section",
+      "Dz 2,40 → w. 17–18"
+     ],
+     "Dz",
+     2,
+     40,
+     2,
+     40,
+     "Dz 2,40",
+     "compare",
+     "Piotr w dniu Pięćdziesiątnicy wzywa do ocalenia się od tego pokolenia wykrętnego — ta sama formuła w ustach tego, kto słyszał naganę."
+    ],
+    [
+     [
+      "section",
+      "Mt 12,39 → w. 17–18"
+     ],
+     "Mt",
+     12,
+     39,
+     12,
+     39,
+     "Mt 12,39",
+     "background",
+     "Mateusz ma na pokolenie kilka określeń ujemnych: złe i cudzołożne (12,39; 16,4), niewierne i przewrotne (17,17), to pokolenie, na które przyjdzie wszystko (23,36)."
+    ],
+    [
+     [
+      "section",
+      "Mt 11,16 → w. 17–18"
+     ],
+     "Mt",
+     11,
+     16,
+     11,
+     16,
+     "Mt 11,16",
+     "background",
+     "Pokolenie porównane do dzieci na rynku, które nie przyjęły ani postu Jana, ani wesela Syna Człowieka."
+    ],
+    [
+     [
+      "section",
+      "Mt 26,29 → w. 17–18"
+     ],
+     "Mt",
+     26,
+     29,
+     26,
+     29,
+     "Mt 26,29",
+     "compare",
+     "Drugie z trzech wystąpień zwrotu μεθ᾽ ὑμῶν (z wami): obietnica picia nowego wina w królestwie Ojca."
+    ],
+    [
+     [
+      "section",
+      "Mt 28,20 → w. 17–18"
+     ],
+     "Mt",
+     28,
+     20,
+     28,
+     20,
+     "Mt 28,20",
+     "contrast",
+     "Ostatnie słowa Ewangelii: oto ja jestem z wami przez wszystkie dni, do końca wieku. Ten sam zwrot, którym tutaj pada pytanie o kres — i w tej księdze jego domknięcie."
+    ],
+    [
+     [
+      "section",
+      "Mt 16,22 → w. 17–18"
+     ],
+     "Mt",
+     16,
+     22,
+     16,
+     22,
+     "Mt 16,22",
+     "contrast",
+     "Piotr zaczyna karcić Jezusa — czasownik ἐπιτιμάω w kierunku odwrotnym niż tutaj, pięć scen wcześniej."
+    ],
+    [
+     [
+      "section",
+      "Mt 9,22 → w. 17–18"
+     ],
+     "Mt",
+     9,
+     22,
+     9,
+     22,
+     "Mt 9,22",
+     "compare",
+     "Pierwsze z trzech wystąpień formuły ἀπὸ τῆς ὥρας ἐκείνης (od tej godziny): uzdrowienie kobiety z krwotokiem."
+    ],
+    [
+     [
+      "section",
+      "Mt 15,28 → w. 17–18"
+     ],
+     "Mt",
+     15,
+     28,
+     15,
+     28,
+     "Mt 15,28",
+     "compare",
+     "Drugie wystąpienie tej formuły: córka Kananejki uzdrowiona na odległość, samym słowem."
+    ],
+    [
+     [
+      "section",
+      "Mt 8,29 → w. 17–18"
+     ],
+     "Mt",
+     8,
+     29,
+     8,
+     29,
+     "Mt 8,29",
+     "background",
+     "U Mateusza demony rozpoznają Jezusa i odzywają się; tutaj demon nie mówi nic, a całe wyrzucenie zajmuje jedno zdanie."
+    ],
+    [
+     [
+      "section",
+      "Mt 12,22 → w. 17–18"
+     ],
+     "Mt",
+     12,
+     22,
+     12,
+     22,
+     "Mt 12,22",
+     "background",
+     "Mateusz zwykle podaje przy uzdrowieniach reakcję tłumu; w tej scenie jej nie ma, bo uwaga przechodzi natychmiast na uczniów."
+    ],
+    [
+     [
+      "section",
+      "Mk 9,28–29 → w. 19–20"
+     ],
+     "Mk",
+     9,
+     28,
+     9,
+     29,
+     "Mk 9,28–29",
+     "parallel",
+     "U Marka uczniowie pytają o to samo, lecz odpowiedź jest inna: ten rodzaj nie wychodzi inaczej, jak przez modlitwę. To zdanie zostało u Mateusza dopisane przez część świadków jako wiersz dwudziesty pierwszy, którego tekst krytyczny nie ma."
+    ],
+    [
+     [
+      "section",
+      "Łk 17,6 → w. 19–20"
+     ],
+     "Łk",
+     17,
+     6,
+     17,
+     6,
+     "Łk 17,6",
+     "parallel",
+     "Łukasz ma to samo porównanie wiary do ziarna gorczycy, lecz z drzewem sykomory wyrywanym i przesadzanym w morze, nie z górą."
+    ],
+    [
+     [
+      "section",
+      "Mt 13,31–32 → w. 19–20"
+     ],
+     "Mt",
+     13,
+     31,
+     13,
+     32,
+     "Mt 13,31–32",
+     "compare",
+     "Jedyne poza tą perykopą wystąpienie zwrotu κόκκος σινάπεως (ziarno gorczycy): królestwo jest jak najmniejsze z nasion, które wyrasta. Tam nacisk pada na wzrost, tutaj na rozmiar."
+    ],
+    [
+     [
+      "section",
+      "Mt 21,21–22 → w. 19–20"
+     ],
+     "Mt",
+     21,
+     21,
+     21,
+     22,
+     "Mt 21,21–22",
+     "elaboration",
+     "Ta sama obietnica wraca przy drzewie figowym, już bez gorczycy: jeśli będziecie mieć wiarę i nie zwątpicie, powiecie tej górze, podnieś się i wrzuć się w morze."
+    ],
+    [
+     [
+      "section",
+      "Mt 6,30 → w. 19–20"
+     ],
+     "Mt",
+     6,
+     30,
+     6,
+     30,
+     "Mt 6,30",
+     "background",
+     "Pierwsze z czterech wystąpień przymiotnika ὀλιγόπιστος (małowierny), od którego Mateusz urobił rzeczownik padający tylko w 17,20."
+    ],
+    [
+     [
+      "section",
+      "Mt 8,26 → w. 19–20"
+     ],
+     "Mt",
+     8,
+     26,
+     8,
+     26,
+     "Mt 8,26",
+     "background",
+     "Małowierność uczniów na jeziorze; po niej następuje uciszenie burzy tym samym czasownikiem ἐπιτιμάω, którym tutaj skarcony zostaje demon."
+    ],
+    [
+     [
+      "section",
+      "Mt 14,31 → w. 19–20"
+     ],
+     "Mt",
+     14,
+     31,
+     14,
+     31,
+     "Mt 14,31",
+     "background",
+     "Piotr tonący słyszy: małowierny, czemu zwątpiłeś."
+    ],
+    [
+     [
+      "section",
+      "Mt 16,8 → w. 19–20"
+     ],
+     "Mt",
+     16,
+     8,
+     16,
+     8,
+     "Mt 16,8",
+     "background",
+     "Czwarte wystąpienie: małowierni, czemu rozprawiacie o tym, że nie macie chlebów — dwie scenki przed tą perykopą."
+    ],
+    [
+     [
+      "section",
+      "Mt 13,58 → w. 19–20"
+     ],
+     "Mt",
+     13,
+     58,
+     13,
+     58,
+     "Mt 13,58",
+     "contrast",
+     "Jedyne u Mateusza wystąpienie rzeczownika ἀπιστία (niewiara), i to o mieszkańcach Nazaretu, nie o uczniach — co odróżnia oba zarzuty i waży przy ocenie wariantu w 17,20."
+    ],
+    [
+     [
+      "section",
+      "Rdz 18,14 → w. 19–20"
+     ],
+     "Rdz",
+     18,
+     14,
+     18,
+     14,
+     "Rdz 18,14",
+     "allusion",
+     "Czy jest dla Boga rzecz niemożliwa — Septuaginta ma tu czasownik ἀδυνατέω, który w Mt 17,20 zostaje orzeczony o uczniach."
+    ],
+    [
+     [
+      "section",
+      "Łk 1,37 → w. 19–20"
+     ],
+     "Łk",
+     1,
+     37,
+     1,
+     37,
+     "Łk 1,37",
+     "compare",
+     "U Boga nie ma rzeczy niemożliwej — ten sam czasownik w zapowiedzi anielskiej."
+    ],
+    [
+     [
+      "section",
+      "Hi 42,2 → w. 19–20"
+     ],
+     "Hi",
+     42,
+     2,
+     42,
+     2,
+     "Hi 42,2",
+     "background",
+     "Hiob wyznaje, że dla Boga nic nie jest niemożliwe; zdanie Mt 17,20 przenosi to orzeczenie na tych, którzy wierzą."
+    ],
+    [
+     [
+      "section",
+      "Za 14,4 → w. 19–20"
+     ],
+     "Za",
+     14,
+     4,
+     14,
+     4,
+     "Za 14,4",
+     "background",
+     "Góra Oliwna rozdziela się na dwoje w dniu Pańskim — obraz przesuwania góry ma w Pismie podstawę eschatologiczną, nie przysłowiową."
+    ],
+    [
+     [
+      "section",
+      "1 Kor 13,2 → w. 19–20"
+     ],
+     "1 Kor",
+     13,
+     2,
+     13,
+     2,
+     "1 Kor 13,2",
+     "compare",
+     "Paweł obraca tę obietnicę w ostrzeżenie: choćbym miał wiarę tak wielką, że bym góry przenosił, a miłości bym nie miał, byłbym niczym."
+    ],
+    [
+     [
+      "section",
+      "Mt 7,22 → w. 19–20"
+     ],
+     "Mt",
+     7,
+     22,
+     7,
+     22,
+     "Mt 7,22",
+     "background",
+     "W dniu sądu niektórzy powiedzą, że w jego imię wyrzucali demony — czasownik ἐκβάλλω jest u Mateusza wyrazem technicznym egzorcyzmu i tym samym, którym uczniowie opisują swoją porażkę."
+    ],
+    [
+     [
+      "section",
+      "Mt 12,28 → w. 19–20"
+     ],
+     "Mt",
+     12,
+     28,
+     12,
+     28,
+     "Mt 12,28",
+     "background",
+     "Jeśli Duchem Bożym wyrzucam demony, to przyszło do was królestwo Boże — miara, wobec której mierzona jest bezsilność z wiersza dziewiętnastego."
+    ],
+    [
+     [
+      "section",
+      "Mt 17,1 → w. 19–20"
+     ],
+     "Mt",
+     17,
+     1,
+     17,
+     1,
+     "Mt 17,1",
+     "compare",
+     "Zwrot κατ᾽ ἰδίαν (na osobności) pada w tym rozdziale dwa razy: przy wejściu trzech na górę i przy tym pytaniu Dwunastu."
+    ],
+    [
+     [
+      "section",
+      "Mk 9,30–32 → w. 22–23"
+     ],
+     "Mk",
+     9,
+     30,
+     9,
+     32,
+     "Mk 9,30–32",
+     "parallel",
+     "Marek podaje, że szli przez Galileę i że Jezus nie chciał, by ktokolwiek wiedział; po zapowiedzi mówi, że nie rozumieli słowa i bali się zapytać. Mateusz zamienia to na jedno zdanie o smutku."
+    ],
+    [
+     [
+      "section",
+      "Łk 9,43–45 → w. 22–23"
+     ],
+     "Łk",
+     9,
+     43,
+     9,
+     45,
+     "Łk 9,43–45",
+     "parallel",
+     "Łukasz dodaje, że słowo było dla nich zakryte, aby go nie pojęli, i że bali się pytać."
+    ],
+    [
+     [
+      "section",
+      "Mt 16,21 → w. 22–23"
+     ],
+     "Mt",
+     16,
+     21,
+     16,
+     21,
+     "Mt 16,21",
+     "compare",
+     "Pierwsza zapowiedź: Jerozolima, trzy grupy sprawców i cztery czyny, z których ostatni w stronie biernej. Druga jest od niej krótsza o miejsce i o sprawców."
+    ],
+    [
+     [
+      "section",
+      "Mt 20,18–19 → w. 22–23"
+     ],
+     "Mt",
+     20,
+     18,
+     20,
+     19,
+     "Mt 20,18–19",
+     "compare",
+     "Trzecia zapowiedź jest najdłuższa: dołoży arcykapłanów i uczonych, wydanie narodom, wyszydzenie, biczowanie i ukrzyżowanie."
+    ],
+    [
+     [
+      "section",
+      "Mt 26,2 → w. 22–23"
+     ],
+     "Mt",
+     26,
+     2,
+     26,
+     2,
+     "Mt 26,2",
+     "compare",
+     "Ostatnia zapowiedź przed męką wiąże wydanie z Paschą i podaje wreszcie rodzaj śmierci: na ukrzyżowanie."
+    ],
+    [
+     [
+      "section",
+      "Mt 26,45 → w. 22–23"
+     ],
+     "Mt",
+     26,
+     45,
+     26,
+     45,
+     "Mt 26,45",
+     "elaboration",
+     "W Getsemani zdanie wraca z jednym wyrazem zmienionym: Syn Człowieka jest wydawany w ręce grzeszników. Tutaj stały „ręce ludzi\"."
+    ],
+    [
+     [
+      "section",
+      "Iz 53,6.12 → w. 22–23"
+     ],
+     "Iz",
+     53,
+     6,
+     53,
+     12,
+     "Iz 53,6.12",
+     "allusion",
+     "Septuaginta czwartej pieśni o słudze ma czasownik παραδίδωμι (wydać) dwukrotnie, i to on jest u Mateusza wyrazem całej męki, padającym trzydzieści jeden razy."
+    ],
+    [
+     [
+      "section",
+      "Dn 7,13–14 → w. 22–23"
+     ],
+     "Dn",
+     7,
+     13,
+     7,
+     14,
+     "Dn 7,13–14",
+     "background",
+     "Tytuł Syna Człowieka jest u Daniela związany z panowaniem i chwałą; Mateusz używa go w zapowiedziach męki, czyli w zdaniach o rzeczy przeciwnej."
+    ],
+    [
+     [
+      "section",
+      "Mt 17,12 → w. 22–23"
+     ],
+     "Mt",
+     17,
+     12,
+     17,
+     12,
+     "Mt 17,12",
+     "compare",
+     "Dziesięć wierszy wcześniej, przy rozmowie o Eliaszu, ten sam czasownik μέλλω (mieć coś czynić) w zdaniu o Synu Człowieka, który ma cierpieć od tych samych ludzi."
+    ],
+    [
+     [
+      "section",
+      "Oz 6,2 → w. 22–23"
+     ],
+     "Oz",
+     6,
+     2,
+     6,
+     2,
+     "Oz 6,2",
+     "background",
+     "Trzeciego dnia powstaniemy — jedyne miejsce w Pismie hebrajskim z tą rachubą; jego związek z formułą zapowiedzi jest sporny i nie należy go przedstawiać jako pewnego."
+    ],
+    [
+     [
+      "section",
+      "1 Kor 15,4 → w. 22–23"
+     ],
+     "1 Kor",
+     15,
+     4,
+     15,
+     4,
+     "1 Kor 15,4",
+     "compare",
+     "Najstarsze wyznanie Pawłowe ma „trzeciego dnia wedle Pism\", tę samą rachubę, którą trzyma Mateusz we wszystkich trzech zapowiedziach."
+    ],
+    [
+     [
+      "section",
+      "Mt 18,31 → w. 22–23"
+     ],
+     "Mt",
+     18,
+     31,
+     18,
+     31,
+     "Mt 18,31",
+     "compare",
+     "Drugie wystąpienie zwrotu ἐλυπήθησαν σφόδρα (bardzo się zasmucili), w przypowieści o nielitościwym dłużniku, o współsługach widzących postępek."
+    ],
+    [
+     [
+      "section",
+      "Mt 26,22 → w. 22–23"
+     ],
+     "Mt",
+     26,
+     22,
+     26,
+     22,
+     "Mt 26,22",
+     "compare",
+     "Przy Ostatniej Wieczerzy uczniowie są „bardzo zasmuceni\", słysząc o zdradzie — ta sama para wyrazów w odmianie imiesłowowej."
+    ],
+    [
+     [
+      "section",
+      "Mt 26,37–38 → w. 22–23"
+     ],
+     "Mt",
+     26,
+     37,
+     26,
+     38,
+     "Mt 26,37–38",
+     "compare",
+     "W Getsemani czasownik λυπέω zostaje użyty o samym Jezusie; smutek nie jest więc u Mateusza wadą."
+    ],
+    [
+     [
+      "section",
+      "Mt 19,1 → w. 22–23"
+     ],
+     "Mt",
+     19,
+     1,
+     19,
+     1,
+     "Mt 19,1",
+     "background",
+     "Opuszczenie Galilei: od tego wiersza droga prowadzi przez Judeę za Jordanem do Jerozolimy. Wzmianka z 17,22 jest ostatnią przed tym przejściem."
+    ],
+    [
+     [
+      "section",
+      "Mt 28,16 → w. 22–23"
+     ],
+     "Mt",
+     28,
+     16,
+     28,
+     16,
+     "Mt 28,16",
+     "background",
+     "Ewangelia kończy się w Galilei, na górze, gdzie Jezus kazał im czekać — i ten powrót jest jednym z Mateuszowych spięć całości."
+    ],
+    [
+     [
+      "section",
+      "Wj 30,11–16 → w. 24–27"
+     ],
+     "Wj",
+     30,
+     11,
+     30,
+     16,
+     "Wj 30,11–16",
+     "background",
+     "Prawo nakłada połowę sykla na każdego mężczyznę od dwudziestego roku życia jako okup za życie i na służbę namiotu spotkania, z zastrzeżeniem, że bogaty nie ma dać więcej, a ubogi mniej. Didrachma z Mt 17,24 jest dokładnie tą kwotą."
+    ],
+    [
+     [
+      "section",
+      "Wj 38,25–26 → w. 24–27"
+     ],
+     "Wj",
+     38,
+     25,
+     38,
+     26,
+     "Wj 38,25–26",
+     "background",
+     "Pismo wylicza zebrane srebro i podaje jednostkę: po jednej bece, czyli połowie sykla, od głowy sześciuset trzech tysięcy pięciuset mężów."
+    ],
+    [
+     [
+      "section",
+      "Ne 10,33 → w. 24–27"
+     ],
+     "Ne",
+     10,
+     33,
+     10,
+     33,
+     "Ne 10,33",
+     "background",
+     "Po powrocie z wygnania lud zobowiązuje się do trzeciej części sykla rocznie na służbę domu Bożego — pierwszy ślad zamiany daniny jednorazowej na roczną."
+    ],
+    [
+     [
+      "section",
+      "2 Krn 24,6.9 → w. 24–27"
+     ],
+     "2 Krn",
+     24,
+     6,
+     24,
+     9,
+     "2 Krn 24,6.9",
+     "background",
+     "Joasz przypomina o daninie Mojżesza nakładanej na Izraela na namiot świadectwa — świadectwo, że danina ta była w dziejach królestwa pobierana nieregularnie."
+    ],
+    [
+     [
+      "section",
+      "Mt 22,15–22 → w. 24–27"
+     ],
+     "Mt",
+     22,
+     15,
+     22,
+     22,
+     "Mt 22,15–22",
+     "parallel",
+     "Pytanie o pogłówne dla cesarza: ten sam rzeczownik κῆνσος, ta sama budowa — pytanie postawione publicznie i odpowiedź przez pytanie zwrotne. Tam Jezus rozdziela porządki, tutaj wyprowadza wolność i z niej rezygnuje."
+    ],
+    [
+     [
+      "section",
+      "Mt 4,13 → w. 24–27"
+     ],
+     "Mt",
+     4,
+     13,
+     4,
+     13,
+     "Mt 4,13",
+     "background",
+     "Jezus zamieszkał w Kafarnaum po opuszczeniu Nazaretu — a podatek świątynny pobierano w miejscu zamieszkania."
+    ],
+    [
+     [
+      "section",
+      "Mt 9,1 → w. 24–27"
+     ],
+     "Mt",
+     9,
+     1,
+     9,
+     1,
+     "Mt 9,1",
+     "background",
+     "Mateusz nazywa Kafarnaum „własnym miastem\" Jezusa; z czterech wzmianek o tym mieście ta w 17,24 jest ostatnią."
+    ],
+    [
+     [
+      "section",
+      "Mt 11,23 → w. 24–27"
+     ],
+     "Mt",
+     11,
+     23,
+     11,
+     23,
+     "Mt 11,23",
+     "contrast",
+     "Temu samemu miastu zapowiedziane zostało zejście do Hadesu; perykopa o didrachmie jest sceną pożegnalną."
+    ],
+    [
+     [
+      "section",
+      "Mt 8,14 → w. 24–27"
+     ],
+     "Mt",
+     8,
+     14,
+     8,
+     14,
+     "Mt 8,14",
+     "background",
+     "Dom w Kafarnaum jest u Mateusza domem Piotra; rozmowa o didrachmie toczy się tam, gdzie wcześniej uzdrowiona została jego teściowa."
+    ],
+    [
+     [
+      "section",
+      "Mt 16,16–18 → w. 24–27"
+     ],
+     "Mt",
+     16,
+     16,
+     16,
+     18,
+     "Mt 16,16–18",
+     "compare",
+     "W Cezarei Piotr został nazwany pełnym imieniem Σίμων Βαριωνᾶ (Szymon, syn Jonasza) i otrzymał nowe imię; w 17,25 Jezus mówi mu „Szymonie\" — ostatni raz w tej księdze."
+    ],
+    [
+     [
+      "section",
+      "Ps 2,2 → w. 24–27"
+     ],
+     "Ps",
+     2,
+     2,
+     2,
+     2,
+     "Ps 2,2",
+     "allusion",
+     "Zwrot οἱ βασιλεῖς τῆς γῆς (królowie ziemi) jest w psalmie określeniem tych, którzy zbierają się przeciw Panu i jego pomazańcowi; u Mateusza pada raz jeden, w tym pytaniu."
+    ],
+    [
+     [
+      "section",
+      "Mt 10,18 → w. 24–27"
+     ],
+     "Mt",
+     10,
+     18,
+     10,
+     18,
+     "Mt 10,18",
+     "background",
+     "Uczniowie będą stawiani przed królami i wielkorządcami; to drugie z trzech wystąpień rzeczownika w liczbie mnogiej."
+    ],
+    [
+     [
+      "section",
+      "Mt 12,6 → w. 24–27"
+     ],
+     "Mt",
+     12,
+     6,
+     12,
+     6,
+     "Mt 12,6",
+     "compare",
+     "Jest tu większy niż świątynia — zdanie o sporze o szabat, które daje temu wywodowi podstawę: wolność synów od daniny na świątynię wynika z tego, czyj to dom."
+    ],
+    [
+     [
+      "section",
+      "J 2,16 → w. 24–27"
+     ],
+     "J",
+     2,
+     16,
+     2,
+     16,
+     "J 2,16",
+     "allusion",
+     "Nie czyńcie domu mego Ojca domem handlu — Jan nazywa świątynię domem Ojca wprost, a na tym nazwaniu opiera się w milczeniu wywód z Mt 17,25–26."
+    ],
+    [
+     [
+      "section",
+      "Mt 17,5 → w. 24–27"
+     ],
+     "Mt",
+     17,
+     5,
+     17,
+     5,
+     "Mt 17,5",
+     "background",
+     "Głos z obłoku nazwał go Synem umiłowanym dwadzieścia wierszy wcześniej; wywód o synach wolnych od daniny stoi na tym właśnie tytule."
+    ],
+    [
+     [
+      "section",
+      "Mt 21,12–13 → w. 24–27"
+     ],
+     "Mt",
+     21,
+     12,
+     21,
+     13,
+     "Mt 21,12–13",
+     "background",
+     "Oczyszczenie świątyni jest następnym miejscem, gdzie Jezus mówi o niej jako o domu — i gdzie wyrzuca wymieniających monety, czyli tych, u których wymieniano walutę na daninę."
+    ],
+    [
+     [
+      "section",
+      "Mt 24,1–2 → w. 24–27"
+     ],
+     "Mt",
+     24,
+     1,
+     24,
+     2,
+     "Mt 24,1–2",
+     "background",
+     "Zapowiedź zburzenia świątyni; dla czytelnika Mateusza po roku 70 danina z tej perykopy była już przekierowana na świątynię Jowisza Kapitolińskiego."
+    ],
+    [
+     [
+      "section",
+      "Mt 18,6–7 → w. 24–27"
+     ],
+     "Mt",
+     18,
+     6,
+     18,
+     7,
+     "Mt 18,6–7",
+     "background",
+     "Następny rozdział jest w tej księdze głównym miejscem o gorszeniu; polecenie zapłaty w 17,27 jest jego najbliższym poprzednikiem i jedynym, gdzie Jezus mówi o sobie w liczbie mnogiej jako o mogącym zgorszyć."
+    ],
+    [
+     [
+      "section",
+      "1 Kor 8,9.13 → w. 24–27"
+     ],
+     "1 Kor",
+     8,
+     9,
+     8,
+     13,
+     "1 Kor 8,9.13",
+     "compare",
+     "Paweł stawia jako zasadę to, co tutaj jest czynem: wolny nie korzysta z wolności, jeśli miałaby ona być komuś kamieniem potknięcia."
+    ],
+    [
+     [
+      "section",
+      "1 Kor 9,12 → w. 24–27"
+     ],
+     "1 Kor",
+     9,
+     12,
+     9,
+     12,
+     "1 Kor 9,12",
+     "compare",
+     "Mamy prawo do utrzymania, lecz z niego nie korzystamy, aby nie czynić przeszkody Ewangelii — zrzeczenie się prawa w tej samej budowie myślowej."
+    ],
+    [
+     [
+      "section",
+      "Mt 20,28 → w. 24–27"
+     ],
+     "Mt",
+     20,
+     28,
+     20,
+     28,
+     "Mt 20,28",
+     "compare",
+     "Ostatnie z pięciu wystąpień przyimka ἀντί (zamiast): dać swoje życie jako okup za wielu. Zestawienie z „za mnie i za siebie\" jest u Mateusza milczące i nie należy robić z niego typologii, której tekst nie buduje."
+    ],
+    [
+     [
+      "section",
+      "Mt 5,38 → w. 24–27"
+     ],
+     "Mt",
+     5,
+     38,
+     5,
+     38,
+     "Mt 5,38",
+     "background",
+     "Dwa z pięciu wystąpień tego przyimka są w przytoczeniu prawa odwetu: oko za oko, ząb za ząb."
+    ],
+    [
+     [
+      "section",
+      "Mt 10,9–10 → w. 24–27"
+     ],
+     "Mt",
+     10,
+     9,
+     10,
+     10,
+     "Mt 10,9–10",
+     "background",
+     "Wysłanym nie wolno brać ze sobą ani złota, ani srebra, ani miedzi; brak pieniędzy w tej grupie jest u Mateusza przedstawiony jako zasada, nie jako przypadek — i to tłumaczy, dlaczego moneta musi być znaleziona."
+    ],
+    [
+     [
+      "section",
+      "Mt 14,17–19 → w. 24–27"
+     ],
+     "Mt",
+     14,
+     17,
+     14,
+     19,
+     "Mt 14,17–19",
+     "background",
+     "Ryby są u Mateusza przedmiotem rozmnożenia i połowu; tutaj jedyny raz przedmiotem rachunku, bo liczy się nie ryba, lecz to, co ma w pyszczku."
+    ]
+   ],
+   "patristic": [
+    [
+     "w. 14–16",
+     "św. Jan Chryzostom",
+     "Homiliae in Matthaeum",
+     "Hom. in Mt. 57",
+     "Chryzostom zatrzymuje się nad tym, że ojciec oskarża uczniów przed tłumem, i widzi w tym samym sposobie mówienia znak jego słabej wiary: kto przyszedł z zarzutem, nie przyszedł z zaufaniem. Zwraca też uwagę, że Jezus nie broni uczniów i nie zaprzecza faktowi — przyjmuje skargę i przenosi ciężar na całe pokolenie. Z tego wyprowadza uwagę dla czytelnika: Pan nie ratuje pozoru swoich, lecz leczy ich przez wskazanie prawdziwej przyczyny. Przy opisie choroby Chryzostom broni ewangelisty od zarzutu łatwowierności — ojciec mówi językiem, którym mówili wszyscy, a narrator nazywa rzecz po imieniu, mówiąc o demonie — i dodaje, że sama szybkość uzdrowienia, w jednym zdaniu i od tej samej godziny, jest odpowiedzią na pytanie, czyja była bezsilność."
+    ],
+    [
+     "w. 17–18",
+     "św. Hieronim",
+     "Commentariorum in Matthaeum libri IV",
+     "ks. III (ad Mt 17,17)",
+     "Hieronim pyta, kogo dotyczy nagana, i odpowiada z naciskiem: nie apostołów. Gdyby bowiem nazwał niewiernymi tych, którym dał władzę, odebrałby sens własnemu posłaniu; mówi więc do tłumu i do tych uczonych, którzy stali obok. Uczniom przypisze winę dopiero na osobności, i tam nazwie ją małowiernością, nie niewiernością — rozróżnienie to Hieronim uważa za rozstrzygające. Przypomina przy tym, że oba przymiotniki pochodzą z pieśni Mojżesza, i widzi w tym wymowę: kto mówi słowami tej pieśni, mówi z miejsca, z którego mówił w niej Bóg. Pytanie „jak długo będę was znosił\" czyta nie jako zniecierpliwienie, lecz jako wyraz tęsknoty za męką, po której cierpliwość nie będzie już potrzebna."
+    ],
+    [
+     "w. 19–20",
+     "Orygenes",
+     "Commentarium in Matthaeum",
+     "Comm. in Mt. XIII",
+     "Orygenes bierze obraz gorczycy dosłownie w porządku rzeczy, a przenośnie w porządku znaczenia: ziarno jest najmniejsze z nasion, lecz ostre i palące, więc wiara mała w oczach ludzi może być ostra w działaniu. Górę rozumie jako przeszkodę i jako moc nieprzyjazną, która pozornie stoi nieruchomo, a wobec wiary daje się przesunąć; takie odczytanie wyjaśnia, dlaczego Pismo nie opowiada o żadnej górze przesuniętej fizycznie. Rozważa też, dlaczego uczniowie zawiedli przy tej właśnie chorobie, i rozróżnia stopnie mocy nieczystych — nie wszystkie, powiada, ustępują przed tą samą miarą wiary. Dodaje ostrzeżenie: ten, kto czyta obietnicę jako przyrzeczenie dla swoich zamiarów, nie zrozumiał, że mowa jest o przylgnięciu do Boga, nie o sile pragnienia."
+    ],
+    [
+     "w. 22–23",
+     "św. Hilary z Poitiers",
+     "Commentarius in Matthaeum",
+     "Comm. in Mt. 17",
+     "Hilary zestawia drugą zapowiedź z chwałą przemienienia i widzi w ich bliskości zamysł: pokazano im najpierw to, czego nie mogli pojąć, a potem powiedziano to, czego nie chcieli słyszeć. Smutek uczniów bierze poważnie i nie nazywa go winą — jest to, powiada, smutek z miłości, nie z niewiary, i dlatego nie zostaje im wyrzucony. Zauważa, że w zapowiedzi stoją obok siebie dwie strony czasownika: zabiją go w stronie czynnej, zostanie wzbudzony w biernej, i wyprowadza z tego, że śmierć należy do ludzi, a powstanie do Boga. Dodaje uwagę o tym, że uczniowie pamiętali z zapowiedzi tylko pierwszą połowę — i że tak właśnie słucha się słów, których się boi."
+    ],
+    [
+     "w. 24–27",
+     "św. Hieronim",
+     "Commentariorum in Matthaeum libri IV",
+     "ks. III (ad Mt 17,25–27)",
+     "Hieronim rozkłada wywód na przesłanki i pokazuje, że cała jego siła leży w pytaniu o to, czyj to dom. Skoro danina idzie na świątynię, a świątynia jest domem Ojca, to Syn jest wolny — wolny nie z przywileju, lecz z pokrewieństwa. Wolni są przy tym, dodaje, także ci, których Pan uczynił swoimi braćmi, i dlatego stater wystarcza na dwóch. Zapłatę czyta jako akt pokory, nie uległości: ten, kto ma prawo nie płacić, płaci, aby nie dać powodu do zgorszenia tym, którzy prawa tego nie znają. Zwraca też uwagę na ubóstwo, które scena ujawnia mimochodem — grupa nie ma dwóch drachm, więc moneta musi przyjść z morza — i widzi w tym szczegół poważniejszy niż sam cud."
+    ],
+    [
+     "w. 24–27",
+     "św. Jan Chryzostom",
+     "Homiliae in Matthaeum",
+     "Hom. in Mt. 58",
+     "Chryzostom pyta najpierw, dlaczego Jezus płaci, skoro właśnie wykazał, że nie musi, i odpowiada dwiema racjami: żeby nie zgorszyć i żeby pokazać, że nie znosi Prawa, lecz je wypełnia. Zwraca uwagę, że nie posyła Piotra po pieniądze do nikogo i nie bierze ich od uczniów — moneta przychodzi stamtąd, skąd nikt jej nie oczekuje, i to właśnie, a nie sama zapłata, jest znakiem godności płacącego. Podkreśla też kolejność: wolność zostaje najpierw orzeczona, a dopiero potem odłożona, bo inaczej zapłata byłaby wyznaniem obowiązku. W słowach „za mnie i za siebie\" widzi wyróżnienie Piotra i uwagę, że ten, kto wyznał Syna Bożego, dzieli teraz jego wolność i jego zrzeczenie się wolności."
+    ],
+    [
+     "w. 24–27",
+     "św. Tomasz z Akwinu",
+     "Super Evangelium S. Matthaei lectura",
+     "cap. XVII, lect. 2",
+     "Tomasz dzieli rozumowanie na trzy stopnie: pytanie o zwyczaj królów, wniosek o wolności synów i rację zapłaty. Pierwsze należy do prawa naturalnego, drugie do porządku synostwa, trzecie do roztropności. Rozróżnia przy tym dwojaką konieczność: konieczność z obowiązku, która tu nie zachodzi, i konieczność ze względu na drugiego, która zachodzi — bo rzeczy niekonieczne wolno uczynić, a nawet należy, jeśli ich zaniechanie byłoby dla kogoś kamieniem potknięcia. Dodaje, że zgorszenie, którego Pan tu unika, jest zgorszeniem słabych, nie faryzeuszów; tam, gdzie zgorszenie bierze się ze złej woli, Pan go nie unikał ani razu. Zapłata z monety znalezionej w rybie służy wedle niego temu, by samo wykonanie nie zaprzeczyło temu, co właśnie orzeczono."
+    ]
+   ],
+   "textual": [
+    [
+     14,
+     "Καὶ ἐλθόντων πρὸς τὸν ὄχλον",
+     "trzy postaci wstępu: bez zaimka, z zaimkiem i w liczbie pojedynczej",
+     "Nestle-Aland ma imiesłów w dopełniaczu liczby mnogiej bez zaimka — ἐλθόντων (gdy przyszli) — za Sinaiticusem, Vaticanusem, kodeksem Z i obiema rodzinami minuskułowymi wraz z minuskułą 579. Kodeksy C, L, W, Θ, minuskuła 33 i tekst większościowy dopisują zaimek αὐτῶν (gdy oni przyszli). Kodeks D wraz z całą łaciną i syryjskimi starymi ma liczbę pojedynczą ἐλθών (gdy przyszedł).",
+     "Lekcja kodeksu D zmienia scenę: do tłumu przychodzi sam Jezus, a nie czwórka schodząca z góry. Czytanie przyjęte jest najkrótsze i składniowo najmniej wygodne — imiesłów bez podmiotu — więc obie poprawki wyjaśniają się jako wygładzenie, a odwrotny kierunek nie tłumaczy się niczym."
+    ],
+    [
+     15,
+     "ὅτι σεληνιάζεται καὶ κακῶς πάσχει",
+     "ma się źle albo cierpi",
+     "Sinaiticus, Vaticanus, kodeksy L i Z, Θ oraz minuskuła 579 mają ἔχει (ma się); wydanie krytyczne drukuje πάσχει (cierpi) za kodeksami C, D, W, obiema rodzinami, minuskułą 33, tekstem większościowym, łaciną i wersjami syryjskimi. Nestle-Aland zaznacza to miejsce znakiem wskazującym, że decyzja jest niepewna.",
+     "Różnica dla treści jest nieznaczna, bo oba zwroty opisują ciężki stan; dla oceny świadectwa jest znaczna, bo rzadko się zdarza, by para Sinaiticus–Vaticanus ustąpiła przed tekstem większościowym. Wydawcy wybrali tu czytanie trudniejsze do wyjaśnienia jako poprawka, nie czytanie lepiej poświadczone."
+    ],
+    [
+     15,
+     "πολλάκις γὰρ πίπτει εἰς τὸ πῦρ",
+     "czasem zamiast często oraz opuszczenie przysłówka",
+     "Kodeks D, Θ i pierwsza rodzina minuskułowa wraz z częścią przekazu starołacińskiego mają w drugim miejscu ἐνίοτε (czasem) zamiast powtórzonego πολλάκις (często); Washingtonianus przysłówek opuszcza.",
+     "Powtórzenie jest po grecku naciskiem i opisuje stan trwały, nie jednorazowy napad. Oba warianty je osłabiają — pierwszy przez zamianę na wyraz słabszy, drugi przez skrócenie — a przysłówek ten pada u Mateusza tylko w tym wierszu i właśnie dwukrotnie, więc powtórzenie należy uznać za zamierzone."
+    ],
+    [
+     17,
+     "ὦ γενεὰ ἄπιστος καὶ διεστραμμένη",
+     "niewierne albo złe pokolenie",
+     "Kodeks Z, kodeks Φ i lekcjonarz 2211 wraz z nielicznymi mają πονηρά (złe) zamiast ἄπιστος (niewierne). Osobno świadkowie przestawiają szyk wstępu „odpowiadając zaś Jezus\" (Sinaiticus w obu rękach, kodeks Z, minuskuły 579 i 892) oraz szyk zwrotu „z wami będę\" (K, L, W, Γ, Δ i tekst większościowy wraz z łaciną).",
+     "Wariant πονηρά jest harmonizacją ze stałym Mateuszowym określeniem „pokolenie złe i cudzołożne\" (12,39; 16,4). Czytanie przyjęte ma za sobą cały pozostały przekaz i wiąże wiersz z pieśnią Mojżesza, gdzie mowa o synach bez wiary (Pwt 32,20) — a to właśnie ta aluzja jest w wierszu rzeczą najważniejszą. Przestawienia szyku są poprawkami stylistycznymi bez skutku dla treści."
+    ],
+    [
+     20,
+     "ὁ δὲ λέγει αὐτοῖς",
+     "mówi albo powiedział, z dopisanym imieniem",
+     "Kodeksy C, L, W i tekst większościowy wraz z częścią łaciny i wersją harkleńską mają εἶπεν (powiedział) zamiast λέγει (mówi); te same mniej więcej świadectwa, wraz z pierwszą rodziną, dopisują podmiot Ἰησοῦς (Jezus). Przyjęte czytanie stoi w Sinaiticusie, Vaticanusie, kodeksie D, Θ i 0281.",
+     "Czas teraźniejszy w narracji jest u Mateusza rzadszy niż u Marka, a poprawki idą konsekwentnie w jedną stronę — ku zwyklejszemu aorystowi i ku wyraźniejszemu podmiotowi. Jest to przykład wariantu, w którym świadectwo zewnętrzne i wewnętrzne wskazują to samo."
+    ],
+    [
+     20,
+     "διὰ τὴν ὀλιγοπιστίαν ὑμῶν",
+     "małowierność albo niewiara — wariant o skutku teologicznym",
+     "Kodeksy C, D, L, W, tekst większościowy, cała łacina i trzy wersje syryjskie mają ἀπιστίαν (niewiarę); Sinaiticus, Vaticanus, Θ, 0281, obie rodziny minuskułowe, minuskuły 33, 579, 700 i 892, wersje koptyjskie, wersja syro-kuretońska oraz Orygenes mają ὀλιγοπιστίαν (małowierność).",
+     "Jest to najważniejszy wariant tej perykopy po opuszczonym wierszu dwudziestym pierwszym. Czytanie przyjęte jest rzeczownikiem, którego nie ma nigdzie więcej w Nowym Testamencie, podczas gdy ἀπιστία jest wyrazem zwyczajnym — a pisarze zamieniają rzadkie na częste, nie odwrotnie. Dochodzi do tego sąsiedztwo wiersza siedemnastego z przymiotnikiem „niewierny\", które tłumaczy harmonizację wewnątrz perykopy. Różnica nie jest ozdobna: niewiara byłaby zarzutem o brak, małowierność jest zarzutem o miarę, a zdanie następne mówi właśnie o mierze."
+    ],
+    [
+     20,
+     "μετάβα ἔνθεν ἐκεῖ",
+     "cztery postaci rozkazu",
+     "Świadkowie podają ten rozkaz w czterech brzmieniach: μετάβηθι ἔνθεν (D, 0281), μετάβηθι ἐντεῦθεν (C, L, W, 33, tekst większościowy), μετάβα ἐντεῦθεν (Θ, trzynasta rodzina, 579) oraz przyjęte μετάβα ἔνθεν (Sinaiticus, Vaticanus, pierwsza rodzina, 700).",
+     "Rozchwianie dotyczy formy trybu rozkazującego — krótszej, potocznej, i dłuższej, poprawnej — oraz przysłówka miejsca. Jest to wariant czysto językowy, w którym świadkowie poprawiają grekę potoczną na literacką; dla treści nie ma skutku, dla oceny kopistów ma, bo pokazuje ich odruch."
+    ],
+    [
+     20,
+     "καὶ οὐδὲν ἀδυνατήσει ὑμῖν",
+     "wiersz dwudziesty pierwszy, którego tekst krytyczny nie ma",
+     "Po tym zdaniu Sinaiticus w drugiej ręce, kodeksy C, D, L, W, obie rodziny minuskułowe, tekst większościowy, łacina, Peszitta z wersją harkleńską, wersja mezokemicka, część przekładu bohairskiego oraz Orygenes dodają: τοῦτο δὲ τὸ γένος οὐκ ἐκπορεύεται εἰ μὴ ἐν προσευχῇ καὶ νηστείᾳ (ten zaś rodzaj nie wychodzi inaczej, jak przez modlitwę i post), przy czym świadkowie wahają się między trzema czasownikami wyjścia. Opuszczają je Sinaiticus w pierwszej ręce, Vaticanus, Θ, 0281, minuskuły 33 i 579 oraz 892 w pierwszej ręce, dwa kodeksy starołacińskie, syryjskie stare i część koptyjskich.",
+     "Rozstrzygnięcie jest tu wyjątkowo pewne: Mk 9,29 ma zdanie o modlitwie w miejscu równoległym, więc dopisanie u Mateusza wyjaśnia się harmonizacją, a opuszczenie nie wyjaśnia się niczym — żaden pisarz nie usuwałby zdania o modlitwie i poście. Skutek dla treści jest przy tym znaczny: w tekście krytycznym odpowiedź na pytanie uczniów ma jedną przyczynę, małowierność, i żadnej recepty ascetycznej. Numeracja wydań zachowuje po tym wierszu puste miejsce, więc rozdział liczy dwadzieścia siedem wierszy, z których jeden nie istnieje."
+    ],
+    [
+     22,
+     "Συστρεφομένων δὲ αὐτῶν ἐν τῇ Γαλιλαίᾳ",
+     "zbierali się, przebywali albo wracali",
+     "Przyjęte συστρεφομένων (gdy się zbierali) stoi w Sinaiticusie, Vaticanusie, kodeksie 0281, pierwszej rodzinie i minuskule 892 wraz z łaciną i częścią koptyjskich. Kodeksy C, L, W, Θ, trzynasta rodzina, minuskuła 33 i tekst większościowy mają ἀναστρεφομένων (gdy przebywali), a minuskuła 579 ὑποστρεφόντων (gdy wracali).",
+     "Czasownik przyjęty pada u Mateusza raz jeden i jest po grecku niezwyczajny, więc oba warianty są wygładzeniem, a kierunek poprawek jednoznaczny. Rzecz ma drobny skutek rzeczowy: lekcja przyjęta mówi o zgromadzeniu się uczniów, lekcja większościowa o przebywaniu w Galilei, a minuskuła 579 o powrocie — czyli o trzech różnych sytuacjach drugiej zapowiedzi."
+    ],
+    [
+     23,
+     "καὶ τῇ τρίτῃ ἡμέρᾳ ἐγερθήσεται",
+     "trzeciego dnia albo po trzech dniach; zostanie wzbudzony albo powstanie",
+     "Kodeks D wraz z przekazem starołacińskim, syryjską starą i częścią bohairskich ma μετὰ τρεῖς ἡμέρας (po trzech dniach). Osobno Vaticanus, kodeks 047, trzynasta rodzina oraz minuskuły 892 i 1424 mają ἀναστήσεται (powstanie) zamiast ἐγερθήσεται (zostanie wzbudzony).",
+     "Oba warianty mają ten sam wzór: Marek, który w miejscu równoległym pisze „po trzech dniach\" i używa czasownika ἀνίστημι (Mk 9,31). Mateusz we wszystkich trzech zapowiedziach trzyma „trzeciego dnia\" i stronę bierną czasownika ἐγείρω, co wskazuje na działanie Ojca, nie na własny czyn Syna — i właśnie dlatego harmonizacja jest tu rozpoznawalna od razu."
+    ],
+    [
+     23,
+     "καὶ ἐλυπήθησαν σφόδρα",
+     "zdanie o smutku opuszczone",
+     "Kodeks K wraz z nielicznymi opuszcza całe zdanie o smutku uczniów; cały pozostały przekaz je ma.",
+     "Świadectwo jest słabe i rzecz nie jest sporna, ale warto ją zapisać, bo zdanie to jest własnym dodatkiem Mateusza — ani Marek, ani Łukasz go nie mają, a obaj zamiast niego podają niezrozumienie uczniów. Opuszczenie w jednym kodeksie jest najprawdopodobniej przeskokiem oka, nie decyzją redakcyjną."
+    ],
+    [
+     24,
+     "οὐ τελεῖ τὰ δίδραχμα;",
+     "przedimek przy drugiej didrachmie",
+     "Sinaiticus w pierwszej ręce, kodeks D oraz wersja mezokemicka i część bohairskich przedimek opuszczają; Washingtonianus wraz z nielicznymi i wersją sahidycką ma go w liczbie pojedynczej; Sinaiticus w drugiej ręce, Vaticanus, C, L, Θ, 0281, obie rodziny, minuskuła 33 i tekst większościowy mają go w liczbie mnogiej. Wydanie krytyczne drukuje go w nawiasie kwadratowym.",
+     "Nawias jest przyznaniem, że decyzji podjąć się nie da. Dla treści nie ma to znaczenia, dla oceny tekstu ma, bo pokazuje, jak niepewne są w tym wierszu szczegóły drobne — i że sama kwota nie budziła wątpliwości u nikogo."
+    ],
+    [
+     25,
+     "καὶ ἐλθόντα εἰς τὴν οἰκίαν",
+     "pięć postaci wejścia do domu",
+     "Świadkowie podają to miejsce w pięciu brzmieniach: εἰσελθόντα (Sinaiticus w pierwszej i drugiej ręce, D, 579), εἰσελθόντων w liczbie mnogiej (Θ, trzynasta rodzina, 33), ὅτε ἦλθον (C z nielicznymi), ὅτε εἰσῆλθεν — z dopisanym w Washingtonianusie podmiotem „Jezus\" — oraz przyjęte ἐλθόντα (Sinaiticus w ręce pierwszego korektora, Vaticanus, pierwsza rodzina, 892).",
+     "Stawką jest to, kto wchodzi do domu: Piotr, obaj, czy Jezus. Przyjęte czytanie ma biernik liczby pojedynczej, który najnaturalniej odnosi się do Piotra, a czasownik bez przedimkowego złożenia; właśnie ta składnia, nieoczywista po grecku, jest powodem całego rozchwiania. Wariant Washingtonianusa jest najdalej posunięty, bo wprowadza imię i rozstrzyga rzecz za czytelnika."
+    ],
+    [
+     26,
+     "εἰπόντος δέ· ἀπὸ τῶν ἀλλοτρίων",
+     "pięć redakcji wymiany zdań i jedna dopisana rozmowa",
+     "Sinaiticus z częścią bohairskich ma „on zaś rzekł: od obcych. A gdy powiedział\"; Washingtonianus z trzynastą rodziną, tekstem większościowym i wersjami syryjskimi: „mówi mu Piotr\"; kodeksy C i L łączą obie postaci; kodeks D z syryjską starą ma samo „mówi mu\"; przyjęte czytanie — najkrótsze — stoi w Vaticanusie, Θ, 0281, pierwszej rodzinie oraz minuskułach 700 i 892, i zna je Chryzostom. Minuskuła 713 dopisuje nadto całą dalszą rozmowę: ἔφη Σίμων· ναί. λέγει ὁ Ἰησοῦς· δὸς οὖν καὶ σὺ ὡς ἀλλότριος αὐτῶν (rzekł Szymon: tak. Mówi Jezus: dawaj więc i ty, jako obcy wobec nich).",
+     "Rozchwianie bierze się z tego, że tekst przyjęty nie podaje podmiotu odpowiedzi, a wszystkie poprawki ten podmiot dopisują. Dopisek minuskuły 713 jest przy tym osobliwy i odwraca sens całej perykopy, bo czyni Piotra obcym, a nie synem — jest to świadectwo późne i pojedyncze, lecz pokazuje, jak czytano tę scenę tam, gdzie wniosek o wolności synów wydawał się zbyt mocny."
+    ],
+    [
+     27,
+     "ἵνα δὲ μὴ σκανδαλίσωμεν αὐτούς",
+     "tryb dokonany albo niedokonany, oraz dwa dopiski",
+     "Sinaiticus, kodeks L i kodeks Z mają σκανδαλίζωμεν (abyśmy nie gorszyli) zamiast σκανδαλίσωμεν (abyśmy nie zgorszyli). Kodeks D z kodeksami S i X, trzynastą rodziną i znaczną częścią minuskułów dopisuje przedimek przed „morze\", a kodeks D wraz z przekazem starołacińskim i obiema syryjskimi starymi dodaje po „znajdziesz\" przysłówek ἐκεῖ (tam).",
+     "Pierwsza różnica jest aspektowa i nie zmienia sensu; oba dopiski są wygładzeniem składni i oba idą w stronę większej wyrazistości opisu. Warto zauważyć, że żaden świadek nie rusza w tym wierszu ani monety, ani rachunku „za mnie i za siebie\" — przekaz jest tam jednogłośny."
+    ]
+   ],
+   "citations": [
+    [
+     "Filon Aleksandryjski",
+     "De specialibus legibus I,76–78",
+     [
+      "section",
+      "Danina świątynna: pół sykla, adar i traktat o syklach"
+     ],
+     "Filon opisuje daninę posyłaną do Jerozolimy przez Żydów z całej diaspory i podkreśla, że płacą ją chętnie i z własnej woli, jako pierwociny ze swego mienia. Świadectwo to jest ważne dla Mt 17,24, bo pokazuje, że danina była w pierwszym wieku rzeczywistością powszechną i że jej niezapłacenie dawało się zauważyć.",
+     "De specialibus legibus"
+    ],
+    [
+     "Józef Flawiusz",
+     "Antiquitates Iudaicae XVIII,312–313",
+     [
+      "section",
+      "Danina świątynna: pół sykla, adar i traktat o syklach"
+     ],
+     "Flawiusz podaje, że Żydzi babilońscy gromadzili daninę świątynną w Nisibis i Nehardei, skąd pod strażą odsyłano ją do Jerozolimy. Mowa jest o sumach znacznych i o obawie przed rabunkiem — co daje wyobrażenie o rozmiarach systemu, którego dwie drachmy z Kafarnaum były najmniejszą jednostką.",
+     "Antiquitates Iudaicae"
+    ],
+    [
+     "Miszna",
+     "Szekalim 1,1.3; 2,1",
+     [
+      "section",
+      "Danina świątynna: pół sykla, adar i traktat o syklach"
+     ],
+     "Traktat o syklach podaje, że pierwszego adar ogłaszano daninę, piętnastego stawiano stoliki wymiany w świątyni, a wcześniej na prowincji, i że przy wymianie pobierano dopłatę. Wylicza też, kto jest zobowiązany, a kto zwolniony, i co czynić z nadwyżką. Sigla wymagają sprawdzenia.",
+     "Mishna"
+    ],
+    [
+     "Józef Flawiusz",
+     "Bellum Iudaicum VII,218",
+     [
+      "section",
+      "Pogłówne cesarskie i fiscus Iudaicus"
+     ],
+     "Flawiusz zapisuje, że Wespazjan nałożył na Żydów, gdziekolwiek mieszkali, podatek dwóch drachm rocznie, płatny na świątynię Jowisza Kapitolińskiego. Jest to świadectwo przekierowania daniny po roku 70 — i najbliższe tło, na którym pierwsi czytelnicy Mateusza czytali tę perykopę.",
+     "Bellum Iudaicum"
+    ],
+    [
+     "Swetoniusz",
+     "Domitianus 12",
+     [
+      "section",
+      "Pogłówne cesarskie i fiscus Iudaicus"
+     ],
+     "Swetoniusz opisuje surowość, z jaką pod Domicjanem ściągano podatek żydowski, i wspomina o dochodzeniach dotyczących pochodzenia — relacja ta, choć późniejsza niż Ewangelia, pokazuje, że sprawa daniny była dla Żydów cesarstwa bolesna na długo po zburzeniu świątyni.",
+     "De vita Caesarum"
+    ],
+    [
+     "Euzebiusz z Cezarei",
+     "Historia ecclesiastica III,19–20",
+     [
+      "section",
+      "Pogłówne cesarskie i fiscus Iudaicus"
+     ],
+     "Euzebiusz przekazuje opowieść o wezwaniu przed Domicjana potomków Dawida i o ich zwolnieniu, gdy okazało się, że są ubogimi rolnikami. Świadectwo to wiąże dochodzenia podatkowe z pochodzeniem i jest przez badaczy łączone z praktyką fiscus Iudaicus; wiarygodność szczegółów wymaga sprawdzenia.",
+     "Historia ecclesiastica"
+    ],
+    [
+     "Józef Flawiusz",
+     "Antiquitates Iudaicae XVIII,1–10",
+     [
+      "section",
+      "Pogłówne cesarskie i fiscus Iudaicus"
+     ],
+     "Opis spisu Kwiryniusza i wystąpienia Judy Galilejczyka, którego Flawiusz czyni początkiem stronnictwa dążącego do zbrojnej niezawisłości. Rzeczownik κῆνσος z Mt 17,25 i 22,17 odnosi się do tego właśnie podatku, więc pytanie o daninę nie było w Judei pytaniem obojętnym.",
+     "Antiquitates Iudaicae"
+    ],
+    [
+     "Hipokrates",
+     "De morbo sacro 1–2",
+     [
+      "section",
+      "Epilepsja w starożytności: księżyc, demon i choroba"
+     ],
+     "Traktat otwiera się sporem z poglądem, że padaczka jest bardziej boska niż inne choroby, i wywodzi ją z mózgu, zarzucając przeciwnikom niewiedzę i chęć zysku. Medycyna grecka miała więc na tę przypadłość język całkowicie przyrodniczy — a Mateusz używa wyrazu potocznego o księżycu i zarazem mówi o demonie, nie rozstrzygając sporu.",
+     "De morbo sacro"
+    ],
+    [
+     "Talmud babiloński",
+     "Berachot 64a",
+     [
+      "section",
+      "Przesuwanie góry: przysłowie, uczeni i dzień Pański"
+     ],
+     "Określenie „wyrywacz gór\" pada w tradycji rabinicznej jako pochwała uczonego rozwiązującego spory najtrudniejsze. Jest to najbliższa paralela przysłowiowa do zdania o górze przesuwanej wiarą; sigla wymagają sprawdzenia, a związek z Mt 17,20 jest podobieństwem obrazu, nie zależnością.",
+     "Talmud Bawli"
+    ],
+    [
+     "Orygenes",
+     "Comm. in Mt. XIII",
+     [
+      "section",
+      "Przesuwanie góry: przysłowie, uczeni i dzień Pański"
+     ],
+     "Orygenes czyta górę jako przeszkodę i jako moc nieprzyjazną, a nie jako bryłę ziemi, i tłumaczy tym brak w Pismie jakiejkolwiek opowieści o przesunięciu góry. Jest to najstarsza znana próba uzgodnienia obietnicy z jej niewykorzystaniem.",
+     "Commentarium in Matthaeum"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "Summa Theologiae II-II, q. 4, a. 1",
+     [
+      "section",
+      "Dlaczego małość wiary odbiera możność"
+     ],
+     "Tomasz określa wiarę jako sprawność, przez którą rozum przylega do prawdy pierwszej z poruszenia woli i z łaski. Z tego określenia wynika, że „mała wiara\" nie oznacza słabego uczucia, lecz niedostateczne przylgnięcie — co dla Mt 17,20 jest rozstrzygające.",
+     "Summa Theologiae"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "Summa Theologiae II-II, q. 178, a. 1",
+     [
+      "section",
+      "Granice zdania „nic nie będzie dla was niemożliwe\""
+     ],
+     "Łaska czynienia cudów należy wedle Tomasza do darów udzielanych nie dla doskonałości tego, komu ich dano, lecz dla pożytku innych. Rozróżnienie to chroni zdanie o rzeczach niemożliwych od dwóch nadużyć: czytania go jako obietnicy wszechmocy i czytania nieuzdrowienia jako dowodu winy.",
+     "Summa Theologiae"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "Summa Theologiae I-II, q. 39, a. 1–2",
+     [
+      "section",
+      "Smutek jako odpowiedź właściwa"
+     ],
+     "Smutek jest namiętnością odnoszącą się do zła obecnego i sam w sobie nie jest ani cnotą, ani wadą; staje się dobry, gdy jego przedmiot jest prawdziwym złem, a miara odpowiada rzeczy. Tak właśnie jest w Mt 17,23 — i dlatego smutek uczniów nie zostaje poprawiony.",
+     "Summa Theologiae"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "Summa Theologiae II-II, q. 43, a. 7–8",
+     [
+      "section",
+      "Wolność synów i jej dobrowolne zawieszenie"
+     ],
+     "Tomasz rozróżnia zgorszenie czynne i bierne i stwierdza, że rzeczy niekoniecznych wolno zaniechać ze względu na słabego, a rzeczy koniecznych nie wolno. Zapłata didrachmy należy do pierwszych, bo jest sprawą pieniądza, nie prawdy — i dokładnie tak postępuje Mt 17,27.",
+     "Summa Theologiae"
+    ],
+    [
+     "Kościół katolicki",
+     "Catechismus Catholicae Ecclesiae 586",
+     [
+      "section",
+      "Czyj to dom: świątynia w porządku synostwa"
+     ],
+     "Katechizm przywołuje tę perykopę, mówiąc o stosunku Jezusa do świątyni: utożsamia się z nią jako z domem swego Ojca i zarazem płaci na nią daninę. Jest to odczytanie, które trzyma obie strony scenki razem, i warto je zapisać jako głos magisterium przy miejscu rzadko cytowanym.",
+     "Catechismus Catholicae Ecclesiae"
+    ],
+    [
+     "U. Luz",
+     "Das Evangelium nach Matthäus, t. II",
+     [
+      "section",
+      "Autor ludzki: kim jest i co chce przekazać"
+     ],
+     "Luz czyta perykopę o didrachmie jako tekst wspólnoty judeochrześcijańskiej, która daninę płaciła i potrzebowała uzasadnienia, dlaczego czyni to, nie będąc do tego zobowiązana. Wskazuje nadto, że cała scena ma kształt szkolnej dysputy prawniczej, co tłumaczy jej osobliwą budowę.",
+     "Das Evangelium nach Matthäus"
+    ],
+    [
+     "W. D. Davies, D. C. Allison",
+     "The Gospel According to Saint Matthew, t. II",
+     [
+      "section",
+      "Wiersz, którego nie ma, w dziejach ascezy"
+     ],
+     "Komentarz zestawia świadectwa za i przeciw wierszowi dwudziestemu pierwszemu i uznaje jego nieautentyczność za pewną, zwracając uwagę, że dopisek przeszedł przez wszystkie przekłady oparte na tekście większościowym i stąd jego trwałość w duchowości.",
+     "The Gospel According to Saint Matthew (ICC)"
+    ],
+    [
+     "R. T. France",
+     "The Gospel of Matthew (NICNT)",
+     [
+      "section",
+      "Czyj to dom: świątynia w porządku synostwa"
+     ],
+     "France podkreśla, że wywód o synach wolnych działa tylko wtedy, gdy świątynia jest domem Ojca Jezusa, i że perykopa jest przez to jednym z mocniejszych, choć milczących, oświadczeń chrystologicznych tej księgi — mocniejszym przez to, że nie zostaje wypowiedziane w tytule.",
+     "The Gospel of Matthew (NICNT)"
+    ],
+    [
+     "J. Nolland",
+     "The Gospel of Matthew (NIGTC)",
+     [
+      "section",
+      "Cud polecony, lecz nieopowiedziany"
+     ],
+     "Nolland zwraca uwagę, że scena kończy się polecaniem i że tekst nie podaje wykonania — co każe pytać, czy opowiadanie jest relacją o cudzie, czy raczej zapisem rozstrzygnięcia prawnego z obrazowym zakończeniem.",
+     "The Gospel of Matthew (NIGTC)"
+    ],
+    [
+     "A. Paciorek",
+     "Ewangelia według świętego Mateusza, t. II",
+     [
+      "pericope"
+     ],
+     "Paciorek omawia obie perykopy rozdziału siedemnastego wraz z tłem skarbowym i podkreśla, że scena o didrachmie jest u Mateusza przygotowaniem mowy o zgorszeniu z rozdziału osiemnastego, a nie dodatkiem obcym.",
+     "Ewangelia według świętego Mateusza (Nowy Komentarz Biblijny)"
+    ],
+    [
+     "V. Corbo",
+     "Cafarnao I. Gli edifici della città",
+     [
+      "section",
+      "Dom w Kafarnaum i archeologia miasta"
+     ],
+     "Sprawozdanie z wykopalisk opisuje bazaltową dzielnicę mieszkalną, dom pod bazyliką ośmioboczną wraz z warstwami czci i graffiti oraz kolejne fazy synagogi. Datowania i wnioski o utożsamieniu domu wymagają sprawdzenia.",
+     "Cafarnao I. Gli edifici della città"
+    ]
+   ],
+   "theme_links": [
+    [
+     "didrachma i połowa sykla: danina, która stała się roczna",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "didrachma i połowa sykla: danina, która stała się roczna",
+     [
+      "unit",
+      "w. 24–27",
+      1
+     ]
+    ],
+    [
+     "didrachma i połowa sykla: danina, która stała się roczna",
+     [
+      "section",
+      "Danina świątynna: pół sykla, adar i traktat o syklach"
+     ]
+    ],
+    [
+     "stater za dwóch: rachunek ostatniego wiersza",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "stater za dwóch: rachunek ostatniego wiersza",
+     [
+      "unit",
+      "w. 24–27",
+      7
+     ]
+    ],
+    [
+     "stater za dwóch: rachunek ostatniego wiersza",
+     [
+      "section",
+      "Dwie monety: didrachma, stater i rachunek za dwóch"
+     ]
+    ],
+    [
+     "κῆνσος: danina świątynna obok cesarskiej",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "κῆνσος: danina świątynna obok cesarskiej",
+     [
+      "unit",
+      "w. 24–27",
+      5
+     ]
+    ],
+    [
+     "κῆνσος: danina świątynna obok cesarskiej",
+     [
+      "section",
+      "Pogłówne cesarskie i fiscus Iudaicus"
+     ]
+    ],
+    [
+     "wiersz dwudziesty pierwszy: czego nie ma w tekście krytycznym",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "wiersz dwudziesty pierwszy: czego nie ma w tekście krytycznym",
+     [
+      "block",
+      "w. 19–20"
+     ]
+    ],
+    [
+     "wiersz dwudziesty pierwszy: czego nie ma w tekście krytycznym",
+     [
+      "section",
+      "Wiersz, którego nie ma, w dziejach ascezy"
+     ]
+    ],
+    [
+     "ὀλιγοπιστία zamiast ἀπιστίας: zarzut zmniejszony",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "ὀλιγοπιστία zamiast ἀπιστίας: zarzut zmniejszony",
+     [
+      "unit",
+      "w. 19–20",
+      2
+     ]
+    ],
+    [
+     "ὀλιγοπιστία zamiast ἀπιστίας: zarzut zmniejszony",
+     [
+      "section",
+      "Dlaczego małość wiary odbiera możność"
+     ]
+    ],
+    [
+     "οὐδὲν ἀδυνατήσει: co Pismo orzeka o Bogu",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "οὐδὲν ἀδυνατήσει: co Pismo orzeka o Bogu",
+     [
+      "unit",
+      "w. 19–20",
+      4
+     ]
+    ],
+    [
+     "οὐδὲν ἀδυνατήσει: co Pismo orzeka o Bogu",
+     [
+      "section",
+      "Granice zdania „nic nie będzie dla was niemożliwe\""
+     ]
+    ],
+    [
+     "pokolenie niewierne i przewrotne: pieśń Mojżesza bez formuły",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "pokolenie niewierne i przewrotne: pieśń Mojżesza bez formuły",
+     [
+      "unit",
+      "w. 17–18",
+      0
+     ]
+    ],
+    [
+     "pokolenie niewierne i przewrotne: pieśń Mojżesza bez formuły",
+     [
+      "section",
+      "Pokolenie niewierne: pieśń Mojżesza jako język nagany"
+     ]
+    ],
+    [
+     "γονυπετέω: ten sam gest w prośbie i w szyderstwie",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "γονυπετέω: ten sam gest w prośbie i w szyderstwie",
+     [
+      "unit",
+      "w. 14–16",
+      1
+     ]
+    ],
+    [
+     "ἀντί: zamiast mnie, zamiast ciebie, zamiast wielu",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "ἀντί: zamiast mnie, zamiast ciebie, zamiast wielu",
+     [
+      "unit",
+      "w. 24–27",
+      7
+     ]
+    ],
+    [
+     "synowie wolni, a jednak płacący",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "synowie wolni, a jednak płacący",
+     [
+      "unit",
+      "w. 24–27",
+      6
+     ]
+    ],
+    [
+     "synowie wolni, a jednak płacący",
+     [
+      "section",
+      "Wolność synów i jej dobrowolne zawieszenie"
+     ]
+    ],
+    [
+     "druga zapowiedź: cztery części skrócone do trzech",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "druga zapowiedź: cztery części skrócone do trzech",
+     [
+      "unit",
+      "w. 22–23",
+      1
+     ]
+    ],
+    [
+     "druga zapowiedź: cztery części skrócone do trzech",
+     [
+      "block",
+      "w. 22–23"
+     ]
+    ],
+    [
+     "ἐλεύθερος: jedyna wolność tej Ewangelii",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "ἐλεύθερος: jedyna wolność tej Ewangelii",
+     [
+      "unit",
+      "w. 24–27",
+      6
+     ]
+    ],
+    [
+     "ἄγκιστρον: jedna ryba, nie połów",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "ἄγκιστρον: jedna ryba, nie połów",
+     [
+      "unit",
+      "w. 24–27",
+      7
+     ]
+    ],
+    [
+     "ἄγκιστρον: jedna ryba, nie połów",
+     [
+      "section",
+      "Cud polecony, lecz nieopowiedziany"
+     ]
+    ],
+    [
+     "ziarno gorczycy i wiara jak ziarno gorczycy",
+     [
+      "unit",
+      "w. 19–20",
+      3
+     ]
+    ],
+    [
+     "ὀλιγόπιστοι: wiara mała, nie żadna",
+     [
+      "unit",
+      "w. 19–20",
+      2
+     ]
+    ],
+    [
+     "niewiara, która jedna jest w tej księdze",
+     [
+      "unit",
+      "w. 17–18",
+      0
+     ]
+    ],
+    [
+     "cztery części zapowiedzi i trzecie jej powtórzenie",
+     [
+      "unit",
+      "w. 22–23",
+      1
+     ]
+    ],
+    [
+     "wydanie: od Jana do Syna Człowieczego",
+     [
+      "unit",
+      "w. 22–23",
+      1
+     ]
+    ],
+    [
+     "zasmucony król i smutek u Mateusza",
+     [
+      "unit",
+      "w. 22–23",
+      3
+     ]
+    ],
+    [
+     "Piotr karci Jezusa: ἐπιτιμάω odwrócone",
+     [
+      "unit",
+      "w. 17–18",
+      3
+     ]
+    ],
+    [
+     "dom Piotra jako baza w Kafarnaum",
+     [
+      "unit",
+      "w. 24–27",
+      3
+     ]
+    ],
+    [
+     "błogosławiony jesteś, Szymonie",
+     [
+      "unit",
+      "w. 24–27",
+      4
+     ]
+    ],
+    [
+     "Piotr w czterech scenach Mateuszowych",
+     [
+      "block",
+      "w. 24–27"
+     ]
+    ],
+    [
+     "większe niż świątynia: trzy neutra dwunastego rozdziału",
+     [
+      "section",
+      "Czyj to dom: świątynia w porządku synostwa"
+     ]
+    ],
+    [
+     "góra, na którą się wstępuje",
+     [
+      "unit",
+      "w. 19–20",
+      4
+     ]
+    ]
+   ],
+   "revision_note": "Perykopa trzydziesta ósma, Mt 17,14–27, epileptyk, druga zapowiedź i podatek na świątynię: pięć bloków, dwadzieścia pięć jednostek, osiemdziesiąt siedem odniesień, piętnaście not tekstualnych, dwadzieścia jedno przytoczenie z dzieł, siedem głosów kateny, trzynaście nowych motywów i dwanaście powiązań z motywami perykop wcześniejszych, szesnaście leksemów, dwa terminy semickie. Status: w_opracowaniu.\n\nOsie analizy: rdzeń δύναμαι trzy razy w sześciu wierszach — dwa razy o tym, czego uczniowie nie mogli (w. 16.19), raz w orzeczeniu, że nic nie będzie niemożliwe (w. 20); ὀλιγοπιστία jako rzeczownik tylko tutaj w całym Nowym Testamencie i jako zarzut o miarę, nie o brak; wiersz dwudziesty pierwszy, którego tekst krytyczny nie ma, wraz ze skutkiem tego opuszczenia dla odpowiedzi na pytanie uczniów; oba przymiotniki nagany wzięte z pieśni Mojżesza bez formuły przytoczenia (Pwt 32,5.20); μεθ᾽ ὑμῶν trzy razy i rozpiętość między pytaniem o kres (17,17) a ostatnim zdaniem księgi (28,20); γονυπετέω dwa razy, raz w prośbie i raz w szyderstwie (27,29); formuła ἀπὸ τῆς ὥρας ἐκείνης trzy razy i zawsze przy uzdrowieniu słowem; druga zapowiedź jako najkrótsza z trzech i jedyna z reakcją, której nie poprawiono; ἐλυπήθησαν σφόδρα jako dodatek Mateusza, wracający w 18,31 i 26,22; didrachma równa połowie sykla i stater równy dwóm didrachmom, czyli rachunek za dwie osoby; κῆνσος trzy razy i spięcie daniny świątynnej ze sporem o pogłówne cesarskie (22,17.19); ἀλλότριος dwa razy i oba w tej perykopie, wraz z jedynym w tej księdze ἐλεύθερος; σκανδαλίζω trzynaście razy, lecz tylko tutaj w pierwszej osobie liczby mnogiej; ἀντί pięć razy, z dwoma ostatnimi o płaceniu za kogoś (17,27; 20,28); perykopa kończąca się polecaniem, bez zapisu wykonania.\n\nLoci patrystyczne (Chryzostom Hom. 57 i 58, Hieronim ks. III, Hilary rozdz. 17, Orygenes t. XIII, Tomasz cap. XVII lect. 2) podano wedle numeracji standardowej i wymagają sprawdzenia przy źródłach. Sprawdzenia wymagają też sigla miszniczne traktatu o syklach, miejsca u Filona i Flawiusza, Swetoniusz o fiscus Iudaicus, wyrażenie o wyrywaczach gór, datowania wykopalisk w Kafarnaum oraz przydziały dni w lekcjonarzu rzymskim i wschodnim. Rzeczy świadomie nierozstrzygnięte wyliczono w nocie warsztatowej: wariant ὀλιγοπιστία wobec ἀπιστία, odniesienie zaimka „tej górze\", kursy monet oraz to, czy zestawienie ἀντί z 17,27 i 20,28 wolno czytać jako typologię."
+  }
+ ]
+}
