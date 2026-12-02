@@ -397,7 +397,7 @@ członami. Kolumna „Status" wypełnia się dopiero wraz z plikiem danych.
 | 57 | Mt 26,36–56 | Gethsemani et captio (Getsemani i pojmanie) | `getsemani.json` | w_opracowaniu |
 | 58 | Mt 26,57–75 | Coram Synedrio et negatio Petri (Przed Sanhedrynem i zaparcie się Piotra) | `sanhedryn.json` | w_opracowaniu |
 | 59 | Mt 27,1–26 | Exitus Iudae et processus coram Pilato (Koniec Judasza i proces przed Piłatem) | `pilat.json` | w_opracowaniu |
-| 60 | Mt 27,27–56 | Crucifixio et mors (Ukrzyżowanie i śmierć) | `golgota.json` | — |
+| 60 | Mt 27,27–56 | Crucifixio et mors (Ukrzyżowanie i śmierć) | `golgota.json` | w_opracowaniu |
 | 61 | Mt 27,57–66 | Sepultura et custodia sepulcri (Pogrzeb i straż u grobu) | `pogrzeb.json` | — |
 | 62 | Mt 28,1–15 | Sepulcrum vacuum et custodes corrupti (Pusty grób i przekupieni strażnicy) | `grob.json` | — |
 | 63 | Mt 28,16–20 | Missio discipulorum (Rozesłanie uczniów) | `rozeslanie.json` | — |
