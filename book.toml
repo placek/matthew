@@ -1,0 +1,40 @@
+# The only per-book configuration. Everything under src/, web/, assets/ and
+# Makefile is identical across book repositories; this file and data/ differ.
+
+[book]
+slug           = "matthew"                           # file-name stem, repo name
+abbrev         = "Mt"                                # Polish siglum prefix: "Mt 1,1"
+name           = "Ewangelia według św. Mateusza"
+exegesis_name  = "Egzegeza Ewangelii według św. Mateusza"
+greek_title    = "ΚΑΤΑ ΜΑΘΘΑΙΟΝ (według Mateusza)"
+chapters       = 28
+text_book_id   = 470                                 # book number in data/text.sqlite
+repo           = "placek/matthew"
+port           = 8008
+
+# Parts of the book: navigation groups and divider pages.
+# A pericope belongs to the last part whose `from` (chapter, verse) is <= its start.
+# The three parts are delimited by ἀπὸ τότε ἤρξατο ὁ Ἰησοῦς (from then on Jesus began)
+# in Mt 4,17 and 16,21.
+[[parts]]
+name = "Osoba Mesjasza"
+from = [1, 1]
+
+[[parts]]
+name = "Głoszenie Królestwa"
+from = [4, 17]
+
+[[parts]]
+name = "Męka i zmartwychwstanie"
+from = [16, 21]
+
+# Source-text builders (src/text_build.py, src/morphgnt_import.py).
+[text]
+na_module      = "mt"                                # ../na/<na_module>.sqlite: words, strong, interlinear, red
+morphgnt_file  = "61-Mt-morphgnt.txt"                # file in github.com/morphgnt/sblgnt
+# The Clementine Vulgate divides Mt 17 differently from the critical text: Latin verse 14
+# is cut before "dicens:" and the rest of the chapter shifts by +1.
+[[text.vulgate_splits]]
+chapter = 17
+verse   = 14
+marker  = "dicens:"

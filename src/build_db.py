@@ -1,85 +1,31 @@
 #!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-"""
-Buduje bazę egzegeza_mateusza.sqlite z plików źródłowych w katalogu ../data.
+"""Build build/exegesis.sqlite from the source files in data/.
 
-Ten plik to WYŁĄCZNIE narzędzie — cała treść (schemat i dane) leży osobno:
+This file is the build mechanism ONLY. All content (schema and data) lives
+elsewhere:
 
-    data/schema.sql        — schemat bazy (DDL)
-    data/wprowadzenie.json — Wprowadzenie do całej księgi (meta + intro_section)
-    data/*.json            — perykopy, w kolejności z listy PHASES
+    data/schema.sql          database schema (DDL)
+    data/introduction.json   introduction to the whole book (meta + intro_section)
+    data/pericopes/NN-*.json one file per group of pericopes, ordered by name
 
-Uruchomienie:  python3 tools/egzegeza_mateusza_build.py
-Wynik:         data/egzegeza_mateusza.sqlite (budowana od zera)
+Run:     python3 src/build_db.py
+Result:  build/exegesis.sqlite (always built from scratch)
 
-Każdy plik danych ma jednolitą strukturę: słownictwo współdzielone na
-poziomie pliku (books, verses, lexemes, semitic, occurrences, works,
-themes) oraz listę samodzielnych „perykop" (pericopes).
-
-PHASES wyznacza kolejność wstawień, a więc i identyfikatory wierszy — plik
-dopisuje się na końcu listy, nigdy w środku. Delimitacja całej Ewangelii
-(63 perykopy, Mt 1,1-28,20) stoi w README.md; w PHASES perykopa pojawia się
-dopiero wtedy, gdy jej plik faktycznie powstanie.
+Every pericope file has the same structure: vocabulary shared at file level
+(books, verses, lexemes, semitic, occurrences, works, themes) plus a list of
+self-contained pericopes. Insertion order follows file-name order, so row ids
+are stable.
 """
 import json
 import pathlib
 import sqlite3
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-DATA = ROOT / "data"
-DB = DATA / "egzegeza_mateusza.sqlite"
-SCHEMA = DATA / "schema.sql"
-PHASES = ["rodowod.json", "narodzenie.json", "magowie.json",
-          "egipt.json", "chrzciciel.json",
-          "chrzest.json", "kuszenie.json",
-          "poczatek.json", "blogoslawienstwa.json",
-          "prawo.json", "sprawiedliwosc.json",
-          "skarb.json", "sad.json",
-          "brama.json", "uzdrowienia.json",
-          "nasladowanie.json",
-          "gadareni.json", "mateusz.json", "corka.json", "zniwo.json", "przesladowania.json",
-           "poslowie.json", "jarzmo.json", "szabat.json",
-           "beelzebul.json",
-           "siewca.json",
-           "chwast.json",
-           "perla.json",
-           "nazaret.json",
-           "rozmnozenie.json",
-           "chodzenie.json",
-           "tradycja.json",
-           "kananejka.json",
-           "znak.json",
-           "cezarea.json",
-           "zapowiedz.json",
-           "przemienienie.json",
-           "epileptyk.json",
-           "najmniejszy.json",
-           "upomnienie.json",
-           "malzenstwo.json",
-           "bogaty.json",
-           "robotnicy.json",
-           "zebedeusz.json",
-           "wjazd.json",
-           "figowiec.json",
-           "winnica.json",
-           "uczta.json",
-           "pytania.json",
-           "biada.json",
-           "zburzenie.json",
-           "przyjscie.json",
-           "panny.json",
-           "owce.json",
-           "namaszczenie.json",
-           "wieczernik.json",
-           "getsemani.json",
-           "sanhedryn.json",
-           "pilat.json",
-           "golgota.json",
-           "pogrzeb.json",
-           "grob.json",
-           "rozeslanie.json"]   # kolejne perykopy dopisuj na końcu — patrz README.md
+import book
 
-# Tytuł sekcji I jest strukturalnym szkieletem każdej perykopy (nie treścią).
+DB = book.EXEGESIS_DB
+SCHEMA = book.SCHEMA
+
+# The title of section I is the structural skeleton of every pericope (data, not code).
 SECTION_I_TITLE = ("Tekst grecki (Nestle-Aland, wyd. 28) z przekładem "
                    "roboczym i analizą filologiczną")
 
@@ -90,19 +36,19 @@ TABLES = ["intro_section", "book", "verse", "pericope", "section", "commentary_b
           "theme", "theme_link"]
 
 
-def load(name):
-    return json.loads((DATA / name).read_text(encoding="utf-8"))
+def load(path):
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 def insert_pericope(cur, bundle, chapter, resolve):
-    """Wstawia jedną perykopę wraz z całą jej zawartością."""
+    """Insert one pericope together with all of its content."""
     book_of, verse_of, work_of, theme_of = resolve
-    pd = bundle["pericope"]
+    pdata = bundle["pericope"]
     cur.execute("""INSERT INTO pericope(book_id, chapter_start, verse_start, chapter_end,
                    verse_end, title, motto, status, position, source_url)
                    VALUES (?,?,?,?,?,?,?,?,?,?)""",
-                (book_of(pd.get("book", "Mt")), pd["cs"], pd["vs"], pd["ce"], pd["ve"],
-                 pd["title"], pd["motto"], pd["status"], pd["position"], pd.get("source_url")))
+                (book_of(pdata.get("book", book.ABBREV)), pdata["cs"], pdata["vs"], pdata["ce"], pdata["ve"],
+                 pdata["title"], pdata["motto"], pdata["status"], pdata["position"], pdata.get("source_url")))
     pid = cur.lastrowid
 
     section_id, block_id, unit_id = {}, {}, {}
@@ -113,23 +59,23 @@ def insert_pericope(cur, bundle, chapter, resolve):
         section_id[title] = cur.lastrowid
         return cur.lastrowid
 
-    # Sekcja I: tekst grecki + bloki wersetowe + jednostki analizy
-    sec1 = add_section("filologia", SECTION_I_TITLE, bundle["intro"], None, 1)
+    # Section I: Greek text + verse blocks + analysis units
+    section1 = add_section("philology", SECTION_I_TITLE, bundle["intro"], None, 1)
     for bpos, b in enumerate(bundle["blocks"], start=1):
         cur.execute("""INSERT INTO commentary_block(section_id, chapter_start, verse_start,
                        chapter_end, verse_end, label, greek_text, working_translation_pl, position)
                        VALUES (?,?,?,?,?,?,?,?,?)""",
-                    (sec1, b["cs"], b["vs"], b["ce"], b["ve"], b["label"], b["greek"], b["transl"], bpos))
+                    (section1, b["cs"], b["vs"], b["ce"], b["ve"], b["label"], b["greek"], b["transl"], bpos))
         block_id[b["label"]] = cur.lastrowid
         for upos, (phr, phr_pl, body) in enumerate(b["units"]):
             cur.execute("""INSERT INTO analysis_unit(block_id, phrase_greek, phrase_translation_pl,
                            body_md, position) VALUES (?,?,?,?,?)""",
                         (block_id[b["label"]], phr, phr_pl, body.strip(), upos))
             unit_id[(b["label"], upos)] = cur.lastrowid
-    if "struktura" in bundle:
-        add_section("filologia", "Struktura całości", bundle["struktura"].strip(), sec1, 99)
+    if "structure" in bundle:
+        add_section("philology", "Struktura całości", bundle["structure"].strip(), section1, 99)
 
-    # Sekcje II.. (katena/VIII wstrzelona przed dwie ostatnie)
+    # Sections II.. (when present, section_viii is inserted before the last two)
     sections = bundle["sections"]
     if "section_viii" in bundle:
         sections = sections[:-2] + [bundle["section_viii"]] + sections[-2:]
@@ -161,20 +107,20 @@ def insert_pericope(cur, bundle, chapter, resolve):
                        analysis_unit_id, note_md) VALUES (?,?,?,?,?,?)""",
                     (work_of(author, title), locus, sp, ss, su, note))
 
-    pos_per_block = {}
+    block_position = {}
     for blabel, author, wtitle, locus, body in bundle["patristic"]:
-        pos_per_block[blabel] = pos_per_block.get(blabel, 0) + 1
+        block_position[blabel] = block_position.get(blabel, 0) + 1
         cur.execute("""INSERT INTO patristic_comment(work_id, block_id, locus, body_md, position)
                        VALUES (?,?,?,?,?)""",
                     (work_of(author, wtitle), block_id[blabel], locus, body.strip(),
-                     pos_per_block[blabel]))
+                     block_position[blabel]))
 
-    # nota to [nr wersetu, ...] w rozdziale pliku albo [rozdział, nr wersetu, ...]
+    # a note is [verse no., ...] in the file chapter or [chapter, verse no., ...]
     for item in bundle["textual"]:
-        ch_n, vn, lemma, issue, readings, assessment = (
+        note_chapter, vn, lemma, issue, readings, assessment = (
             item if len(item) == 6 else (chapter, *item))
         cur.execute("""INSERT INTO textual_note(verse_id, lemma_text, issue, readings_md, assessment_md)
-                       VALUES (?,?,?,?,?)""", (verse_of(ch_n, vn), lemma, issue, readings, assessment))
+                       VALUES (?,?,?,?,?)""", (verse_of(note_chapter, vn), lemma, issue, readings, assessment))
 
     for name, link in bundle["theme_links"]:
         cols = {"pericope_id": None, "section_id": None, "block_id": None, "analysis_unit_id": None}
@@ -193,13 +139,13 @@ def insert_pericope(cur, bundle, chapter, resolve):
 
     note = bundle.get("revision_note")
     if not note:
-        note = f"Dodano perykopę {pd['title']} (Mt {pd['cs']},{pd['vs']}-{pd['ve']}) z kateną"
+        note = f"Dodano perykopę {pdata['title']} ({book.ABBREV} {pdata['cs']},{pdata['vs']}-{pdata['ve']}) z kateną"
     cur.execute("INSERT INTO revision_log(entity, entity_id, note) VALUES (?,?,?)",
                 ("pericope", pid, note))
 
 
 def insert_phase(cur, data):
-    """Wstawia słownictwo współdzielone i wszystkie perykopy jednego pliku."""
+    """Insert the shared vocabulary and all pericopes of one file."""
     def book_of(ab):
         return cur.execute("SELECT id FROM book WHERE abbrev_pl=?", (ab,)).fetchone()[0]
 
@@ -214,7 +160,7 @@ def insert_phase(cur, data):
                            (chapter, vn)).fetchone()[0]
 
     def work_of(author, title):
-        # `IS` jest bezpieczne dla NULL — część dzieł ma tylko autora (title=None)
+        # `IS` is NULL-safe: some works have only an author (title=None)
         return cur.execute("SELECT id FROM work WHERE author IS ? AND title IS ?",
                            (author, title)).fetchone()[0]
 
@@ -229,17 +175,16 @@ def insert_phase(cur, data):
                     (ab, nm, tst, ordn))
 
     chapter = data["verses"]["chapter"]
-    # pozycja wersetu to [nr, greka, przekład] w rozdziale pliku albo
-    # [rozdział, nr, greka, przekład] — dla perykop przekraczających granicę
-    # rozdziałów (np. Mt 9,35 na progu perykopy o żniwie i Dwunastu)
+    # a verse item is [no., greek, translation] in the file chapter or
+    # [chapter, no., greek, translation] for pericopes crossing a chapter boundary
     for item in data["verses"]["items"]:
         ch, vn, gk, pl = item if len(item) == 4 else (chapter, *item)
         cur.execute("INSERT INTO verse(book_id, chapter, verse_num, text_greek, text_working_pl) VALUES (?,?,?,?,?)",
-                    (book_of("Mt"), ch, vn, gk, pl))
+                    (book_of(book.ABBREV), ch, vn, gk, pl))
 
-    for lemma, tr, pos_, gl in data["lexemes"]:
+    for lemma, tr, pos, gl in data["lexemes"]:
         cur.execute("INSERT OR IGNORE INTO lexeme(lemma, translit, pos, gloss_pl) VALUES (?,?,?,?)",
-                    (lemma, tr, pos_, gl))
+                    (lemma, tr, pos, gl))
 
     for term, tr, lang, gl in data["semitic"]:
         cur.execute("INSERT OR IGNORE INTO semitic_term(term, translit, lang, gloss_pl) VALUES (?,?,?,?)",
@@ -249,12 +194,12 @@ def insert_phase(cur, data):
         cur.execute("INSERT OR IGNORE INTO lexeme_semitic(lexeme_id, semitic_id, relation_note) VALUES (?,?,?)",
                     (lex_of(lemma), sem_of(sem_tr), note))
 
-    # wystąpienie to [lemat, nr wersetu, forma] w rozdziale pliku albo
-    # [lemat, rozdział, nr wersetu, forma] — jak w pozycjach wersetów
+    # an occurrence is [lemma, verse no., form] in the file chapter or
+    # [lemma, chapter, verse no., form] — same convention as verse items
     for item in data["occurrences"]:
-        lemma, ch_w, vn, form = item if len(item) == 4 else (item[0], chapter, item[1], item[2])
+        lemma, verse_chapter, vn, form = item if len(item) == 4 else (item[0], chapter, item[1], item[2])
         cur.execute("INSERT INTO lexeme_occurrence(lexeme_id, verse_id, form_in_text) VALUES (?,?,?)",
-                    (lex_of(lemma), verse_of(ch_w, vn), form))
+                    (lex_of(lemma), verse_of(verse_chapter, vn), form))
 
     for author, title, title_pl, century, trad in data["works"]:
         cur.execute("INSERT OR IGNORE INTO work(author, title, title_pl, century, tradition) VALUES (?,?,?,?,?)",
@@ -269,7 +214,7 @@ def insert_phase(cur, data):
 
 
 def insert_intro(cur, data):
-    """Wprowadzenie do całej księgi: meta (tytuł/motto/lead) + drzewo intro_section."""
+    """Introduction to the whole book: meta (title/motto/lead) + intro_section tree."""
     intro = data["intro"]
     for key in ("title", "motto", "lead"):
         cur.execute("INSERT INTO meta(key, value) VALUES (?,?)",
@@ -284,6 +229,7 @@ def insert_intro(cur, data):
 
 
 def build():
+    DB.parent.mkdir(exist_ok=True)
     if DB.exists():
         DB.unlink()
     con = sqlite3.connect(DB)
@@ -291,9 +237,9 @@ def build():
     con.executescript(SCHEMA.read_text(encoding="utf-8"))
     cur = con.cursor()
 
-    insert_intro(cur, load("wprowadzenie.json"))
-    for name in PHASES:
-        insert_phase(cur, load(name))
+    insert_intro(cur, load(book.INTRODUCTION))
+    for path in sorted(book.PERICOPES.glob("*.json")):
+        insert_phase(cur, load(path))
 
     con.commit()
     for t in TABLES:
@@ -305,5 +251,5 @@ def build():
 
 if __name__ == "__main__":
     if not SCHEMA.exists():
-        raise SystemExit(f"Brak schematu: {SCHEMA}")
+        raise SystemExit(f"Schema not found: {SCHEMA}")
     build()
