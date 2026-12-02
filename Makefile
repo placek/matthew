@@ -81,7 +81,8 @@ SOURCES = tools/egzegeza_mateusza_build.py data/schema.sql \
           data/sanhedryn.json \
           data/pilat.json \
           data/golgota.json \
-          data/pogrzeb.json
+          data/pogrzeb.json \
+          data/grob.json
 BUILD   = tools/egzegeza_mateusza_build.py
 APP     = browser/app.py
 EXPORT  = tools/export_pericope.py
