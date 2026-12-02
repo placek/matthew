@@ -78,7 +78,8 @@ SOURCES = tools/egzegeza_mateusza_build.py data/schema.sql \
           data/namaszczenie.json \
           data/wieczernik.json \
           data/getsemani.json \
-          data/sanhedryn.json
+          data/sanhedryn.json \
+          data/pilat.json
 BUILD   = tools/egzegeza_mateusza_build.py
 APP     = browser/app.py
 EXPORT  = tools/export_pericope.py

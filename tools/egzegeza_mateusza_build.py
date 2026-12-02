@@ -72,7 +72,8 @@ PHASES = ["rodowod.json", "narodzenie.json", "magowie.json",
            "namaszczenie.json",
            "wieczernik.json",
            "getsemani.json",
-           "sanhedryn.json"]   # kolejne perykopy dopisuj na końcu — patrz README.md
+           "sanhedryn.json",
+           "pilat.json"]   # kolejne perykopy dopisuj na końcu — patrz README.md
 
 # Tytuł sekcji I jest strukturalnym szkieletem każdej perykopy (nie treścią).
 SECTION_I_TITLE = ("Tekst grecki (Nestle-Aland, wyd. 28) z przekładem "
