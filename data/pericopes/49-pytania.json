@@ -1,0 +1,2163 @@
+{
+ "books": [],
+ "verses": {
+  "chapter": 22,
+  "items": [
+   [
+    15,
+    "Τότε πορευθέντες οἱ Φαρισαῖοι συμβούλιον ἔλαβον ὅπως αὐτὸν παγιδεύσωσιν ἐν λόγῳ.",
+    "Wtedy faryzeusze odeszli i naradzili się, jak go usidlić w słowie."
+   ],
+   [
+    16,
+    "καὶ ἀποστέλλουσιν αὐτῷ τοὺς μαθητὰς αὐτῶν μετὰ τῶν Ἡρῳδιανῶν λέγοντες· διδάσκαλε, οἴδαμεν ὅτι ἀληθὴς εἶ καὶ τὴν ὁδὸν τοῦ θεοῦ ἐν ἀληθείᾳ διδάσκεις καὶ οὐ μέλει σοι περὶ οὐδενός· οὐ γὰρ βλέπεις εἰς πρόσωπον ἀνθρώπων,",
+    "I posyłają do niego swoich uczniów wraz z herodianami, mówiąc: Nauczycielu, wiemy, że jesteś prawdziwy i drogi Bożej nauczasz w prawdzie, i nie dbasz o nikogo, bo nie patrzysz na oblicze ludzi."
+   ],
+   [
+    17,
+    "εἰπὲ οὖν ἡμῖν τί σοι δοκεῖ· ἔξεστιν δοῦναι κῆνσον Καίσαρι ἢ οὔ;",
+    "Powiedz nam więc, co ci się zdaje: wolno dać pogłówne cezarowi, czy nie?"
+   ],
+   [
+    18,
+    "γνοὺς δὲ ὁ Ἰησοῦς τὴν πονηρίαν αὐτῶν εἶπεν· τί με πειράζετε, ὑποκριταί;",
+    "Jezus zaś, poznawszy ich przewrotność, powiedział: Dlaczego mnie wystawiacie na próbę, obłudnicy?"
+   ],
+   [
+    19,
+    "ἐπιδείξατέ μοι τὸ νόμισμα τοῦ κήνσου. οἱ δὲ προσήνεγκαν αὐτῷ δηνάριον.",
+    "Pokażcie mi monetę pogłównego. A oni przynieśli mu denara."
+   ],
+   [
+    20,
+    "καὶ λέγει αὐτοῖς· τίνος ἡ εἰκὼν αὕτη καὶ ἡ ἐπιγραφή;",
+    "I mówi im: Czyj jest ten obraz i napis?"
+   ],
+   [
+    21,
+    "λέγουσιν αὐτῷ· Καίσαρος. τότε λέγει αὐτοῖς· ἀπόδοτε οὖν τὰ Καίσαρος Καίσαρι καὶ τὰ τοῦ θεοῦ τῷ θεῷ.",
+    "Mówią mu: Cezara. Wtedy mówi im: Oddajcie więc to, co cezara, cezarowi, a to, co Boże, Bogu."
+   ],
+   [
+    22,
+    "καὶ ἀκούσαντες ἐθαύμασαν, καὶ ἀφέντες αὐτὸν ἀπῆλθαν.",
+    "A usłyszawszy, zdumieli się i zostawiwszy go, odeszli."
+   ],
+   [
+    23,
+    "Ἐν ἐκείνῃ τῇ ἡμέρᾳ προσῆλθον αὐτῷ Σαδδουκαῖοι, λέγοντες μὴ εἶναι ἀνάστασιν, καὶ ἐπηρώτησαν αὐτὸν",
+    "W owym dniu podeszli do niego saduceusze, którzy mówią, że nie ma zmartwychwstania, i zapytali go,"
+   ],
+   [
+    24,
+    "λέγοντες· διδάσκαλε, Μωϋσῆς εἶπεν· ἐάν τις ἀποθάνῃ μὴ ἔχων τέκνα, ἐπιγαμβρεύσει ὁ ἀδελφὸς αὐτοῦ τὴν γυναῖκα αὐτοῦ καὶ ἀναστήσει σπέρμα τῷ ἀδελφῷ αὐτοῦ.",
+    "mówiąc: Nauczycielu, Mojżesz powiedział: Jeśli ktoś umrze, nie mając dzieci, jego brat poślubi jego żonę z prawa powinowactwa i wzbudzi potomstwo swojemu bratu."
+   ],
+   [
+    25,
+    "ἦσαν δὲ παρʼ ἡμῖν ἑπτὰ ἀδελφοί· καὶ ὁ πρῶτος γήμας ἐτελεύτησεν, καὶ μὴ ἔχων σπέρμα ἀφῆκεν τὴν γυναῖκα αὐτοῦ τῷ ἀδελφῷ αὐτοῦ·",
+    "Było zaś u nas siedmiu braci; i pierwszy, ożeniwszy się, umarł, a nie mając potomstwa, pozostawił swoją żonę swojemu bratu;"
+   ],
+   [
+    26,
+    "ὁμοίως καὶ ὁ δεύτερος καὶ ὁ τρίτος ἕως τῶν ἑπτά.",
+    "podobnie i drugi, i trzeci, aż do siedmiu."
+   ],
+   [
+    27,
+    "ὕστερον δὲ πάντων ἀπέθανεν ἡ γυνή.",
+    "Na końcu zaś po wszystkich umarła żona."
+   ],
+   [
+    28,
+    "ἐν τῇ ἀναστάσει οὖν τίνος τῶν ἑπτὰ ἔσται γυνή; πάντες γὰρ ἔσχον αὐτήν·",
+    "Przy zmartwychwstaniu więc którego z tych siedmiu będzie żoną? Wszyscy bowiem ją mieli."
+   ],
+   [
+    29,
+    "ἀποκριθεὶς δὲ ὁ Ἰησοῦς εἶπεν αὐτοῖς· πλανᾶσθε μὴ εἰδότες τὰς γραφὰς μηδὲ τὴν δύναμιν τοῦ θεοῦ·",
+    "Odpowiadając zaś, Jezus rzekł im: Błądzicie, nie znając Pism ani mocy Boga."
+   ],
+   [
+    30,
+    "ἐν γὰρ τῇ ἀναστάσει οὔτε γαμοῦσιν οὔτε γαμίζονται, ἀλλʼ ὡς ἄγγελοι ἐν τῷ οὐρανῷ εἰσιν.",
+    "Przy zmartwychwstaniu bowiem ani się nie żenią, ani nie są wydawane za mąż, lecz są jak aniołowie w niebie."
+   ],
+   [
+    31,
+    "περὶ δὲ τῆς ἀναστάσεως τῶν νεκρῶν οὐκ ἀνέγνωτε τὸ ῥηθὲν ὑμῖν ὑπὸ τοῦ θεοῦ λέγοντος·",
+    "A o zmartwychwstaniu umarłych czy nie czytaliście, co wam zostało powiedziane przez Boga, gdy mówił:"
+   ],
+   [
+    32,
+    "ἐγώ εἰμι ὁ θεὸς Ἀβραὰμ καὶ ὁ θεὸς Ἰσαὰκ καὶ ὁ θεὸς Ἰακώβ; οὐκ ἔστιν ὁ θεὸς νεκρῶν ἀλλὰ ζώντων.",
+    "Ja jestem Bóg Abrahama i Bóg Izaaka, i Bóg Jakuba? Nie jest Bogiem umarłych, lecz żyjących."
+   ],
+   [
+    33,
+    "καὶ ἀκούσαντες οἱ ὄχλοι ἐξεπλήσσοντο ἐπὶ τῇ διδαχῇ αὐτοῦ.",
+    "A tłumy, usłyszawszy, zdumiewały się nad jego nauką."
+   ],
+   [
+    34,
+    "Οἱ δὲ Φαρισαῖοι ἀκούσαντες ὅτι ἐφίμωσεν τοὺς Σαδδουκαίους συνήχθησαν ἐπὶ τὸ αὐτό,",
+    "Faryzeusze zaś, usłyszawszy, że zamknął usta saduceuszom, zebrali się razem,"
+   ],
+   [
+    35,
+    "καὶ ἐπηρώτησεν εἷς ἐξ αὐτῶν νομικὸς πειράζων αὐτόν·",
+    "i jeden z nich, znawca Prawa, zapytał go, wystawiając go na próbę:"
+   ],
+   [
+    36,
+    "διδάσκαλε, ποία ἐντολὴ μεγάλη ἐν τῷ νόμῳ;",
+    "Nauczycielu, które przykazanie jest wielkie w Prawie?"
+   ],
+   [
+    37,
+    "ὁ δὲ ἔφη αὐτῷ· ἀγαπήσεις κύριον τὸν θεόν σου ἐν ὅλῃ τῇ καρδίᾳ σου καὶ ἐν ὅλῃ τῇ ψυχῇ σου καὶ ἐν ὅλῃ τῇ διανοίᾳ σου·",
+    "On zaś rzekł mu: Będziesz miłował Pana, twojego Boga, całym swoim sercem, całą swoją duszą i całym swoim umysłem."
+   ],
+   [
+    38,
+    "αὕτη ἐστὶν ἡ μεγάλη καὶ πρώτη ἐντολή.",
+    "To jest wielkie i pierwsze przykazanie."
+   ],
+   [
+    39,
+    "δευτέρα δὲ ὁμοία αὐτῇ· ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν.",
+    "Drugie zaś, podobne do niego: Będziesz miłował swojego bliźniego jak siebie samego."
+   ],
+   [
+    40,
+    "ἐν ταύταις ταῖς δυσὶν ἐντολαῖς ὅλος ὁ νόμος κρέμαται καὶ οἱ προφῆται.",
+    "Na tych dwóch przykazaniach wisi całe Prawo i Prorocy."
+   ],
+   [
+    41,
+    "Συνηγμένων δὲ τῶν Φαρισαίων ἐπηρώτησεν αὐτοὺς ὁ Ἰησοῦς",
+    "A gdy faryzeusze byli zebrani, zapytał ich Jezus,"
+   ],
+   [
+    42,
+    "λέγων· τί ὑμῖν δοκεῖ περὶ τοῦ χριστοῦ; τίνος υἱός ἐστιν; λέγουσιν αὐτῷ· τοῦ Δαυίδ.",
+    "mówiąc: Co się wam zdaje o Mesjaszu? Czyim jest synem? Mówią mu: Dawida."
+   ],
+   [
+    43,
+    "λέγει αὐτοῖς· πῶς οὖν Δαυὶδ ἐν πνεύματι καλεῖ αὐτὸν κύριον λέγων·",
+    "Mówi im: Jak więc Dawid w Duchu nazywa go Panem, gdy mówi:"
+   ],
+   [
+    44,
+    "εἶπεν κύριος τῷ κυρίῳ μου· κάθου ἐκ δεξιῶν μου, ἕως ἂν θῶ τοὺς ἐχθρούς σου ὑποκάτω τῶν ποδῶν σου;",
+    "Rzekł Pan mojemu Panu: Siądź po mojej prawicy, aż położę twoich wrogów pod twoje stopy?"
+   ],
+   [
+    45,
+    "εἰ οὖν Δαυὶδ καλεῖ αὐτὸν κύριον, πῶς υἱὸς αὐτοῦ ἐστιν;",
+    "Jeśli więc Dawid nazywa go Panem, jakże jest jego synem?"
+   ],
+   [
+    46,
+    "καὶ οὐδεὶς ἐδύνατο ἀποκριθῆναι αὐτῷ λόγον οὐδὲ ἐτόλμησέν τις ἀπʼ ἐκείνης τῆς ἡμέρας ἐπερωτῆσαι αὐτὸν οὐκέτι.",
+    "I nikt nie mógł mu odpowiedzieć ani słowem, ani nikt od owego dnia nie odważył się już go zapytać."
+   ]
+  ]
+ },
+ "lexemes": [
+  [
+   "παγιδεύω",
+   "pagideuo",
+   "czasownik",
+   "schwytać w sidła, usidlić — jedno wystąpienie u Mateusza (22,15) i w całym Nowym Testamencie jedyne. Czasownik pochodzi od παγίς (sidło, potrzask) i należy do słownictwa łowieckiego: sidło zastawia się na zwierzę, które samo w nie wchodzi. W Septuagincie rzeczownik ten pada w psalmach o zasadzkach na sprawiedliwego (Ps 141,9; Prz 22,25). Zwrot παγιδεύσωσιν ἐν λόγῳ (usidlić w słowie) oznacza, że narzędziem potrzasku ma być wypowiedź pytanego — a to rozstrzyga o całym układzie tych czterech scen: nie szuka się nauki, lecz zdania, które da się użyć"
+  ],
+  [
+   "Ἡρῳδιανοί",
+   "Herodianoi",
+   "rzeczownik",
+   "herodianie — jedno wystąpienie u Mateusza (22,16); poza nim w Nowym Testamencie dwa razy u Marka (Mk 3,6; 12,13). Nazwa nie oznacza stronnictwa religijnego, lecz ludzi związanych z dynastią Heroda i z nią współpracujących politycznie; Flawiusz używa pokrewnego określenia o stronnikach Heroda. Ich obecność w tej scenie jest obliczona: pytanie o podatek dotyczy władzy rzymskiej, a herodianie są świadkami, przed którymi odpowiedź „nie wolno\" byłaby donosem. Faryzeusze i herodianie nie mieli ze sobą nic wspólnego poza tą sprawą"
+  ],
+  [
+   "νόμισμα",
+   "nomisma",
+   "rzeczownik",
+   "moneta obiegowa, pieniądz bity przez władzę — jedno wystąpienie u Mateusza (22,19) i w całym Nowym Testamencie jedyne. Wyraz pochodzi od νόμος w jego pierwotnym znaczeniu „to, co ustanowione\", a zatem oznacza pieniądz prawnie wprowadzony — nie kruszec, lecz znak władzy. Wybór tego wyrazu, a nie zwykłego ἀργύριον (srebro), jest w scenie o podatku dokładny: rzecz, o którą pytają, jest rzeczą ustanowioną przez tego, kogo nosi na sobie"
+  ],
+  [
+   "εἰκών",
+   "eikon",
+   "rzeczownik",
+   "obraz, wyobrażenie, podobizna — jedno wystąpienie u Mateusza (22,20) i w całej jego księdze jedyne. W Septuagincie wyraz ten stoi w zdaniu o stworzeniu człowieka na obraz Boży (Rdz 1,26–27) i w zakazach dotyczących podobizn (Pwt 4,16); w listach Pawłowych jest określeniem Chrystusa jako obrazu Boga niewidzialnego (Kol 1,15). Pytanie τίνος ἡ εἰκών (czyj to obraz) dotyczy zatem wyrazu obciążonego: moneta nosi obraz cezara, a człowiek obraz Boga — i w tym napięciu leży cała odpowiedź, choć Mateusz go nie nazywa"
+  ],
+  [
+   "ἐπιγραφή",
+   "epigrafe",
+   "rzeczownik",
+   "napis, legenda — jedno wystąpienie u Mateusza (22,20) i w całej księdze jedyne; pokrewny czasownik stoi w opisie napisu na krzyżu (27,37). Legenda na denarze Tyberiusza brzmiała w skrócie: Tyberiusz Cezar, syn boskiego Augusta, August — a na odwrocie: najwyższy kapłan. Napis był zatem wyznaniem boskości poprzednika i tytułem kapłańskim, i właśnie dlatego pytanie o napis jest w tej scenie ostrzejsze niż pytanie o obraz. Brzmienie legendy wymaga sprawdzenia przy zbiorach numizmatycznych"
+  ],
+  [
+   "πονηρία",
+   "poneria",
+   "rzeczownik",
+   "przewrotność, złość — jedno wystąpienie u Mateusza (22,18) i w całej księdze jedyne; przymiotnik πονηρός pada u niego kilkadziesiąt razy. Rzeczownik oznacza nie pojedynczy zły czyn, lecz nastawienie, i w tym wierszu nazywa sam zamiar pytających. Mateusz podaje go wprost — γνοὺς δὲ ὁ Ἰησοῦς τὴν πονηρίαν αὐτῶν (poznawszy ich przewrotność) — i przez to czytelnik wie o zamiarze, zanim pada odpowiedź; Marek mówi w tym miejscu o ὑπόκρισις (udawaniu, Mk 12,15), Łukasz o πανουργία (przebiegłości, Łk 20,23)"
+  ],
+  [
+   "ἀνάστασις",
+   "anastasis",
+   "rzeczownik",
+   "powstanie z martwych, zmartwychwstanie — cztery wystąpienia u Mateusza i wszystkie w tej perykopie (22,23.28.30.31). Rzecz jest w tej księdze zaskakująca: rzeczownik, który w piśmiennictwie nowotestamentowym jest jednym z podstawowych, pada u Mateusza wyłącznie w jednym sporze z saduceuszami, a o zmartwychwstaniu samego Jezusa mówi on czasownikami ἐγείρω (podnieść) i ἀνίστημι (powstać). Saduceusze odrzucali zmartwychwstanie, bo nie znajdowali go w Pięcioksięgu, a tradycję ustną odrzucali w zasadzie; stąd pytanie Jezusa odsyła ich właśnie do Pięcioksięgu"
+  ],
+  [
+   "ἐπιγαμβρεύω",
+   "epigambreuo",
+   "czasownik",
+   "poślubić z prawa powinowactwa, wziąć żonę brata — jedno wystąpienie u Mateusza (22,24) i w całym Nowym Testamencie jedyne. Czasownik jest złożeniem z γαμβρός (powinowaty, zięć, szwagier) i w Septuagincie pada w przepisie o lewiracie (Rdz 38,8) oraz w opisie powinowactwa królewskiego (1 Sm 18,22–27). Saduceusze przytaczają przepis Pwt 25,5–6, lecz nie podają go dosłownie: łączą brzmienie Powtórzonego Prawa ze zwrotem z Księgi Rodzaju, a to jest w ich pytaniu charakterystyczne — opierają się na Pięcioksięgu i na nim tylko"
+  ],
+  [
+   "γαμίζω",
+   "gamizo",
+   "czasownik",
+   "wydawać za mąż — dwa wystąpienia u Mateusza: w odpowiedzi saduceuszom (22,30) i w mowie o rzeczach ostatnich, gdzie ludzie przed potopem żenili się i wydawali za mąż (24,38). Czasownik jest w grece rzadki i stoi w stronie biernej o kobiecie wydawanej za mąż, podczas gdy γαμέω (żenić się) stoi w stronie czynnej o mężczyźnie. Para οὔτε γαμοῦσιν οὔτε γαμίζονται (ani się nie żenią, ani nie są wydawane za mąż) obejmuje zatem oba porządki i jest wypowiedzią o ustaniu obu"
+  ],
+  [
+   "νομικός",
+   "nomikos",
+   "przymiotnik",
+   "biegły w Prawie, znawca Prawa — jedno wystąpienie u Mateusza (22,35), i to w nawiasie kwadratowym wydań krytycznych, bo część świadków tego wyrazu nie ma. Jest to u Mateusza rzecz uderzająca, bo νομικός jest określeniem Łukaszowym i pada u niego sześć razy, a Mateusz ma na tę samą grupę wyraz γραμματεύς (uczony w Piśmie), padający dwadzieścia dwa razy w dwudziestu dwóch wierszach. Obecność wyrazu Łukaszowego w tym jednym miejscu u Mateusza jest jednym z argumentów w sporze o wpływ tekstowy między Ewangeliami"
+  ],
+  [
+   "διάνοια",
+   "dianoia",
+   "rzeczownik",
+   "myśl, rozumienie, umysł — jedno wystąpienie u Mateusza (22,37) i w całej księdze jedyne; stoi w przytoczeniu Pwt 6,5. Hebrajski tekst Szema ma trzy członki: serce, dusza i siła (meod). Septuaginta tłumaczy trzeci przez δύναμις (moc) albo ἰσχύς (siła); Mateusz ma na tym miejscu διάνοια (umysł), czego nie ma żadne znane brzmienie greckie Pwt 6,5. Marek ma cztery członki, w tym διάνοια i ἰσχύς (Mk 12,30), Łukasz również cztery (Łk 10,27). Rzecz jest w krytyce tekstu i w historii przekładu jedną z najczęściej omawianych"
+  ],
+  [
+   "ὑποκάτω",
+   "hypokato",
+   "przysłówek",
+   "pod, poniżej — jedno wystąpienie u Mateusza (22,44), w przytoczeniu Ps 110,1. Rzecz jest tu w krytyce tekstu znacząca: Septuaginta ma w tym miejscu ὑποπόδιον τῶν ποδῶν σου (podnóżek twoich stóp), a Mateusz ma ὑποκάτω τῶν ποδῶν σου (pod twoje stopy) — czyli brzmienie krótsze, nieznane z Septuaginty, a zgodne z Markiem (Mk 12,36). Część świadków Mateuszowych poprawia je na brzmienie Septuaginty, co jest kierunkiem zmiany typowym"
+  ],
+  [
+   "τολμάω",
+   "tolmao",
+   "czasownik",
+   "odważyć się, mieć śmiałość — jedno wystąpienie u Mateusza (22,46) i w całej księdze jedyne. Stoi w zdaniu zamykającym cały szereg sporów jerozolimskich: nikt nie odważył się już go zapytać. Wyraz oznacza nie brak możliwości, lecz brak śmiałości, i przez to zdanie kończące mówi coś o pytających, nie o pytaniach: nie zabrakło im argumentów, zabrakło odwagi"
+  ],
+  [
+   "μέλω",
+   "melo",
+   "czasownik",
+   "troszczyć się, zależeć komuś na czymś — jedno wystąpienie u Mateusza (22,16) i w całej księdze jedyne, w zwrocie nieosobowym οὐ μέλει σοι (nie dbasz, nie zależy ci). Stoi w pochwale wypowiedzianej przez pytających i jest częścią ich zabiegu: człowiek, któremu na nikim nie zależy, nie będzie się liczył ze skutkami odpowiedzi. Pochwała jest zatem przygotowaniem potrzasku, a nie uprzejmością"
+  ],
+  [
+   "ἀληθής",
+   "alethes",
+   "przymiotnik",
+   "prawdziwy, prawdomówny — jedno wystąpienie u Mateusza (22,16) i w całej księdze jedyne; rzeczownik ἀλήθεια (prawda) pada u niego również raz i w tym samym wierszu, a przysłówek ἀληθῶς (prawdziwie) trzy razy (14,33; 26,73; 27,54). Cała rodzina tych wyrazów jest u Mateusza rzadka — inaczej niż u Jana, u którego należy do słownictwa podstawowego. Dwa z tych wystąpień stoją w jednym wierszu i oba w ustach ludzi, którzy przychodzą z potrzaskiem"
+  ]
+ ],
+ "semitic": [
+  [
+   "יִבּוּם",
+   "jibbum",
+   "hbr",
+   "lewirat, małżeństwo z powinowactwa — instytucja, wedle której brat zmarłego bezdzietnie poślubiał wdowę, a pierworodny z tego związku dziedziczył imię zmarłego, żeby jego imię nie zostało wymazane z Izraela (Pwt 25,5–10). Przepis ten ma w Pismach dwa opowiadania: dzieje Tamar i Judy, w których odmowa lewiratu prowadzi do podstępu (Rdz 38), oraz Księgę Rut, gdzie Boaz wykupuje pole i wdowę jako wykupujący powinowaty (Rt 4,1–10). Prawo przewidywało obrzęd odmowy — zdjęcie sandała i splunięcie — a odmawiającego nazywano „domem bez sandała\" (Pwt 25,7–10). W pytaniu saduceuszów przepis ten pełni funkcję dowodu przez doprowadzenie do niedorzeczności: jeśli jest zmartwychwstanie, a Prawo nakazuje lewirat, to siedmiu braci miałoby jedną żonę. Dowód opiera się przy tym na założeniu, że życie po zmartwychwstaniu jest przedłużeniem obecnego — i to założenie odpowiedź Jezusa odrzuca, nie podważając Prawa. Sigla wymagają sprawdzenia"
+  ],
+  [
+   "שְׁמַע",
+   "Szema",
+   "hbr",
+   "słuchaj — pierwsze słowo wyznania, które w judaizmie jest podstawową formułą wiary: słuchaj, Izraelu, Pan jest naszym Bogiem, Pan jeden; i będziesz miłował Pana, twojego Boga, całym swoim sercem, całą swoją duszą i całą swoją siłą (Pwt 6,4–5). Wyznanie to odmawiano dwa razy dziennie i zapisywano na zwojach wkładanych do filakterii oraz do futerału przy odrzwiach. Mateusz przytacza z niego tylko wiersz piąty — bez wiersza czwartego o jedności Boga, który Marek zachowuje (Mk 12,29) — i czyni go pierwszym przykazaniem. Trzeci członek przytoczenia jest u niego osobliwy: hebrajskie meod (siła) zostaje oddane przez διάνοια (umysł), czego nie ma żadne znane brzmienie greckie tego wiersza. Loci rabiniczne o odmawianiu Szema wymagają sprawdzenia"
+  ],
+  [
+   "יְהוָה לַאדֹנִי",
+   "JHWH ladoni",
+   "hbr",
+   "„Pan do mojego pana\" — otwarcie Psalmu 110, przytoczonego w Mt 22,44, w którym stoją obok siebie dwa różne wyrazy: niewymawiane imię Boże JHWH i rzeczownik adon (pan) z zaimkiem dzierżawczym. Tekst hebrajski brzmi zatem: wyrocznia JHWH do mojego pana — siądź po mojej prawicy. Grecki przekład oddaje oba wyrazy jednym rzeczownikiem κύριος, bo imię Boże czytano w synagodze jako Adonaj, i stąd Mateuszowe εἶπεν κύριος τῷ κυρίῳ μου, w którym dwa różne odniesienia stają się jednym wyrazem. Cały dowód z wiersza czterdziestego piątego opiera się na tym, że Dawid nazywa Mesjasza swoim panem — a to w porządku rodzinnym jest niemożliwe, bo ojciec nie zwraca się tak do syna. Rzecz warto zapisać dokładnie: dowód działa w brzmieniu greckim i działa też w hebrajskim, lecz w hebrajskim wymaga, by „mój pan\" odnosiło się do Mesjasza, a nie do króla panującego — i to właśnie jest w tradycji sporne. Loci wymagają sprawdzenia"
+  ]
+ ],
+ "lexeme_semitic": [
+  [
+   "ἐπιγαμβρεύω",
+   "jibbum",
+   "Pytanie saduceuszów opiera się na przepisie o lewiracie (Pwt 25,5–10), przytoczonym w brzmieniu łączącym Powtórzone Prawo z Rdz 38,8, i na założeniu, że życie po zmartwychwstaniu jest przedłużeniem obecnego."
+  ],
+  [
+   "διάνοια",
+   "Szema",
+   "Mateusz przytacza z Szema tylko Pwt 6,5, bez wiersza o jedności Boga, a hebrajskie meod (siła) oddaje przez διάνοια (umysł), czego nie ma żadne znane brzmienie greckie tego wiersza."
+  ],
+  [
+   "ὑποκάτω",
+   "JHWH ladoni",
+   "Przytoczenie Ps 110,1 w Mt 22,44 oddaje dwa różne wyrazy hebrajskie — imię Boże i adon (pan) — jednym greckim κύριος, a cały dowód opiera się na tym, że Dawid nazywa Mesjasza swoim panem."
+  ]
+ ],
+ "occurrences": [
+  [
+   "παγιδεύω",
+   15,
+   "παγιδεύσωσιν"
+  ],
+  [
+   "Ἡρῳδιανοί",
+   16,
+   "Ἡρῳδιανῶν"
+  ],
+  [
+   "μέλω",
+   16,
+   "μέλει"
+  ],
+  [
+   "ἀληθής",
+   16,
+   "ἀληθής"
+  ],
+  [
+   "πονηρία",
+   18,
+   "πονηρίαν"
+  ],
+  [
+   "νόμισμα",
+   19,
+   "νόμισμα"
+  ],
+  [
+   "εἰκών",
+   20,
+   "εἰκών"
+  ],
+  [
+   "ἐπιγραφή",
+   20,
+   "ἐπιγραφή"
+  ],
+  [
+   "ἀνάστασις",
+   23,
+   "ἀνάστασιν"
+  ],
+  [
+   "ἀνάστασις",
+   28,
+   "ἀναστάσει"
+  ],
+  [
+   "ἀνάστασις",
+   30,
+   "ἀναστάσει"
+  ],
+  [
+   "ἀνάστασις",
+   31,
+   "ἀναστάσεως"
+  ],
+  [
+   "ἐπιγαμβρεύω",
+   24,
+   "ἐπιγαμβρεύσει"
+  ],
+  [
+   "γαμίζω",
+   30,
+   "γαμίζονται"
+  ],
+  [
+   "νομικός",
+   35,
+   "νομικός"
+  ],
+  [
+   "διάνοια",
+   37,
+   "διανοίᾳ"
+  ],
+  [
+   "ὑποκάτω",
+   44,
+   "ὑποκάτω"
+  ],
+  [
+   "τολμάω",
+   46,
+   "ἐτόλμησεν"
+  ]
+ ],
+ "works": [
+  [
+   "Talmud Babiloński",
+   "Talmud Bavli",
+   "Talmud Babiloński",
+   "III–VI w.",
+   "jewish"
+  ],
+  [
+   "św. Augustyn",
+   "De doctrina christiana",
+   "O nauce chrześcijańskiej",
+   "397–426",
+   "patristic"
+  ],
+  [
+   "św. Augustyn",
+   "De civitate Dei",
+   "O państwie Bożym",
+   "413–426",
+   "patristic"
+  ]
+ ],
+ "themes": [
+  [
+   "cztery pytania jednego dnia",
+   "Perykopa jest zbiorem czterech wymian i Mateusz zbudował z nich jedną całość, spinając je dwiema klamrami. Klamrą pierwszą jest rzeczownik λόγος: faryzeusze naradzają się, jak usidlić Jezusa ἐν λόγῳ (w słowie, 22,15), a na końcu nikt nie może mu odpowiedzieć λόγον (ani słowem, 22,46). Klamrą drugą jest czasownik ἐπερωτάω (dopytywać), padający w tej perykopie cztery razy (22,23.35.41.46) — a jedno z tych wystąpień jest osobliwe, bo pytającym jest Jezus (22,41).\n\nUkład czterech wymian jest przy tym narastający i w porządku tematów przemyślany. Pierwsza dotyczy władzy świeckiej i jest potrzaskiem politycznym. Druga dotyczy zmartwychwstania i jest potrzaskiem z Pisma. Trzecia dotyczy Prawa i jest pytaniem o zasadę. Czwarta nie jest już pytaniem do niego, lecz jego pytaniem do nich — i na nim ciąg się kończy.\n\nPytający zmieniają się w każdej scenie i Mateusz to zaznacza. Najpierw uczniowie faryzeuszów wraz z herodianami (22,16), potem saduceusze (22,23), potem jeden z faryzeuszów, znawca Prawa (22,35), na końcu faryzeusze zebrani (22,41). Jest to w tej księdze cały zakres przeciwników: stronnictwo świeckie, stronnictwo kapłańskie i stronnictwo Prawa. Każde przychodzi z własnym narzędziem i każde odchodzi.\n\nTrzy pierwsze wymiany kończą się stwierdzeniem o skutku i każde innym wyrazem: zdumieli się i odeszli (22,22), tłumy zdumiewały się nad jego nauką (22,33), zamknął usta saduceuszom (22,34). Czwarta kończy się zdaniem, które zamyka cały rozdział i cały szereg: nikt od owego dnia nie odważył się już go zapytać."
+  ],
+  [
+   "pochwała jako przygotowanie potrzasku",
+   "Pytanie o podatek zostaje poprzedzone pochwałą, która jest zbudowana z czterech zdań i każde z nich jest prawdziwe: jesteś prawdziwy, drogi Bożej nauczasz w prawdzie, nie dbasz o nikogo, nie patrzysz na oblicze ludzi (22,16). Jest to w Ewangeliach jedno z nielicznych miejsc, w których przeciwnicy mówią o Jezusie wyłącznie rzeczy słuszne — i mówią je, żeby go usidlić.\n\nZabieg jest obliczony na dwie rzeczy. Pierwsza: człowiek pochwalony za niezależność trudniej unika pytania, bo uchylenie się byłoby zaprzeczeniem pochwały. Druga: czasownik μέλω (dbać) pada u Mateusza raz i tylko tutaj, w zwrocie οὐ μέλει σοι (nie dbasz) — człowiek, któremu na nikim nie zależy, nie będzie się liczył ze skutkami odpowiedzi.\n\nZwrot οὐ βλέπεις εἰς πρόσωπον ἀνθρώπων (nie patrzysz na oblicze ludzi) jest kalką semicką i w Pismach należy do opisu sędziego sprawiedliwego, który nie ma względu na osobę (Pwt 10,17; 2 Krn 19,7; Kpł 19,15). Pochwała sięga więc po język, w którym mówi się o Bogu jako sędzim — i tym bardziej jest zabiegiem.\n\nMateusz nazywa to wprost, i to przed odpowiedzią: γνοὺς δὲ ὁ Ἰησοῦς τὴν πονηρίαν αὐτῶν (poznawszy ich przewrotność, 22,18). Rzeczownik πονηρία pada u niego raz i oznacza nie pojedynczy czyn, lecz nastawienie. Marek ma w tym miejscu ὑπόκρισις (udawanie, Mk 12,15), Łukasz πανουργία (przebiegłość, Łk 20,23) — Mateusz wybiera wyraz najcięższy. Wyzwiska ὑποκριταί (obłudnicy) używa przy tym trzynaście razy i prawie zawsze wobec faryzeuszów; tutaj pada ono w odpowiedzi na pochwałę."
+  ],
+  [
+   "denar, obraz i napis",
+   "Odpowiedź w sprawie podatku nie jest rozstrzygnięciem prawnym, lecz czynnością: każe sobie pokazać monetę. Rzeczownik νόμισμα (moneta obiegowa) pada u Mateusza raz i w całym Nowym Testamencie jest jedyny; pochodzi od νόμος w jego pierwotnym znaczeniu „to, co ustanowione\", a zatem oznacza pieniądz prawnie wprowadzony — znak władzy, nie kruszec. Monetą przyniesioną jest denar, srebrna moneta rzymska, stanowiąca dzienną zapłatę robotnika (20,2).\n\nPytanie dotyczy dwóch rzeczy na monecie i oba wyrazy padają u Mateusza raz. εἰκών (obraz) — w Septuagincie wyraz ten stoi w zdaniu o stworzeniu człowieka na obraz Boży (Rdz 1,26–27) i w zakazach dotyczących podobizn (Pwt 4,16). ἐπιγραφή (napis) — legenda denara Tyberiusza była wyznaniem boskości jego poprzednika i zawierała tytuł najwyższego kapłana; brzmienie wymaga sprawdzenia przy zbiorach numizmatycznych.\n\nOba te szczegóły mają skutek, którego Mateusz nie nazywa. Noszenie monety z podobizną władcy było dla ścisłych stronnictw żydowskich rzeczą sporną, a pytający przynoszą denara natychmiast — czyli mają go przy sobie. Odpowiedź wskazuje zatem na rzecz, którą sami nosili, i to jest w tej scenie ostrze: nie rozstrzyga sporu o prawo, lecz pokazuje, że pytający sami już rozstrzygnęli go w praktyce.\n\nZdanie ἀπόδοτε οὖν τὰ Καίσαρος Καίσαρι καὶ τὰ τοῦ θεοῦ τῷ θεῷ (oddajcie więc to, co cezara, cezarowi, a to, co Boże, Bogu) używa czasownika ἀποδίδωμι, który znaczy nie „dać\", lecz „oddać, zwrócić należność\" — a pytający użyli w swoim pytaniu czasownika δοῦναι (dać). Przesunięcie jest dokładne: moneta nie zostaje dana, lecz zwrócona temu, kto ją wypuścił."
+  ],
+  [
+   "ἀπόδοτε τὰ Καίσαρος: granice jednego zdania",
+   "Zdanie o oddaniu cezarowi i Bogu jest jednym z najczęściej przywoływanych i najczęściej nadużywanych zdań Ewangelii, dlatego warto najpierw powiedzieć, czego ono nie mówi.\n\nNie mówi, co należy do cezara, a co do Boga — podaje zasadę, nie podział. Nie mówi, że istnieją dwa niezależne porządki, bo zdanie drugie, o tym, co Boże, nie jest ograniczone: człowiek, który nosi obraz Boży, jest w całości τὰ τοῦ θεοῦ. Nie rozstrzyga też, czy podatek jest godziwy — pytanie o godziwość zostaje odwrócone w pytanie o to, czyj jest znak na monecie.\n\nZdanie działa przez symetrię, która nie jest symetrią równości. Pierwszy członek dotyczy rzeczy oznaczonej obrazem cezara; drugi dotyczy człowieka oznaczonego obrazem Boga. Pierwszy jest ograniczony tym, co nosi znak; drugi nie jest ograniczony niczym. Wykładnia, która czyta to zdanie jako podział władzy na dwie równe części, dokłada do niego rzecz, której w nim nie ma.\n\nW dziejach zdanie to stało się podstawą nauki o dwóch porządkach — od Augustyna i jego dwóch państw, przez spór o dwa miecze, po nowożytne teorie rozdziału. Każda z tych budowli jest większa niż zdanie, na którym stoi, i trzeba to powiedzieć wprost. Rzecz warto zapisać także z drugiej strony: zdanie nie jest też nauką o obojętności wobec władzy, bo pierwszy jego członek jest nakazem, nie przyzwoleniem.\n\nReakcja jest w tej scenie dwuznaczna: ἐθαύμασαν, καὶ ἀφέντες αὐτὸν ἀπῆλθαν (zdumieli się i zostawiwszy go, odeszli, 22,22). Czasownik θαυμάζω pada u Mateusza w siedmiu wierszach i nigdy nie oznacza wiary; zdumienie jest u niego stanem przed rozstrzygnięciem. Tutaj prowadzi do odejścia."
+  ],
+  [
+   "saduceusze i dowód przez niedorzeczność",
+   "Pytanie saduceuszów jest zbudowane jako dowód przez doprowadzenie do niedorzeczności. Przesłanka pierwsza: Prawo nakazuje lewirat (Pwt 25,5–10). Przesłanka druga: jeśli jest zmartwychwstanie, to stosunki ustanowione w tym życiu trwają. Wniosek: siedmiu braci miałoby jedną żonę, co jest niedorzeczne — więc zmartwychwstania nie ma.\n\nRzecz jest w tym pytaniu ścisła i warto zapisać dwa jej szczegóły. Pierwszy: saduceusze odrzucali zmartwychwstanie, bo nie znajdowali go w Pięcioksięgu, a tradycję ustną odrzucali w zasadzie; Flawiusz i Dzieje Apostolskie zgodnie to poświadczają (Dz 23,8). Dlatego cały ich dowód opiera się na Pięcioksięgu i tylko na nim. Drugi: przytoczenie przepisu nie jest dosłowne — łączą brzmienie Powtórzonego Prawa ze zwrotem z Księgi Rodzaju (Rdz 38,8), a czasownik ἐπιγαμβρεύω, którym to robią, pada u Mateusza raz i w całym Nowym Testamencie jest jedyny.\n\nLiczba siedmiu braci jest przy tym nieprzypadkowa i należy do porządku szkolnego: w rozstrzygnięciach prawnych doprowadzano przypadek do skrajności, żeby sprawdzić zasadę. Wtóruje jej opowiadanie o siedmiu mężach Sary w Księdze Tobiasza, które mogło być dla saduceuszów materiałem do zaczepki (Tb 3,8; 7,11) — rzecz warta zapisania jako możliwość, bo księga ta nie należała do ich kanonu, a znana była.\n\nOdpowiedź Jezusa nie podważa Prawa i nie rozstrzyga przypadku. Mówi, że przesłanka druga jest fałszywa: przy zmartwychwstaniu nie ma małżeństwa. Prawo lewiratu zostaje więc nie zniesione, lecz ograniczone do tego porządku, w którym ma sens — do życia, w którym imię może zostać wymazane."
+  ],
+  [
+   "ὡς ἄγγελοι ἐν τῷ οὐρανῷ: co zdanie mówi, a czego nie",
+   "Odpowiedź o zmartwychwstaniu jest zbudowana z dwóch zdań i oba są zaprzeczeniami, po których następuje porównanie: οὔτε γαμοῦσιν οὔτε γαμίζονται, ἀλλʼ ὡς ἄγγελοι ἐν τῷ οὐρανῷ εἰσιν (ani się nie żenią, ani nie są wydawane za mąż, lecz są jak aniołowie w niebie, 22,30).\n\nPara czasowników obejmuje oba porządki: γαμέω stoi w stronie czynnej o mężczyźnie, który się żeni, γαμίζω w biernej o kobiecie wydawanej za mąż. Zdanie nie mówi zatem, że ustaje jeden z nich, lecz że ustają oba. Czasownik γαμίζω pada u Mateusza dwa razy, a drugie wystąpienie jest w mowie o rzeczach ostatnich, gdzie ludzie przed potopem żenili się i wydawali za mąż, nie wiedząc nic, aż przyszedł potop (24,38) — ten sam wyraz opisuje więc porządek, który ustaje, i beztroskę, która go nie przewidziała.\n\nPorównanie z aniołami wymaga ostrożności, bo bywało rozciągane. Zdanie nie mówi, że zmartwychwstali stają się aniołami, i nie mówi, że są bezcielesni; mówi tylko „jak aniołowie\" i mówi to w jednej określonej sprawie, która właśnie była przedmiotem pytania. Rzecz warto zapisać wprost: porównanie jest ograniczone przez kontekst do małżeństwa i do rodzenia, a wszelkie wnioski o naturze ciała zmartwychwstałego są z niego wyprowadzane, nie w nim zawarte. Paweł będzie o tym mówił osobno i innym językiem (1 Kor 15,35–50).\n\nZdanie wprowadzające zarzut jest nadto u Mateusza najmocniejszym, jakie w sporach pada: πλανᾶσθε μὴ εἰδότες τὰς γραφὰς μηδὲ τὴν δύναμιν τοῦ θεοῦ (błądzicie, nie znając Pism ani mocy Boga, 22,29). Dwa braki, nie jeden: nie znają Pism i nie znają mocy. Pierwszy zostanie wykazany przytoczeniem, drugi — stwierdzeniem, że porządek przyszły jest inny niż obecny. Rzeczownik δύναμις pada u Mateusza dwanaście razy i tutaj jest jedynym miejscem, w którym oznacza moc Bożą w jej odniesieniu do zmartwychwstania."
+  ],
+  [
+   "dowód z Pięcioksięgu: Bóg Abrahama",
+   "Dowód ze zmartwychwstania jest u wszystkich trzech synoptyków ten sam i jest zbudowany na jednym wierszu Pięcioksięgu: ἐγώ εἰμι ὁ θεὸς Ἀβραὰμ καὶ ὁ θεὸς Ἰσαὰκ καὶ ὁ θεὸς Ἰακώβ (Wj 3,6). Wybór miejsca jest celowy, bo saduceusze przyjmowali Pięcioksiąg, a zmartwychwstania szukano zwykle w Prorokach i w Danielu (Iz 26,19; Dn 12,2) — czyli w księgach, o które spierano się osobno.\n\nRozumowanie ma dwa ogniwa i tylko drugie jest wypowiedziane. Ogniwo pierwsze, założone: Bóg mówi do Mojżesza o Abrahamie, Izaaku i Jakubie w czasie teraźniejszym — „jestem Bogiem\" — a nie „byłem\". Ogniwo drugie, wypowiedziane: οὐκ ἔστιν ὁ θεὸς νεκρῶν ἀλλὰ ζώντων (nie jest Bogiem umarłych, lecz żyjących). Z tego wynika, że patriarchowie żyją.\n\nRzecz ta ma trzy miejsca warte zapisania. Pierwsze: dowód opiera się na czasie czasownika, a tekst hebrajski w tym miejscu czasownika nie ma — zdanie brzmi dosłownie „Ja Bóg twojego ojca, Bóg Abrahama\" i słowo „jestem\" jest w nim dopowiedziane, tak jak w zdaniach nominalnych hebrajskich zwykle bywa. Septuaginta dopowiada ἐγώ εἰμι i na tym brzmieniu dowód stoi. Nie znaczy to, że dowód jest słaby — znaczy, że działa w brzmieniu greckim, a w hebrajskim wymaga tego samego dopowiedzenia, które lektor robił zawsze.\n\nDrugie: dowód nie mówi o zmartwychwstaniu ciała wprost, lecz o tym, że patriarchowie żyją. Jest to argument z przymierza, nie z natury człowieka: Bóg, który związał się z kimś imieniem, nie jest Bogiem nieistniejących. Trzecie: forma argumentu jest szkolna i w rozstrzygnięciach rabinicznych dowody ze zmartwychwstania wyprowadzane z Pięcioksięgu są poświadczone; brzmienie i datowanie tych dowodów wymaga sprawdzenia."
+  ],
+  [
+   "największe przykazanie i Szema bez wiersza o jedności",
+   "Pytanie o przykazanie największe należało do rozstrzygnięć szkolnych. Dyskutowano o ciężkości przykazań i o tym, czy można je uszeregować; tradycja rabiniczna zna liczbę sześciuset trzynastu przykazań Prawa oraz próby wyprowadzenia całości z jednej zasady, a najbardziej znaną jest odpowiedź Hillela o tym, czego nie czyń bliźniemu. Loci i datowania wymagają sprawdzenia.\n\nOdpowiedź jest przytoczeniem Pwt 6,5, czyli drugiego wiersza Szema — wyznania odmawianego dwa razy dziennie i zapisywanego w filakteriach. Rzecz, którą trzeba zapisać, dotyczy tego, czego Mateusz nie przytacza: wiersza czwartego o jedności Boga. Marek zachowuje go i zaczyna odpowiedź od „słuchaj, Izraelu, Pan jest naszym Bogiem, Pan jeden\" (Mk 12,29); Mateusz zaczyna od przykazania. Różnica jest wyraźna i bywa objaśniana tym, że Mateusz pisze do czytelników, dla których jedność Boga nie jest sporna; pewności nie ma.\n\nDruga rzecz dotyczy trzeciego członka przytoczenia. Hebrajski ma trzy: serce, dusza, siła (meod). Septuaginta tłumaczy trzeci przez δύναμις albo ἰσχύς. Mateusz ma διάνοια (umysł), czego nie ma żadne znane brzmienie greckie tego wiersza; Marek ma cztery członki, w tym διάνοια i ἰσχύς (Mk 12,30), Łukasz również cztery (Łk 10,27). Część świadków Mateuszowych poprawia jego brzmienie ku Markowemu albo ku Septuagincie, co jest kierunkiem zmiany typowym.\n\nTrzecia rzecz jest Mateuszowa i najważniejsza. Drugie przykazanie zostaje nazwane ὁμοία αὐτῇ (podobne do niego) — a to znaczy, że jest tego samego rodzaju, nie że jest mniejsze. Zdanie kończące — ἐν ταύταις ταῖς δυσὶν ἐντολαῖς ὅλος ὁ νόμος κρέμαται καὶ οἱ προφῆται (na tych dwóch przykazaniach wisi całe Prawo i Prorocy, 22,40) — nie ma odpowiednika ani u Marka, ani u Łukasza. Para „Prawo i Prorocy\" pada u Mateusza trzy razy i zawsze w zdaniu o całości, choć w trzech różnych konstrukcjach: nie przyszedłem znieść Prawa ani Proroków (5,17), to jest Prawo i Prorocy (7,12) i całe Prawo wisi oraz Prorocy (22,40). Czasownik κρεμάννυμι pada dwa razy, przy czym drugim razem o kamieniu młyńskim zawieszonym na szyi (18,6)."
+  ],
+  [
+   "Syn Dawida i Pan Dawida",
+   "Czwarta wymiana odwraca kierunek: pyta Jezus. Czasownik ἐπερωτάω, którym Mateusz opisuje pytania przeciwników, pada w tej perykopie cztery razy, a w wierszu czterdziestym pierwszym podmiotem jest Jezus — jest to u niego jedyne takie miejsce.\n\nPytanie ma dwa stopnie. Pierwszy: czyim synem jest Mesjasz. Odpowiedź faryzeuszów — Dawida — jest poprawna i zgodna z Pismami (2 Sm 7,12–16; Iz 11,1; Jr 23,5) oraz z tą księgą, która otwiera się rodowodem Syna Dawida (1,1). Drugi: skąd zatem Dawid nazywa go swoim panem. Przytoczenie jest z Ps 110,1 i idzie za Septuagintą, z jednym odstępstwem: zamiast ὑποπόδιον τῶν ποδῶν σου (podnóżek twoich stóp) stoi ὑποκάτω τῶν ποδῶν σου (pod twoje stopy), zgodnie z Markiem (Mk 12,36).\n\nDowód opiera się na dwóch założeniach i oba trzeba nazwać. Pierwsze: że psalm jest Dawidowy — Mateusz mówi Δαυὶδ ἐν πνεύματι (Dawid w Duchu), czyli przypisuje mu autorstwo i natchnienie. Drugie: że „mój pan\" z tego wiersza odnosi się do Mesjasza, a nie do króla panującego. W tradycji żydowskiej mesjańskie odczytanie Psalmu 110 jest poświadczone, lecz nie było powszechne, a późniejsza polemika je odrzucała; Mateusz zakłada je jako rzecz przyjętą — i faryzeusze go nie podważają.\n\nWniosek nie zostaje wypowiedziany. Pytanie πῶς υἱὸς αὐτοῦ ἐστιν (jakże jest jego synem) zostaje bez odpowiedzi, a odpowiedź jest w całej tej księdze: jest synem Dawida wedle rodowodu i jest jego panem wedle tego, kim jest. Rzecz warto zapisać dokładnie — perykopa nie zaprzecza tytułowi Syna Dawida, który u Mateusza pada dziewięć razy: raz w nagłówku rodowodu (1,1), raz w zwrocie anioła do Józefa (1,20) i siedem razy w ustach proszących o uzdrowienie albo wołających przy wjeździe (9,27; 12,23; 15,22; 20,30.31; 21,9.15). Mówi tylko, że tytuł ten nie wyczerpuje rzeczy.\n\nPsalm 110 jest przy tym w Nowym Testamencie przytaczany częściej niż jakikolwiek inny wiersz Pisma, a zdanie o zasiadaniu po prawicy wróci u Mateusza w odpowiedzi przed arcykapłanem (26,64) — czyli w jedynym miejscu, w którym Jezus mówi o sobie wprost."
+  ],
+  [
+   "klamra całego szeregu: od słowa do słowa",
+   "Perykopa jest spięta jednym rzeczownikiem. W wierszu piętnastym faryzeusze naradzają się, jak go usidlić ἐν λόγῳ (w słowie); w wierszu czterdziestym szóstym nikt nie może mu odpowiedzieć λόγον (ani słowem). Klamra jest dokładna i Mateuszowa — Marek i Łukasz tej symetrii nie mają w takiej postaci.\n\nZdanie kończące mówi nadto dwie rzeczy osobno. Pierwsza: οὐδεὶς ἐδύνατο ἀποκριθῆναι (nikt nie mógł odpowiedzieć) — brak odpowiedzi. Druga: οὐδὲ ἐτόλμησέν τις … ἐπερωτῆσαι αὐτὸν οὐκέτι (ani nikt nie odważył się już go zapytać) — brak odwagi do dalszych pytań. Czasownik τολμάω pada u Mateusza raz i tylko tutaj; oznacza nie brak możliwości, lecz brak śmiałości. Zdanie kończące mówi zatem coś o pytających, nie o pytaniach.\n\nRzecz ta ma skutek dla układu księgi. Po tym wierszu nie ma już w Ewangelii Mateusza żadnego pytania postawionego Jezusowi przez przeciwników — następny rozdział jest jego mową przeciw uczonym i faryzeuszom, wypowiedzianą bez przerwania. Spory jerozolimskie kończą się więc nie zwycięstwem w rozmowie, lecz ustaniem rozmowy.\n\nZwrot ἀπʼ ἐκείνης τῆς ἡμέρας (od owego dnia) jest u Mateusza jedną z jego klamer czasowych; wiąże się z wcześniejszym Ἐν ἐκείνῃ τῇ ἡμέρᾳ (w owym dniu) z wiersza dwudziestego trzeciego. Cztery wymiany dzieją się zatem w jednym dniu, a dzień ten zostaje w zdaniu końcowym nazwany granicą."
+  ]
+ ],
+ "pericopes": [
+  {
+   "pericope": {
+    "cs": 22,
+    "vs": 15,
+    "ce": 22,
+    "ve": 46,
+    "title": "Census, resurrectio, mandatum maximum et Filius David (Podatek, zmartwychwstanie, przykazanie i Syn Dawida)",
+    "motto": "Reddite quae sunt Caesaris Caesari (Oddajcie to, co cezara, cezarowi)",
+    "status": "in_progress",
+    "position": 49
+   },
+   "intro": "Cztery wymiany jednego dnia, zbudowane w jedną całość. Po trzech przypowieściach sądu przeciwnicy przechodzą od słuchania do pytania, a Mateusz podaje wprost, czego szukają: συμβούλιον ἔλαβον ὅπως αὐτὸν παγιδεύσωσιν ἐν λόγῳ (naradzili się, jak go usidlić w słowie, 22,15). Czasownik παγιδεύω pochodzi od sidła i w całym Nowym Testamencie pada tylko tutaj.\n\nPerykopa jest spięta jednym rzeczownikiem: faryzeusze chcą usidlić Jezusa „w słowie\", a na końcu nikt nie może mu odpowiedzieć „ani słowem\" (22,46). Między tymi dwoma wierszami stoją cztery wymiany i w każdej pytający są inni: uczniowie faryzeuszów wraz z herodianami (22,16), saduceusze (22,23), jeden z faryzeuszów, znawca Prawa (22,35), i na końcu faryzeusze zebrani — przy czym w czwartej scenie pytającym jest już Jezus (22,41).\n\nTrzy pierwsze wymiany mają trzy różne narzędzia. Pierwsza jest potrzaskiem politycznym: pytanie o podatek postawione przed herodianami, czyli przed świadkami, dla których odpowiedź „nie wolno\" byłaby donosem. Druga jest potrzaskiem z Pisma: dowód przez doprowadzenie do niedorzeczności, oparty na przepisie o lewiracie i na Pięcioksięgu, bo saduceusze nie przyjmowali niczego więcej. Trzecia jest pytaniem o zasadę: które przykazanie w Prawie jest wielkie.\n\nOdpowiedzi nie są rozstrzygnięciami sporów. Pierwsza wskazuje na monetę, którą pytający mają przy sobie. Druga odrzuca nie Prawo, lecz przesłankę, że porządek przyszły jest przedłużeniem obecnego, i dowodzi zmartwychwstania z Pięcioksięgu, czyli z tej jednej części Pisma, którą saduceusze przyjmowali. Trzecia przytacza Szema i dokłada do niego Kpł 19,18, kończąc zdaniem, którego nie ma ani Marek, ani Łukasz: na tych dwóch przykazaniach wisi całe Prawo i Prorocy.\n\nCzwarta wymiana jest pytaniem Jezusa o Mesjasza i o Psalm 110 i zostaje bez odpowiedzi — a po niej, jak podaje wiersz czterdziesty szósty, nikt już nie odważył się zapytać. Po tym zdaniu nie ma w Ewangelii Mateusza żadnego pytania postawionego Jezusowi przez przeciwników.",
+   "structure": "Cztery bloki, po jednym na wymianę, i wszystkie w jednym dniu — zwrot Ἐν ἐκείνῃ τῇ ἡμέρᾳ (w owym dniu, 22,23) wiąże się ze zwrotem ἀπʼ ἐκείνης τῆς ἡμέρας (od owego dnia, 22,46).\n\nPierwszy blok (w. 15–22) jest sceną o podatku: narada, pochwała, pytanie, rozpoznanie zamiaru, moneta, pytanie o obraz i napis, odpowiedź i odejście. Drugi (w. 23–33) jest sporem o zmartwychwstanie: pytanie saduceuszów z przepisem o lewiracie i z siedmioma braćmi, odpowiedź o dwóch brakach, zdanie o aniołach, dowód z Wj 3,6 i zdumienie tłumów. Trzeci (w. 34–40) jest pytaniem o przykazanie największe: przytoczenie Pwt 6,5, nazwanie go pierwszym, dołożenie Kpł 19,18 jako podobnego i zdanie o całym Prawie zawieszonym na dwóch. Czwarty (w. 41–46) jest pytaniem Jezusa o Mesjasza, przytoczeniem Ps 110,1 i zdaniem zamykającym.\n\nSpoiwem pierwszego rzędu jest rzeczownik λόγος, stojący w pierwszym i w ostatnim wierszu. Spoiwem drugiego rzędu jest czasownik ἐπερωτάω (dopytywać), padający cztery razy (22,23.35.41.46), z czego raz o pytaniu Jezusa. Spoiwem trzeciego rzędu jest czasownik πειράζω (wystawiać na próbę), padający dwa razy — raz w ustach Jezusa o pytających (22,18) i raz w opisie pytającego znawcy Prawa (22,35).\n\nKażda z trzech pierwszych wymian kończy się stwierdzeniem o skutku i każde innym wyrazem: zdumieli się i odeszli (22,22), tłumy zdumiewały się nad jego nauką (22,33), zamknął usta saduceuszom (22,34). Czwarta kończy się stwierdzeniem o ustaniu pytań.",
+   "blocks": [
+    {
+     "cs": 22,
+     "vs": 15,
+     "ce": 22,
+     "ve": 22,
+     "label": "w. 15–22",
+     "greek": "Τότε πορευθέντες οἱ Φαρισαῖοι συμβούλιον ἔλαβον ὅπως αὐτὸν παγιδεύσωσιν ἐν λόγῳ. καὶ ἀποστέλλουσιν αὐτῷ τοὺς μαθητὰς αὐτῶν μετὰ τῶν Ἡρῳδιανῶν λέγοντες· διδάσκαλε, οἴδαμεν ὅτι ἀληθὴς εἶ καὶ τὴν ὁδὸν τοῦ θεοῦ ἐν ἀληθείᾳ διδάσκεις καὶ οὐ μέλει σοι περὶ οὐδενός· οὐ γὰρ βλέπεις εἰς πρόσωπον ἀνθρώπων, εἰπὲ οὖν ἡμῖν τί σοι δοκεῖ· ἔξεστιν δοῦναι κῆνσον Καίσαρι ἢ οὔ; γνοὺς δὲ ὁ Ἰησοῦς τὴν πονηρίαν αὐτῶν εἶπεν· τί με πειράζετε, ὑποκριταί; ἐπιδείξατέ μοι τὸ νόμισμα τοῦ κήνσου. οἱ δὲ προσήνεγκαν αὐτῷ δηνάριον. καὶ λέγει αὐτοῖς· τίνος ἡ εἰκὼν αὕτη καὶ ἡ ἐπιγραφή; λέγουσιν αὐτῷ· Καίσαρος. τότε λέγει αὐτοῖς· ἀπόδοτε οὖν τὰ Καίσαρος Καίσαρι καὶ τὰ τοῦ θεοῦ τῷ θεῷ. καὶ ἀκούσαντες ἐθαύμασαν, καὶ ἀφέντες αὐτὸν ἀπῆλθαν.",
+     "transl": "Wtedy faryzeusze odeszli i naradzili się, jak go usidlić w słowie. I posyłają do niego swoich uczniów wraz z herodianami, mówiąc: Nauczycielu, wiemy, że jesteś prawdziwy i drogi Bożej nauczasz w prawdzie, i nie dbasz o nikogo, bo nie patrzysz na oblicze ludzi. Powiedz nam więc, co ci się zdaje: wolno dać pogłówne cezarowi, czy nie? Jezus zaś, poznawszy ich przewrotność, powiedział: Dlaczego mnie wystawiacie na próbę, obłudnicy? Pokażcie mi monetę pogłównego. A oni przynieśli mu denara. I mówi im: Czyj jest ten obraz i napis? Mówią mu: Cezara. Wtedy mówi im: Oddajcie więc to, co cezara, cezarowi, a to, co Boże, Bogu. A usłyszawszy, zdumieli się i zostawiwszy go, odeszli.",
+     "units": [
+      [
+       "συμβούλιον ἔλαβον ὅπως αὐτὸν παγιδεύσωσιν ἐν λόγῳ",
+       "naradzili się, jak go usidlić w słowie",
+       "Czasownik παγιδεύω pada u Mateusza raz i w całym Nowym Testamencie jest jedyny. Pochodzi od παγίς (sidło, potrzask) i należy do słownictwa łowieckiego: sidło zastawia się na zwierzę, które samo w nie wchodzi. Zwrot ἐν λόγῳ (w słowie) wskazuje narzędzie potrzasku: nie szuka się nauki, lecz zdania, które da się użyć.\n\nZwrot συμβούλιον ἔλαβον (naradzili się, podjęli naradę) jest u Mateusza stały i pada pięć razy, zawsze o postanowieniu przeciw Jezusowi: faryzeusze po uzdrowieniu w szabat (12,14), tutaj, arcykapłani i starsi przed pojmaniem (27,1), ci sami z żołnierzami po zmartwychwstaniu (28,12), a nadto przy wydaniu Piłatowi (27,7). Jest to łacinizm w grece Mateusza — odpowiednik rzymskiego consilium capere — i jego obecność w tej księdze bywa zestawiana z innymi jej łacinizmami.\n\nRzeczownik λόγος pada w tej perykopie dwa razy i jest jej klamrą: tutaj przeciwnicy chcą usidlić Jezusa w słowie, a w wierszu czterdziestym szóstym nikt nie może mu odpowiedzieć ani słowem. Symetria jest Mateuszowa — Marek i Łukasz nie mają jej w takiej postaci.\n\nRzecz warto zapisać także co do porządku: narada odbywa się przed pytaniem, a Mateusz podaje ją czytelnikowi. Odpowiedź, która nastąpi, nie będzie zatem dla czytelnika odpowiedzią na pytanie — będzie odpowiedzią na zamiar."
+      ],
+      [
+       "ἀποστέλλουσιν αὐτῷ τοὺς μαθητὰς αὐτῶν μετὰ τῶν Ἡρῳδιανῶν",
+       "posyłają do niego swoich uczniów wraz z herodianami",
+       "Faryzeusze nie przychodzą sami i to jest w tej scenie obliczone. Posyłają τοὺς μαθητὰς αὐτῶν (swoich uczniów) — zwrot u Mateusza jednorazowy, bo rzeczownik μαθητής odnosi u niego zwykle do uczniów Jezusa albo Jana — oraz herodian.\n\nRzeczownik Ἡρῳδιανοί (herodianie) pada u Mateusza raz; poza nim w Nowym Testamencie dwa razy u Marka (Mk 3,6; 12,13). Nie oznacza stronnictwa religijnego, lecz ludzi związanych z dynastią Heroda i z nią współpracujących politycznie. Faryzeusze i herodianie nie mieli ze sobą nic wspólnego poza tą jedną sprawą: pierwsi byli stronnictwem Prawa, drudzy ludźmi władzy.\n\nObecność herodian jest potrzebna do potrzasku. Pytanie dotyczy podatku rzymskiego, a odpowiedź „nie wolno\" byłaby wobec takich świadków donosem gotowym do użycia; odpowiedź „wolno\" naraziłaby go na tłum, dla którego podatek był znakiem niewoli. Czasownik stoi przy tym w czasie teraźniejszym — ἀποστέλλουσιν (posyłają) — co u Mateusza w opowiadaniu jest rzadkie i nadaje scenie bezpośredniość.\n\nRzecz warto zapisać także jako pierwszy ślad sojuszu, który w tej księdze będzie się powtarzał: faryzeusze z herodianami tutaj, arcykapłani z faryzeuszami przy grobie (27,62), zwierzchnicy z Piłatem na procesie. Za każdym razem łączą się grupy, które poza sprawą Jezusa nie miały nic wspólnego."
+      ],
+      [
+       "ἀληθὴς εἶ … καὶ οὐ μέλει σοι περὶ οὐδενός· οὐ γὰρ βλέπεις εἰς πρόσωπον ἀνθρώπων",
+       "jesteś prawdziwy … i nie dbasz o nikogo, bo nie patrzysz na oblicze ludzi",
+       "Pochwała składa się z czterech zdań i wszystkie są prawdziwe. Jest to w Ewangeliach jedno z nielicznych miejsc, w których przeciwnicy mówią o Jezusie wyłącznie rzeczy słuszne — i mówią je, żeby go usidlić.\n\nPrzymiotnik ἀληθής (prawdziwy) pada u Mateusza raz i rzeczownik ἀλήθεια (prawda) również raz, oba w tym jednym wierszu; cała ta rodzina wyrazów jest u niego rzadka, inaczej niż u Jana, u którego należy do słownictwa podstawowego. Czasownik μέλω (dbać) pada u Mateusza raz i tylko tutaj, w zwrocie nieosobowym οὐ μέλει σοι (nie dbasz, nie zależy ci).\n\nTrzeci i czwarty członek pochwały są obliczone na skutek. Człowiek, któremu na nikim nie zależy, nie będzie się liczył ze skutkami odpowiedzi, a człowiek pochwalony za niezależność trudniej unika pytania, bo uchylenie się byłoby zaprzeczeniem pochwały.\n\nZwrot οὐ βλέπεις εἰς πρόσωπον ἀνθρώπων (nie patrzysz na oblicze ludzi) jest kalką semicką i w Pismach należy do opisu sędziego sprawiedliwego, który nie ma względu na osobę (Kpł 19,15; Pwt 10,17; 2 Krn 19,7). Pochwała sięga więc po język, w którym mówi się o Bogu jako sędzim. Zwrot ten przeszedł do Nowego Testamentu jako określenie bezstronności Bożej (Rz 2,11; Ga 2,6; Jk 2,1)."
+      ],
+      [
+       "ἔξεστιν δοῦναι κῆνσον Καίσαρι ἢ οὔ; … τί με πειράζετε, ὑποκριταί;",
+       "wolno dać pogłówne cezarowi, czy nie? … Dlaczego mnie wystawiacie na próbę, obłudnicy?",
+       "Rzeczownik κῆνσος jest łacinizmem — od census — i oznacza podatek pogłówny płacony prowincji przez ludność podległą. Pada u Mateusza trzy razy i tylko u niego: dwa razy tutaj i raz w scenie o didrachmie, gdzie Jezus pyta Piotra, od kogo królowie ziemscy biorą κῆνσον (17,25). Zestawienie tych dwóch miejsc jest u Mateusza celowe: tam pytanie dotyczyło podatku świątynnego i odpowiedź brzmiała, że synowie są wolni, lecz zapłacić należy; tutaj dotyczy podatku cesarskiego.\n\nPodatek pogłówny był w Judei znakiem podległości i przedmiotem buntów; spis Kwiryniusza w roku szóstym naszej ery wywołał wystąpienie Judy Galilejczyka, które Flawiusz uważa za początek stronnictwa odrzucającego wszelką władzę poza Bożą (Dz 5,37). Pytanie nie jest zatem teoretyczne: odpowiedź „nie wolno\" była w tym czasie hasłem politycznym.\n\nPytanie jest postawione jako rozstrzygnięcie dwuczłonowe — ἢ οὔ (czy nie) — i nie zostawia trzeciej możliwości. Czasownik ἔξεστιν (wolno) pada u Mateusza dziewięć razy i prawie zawsze w pytaniach o dopuszczalność w Prawie (12,2.4.10.12; 14,4; 19,3; 20,15; 27,6) — pytający przenoszą zatem sprawę podatku na grunt prawa religijnego.\n\nOdpowiedź zaczyna się od nazwania: γνοὺς δὲ ὁ Ἰησοῦς τὴν πονηρίαν αὐτῶν (poznawszy ich przewrotność). Rzeczownik πονηρία pada u Mateusza raz i oznacza nastawienie, nie pojedynczy czyn; Marek ma tu ὑπόκρισις (udawanie, Mk 12,15), Łukasz πανουργία (przebiegłość, Łk 20,23). Wyzwisko ὑποκριταί (obłudnicy) pada u Mateusza trzynaście razy i prawie zawsze wobec faryzeuszów; tutaj jest odpowiedzią na pochwałę."
+      ],
+      [
+       "τίνος ἡ εἰκὼν αὕτη καὶ ἡ ἐπιγραφή; … ἀπόδοτε οὖν τὰ Καίσαρος Καίσαρι καὶ τὰ τοῦ θεοῦ τῷ θεῷ",
+       "Czyj jest ten obraz i napis? … Oddajcie więc to, co cezara, cezarowi, a to, co Boże, Bogu",
+       "Odpowiedź nie jest rozstrzygnięciem prawnym, lecz czynnością: każe sobie pokazać monetę. Rzeczownik νόμισμα (moneta obiegowa) pada u Mateusza raz i w całym Nowym Testamencie jest jedyny; pochodzi od νόμος w znaczeniu „to, co ustanowione\", a zatem oznacza pieniądz prawnie wprowadzony — znak władzy, nie kruszec.\n\nOba wyrazy z pytania padają u Mateusza po razie. εἰκών (obraz) — w Septuagincie stoi w zdaniu o stworzeniu człowieka na obraz Boży (Rdz 1,26–27) i w zakazach dotyczących podobizn (Pwt 4,16). ἐπιγραφή (napis) — legenda denara Tyberiusza była wyznaniem boskości jego poprzednika i zawierała tytuł najwyższego kapłana; brzmienie wymaga sprawdzenia przy zbiorach numizmatycznych.\n\nPytający przynoszą denara natychmiast, czyli mają go przy sobie. Odpowiedź wskazuje zatem na rzecz, którą sami nosili, i w tym jest ostrze scenki: nie rozstrzyga sporu o prawo, lecz pokazuje, że pytający sami rozstrzygnęli go w praktyce.\n\nCzasownik w odpowiedzi jest zmieniony. Pytający użyli δοῦναι (dać); Jezus mówi ἀπόδοτε (oddajcie), czyli „zwróćcie należność\" — ten sam czasownik, który w przypowieści o rolnikach opisywał oddawanie owoców w porze (21,41). Moneta nie zostaje dana, lecz zwrócona temu, kto ją wypuścił.\n\nZdanie ma dwa członki i nie są one symetryczne. Pierwszy dotyczy rzeczy oznaczonej obrazem cezara i jest ograniczony tym, co ten znak nosi. Drugi dotyczy tego, co Boże, i nie jest ograniczony niczym — a człowiek, który nosi obraz Boży, w całości do niego należy. Wykładnia, która czyta to zdanie jako podział władzy na dwie równe części, dokłada do niego rzecz, której w nim nie ma. Reakcja jest przy tym dwuznaczna: ἐθαύμασαν, καὶ ἀφέντες αὐτὸν ἀπῆλθαν (zdumieli się i zostawiwszy go, odeszli) — zdumienie nie jest u Mateusza wiarą, lecz stanem przed rozstrzygnięciem, i tutaj prowadzi do odejścia."
+      ]
+     ]
+    },
+    {
+     "cs": 22,
+     "vs": 23,
+     "ce": 22,
+     "ve": 33,
+     "label": "w. 23–33",
+     "greek": "Ἐν ἐκείνῃ τῇ ἡμέρᾳ προσῆλθον αὐτῷ Σαδδουκαῖοι, λέγοντες μὴ εἶναι ἀνάστασιν, καὶ ἐπηρώτησαν αὐτὸν λέγοντες· διδάσκαλε, Μωϋσῆς εἶπεν· ἐάν τις ἀποθάνῃ μὴ ἔχων τέκνα, ἐπιγαμβρεύσει ὁ ἀδελφὸς αὐτοῦ τὴν γυναῖκα αὐτοῦ καὶ ἀναστήσει σπέρμα τῷ ἀδελφῷ αὐτοῦ. ἦσαν δὲ παρʼ ἡμῖν ἑπτὰ ἀδελφοί· καὶ ὁ πρῶτος γήμας ἐτελεύτησεν, καὶ μὴ ἔχων σπέρμα ἀφῆκεν τὴν γυναῖκα αὐτοῦ τῷ ἀδελφῷ αὐτοῦ· ὁμοίως καὶ ὁ δεύτερος καὶ ὁ τρίτος ἕως τῶν ἑπτά. ὕστερον δὲ πάντων ἀπέθανεν ἡ γυνή. ἐν τῇ ἀναστάσει οὖν τίνος τῶν ἑπτὰ ἔσται γυνή; πάντες γὰρ ἔσχον αὐτήν· ἀποκριθεὶς δὲ ὁ Ἰησοῦς εἶπεν αὐτοῖς· πλανᾶσθε μὴ εἰδότες τὰς γραφὰς μηδὲ τὴν δύναμιν τοῦ θεοῦ· ἐν γὰρ τῇ ἀναστάσει οὔτε γαμοῦσιν οὔτε γαμίζονται, ἀλλʼ ὡς ἄγγελοι ἐν τῷ οὐρανῷ εἰσιν. περὶ δὲ τῆς ἀναστάσεως τῶν νεκρῶν οὐκ ἀνέγνωτε τὸ ῥηθὲν ὑμῖν ὑπὸ τοῦ θεοῦ λέγοντος· ἐγώ εἰμι ὁ θεὸς Ἀβραὰμ καὶ ὁ θεὸς Ἰσαὰκ καὶ ὁ θεὸς Ἰακώβ; οὐκ ἔστιν ὁ θεὸς νεκρῶν ἀλλὰ ζώντων. καὶ ἀκούσαντες οἱ ὄχλοι ἐξεπλήσσοντο ἐπὶ τῇ διδαχῇ αὐτοῦ.",
+     "transl": "W owym dniu podeszli do niego saduceusze, którzy mówią, że nie ma zmartwychwstania, i zapytali go, mówiąc: Nauczycielu, Mojżesz powiedział: Jeśli ktoś umrze, nie mając dzieci, jego brat poślubi jego żonę z prawa powinowactwa i wzbudzi potomstwo swojemu bratu. Było zaś u nas siedmiu braci; i pierwszy, ożeniwszy się, umarł, a nie mając potomstwa, pozostawił swoją żonę swojemu bratu; podobnie i drugi, i trzeci, aż do siedmiu. Na końcu zaś po wszystkich umarła żona. Przy zmartwychwstaniu więc którego z tych siedmiu będzie żoną? Wszyscy bowiem ją mieli. Odpowiadając zaś, Jezus rzekł im: Błądzicie, nie znając Pism ani mocy Boga. Przy zmartwychwstaniu bowiem ani się nie żenią, ani nie są wydawane za mąż, lecz są jak aniołowie w niebie. A o zmartwychwstaniu umarłych czy nie czytaliście, co wam zostało powiedziane przez Boga, gdy mówił: Ja jestem Bóg Abrahama i Bóg Izaaka, i Bóg Jakuba? Nie jest Bogiem umarłych, lecz żyjących. A tłumy, usłyszawszy, zdumiewały się nad jego nauką.",
+     "units": [
+      [
+       "προσῆλθον αὐτῷ Σαδδουκαῖοι, λέγοντες μὴ εἶναι ἀνάστασιν",
+       "podeszli do niego saduceusze, którzy mówią, że nie ma zmartwychwstania",
+       "Mateusz podaje przy saduceuszach ich stanowisko, zamiast je założyć, i jest to u niego jedyne miejsce, w którym robi to wprost. Rzeczownik Σαδδουκαῖος pada u niego siedem razy: pięć razy w pierwszej połowie księgi, zawsze w parze z faryzeuszami (3,7; 16,1.6.11.12), i dwa razy w tej perykopie, gdzie stoją osobno.\n\nSaduceusze byli stronnictwem związanym z arystokracją kapłańską i z zarządem świątyni. Odrzucali zmartwychwstanie, nieśmiertelność duszy i aniołów, a tradycję ustną odrzucali w zasadzie, przyjmując za podstawę Pięcioksiąg; Flawiusz i Dzieje Apostolskie zgodnie to poświadczają (Dz 23,8). Stąd cały ich dowód opiera się na Pięcioksięgu i tylko na nim — a odpowiedź Jezusa odeśle ich do tej samej księgi.\n\nRzeczownik ἀνάστασις (zmartwychwstanie) pada u Mateusza cztery razy i wszystkie cztery wystąpienia są w tej perykopie (22,23.28.30.31). Rzecz jest zaskakująca: wyraz, który w piśmiennictwie nowotestamentowym należy do podstawowych, pada u niego wyłącznie w tym jednym sporze, a o zmartwychwstaniu samego Jezusa mówi on czasownikami ἐγείρω (podnieść) i ἀνίστημι (powstać).\n\nCzasownik ἐπερωτάω (dopytywać) pada w tej perykopie cztery razy (22,23.35.41.46) i jest jedną z jej klamer; u Mateusza opisuje on prawie zawsze pytanie próbne stawiane przez przeciwników."
+      ],
+      [
+       "Μωϋσῆς εἶπεν· ἐάν τις ἀποθάνῃ μὴ ἔχων τέκνα, ἐπιγαμβρεύσει ὁ ἀδελφὸς αὐτοῦ",
+       "Mojżesz powiedział: Jeśli ktoś umrze, nie mając dzieci, jego brat poślubi jego żonę",
+       "Przytoczenie nie jest dosłowne i to warto zapisać. Przepis o lewiracie stoi w Pwt 25,5–6, a czasownik ἐπιγαμβρεύω, którym saduceusze go podają, nie pada w greckim brzmieniu tego miejsca — pada natomiast w Rdz 38,8, w słowach Judy do Onana. Łączą zatem dwa miejsca Pięcioksięgu w jedno przytoczenie.\n\nCzasownik ten pada u Mateusza raz i w całym Nowym Testamencie jest jedyny. Jest złożeniem z γαμβρός (powinowaty, szwagier, zięć) i oznacza wejście w powinowactwo przez małżeństwo z wdową po bracie.\n\nLewirat był instytucją, której celem było zachowanie imienia zmarłego: pierworodny z takiego związku dziedziczył imię zmarłego, żeby nie zostało wymazane z Izraela (Pwt 25,6). Prawo przewidywało obrzęd odmowy — zdjęcie sandała i splunięcie — a odmawiającego nazywano „domem bez sandała\" (Pwt 25,7–10). W Pismach instytucja ta ma dwa opowiadania: dzieje Tamar i Judy, w których odmowa prowadzi do podstępu (Rdz 38), oraz Księgę Rut, gdzie Boaz wykupuje pole i wdowę (Rt 4,1–10). Oba należą przy tym do rodowodu, którym ta księga się otwiera (1,3.5).\n\nZwrot ἀναστήσει σπέρμα (wzbudzi potomstwo) używa czasownika ἀνίστημι — tego samego rdzenia, co rzeczownik ἀνάστασις (zmartwychwstanie), o którym cały spór. Zbieżność jest w greckim brzmieniu słyszalna i prawdopodobnie zamierzona przez saduceuszów: o „powstaniu\" mówi się w Prawie o potomstwie, nie o umarłych."
+      ],
+      [
+       "ἦσαν δὲ παρʼ ἡμῖν ἑπτὰ ἀδελφοί … ἐν τῇ ἀναστάσει οὖν τίνος τῶν ἑπτὰ ἔσται γυνή;",
+       "Było zaś u nas siedmiu braci … Przy zmartwychwstaniu więc którego z tych siedmiu będzie żoną?",
+       "Przypadek jest zbudowany jako dowód przez doprowadzenie do niedorzeczności. Przesłanka pierwsza: Prawo nakazuje lewirat. Przesłanka druga, niewypowiedziana: jeśli jest zmartwychwstanie, to stosunki ustanowione w tym życiu trwają. Wniosek: siedmiu braci miałoby jedną żonę, co jest niedorzeczne — więc zmartwychwstania nie ma.\n\nLiczba siedmiu nie jest przypadkowa i należy do porządku szkolnego: w rozstrzygnięciach prawnych doprowadzano przypadek do skrajności, żeby sprawdzić zasadę. Wtóruje jej opowiadanie o siedmiu mężach Sary z Księgi Tobiasza, którzy umarli, nie dotknąwszy jej (Tb 3,8; 7,11) — rzecz warta zapisania jako możliwość, bo księga ta nie należała do kanonu saduceuszów, lecz była znana.\n\nZwrot παρʼ ἡμῖν (u nas) jest w pytaniu ważny: przypadek jest przedstawiony jako zdarzony, nie jako wymyślony, co w dyskusji prawnej wzmacnia jego wagę. Czy był zdarzony, nie ma znaczenia dla dowodu i Mateusz tego nie komentuje.\n\nOpowiadanie jest przy tym skrócone wobec Markowego: Marek wylicza braci po kolei (Mk 12,20–22), Mateusz zbija środek w jedno zdanie — ὁμοίως καὶ ὁ δεύτερος καὶ ὁ τρίτος ἕως τῶν ἑπτά (podobnie i drugi, i trzeci, aż do siedmiu). Jest to jego stały zabieg skracania powtórzeń.\n\nPytanie kończące zawiera nadto zdanie uzasadniające: πάντες γὰρ ἔσχον αὐτήν (wszyscy bowiem ją mieli). Czasownik ἔχω stoi tu w aoryście i ma znaczenie prawne: wszyscy mieli do niej prawo małżeńskie — a zatem w porządku przyszłym musiałoby ono należeć do siedmiu naraz."
+      ],
+      [
+       "πλανᾶσθε μὴ εἰδότες τὰς γραφὰς μηδὲ τὴν δύναμιν τοῦ θεοῦ … ὡς ἄγγελοι ἐν τῷ οὐρανῷ εἰσιν",
+       "Błądzicie, nie znając Pism ani mocy Boga … są jak aniołowie w niebie",
+       "Zarzut jest u Mateusza najmocniejszym, jaki w sporach pada, i wylicza dwa braki, nie jeden: nie znają Pism i nie znają mocy Bożej. Pierwszy zostanie wykazany przytoczeniem w wierszu trzydziestym drugim, drugi — stwierdzeniem, że porządek przyszły jest inny niż obecny.\n\nCzasownik πλανάω (błądzić, być zwiedzionym) pada u Mateusza osiem razy w siedmiu wierszach: dwa razy o zbłąkanej owcy (18,12.13), raz tutaj i cztery razy w mowie o rzeczach ostatnich, o zwodzeniu (24,4.5.11.24). Tutaj stoi w stronie biernej i nie wskazuje zwodzącego. Rzeczownik δύναμις pada u niego dwanaście razy i tylko tutaj oznacza moc Bożą w odniesieniu do zmartwychwstania.\n\nOdpowiedź odrzuca nie Prawo, lecz przesłankę drugą. Para czasowników obejmuje oba porządki: γαμέω stoi w stronie czynnej o mężczyźnie, który się żeni, γαμίζω w biernej o kobiecie wydawanej za mąż. Zdanie nie mówi zatem, że ustaje jeden z nich, lecz że ustają oba. Czasownik γαμίζω pada u Mateusza dwa razy, a drugie wystąpienie jest w mowie o rzeczach ostatnich, gdzie ludzie przed potopem żenili się i wydawali za mąż, nie wiedząc nic (24,38).\n\nPorównanie z aniołami wymaga ostrożności, bo bywało rozciągane. Zdanie nie mówi, że zmartwychwstali stają się aniołami, i nie mówi, że są bezcielesni; mówi „jak aniołowie\" i mówi to w jednej określonej sprawie, która była przedmiotem pytania. Rzecz warto zapisać wprost: porównanie jest ograniczone kontekstem do małżeństwa i do rodzenia, a wszelkie wnioski o naturze ciała zmartwychwstałego są z niego wyprowadzane, nie w nim zawarte. Paweł będzie o tym mówił osobno i innym językiem (1 Kor 15,35–50).\n\nRzecz warto też zapisać wobec saduceuszów: oni aniołów nie przyjmowali. Porównanie jest zatem postawione przy tych, dla których jego drugi członek sam był sporny — co w scenie polemicznej jest zabiegiem celowym.\n\nPrawo lewiratu zostaje przez tę odpowiedź nie zniesione, lecz ograniczone do porządku, w którym ma sens: do życia, w którym imię może zostać wymazane."
+      ],
+      [
+       "ἐγώ εἰμι ὁ θεὸς Ἀβραὰμ … οὐκ ἔστιν ὁ θεὸς νεκρῶν ἀλλὰ ζώντων",
+       "Ja jestem Bóg Abrahama … Nie jest Bogiem umarłych, lecz żyjących",
+       "Dowód jest zbudowany na jednym wierszu Pięcioksięgu (Wj 3,6) i wybór miejsca jest celowy: saduceusze przyjmowali Pięcioksiąg, a zmartwychwstania szukano zwykle w Prorokach i w Danielu (Iz 26,19; Dn 12,2), czyli w księgach, o które spierano się osobno.\n\nFormuła wprowadzająca jest u Mateusza osobliwa: τὸ ῥηθὲν ὑμῖν ὑπὸ τοῦ θεοῦ (co wam zostało powiedziane przez Boga). Imiesłów ῥηθέν należy u niego do formuł wypełnienia, gdzie mówiącym jest zwykle prorok (1,22; 2,15.17.23 i dalej); tutaj mówiącym jest Bóg sam, a zaimek ὑμῖν (wam) czyni z Pisma mowę skierowaną do słuchaczy — nie do Mojżesza na pustyni, lecz do nich.\n\nRozumowanie ma dwa ogniwa i tylko drugie jest wypowiedziane. Założone: Bóg mówi o Abrahamie, Izaaku i Jakubie w czasie teraźniejszym — „jestem Bogiem\", nie „byłem\". Wypowiedziane: οὐκ ἔστιν ὁ θεὸς νεκρῶν ἀλλὰ ζώντων (nie jest Bogiem umarłych, lecz żyjących). Z tego wynika, że patriarchowie żyją.\n\nTrzy rzeczy wymagają zapisania. Pierwsza: dowód opiera się na czasie czasownika, a tekst hebrajski w tym miejscu czasownika nie ma — zdanie brzmi dosłownie „Ja Bóg twojego ojca, Bóg Abrahama\" i słowo „jestem\" jest dopowiedziane, jak w hebrajskich zdaniach nominalnych zwykle bywa. Septuaginta dopowiada ἐγώ εἰμι, i na tym brzmieniu dowód stoi. Nie znaczy to, że dowód jest słaby; znaczy, że działa w brzmieniu greckim, a w hebrajskim wymaga tego samego dopowiedzenia, które lektor robił zawsze.\n\nDruga: dowód nie mówi o zmartwychwstaniu ciała wprost, lecz o tym, że patriarchowie żyją. Jest to argument z przymierza, nie z natury człowieka — Bóg, który związał się z kimś imieniem, nie jest Bogiem nieistniejących.\n\nTrzecia: pytanie οὐκ ἀνέγνωτε (czy nie czytaliście) pada u Mateusza cztery razy w tej formie i zawsze w sporze (12,3.5; 19,4; 22,31), a w formie z „nigdy\" dwa razy w rozdziale dwudziestym pierwszym (21,16.42). Razem sześć miejsc i wszystkie w rozmowie z przeciwnikami.\n\nScena kończy się zdumieniem tłumów: ἐξεπλήσσοντο ἐπὶ τῇ διδαχῇ αὐτοῦ (zdumiewały się nad jego nauką). Czasownik ἐκπλήσσομαι pada u Mateusza cztery razy (7,28; 13,54; 19,25; 22,33), a rzeczownik διδαχή trzy razy (7,28; 16,12; 22,33) — i oba stoją razem w dwóch miejscach: na końcu Kazania na Górze i tutaj, czyli przy pierwszym i ostatnim wielkim nauczaniu przed mową o rzeczach ostatnich."
+      ]
+     ]
+    },
+    {
+     "cs": 22,
+     "vs": 34,
+     "ce": 22,
+     "ve": 40,
+     "label": "w. 34–40",
+     "greek": "Οἱ δὲ Φαρισαῖοι ἀκούσαντες ὅτι ἐφίμωσεν τοὺς Σαδδουκαίους συνήχθησαν ἐπὶ τὸ αὐτό, καὶ ἐπηρώτησεν εἷς ἐξ αὐτῶν νομικὸς πειράζων αὐτόν· διδάσκαλε, ποία ἐντολὴ μεγάλη ἐν τῷ νόμῳ; ὁ δὲ ἔφη αὐτῷ· ἀγαπήσεις κύριον τὸν θεόν σου ἐν ὅλῃ τῇ καρδίᾳ σου καὶ ἐν ὅλῃ τῇ ψυχῇ σου καὶ ἐν ὅλῃ τῇ διανοίᾳ σου· αὕτη ἐστὶν ἡ μεγάλη καὶ πρώτη ἐντολή. δευτέρα δὲ ὁμοία αὐτῇ· ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν. ἐν ταύταις ταῖς δυσὶν ἐντολαῖς ὅλος ὁ νόμος κρέμαται καὶ οἱ προφῆται.",
+     "transl": "Faryzeusze zaś, usłyszawszy, że zamknął usta saduceuszom, zebrali się razem, i jeden z nich, znawca Prawa, zapytał go, wystawiając go na próbę: Nauczycielu, które przykazanie jest wielkie w Prawie? On zaś rzekł mu: Będziesz miłował Pana, twojego Boga, całym swoim sercem, całą swoją duszą i całym swoim umysłem. To jest wielkie i pierwsze przykazanie. Drugie zaś, podobne do niego: Będziesz miłował swojego bliźniego jak siebie samego. Na tych dwóch przykazaniach wisi całe Prawo i Prorocy.",
+     "units": [
+      [
+       "ἀκούσαντες ὅτι ἐφίμωσεν τοὺς Σαδδουκαίους συνήχθησαν ἐπὶ τὸ αὐτό",
+       "usłyszawszy, że zamknął usta saduceuszom, zebrali się razem",
+       "Zdanie jest u Mateusza własne — ani Marek, ani Łukasz nie mówią, że faryzeusze zebrali się z powodu porażki saduceuszów — i spełnia dwie funkcje. Pierwsza: wiąże trzecią wymianę z drugą, czyniąc z czterech scen jeden ciąg. Druga: pokazuje, że przeciwnicy są między sobą podzieleni — faryzeusze i saduceusze byli w sprawie zmartwychwstania po przeciwnych stronach, więc wiadomość o zamknięciu ust saduceuszom była dla faryzeuszów dobrą nowiną, a mimo to przychodzą z próbą.\n\nCzasownik φιμόω (nałożyć kaganiec, zamknąć usta) pada u Mateusza dwa razy i oba w tym rozdziale: tutaj o saduceuszach i dwadzieścia dwa wiersze wcześniej o człowieku bez stroju weselnego, który ἐφιμώθη (zamilkł, 22,12). Zestawienie jest raczej zamierzone niż przypadkowe: ten sam czasownik opisuje człowieka, który nie ma odpowiedzi na pytanie o siebie, i stronnictwo, które nie ma odpowiedzi na pytanie o Pismo.\n\nZwrot συνήχθησαν ἐπὶ τὸ αὐτό (zebrali się razem, dosłownie: na to samo) jest w Septuagincie zwrotem z Psalmu drugiego, gdzie zbierają się przeciw Panu i jego Pomazańcowi królowie ziemi i książęta (Ps 2,2). Mateusz nie podaje tu formuły przytoczenia i rzecz zostaje jako możliwa aluzja, nie jako przytoczenie; wiersz ten zostanie natomiast przytoczony wprost w Dziejach Apostolskich, i to dokładnie w tym zwrocie (Dz 4,26).\n\nImiesłów συνηγμένων (gdy byli zebrani) powtórzy się w wierszu czterdziestym pierwszym, otwierając czwartą wymianę — i wtedy zebranie, które sami zwołali, posłuży Jezusowi do postawienia własnego pytania."
+      ],
+      [
+       "ἐπηρώτησεν εἷς ἐξ αὐτῶν νομικὸς πειράζων αὐτόν· διδάσκαλε, ποία ἐντολὴ μεγάλη ἐν τῷ νόμῳ;",
+       "jeden z nich, znawca Prawa, zapytał go, wystawiając go na próbę: Nauczycielu, które przykazanie jest wielkie w Prawie?",
+       "Rzeczownik νομικός (znawca Prawa) stoi w wydaniach krytycznych w nawiasie kwadratowym, bo część świadków go nie ma, a jego obecność u Mateusza jest osobliwa: jest to wyraz Łukaszowy, padający u Łukasza sześć razy, podczas gdy Mateusz ma na tę samą grupę γραμματεύς (uczony w Piśmie), padający dwadzieścia dwa razy. Rzecz omówiono w notach tekstualnych.\n\nImiesłów πειράζων (wystawiając na próbę) pada w tej perykopie drugi raz — pierwszy był w ustach Jezusa o pytających w sprawie podatku (22,18) — i jest u Mateusza wyrazem obciążonym: tym samym czasownikiem nazwane jest kuszenie na pustyni (4,1.3) i żądanie znaku (16,1). U Marka pytanie znawcy Prawa nie jest próbą i kończy się pochwałą pytającego (Mk 12,32–34); u Mateusza próbą jest i pochwały nie ma. Jest to w tym bloku zmiana najważniejsza.\n\nPytanie o przykazanie największe należało do rozstrzygnięć szkolnych. Dyskutowano o ciężkości przykazań, o tym, czy można je uszeregować, i o tym, czy istnieje zasada, z której całość da się wyprowadzić; tradycja rabiniczna zna liczbę sześciuset trzynastu przykazań Prawa, a najbardziej znaną próbą sprowadzenia całości do jednej zasady jest odpowiedź Hillela o tym, czego nie czyń bliźniemu. Loci i datowania wymagają sprawdzenia.\n\nPrzymiotnik μεγάλη (wielkie) jest w pytaniu dwuznaczny: może znaczyć „największe\" albo „ciężkie, ważne\". Mateusz zachowa oba znaczenia w odpowiedzi, dokładając do „wielkie\" drugie określenie — πρώτη (pierwsze). Rzeczownik ἐντολή pada u niego sześć razy, a trzy z tych wystąpień są w tym bloku (22,36.38.40)."
+      ],
+      [
+       "ἀγαπήσεις κύριον τὸν θεόν σου … ἐν ὅλῃ τῇ διανοίᾳ σου",
+       "Będziesz miłował Pana, twojego Boga … całym swoim umysłem",
+       "Odpowiedź jest przytoczeniem Pwt 6,5, czyli drugiego wiersza Szema — wyznania odmawianego dwa razy dziennie i zapisywanego na zwojach wkładanych do filakterii oraz do futerału przy odrzwiach.\n\nRzecz pierwsza dotyczy tego, czego Mateusz nie przytacza: wiersza czwartego o jedności Boga. Marek zachowuje go i zaczyna odpowiedź od „słuchaj, Izraelu, Pan jest naszym Bogiem, Pan jeden\" (Mk 12,29); Mateusz zaczyna od przykazania. Różnica jest wyraźna i bywa objaśniana tym, że Mateusz pisze do czytelników, dla których jedność Boga nie jest sporna; pewności nie ma.\n\nRzecz druga dotyczy trzeciego członka. Hebrajski ma trzy: serce, dusza, siła (meod). Septuaginta tłumaczy trzeci przez δύναμις (moc) albo ἰσχύς (siła). Mateusz ma διάνοια (umysł), czego nie ma żadne znane brzmienie greckie tego wiersza; Marek ma cztery członki, w tym διάνοια i ἰσχύς (Mk 12,30), Łukasz również cztery (Łk 10,27). Rzeczownik διάνοια pada u Mateusza raz i tylko tutaj. Część świadków poprawia jego brzmienie ku Markowemu albo ku Septuagincie, co jest kierunkiem zmiany typowym i zostało omówione w notach tekstualnych.\n\nRzecz trzecia dotyczy przyimka. Hebrajski ma be (w, przez), Septuaginta ma ἐξ ὅλης (z całego), a Mateusz ma ἐν ὅλῃ (w całym) — trzy razy powtórzone. Przyimek ἐν wskazuje nie na źródło, lecz na zakres: miłość ma się mieścić w całym sercu, nie wychodzić z niego. Różnica jest subtelna i w przekładach zwykle zanika.\n\nDwa określenia odpowiedzi — ἡ μεγάλη καὶ πρώτη ἐντολή (wielkie i pierwsze przykazanie) — rozstrzygają dwuznaczność pytania: przykazanie jest największe co do ciężaru i pierwsze co do porządku."
+      ],
+      [
+       "δευτέρα δὲ ὁμοία αὐτῇ … ἐν ταύταις ταῖς δυσὶν ἐντολαῖς ὅλος ὁ νόμος κρέμαται καὶ οἱ προφῆται",
+       "Drugie zaś, podobne do niego … Na tych dwóch przykazaniach wisi całe Prawo i Prorocy",
+       "Dołożenie drugiego przykazania jest u wszystkich trzech synoptyków, lecz jego określenie jest Mateuszowe: ὁμοία αὐτῇ (podobne do niego). Przymiotnik ὅμοιος oznacza u niego „tego samego rodzaju\" i pada w formułach przypowieściowych o królestwie (13,31.33.44.45.47). Drugie przykazanie nie jest zatem mniejsze — jest tego samego rodzaju; Marek mówi tylko „drugie to\" (Mk 12,31).\n\nPrzytoczenie jest z Kpł 19,18 i jest u Mateusza trzecim z trzech. Rzeczownik πλησίον (bliźni) pada u niego trzy razy i wszystkie trzy wystąpienia są przytoczeniami tego jednego wiersza: raz w antytezie, gdzie zostaje rozszerzony na wrogów (5,43–44), raz w wyliczeniu przykazań dla bogatego młodzieńca, gdzie zostaje dołożony do Dekalogu (19,19), i raz tutaj, gdzie staje się drugim przykazaniem. Mateusz jest jedynym ewangelistą, który ten wiersz przytacza trzykrotnie.\n\nZdanie kończące nie ma odpowiednika ani u Marka, ani u Łukasza i jest w tym bloku rzeczą najważniejszą: ἐν ταύταις ταῖς δυσὶν ἐντολαῖς ὅλος ὁ νόμος κρέμαται καὶ οἱ προφῆται (na tych dwóch przykazaniach wisi całe Prawo i Prorocy). Czasownik κρεμάννυμι (wisieć) pada u Mateusza dwa razy, a drugie wystąpienie jest o kamieniu młyńskim zawieszonym na szyi tego, kto gorszy jednego z małych (18,6). Obraz jest zatem obciążający: całe Prawo zwisa z dwóch zdań i trzyma się ich.\n\nPara „Prawo i Prorocy\" pada u Mateusza trzy razy i zawsze w zdaniu o całości, choć w trzech różnych konstrukcjach: nie przyszedłem znieść Prawa ani Proroków (5,17), to jest Prawo i Prorocy (7,12) i to zdanie. Zestawienie z 7,12 jest szczególnie bliskie, bo tam zasada jest podana w postaci złotej reguły — wszystko, co chcielibyście, żeby wam czynili ludzie, i wy im czyńcie — i również zamknięta zdaniem o Prawie i Prorokach. Mateusz podaje więc tę samą rzecz dwa razy: raz jako regułę postępowania w Kazaniu na Górze, raz jako dwa przykazania w sporze z faryzeuszami.\n\nW tej księdze przykazanie miłości nie jest przy tym nowością wprowadzoną wbrew Prawu, lecz jego zasadą wewnętrzną — i to jest zgodne z jej programowym zdaniem, że nie przyszedł znieść, lecz wypełnić (5,17)."
+      ]
+     ]
+    },
+    {
+     "cs": 22,
+     "vs": 41,
+     "ce": 22,
+     "ve": 46,
+     "label": "w. 41–46",
+     "greek": "Συνηγμένων δὲ τῶν Φαρισαίων ἐπηρώτησεν αὐτοὺς ὁ Ἰησοῦς λέγων· τί ὑμῖν δοκεῖ περὶ τοῦ χριστοῦ; τίνος υἱός ἐστιν; λέγουσιν αὐτῷ· τοῦ Δαυίδ. λέγει αὐτοῖς· πῶς οὖν Δαυὶδ ἐν πνεύματι καλεῖ αὐτὸν κύριον λέγων· εἶπεν κύριος τῷ κυρίῳ μου· κάθου ἐκ δεξιῶν μου, ἕως ἂν θῶ τοὺς ἐχθρούς σου ὑποκάτω τῶν ποδῶν σου; εἰ οὖν Δαυὶδ καλεῖ αὐτὸν κύριον, πῶς υἱὸς αὐτοῦ ἐστιν; καὶ οὐδεὶς ἐδύνατο ἀποκριθῆναι αὐτῷ λόγον οὐδὲ ἐτόλμησέν τις ἀπʼ ἐκείνης τῆς ἡμέρας ἐπερωτῆσαι αὐτὸν οὐκέτι.",
+     "transl": "A gdy faryzeusze byli zebrani, zapytał ich Jezus, mówiąc: Co się wam zdaje o Mesjaszu? Czyim jest synem? Mówią mu: Dawida. Mówi im: Jak więc Dawid w Duchu nazywa go Panem, gdy mówi: Rzekł Pan mojemu Panu: Siądź po mojej prawicy, aż położę twoich wrogów pod twoje stopy? Jeśli więc Dawid nazywa go Panem, jakże jest jego synem? I nikt nie mógł mu odpowiedzieć ani słowem, ani nikt od owego dnia nie odważył się już go zapytać.",
+     "units": [
+      [
+       "Συνηγμένων δὲ τῶν Φαρισαίων ἐπηρώτησεν αὐτοὺς ὁ Ἰησοῦς … τίνος υἱός ἐστιν;",
+       "A gdy faryzeusze byli zebrani, zapytał ich Jezus … Czyim jest synem?",
+       "Czwarta wymiana odwraca kierunek i Mateusz zaznacza to składnią: czasownik ἐπερωτάω, którym opisuje pytania przeciwników, pada w tej perykopie cztery razy, a tutaj podmiotem jest Jezus — jest to u niego jedyne takie miejsce. Imiesłów συνηγμένων (gdy byli zebrani) podejmuje przy tym zebranie z wiersza trzydziestego czwartego: zgromadzenie, które sami zwołali, posłuży teraz jemu.\n\nFormuła τί ὑμῖν δοκεῖ (co się wam zdaje) pada u Mateusza cztery razy i jest u niego narzędziem sporu (18,12; 21,28; 22,42; 26,66). Trzy z tych wystąpień są w ustach Jezusa i wszystkie trzy prowadzą do tego, że słuchacz sam wydaje sąd.\n\nPytanie dotyczy τοῦ χριστοῦ (Mesjasza) z przedimkiem, czyli tytułu, nie imienia. Rzeczownik χριστός pada u Mateusza szesnaście razy, a jego rozkład jest dwudzielny: pięć razy w rozdziałach otwierających, w rodowodzie i przy magach (1,1.16.17.18; 2,4), a dalej w pytaniach i wyznaniach (11,2; 16,16.20; 22,42; 23,10; 24,5.23; 26,63.68; 27,17.22).\n\nOdpowiedź faryzeuszów — τοῦ Δαυίδ (Dawida) — jest poprawna i zgodna z Pismami (2 Sm 7,12–16; Iz 11,1; Jr 23,5) oraz z tą księgą, która otwiera się nagłówkiem o Jezusie Chrystusie, synu Dawida (1,1). Nie jest to zatem pułapka na błąd: pytanie przyjmuje ich odpowiedź i dopiero potem pokazuje, że jest niewystarczająca."
+      ],
+      [
+       "πῶς οὖν Δαυὶδ ἐν πνεύματι καλεῖ αὐτὸν κύριον … εἶπεν κύριος τῷ κυρίῳ μου",
+       "Jak więc Dawid w Duchu nazywa go Panem … Rzekł Pan mojemu Panu",
+       "Przytoczenie jest z Ps 110,1 i idzie za Septuagintą z jednym odstępstwem: zamiast ὑποπόδιον τῶν ποδῶν σου (podnóżek twoich stóp) stoi ὑποκάτω τῶν ποδῶν σου (pod twoje stopy), zgodnie z Markiem (Mk 12,36). Przysłówek ὑποκάτω pada u Mateusza raz i tylko tutaj; część świadków poprawia go na brzmienie Septuaginty, co jest kierunkiem zmiany typowym.\n\nZwrot ἐν πνεύματι (w Duchu) jest u Mateusza jednorazowy w tym znaczeniu i przypisuje psalmowi natchnienie: Dawid mówi nie od siebie. Rzeczownik πνεῦμα pada u niego w dziewiętnastu wierszach, a to jest jedyne miejsce, w którym odnosi się do natchnienia Pisma.\n\nDowód opiera się na dwóch założeniach i oba trzeba nazwać. Pierwsze: że psalm jest Dawidowy, co nagłówek psalmu podaje, a co Mateusz wzmacnia zwrotem o Duchu. Drugie: że „mój pan\" z tego wiersza odnosi się do Mesjasza, a nie do króla panującego. Mesjańskie odczytanie Psalmu 110 jest w tradycji żydowskiej poświadczone, lecz nie było powszechne, a późniejsza polemika je odrzucała; Mateusz zakłada je jako rzecz przyjętą — i faryzeusze go nie podważają, co jest w tej scenie milczącym potwierdzeniem.\n\nW tekście hebrajskim stoją w tym miejscu dwa różne wyrazy: niewymawiane imię Boże i rzeczownik adon (pan) z zaimkiem dzierżawczym — wyrocznia JHWH do mojego pana. Przekład grecki oddaje oba jednym κύριος, bo imię Boże czytano jako Adonaj, i stąd Mateuszowe εἶπεν κύριος τῷ κυρίῳ μου. Dowód działa zatem w brzmieniu greckim i działa też w hebrajskim, lecz w hebrajskim wymaga, by „mój pan\" odnosiło się do Mesjasza.\n\nPsalm 110 jest w Nowym Testamencie przytaczany częściej niż jakikolwiek inny wiersz Pisma, a zdanie o zasiadaniu po prawicy wróci u Mateusza w odpowiedzi przed arcykapłanem, czyli w jedynym miejscu, w którym Jezus mówi o sobie wprost (26,64)."
+      ],
+      [
+       "εἰ οὖν Δαυὶδ καλεῖ αὐτὸν κύριον, πῶς υἱὸς αὐτοῦ ἐστιν;",
+       "Jeśli więc Dawid nazywa go Panem, jakże jest jego synem?",
+       "Pytanie zostaje bez odpowiedzi i Mateusz jej nie podaje. Trudność jest rzeczowa: w porządku rodzinnym ojciec nie zwraca się do syna „panie mój\", bo szacunek idzie w górę, nie w dół. Jeśli zatem Dawid nazywa Mesjasza swoim panem, Mesjasz jest wobec niego kimś więcej niż potomkiem.\n\nRzecz warto zapisać dokładnie, bo pytanie bywa czytane jako zaprzeczenie dawidowego pochodzenia Mesjasza. Nie jest nim. Tytuł Syna Dawida pada u Mateusza dziewięć razy: raz w nagłówku rodowodu (1,1), raz w zwrocie anioła do Józefa (1,20) i siedem razy w ustach proszących o uzdrowienie albo wołających przy wjeździe (9,27; 12,23; 15,22; 20,30.31; 21,9.15). Cała ta księga otwiera się dowodem na to pochodzenie. Pytanie mówi więc nie „nie jest synem Dawida\", lecz „tytuł ten nie wyczerpuje rzeczy\".\n\nOdpowiedź jest w tej księdze podana w innym miejscu i w innej formie: jest synem Dawida wedle rodowodu, a jest jego panem wedle tego, kim jest. Dwa pierwsze rozdziały mówią pierwsze, ostatnie zdanie księgi mówi drugie — dana mi jest wszelka władza w niebie i na ziemi (28,18). Sama perykopa pozostaje przy pytaniu.\n\nCzasownik καλέω pada w tym bloku dwa razy i w znaczeniu „nazywać\", nie „zapraszać\" — czyli w tym znaczeniu, które u Mateusza dominuje w rozdziałach otwierających, przy nadawaniu imion (1,21.23.25). W tej perykopie i w poprzedniej czasownik ten pada zatem w obu swoich znaczeniach, co jest zbieżnością, nie zabiegiem."
+      ],
+      [
+       "οὐδεὶς ἐδύνατο ἀποκριθῆναι αὐτῷ λόγον οὐδὲ ἐτόλμησέν τις … ἐπερωτῆσαι αὐτὸν οὐκέτι",
+       "nikt nie mógł mu odpowiedzieć ani słowem, ani nikt … nie odważył się już go zapytać",
+       "Zdanie zamyka perykopę i cały szereg sporów jerozolimskich, a mówi dwie rzeczy osobno. Pierwsza: οὐδεὶς ἐδύνατο ἀποκριθῆναι (nikt nie mógł odpowiedzieć) — brak odpowiedzi. Druga: οὐδὲ ἐτόλμησέν τις … ἐπερωτῆσαι αὐτὸν οὐκέτι (ani nikt nie odważył się już go zapytać) — brak odwagi do dalszych pytań.\n\nCzasownik τολμάω pada u Mateusza raz i tylko tutaj; oznacza nie brak możliwości, lecz brak śmiałości. Zdanie kończące mówi zatem coś o pytających, nie o pytaniach: nie zabrakło im argumentów, zabrakło odwagi.\n\nRzeczownik λόγος zamyka klamrę perykopy: w wierszu piętnastym faryzeusze naradzali się, jak usidlić Jezusa ἐν λόγῳ (w słowie), tutaj nikt nie może mu odpowiedzieć λόγον (ani słowem). Symetria jest Mateuszowa — Marek i Łukasz nie mają jej w takiej postaci, choć obaj kończą ten szereg podobnym stwierdzeniem (Mk 12,34; Łk 20,40).\n\nZwrot ἀπʼ ἐκείνης τῆς ἡμέρας (od owego dnia) wiąże się z wcześniejszym Ἐν ἐκείνῃ τῇ ἡμέρᾳ (w owym dniu, 22,23): cztery wymiany dzieją się w jednym dniu, a dzień ten zostaje w zdaniu końcowym nazwany granicą. Kodeks D, Washingtonianus i pierwsza rodzina mają w tym miejscu ὥρας (godziny) zamiast ἡμέρας (dnia), co granicę zacieśnia.\n\nRzecz ta ma skutek dla układu księgi. Po tym wierszu nie ma w Ewangelii Mateusza żadnego pytania postawionego Jezusowi przez przeciwników: następny rozdział jest jego mową przeciw uczonym w Piśmie i faryzeuszom, wypowiedzianą bez przerwania, a potem idzie mowa o rzeczach ostatnich. Spory jerozolimskie kończą się więc nie zwycięstwem w rozmowie, lecz ustaniem rozmowy."
+      ]
+     ]
+    }
+   ],
+   "refs": [
+    [
+     [
+      "section",
+      "Mk 12,13–17 → w. 15–22"
+     ],
+     "Mk",
+     12,
+     13,
+     12,
+     17,
+     "Mk 12,13–17",
+     "parallel",
+     "Markowa scena o podatku: pytającymi są „niektórzy z faryzeuszów i herodian\", a Mateusz mówi o uczniach faryzeuszów wraz z herodianami; zamiast πονηρία (przewrotność) Marek ma ὑπόκρισις (udawanie), a zamiast „obłudnicy\" nie ma wyzwiska wcale."
+    ],
+    [
+     [
+      "section",
+      "Łk 20,20–26 → w. 15–22"
+     ],
+     "Łk",
+     20,
+     20,
+     20,
+     26,
+     "Łk 20,20–26",
+     "parallel",
+     "Łukasz podaje cel wprost: posłali podstawionych ludzi, żeby go wydać władzy prokuratora; zamiast przewrotności ma πανουργία (przebiegłość). Jest to najwyraźniejsze z trzech brzmień co do politycznego zamiaru pytania."
+    ],
+    [
+     [
+      "section",
+      "Mt 17,24–27 → w. 15–22"
+     ],
+     "Mt",
+     17,
+     24,
+     17,
+     27,
+     "Mt 17,24–27",
+     "parallel",
+     "Scena o didrachmie: ta sama rodzina pytań o podatek i jedyne poza tą perykopą wystąpienie rzeczownika κῆνσος u Mateusza (17,25). Tam pytanie dotyczy podatku świątynnego, a odpowiedź brzmi, że synowie są wolni, lecz zapłacić należy."
+    ],
+    [
+     [
+      "section",
+      "Kpł 19,15 → w. 15–22"
+     ],
+     "Kpł",
+     19,
+     15,
+     19,
+     15,
+     "Kpł 19,15",
+     "background",
+     "Nie będziesz miał względu na osobę w sądzie — przepis, z którego pochodzi zwrot „nie patrzysz na oblicze ludzi\" użyty w pochwale; wraz z Pwt 10,17 i 2 Krn 19,7 należy do opisu sędziego sprawiedliwego."
+    ],
+    [
+     [
+      "section",
+      "Pwt 10,17 → w. 15–22"
+     ],
+     "Pwt",
+     10,
+     17,
+     10,
+     17,
+     "Pwt 10,17",
+     "background",
+     "Bóg wielki, który nie ma względu na osobę i nie przyjmuje daru — miejsce, w którym ten sam zwrot odnosi się do Boga; pochwała sięga więc po język, w którym mówi się o Bogu jako sędzim."
+    ],
+    [
+     [
+      "section",
+      "Rz 2,11 → w. 15–22"
+     ],
+     "Rz",
+     2,
+     11,
+     2,
+     11,
+     "Rz 2,11",
+     "elaboration",
+     "U Boga nie ma względu na osobę — zwrot ten przeszedł do Nowego Testamentu jako określenie bezstronności Bożej; wraca u Pawła i u Jakuba (Ga 2,6; Jk 2,1)."
+    ],
+    [
+     [
+      "section",
+      "Rdz 1,26–27 → w. 15–22"
+     ],
+     "Rdz",
+     1,
+     26,
+     1,
+     27,
+     "Rdz 1,26–27",
+     "allusion",
+     "Uczyńmy człowieka na nasz obraz — miejsce, w którym rzeczownik εἰκών (obraz) ma w Septuagincie swoje najważniejsze użycie. Pytanie „czyj to obraz\" dotyczy wyrazu obciążonego, choć Mateusz tego nie nazywa."
+    ],
+    [
+     [
+      "section",
+      "Pwt 4,15–18 → w. 15–22"
+     ],
+     "Pwt",
+     4,
+     15,
+     4,
+     18,
+     "Pwt 4,15–18",
+     "background",
+     "Zakaz czynienia podobizn — drugie starotestamentowe pole dla rzeczownika εἰκών; wraz z zakazem Dekalogu objaśnia, dlaczego moneta z podobizną władcy była dla ścisłych stronnictw żydowskich rzeczą sporną."
+    ],
+    [
+     [
+      "section",
+      "Mt 20,2 → w. 15–22"
+     ],
+     "Mt",
+     20,
+     1,
+     20,
+     2,
+     "Mt 20,2",
+     "background",
+     "Denar jako dzienna zapłata robotnika w winnicy — miara, która objaśnia, czym była moneta przyniesiona w tej scenie; rzeczownik δηνάριον pada u Mateusza sześć razy."
+    ],
+    [
+     [
+      "section",
+      "Dz 5,37 → w. 15–22"
+     ],
+     "Dz",
+     5,
+     37,
+     5,
+     37,
+     "Dz 5,37",
+     "background",
+     "Juda Galilejczyk, który powstał w dniach spisu i pociągnął lud za sobą — wystąpienie wywołane podatkiem pogłównym, poświadczające, że odpowiedź „nie wolno\" była w tym czasie hasłem politycznym."
+    ],
+    [
+     [
+      "section",
+      "Mt 12,14 → w. 15–22"
+     ],
+     "Mt",
+     12,
+     14,
+     12,
+     14,
+     "Mt 12,14",
+     "parallel",
+     "Pierwsze z pięciu wystąpień zwrotu συμβούλιον ἔλαβον (naradzili się) u Mateusza, zawsze o postanowieniu przeciw Jezusowi; pozostałe w 22,15; 27,1.7; 28,12."
+    ],
+    [
+     [
+      "section",
+      "Mk 12,18–27 → w. 23–33"
+     ],
+     "Mk",
+     12,
+     18,
+     12,
+     27,
+     "Mk 12,18–27",
+     "parallel",
+     "Markowa scena o zmartwychwstaniu: braci wylicza po kolei, a Mateusz skraca środek w jedno zdanie; zdanie wprowadzające zarzut jest u obu niemal identyczne, lecz Marek powtarza je na końcu („bardzo błądzicie\", Mk 12,27)."
+    ],
+    [
+     [
+      "section",
+      "Łk 20,27–40 → w. 23–33"
+     ],
+     "Łk",
+     20,
+     27,
+     20,
+     40,
+     "Łk 20,27–40",
+     "parallel",
+     "Łukasz rozbudowuje odpowiedź o zdanie, że zmartwychwstali są synami Bożymi i nie mogą już umrzeć (Łk 20,35–36), i dodaje pochwałę ze strony uczonych w Piśmie. Jego zakończenie jest zarazem odpowiednikiem Mt 22,46."
+    ],
+    [
+     [
+      "section",
+      "Pwt 25,5–10 → w. 23–33"
+     ],
+     "Pwt",
+     25,
+     5,
+     25,
+     10,
+     "Pwt 25,5–10",
+     "quotation",
+     "Przepis o lewiracie wraz z obrzędem odmowy: brat zmarłego bezdzietnie poślubia wdowę, a pierworodny dziedziczy imię zmarłego, żeby nie zostało wymazane z Izraela. Saduceusze przytaczają go, lecz nie dosłownie."
+    ],
+    [
+     [
+      "section",
+      "Rdz 38,8 → w. 23–33"
+     ],
+     "Rdz",
+     38,
+     8,
+     38,
+     8,
+     "Rdz 38,8",
+     "quotation",
+     "Juda do Onana: wejdź do żony twojego brata i wzbudź potomstwo bratu — miejsce, z którego pochodzi czasownik ἐπιγαμβρεύω użyty w przytoczeniu saduceuszów; łączą zatem dwa miejsca Pięcioksięgu w jedno."
+    ],
+    [
+     [
+      "section",
+      "Rt 4,1–10 → w. 23–33"
+     ],
+     "Rt",
+     4,
+     1,
+     4,
+     10,
+     "Rt 4,1–10",
+     "background",
+     "Boaz wykupuje pole i wdowę jako wykupujący powinowaty — drugie biblijne opowiadanie o lewiracie; obie te historie należą do rodowodu, którym ta księga się otwiera (1,3.5)."
+    ],
+    [
+     [
+      "section",
+      "Tb 3,8; 7,11 → w. 23–33"
+     ],
+     "Tb",
+     3,
+     8,
+     7,
+     11,
+     "Tb 3,8; 7,11",
+     "background",
+     "Siedmiu mężów Sary, którzy umarli, nie dotknąwszy jej — możliwe tło liczby siedmiu w przypadku saduceuszów. Księga ta nie należała do ich kanonu, lecz była znana; rzecz zapisana jako możliwość."
+    ],
+    [
+     [
+      "section",
+      "Dz 23,8 → w. 23–33"
+     ],
+     "Dz",
+     23,
+     8,
+     23,
+     8,
+     "Dz 23,8",
+     "background",
+     "Saduceusze mówią, że nie ma zmartwychwstania ani anioła, ani ducha — świadectwo niezależne, potwierdzające to, co Mateusz podaje w wierszu dwudziestym trzecim, i objaśniające, dlaczego porównanie z aniołami było przy nich zabiegiem."
+    ],
+    [
+     [
+      "section",
+      "Wj 3,6 → w. 23–33"
+     ],
+     "Wj",
+     3,
+     6,
+     3,
+     6,
+     "Wj 3,6",
+     "quotation",
+     "Ja jestem Bóg twojego ojca, Bóg Abrahama, Bóg Izaaka i Bóg Jakuba — wiersz, na którym stoi cały dowód. Tekst hebrajski nie ma w nim czasownika; Septuaginta dopowiada ἐγώ εἰμι, a dowód opiera się na czasie teraźniejszym."
+    ],
+    [
+     [
+      "section",
+      "Iz 26,19 → w. 23–33"
+     ],
+     "Iz",
+     26,
+     19,
+     26,
+     19,
+     "Iz 26,19",
+     "background",
+     "Ożyją twoi umarli, powstaną ciała — jedno z miejsc prorockich, w których zmartwychwstania szukano zwykle; saduceusze nie przyjmowali ich jako dowodu, i dlatego Jezus odsyła do Pięcioksięgu."
+    ],
+    [
+     [
+      "section",
+      "Dn 12,2 → w. 23–33"
+     ],
+     "Dn",
+     12,
+     2,
+     12,
+     2,
+     "Dn 12,2",
+     "background",
+     "Wielu, którzy śpią w prochu ziemi, obudzi się: jedni do życia wiecznego, drudzy ku hańbie — najwyraźniejsze miejsce starotestamentowe o zmartwychwstaniu i również nieprzyjmowane przez saduceuszów."
+    ],
+    [
+     [
+      "section",
+      "1 Kor 15,35–50 → w. 23–33"
+     ],
+     "1 Kor",
+     15,
+     35,
+     15,
+     50,
+     "1 Kor 15,35–50",
+     "elaboration",
+     "Pawłowy wykład o ciele zmartwychwstałym, postawiony jako odpowiedź na pytanie „w jakim ciele przychodzą\". Jest to w Nowym Testamencie najpełniejsze rozwinięcie tego, co u Mateusza mieści się w jednym zdaniu o aniołach, i zarazem miara ostrożności, z jaką tego zdania należy używać."
+    ],
+    [
+     [
+      "section",
+      "Mt 24,38 → w. 23–33"
+     ],
+     "Mt",
+     24,
+     38,
+     24,
+     38,
+     "Mt 24,38",
+     "parallel",
+     "Ludzie przed potopem żenili się i wydawali za mąż, nie wiedząc nic — drugie z dwóch wystąpień czasownika γαμίζω u Mateusza; ten sam wyraz opisuje porządek, który ustaje, i beztroskę, która go nie przewidziała."
+    ],
+    [
+     [
+      "section",
+      "Mk 12,28–34 → w. 34–40"
+     ],
+     "Mk",
+     12,
+     28,
+     12,
+     34,
+     "Mk 12,28–34",
+     "parallel",
+     "U Marka pytanie nie jest próbą, odpowiedź zaczyna się od wiersza o jedności Boga (Pwt 6,4), ma cztery członki i kończy się pochwałą pytającego: niedaleko jesteś od królestwa Bożego. Mateusz nie ma ani wiersza o jedności, ani pochwały, a pytanie nazywa próbą."
+    ],
+    [
+     [
+      "section",
+      "Łk 10,25–28 → w. 34–40"
+     ],
+     "Łk",
+     10,
+     25,
+     10,
+     28,
+     "Łk 10,25–28",
+     "parallel",
+     "U Łukasza pytanie stawia νομικός (znawca Prawa) i dotyczy życia wiecznego, a przykazania przytacza sam pytający; po odpowiedzi następuje przypowieść o miłosiernym Samarytaninie, której Mateusz nie ma."
+    ],
+    [
+     [
+      "section",
+      "Pwt 6,4–5 → w. 34–40"
+     ],
+     "Pwt",
+     6,
+     4,
+     6,
+     5,
+     "Pwt 6,4–5",
+     "quotation",
+     "Szema: słuchaj, Izraelu, Pan jest naszym Bogiem, Pan jeden; i będziesz miłował Pana, twojego Boga, całym swoim sercem, całą swoją duszą i całą swoją siłą. Mateusz przytacza tylko wiersz piąty, a trzeci jego członek oddaje przez διάνοια (umysł), czego nie ma żadne znane brzmienie greckie."
+    ],
+    [
+     [
+      "section",
+      "Kpł 19,18 → w. 34–40"
+     ],
+     "Kpł",
+     19,
+     18,
+     19,
+     18,
+     "Kpł 19,18",
+     "quotation",
+     "Będziesz miłował swojego bliźniego jak siebie samego — wiersz, który Mateusz przytacza trzy razy i za każdym razem w innym układzie (5,43; 19,19; 22,39); jest jedynym ewangelistą, który robi to trzykrotnie."
+    ],
+    [
+     [
+      "section",
+      "Mt 5,43–44 → w. 34–40"
+     ],
+     "Mt",
+     5,
+     43,
+     5,
+     44,
+     "Mt 5,43–44",
+     "parallel",
+     "Pierwsze z trzech Mateuszowych przytoczeń Kpł 19,18, w antytezie, gdzie przykazanie zostaje rozszerzone na wrogów. Jest to w tej księdze najdalsze rozwinięcie przykazania drugiego."
+    ],
+    [
+     [
+      "section",
+      "Mt 19,19 → w. 34–40"
+     ],
+     "Mt",
+     19,
+     19,
+     19,
+     19,
+     "Mt 19,19",
+     "parallel",
+     "Drugie przytoczenie Kpł 19,18, dołożone do wyliczenia przykazań dla bogatego młodzieńca — czego nie mają ani Marek, ani Łukasz."
+    ],
+    [
+     [
+      "section",
+      "Mt 7,12 → w. 34–40"
+     ],
+     "Mt",
+     7,
+     12,
+     7,
+     12,
+     "Mt 7,12",
+     "parallel",
+     "Złota reguła zamknięta zdaniem „to jest Prawo i Prorocy\". Mateusz podaje zatem tę samą rzecz dwa razy: raz jako regułę postępowania w Kazaniu na Górze, raz jako dwa przykazania w sporze z faryzeuszami."
+    ],
+    [
+     [
+      "section",
+      "Mt 5,17 → w. 34–40"
+     ],
+     "Mt",
+     5,
+     17,
+     5,
+     17,
+     "Mt 5,17",
+     "parallel",
+     "Nie przyszedłem znieść Prawa ani Proroków, lecz wypełnić — programowe zdanie tej księgi, z którym zdanie o Prawie zawieszonym na dwóch przykazaniach jest w pełnej zgodzie."
+    ],
+    [
+     [
+      "section",
+      "Mt 18,6 → w. 34–40"
+     ],
+     "Mt",
+     18,
+     6,
+     18,
+     6,
+     "Mt 18,6",
+     "contrast",
+     "Kamień młyński zawieszony na szyi — jedyne poza 22,40 wystąpienie czasownika κρεμάννυμι u Mateusza. Ten sam wyraz opisuje ciężar, który pociąga w dół, i Prawo zawieszone na dwóch zdaniach."
+    ],
+    [
+     [
+      "section",
+      "Ps 2,1–2 → w. 34–40"
+     ],
+     "Ps",
+     2,
+     1,
+     2,
+     2,
+     "Ps 2,1–2",
+     "allusion",
+     "Zbierają się razem przeciw Panu i jego Pomazańcowi królowie ziemi i książęta — zwrot συνήχθησαν ἐπὶ τὸ αὐτό z Mt 22,34 brzmi jak ten wiersz w Septuagincie. Mateusz nie podaje formuły przytoczenia; wiersz ten zostanie przytoczony wprost w Dziejach (Dz 4,26)."
+    ],
+    [
+     [
+      "section",
+      "Rz 13,8–10 → w. 34–40"
+     ],
+     "Rz",
+     13,
+     8,
+     13,
+     10,
+     "Rz 13,8–10",
+     "elaboration",
+     "Kto miłuje bliźniego, wypełnił Prawo; miłość jest wypełnieniem Prawa. Paweł podaje tę samą zasadę, lecz sprowadza całość do przykazania drugiego, nie do dwóch."
+    ],
+    [
+     [
+      "section",
+      "Ga 5,14 → w. 34–40"
+     ],
+     "Ga",
+     5,
+     14,
+     5,
+     14,
+     "Ga 5,14",
+     "elaboration",
+     "Całe Prawo wypełnia się w jednym słowie: będziesz miłował bliźniego swego jak siebie samego — najkrótsze nowotestamentowe sformułowanie tej samej rzeczy."
+    ],
+    [
+     [
+      "section",
+      "Jk 2,8 → w. 34–40"
+     ],
+     "Jk",
+     2,
+     8,
+     2,
+     8,
+     "Jk 2,8",
+     "elaboration",
+     "Jeśli wypełniacie prawo królewskie wedle Pisma: będziesz miłował bliźniego swego — jedyne miejsce, w którym Kpł 19,18 zostaje nazwane „prawem królewskim\"."
+    ],
+    [
+     [
+      "section",
+      "Mk 12,35–37 → w. 41–46"
+     ],
+     "Mk",
+     12,
+     35,
+     12,
+     37,
+     "Mk 12,35–37",
+     "parallel",
+     "U Marka Jezus pyta sam, nie wywołany, i mówi „jak uczeni w Piśmie mówią, że Mesjasz jest synem Dawida\"; u Mateusza pyta zebranych faryzeuszów i to oni odpowiadają. Brzmienie przytoczenia z Ps 110,1 jest u obu to samo, z ὑποκάτω."
+    ],
+    [
+     [
+      "section",
+      "Łk 20,41–44 → w. 41–46"
+     ],
+     "Łk",
+     20,
+     41,
+     20,
+     44,
+     "Łk 20,41–44",
+     "parallel",
+     "Łukasz ma tę samą wymianę bez pytania do słuchaczy i z brzmieniem Septuaginty w przytoczeniu (ὑποπόδιον); jego zakończenie szeregu jest wcześniej (Łk 20,40)."
+    ],
+    [
+     [
+      "section",
+      "Ps 110,1 → w. 41–46"
+     ],
+     "Ps",
+     110,
+     1,
+     110,
+     1,
+     "Ps 110,1",
+     "quotation",
+     "Wyrocznia Pana do mojego pana: siądź po mojej prawicy, aż położę twoich wrogów jako podnóżek twoich stóp. Wiersz ten jest w Nowym Testamencie przytaczany częściej niż jakikolwiek inny; w tekście hebrajskim stoją w nim dwa różne wyrazy, oddane greckim κύριος."
+    ],
+    [
+     [
+      "section",
+      "2 Sm 7,12–16 → w. 41–46"
+     ],
+     "2 Sm",
+     7,
+     12,
+     7,
+     16,
+     "2 Sm 7,12–16",
+     "background",
+     "Obietnica dla Dawida: wzbudzę po tobie potomka i utwierdzę tron jego królestwa na wieki. Jest to podstawa odpowiedzi faryzeuszów i podstawa rodowodu, którym ta księga się otwiera."
+    ],
+    [
+     [
+      "section",
+      "Iz 11,1 → w. 41–46"
+     ],
+     "Iz",
+     11,
+     1,
+     11,
+     1,
+     "Iz 11,1",
+     "background",
+     "Wyrośnie różdżka z pnia Jessego — drugie miejsce prorockie o dawidowym pochodzeniu Mesjasza; wraz z Jr 23,5 czyni odpowiedź faryzeuszów oczywistą."
+    ],
+    [
+     [
+      "section",
+      "Mt 1,1 → w. 41–46"
+     ],
+     "Mt",
+     1,
+     1,
+     1,
+     1,
+     "Mt 1,1",
+     "parallel",
+     "Księga rodu Jezusa Chrystusa, syna Dawida, syna Abrahama — nagłówek tej Ewangelii. Perykopa nie zaprzecza temu tytułowi; mówi, że go nie wyczerpuje."
+    ],
+    [
+     [
+      "section",
+      "Mt 26,63–64 → w. 41–46"
+     ],
+     "Mt",
+     26,
+     63,
+     26,
+     64,
+     "Mt 26,63–64",
+     "elaboration",
+     "Odpowiedź przed arcykapłanem, w której zdanie o zasiadaniu po prawicy pada z Ps 110,1 wraz z Dn 7,13. Jest to jedyne miejsce w tej księdze, w którym Jezus mówi o sobie wprost — i wraca w nim to samo przytoczenie."
+    ],
+    [
+     [
+      "section",
+      "Hbr 1,13 → w. 41–46"
+     ],
+     "Hbr",
+     1,
+     13,
+     1,
+     13,
+     "Hbr 1,13",
+     "elaboration",
+     "List do Hebrajczyków przytacza Ps 110,1 w dowodzie o wyższości Syna nad aniołami i wraca do niego kilkakrotnie (Hbr 1,3; 8,1; 10,12–13); jest to najszersze nowotestamentowe wykorzystanie tego wiersza."
+    ],
+    [
+     [
+      "section",
+      "Mt 23,1–3 → w. 41–46"
+     ],
+     "Mt",
+     23,
+     1,
+     23,
+     3,
+     "Mt 23,1–3",
+     "elaboration",
+     "Po zdaniu o ustaniu pytań następuje mowa przeciw uczonym w Piśmie i faryzeuszom, wypowiedziana bez przerwania. Spory jerozolimskie kończą się więc nie zwycięstwem w rozmowie, lecz ustaniem rozmowy."
+    ]
+   ],
+   "patristic": [
+    [
+     "w. 15–22",
+     "św. Jan Chryzostom",
+     "Homiliae in Matthaeum",
+     "Hom. in Mt. 70",
+     "Chryzostom kładzie nacisk na to, że pochwała jest częścią potrzasku, i czyta ją jako najjawniejszy przykład tego, co nazywa pochlebstwem morderczym: wszystko, co powiedzieli, jest prawdą, a powiedzieli to, żeby zabić. Przy odpowiedzi zauważa rzecz rzeczową: Jezus nie rozstrzyga sporu o prawo, lecz każe sobie pokazać monetę i przez to pokazuje, że pytający sami już rozstrzygnęli sprawę w praktyce — noszą denara. Przy zdaniu o cezarze i Bogu zastrzega, że dwa członki nie są równe: pierwszy dotyczy rzeczy, drugi człowieka, a kto oddaje Bogu to, co Boże, nie zubaża cezara."
+    ],
+    [
+     "w. 15–22",
+     "św. Hieronim",
+     "Commentariorum in Matthaeum libri IV",
+     "ks. III (ad Mt 22,15–22)",
+     "Hieronim objaśnia obecność herodian jako zabieg prawny: są świadkami, przed którymi odpowiedź „nie wolno\" dałaby się użyć w oskarżeniu. Przy obrazie na monecie zestawia dwa obrazy — cezara na denarze i Boga w człowieku — i wyprowadza z tego zdanie, które przeszło do tradycji: oddajemy cezarowi monetę, a Bogu siebie. Zwraca także uwagę na to, że pytający przynoszą denara natychmiast."
+    ],
+    [
+     "w. 23–33",
+     "św. Jan Chryzostom",
+     "Homiliae in Matthaeum",
+     "Hom. in Mt. 70",
+     "Przy sporze z saduceuszami Chryzostom rozkłada zarzut na dwie części, tak jak go podaje tekst: nie znają Pism i nie znają mocy. Pierwszy brak wykazuje przytoczenie, drugi — to, że sądzili porządek przyszły wedle obecnego. Przy zdaniu o aniołach ostrzega przed rozciąganiem porównania: powiedziano „jak aniołowie\", a nie „aniołami\", i powiedziano to w jednej sprawie. Przy dowodzie z Wyjścia zauważa, że Jezus wybrał księgę, którą sami przyjmowali, i że był to wybór celowy."
+    ],
+    [
+     "w. 23–33",
+     "Orygenes",
+     "Commentarium in Matthaeum",
+     "t. XVII (ad Mt 22,23–33)",
+     "Orygenes zatrzymuje się nad czasem czasownika w przytoczeniu i buduje na nim cały wykład: Bóg nie mówi „byłem Bogiem\", lecz „jestem\", a Bogiem nieistniejących nikt nie jest. Przy pytaniu saduceuszów zauważa, że ich dowód opiera się na założeniu, którego nie wypowiedzieli — że życie po zmartwychwstaniu jest przedłużeniem obecnego — i że właśnie to założenie zostaje odrzucone, a nie Prawo. Przy zdaniu o aniołach rozróżnia to, co w człowieku ustaje, i to, co trwa."
+    ],
+    [
+     "w. 23–33",
+     "św. Hilary z Poitiers",
+     "Commentarius in Matthaeum",
+     "rozdz. 22",
+     "Hilary czyta siedmiu braci jako obraz całości Prawa i wyprowadza z tego wykładnię alegoryczną, w której jedna żona oznacza synagogę. Wykładnia ta nie wynika z tekstu i warto to zapisać. Trafniejsza jest jego uwaga przy odpowiedzi: że Prawo lewiratu nie zostaje zniesione, lecz ograniczone do porządku, w którym imię może zostać wymazane — a tam, gdzie nikt nie umiera, imienia nie trzeba podtrzymywać potomstwem."
+    ],
+    [
+     "w. 34–40",
+     "św. Jan Chryzostom",
+     "Homiliae in Matthaeum",
+     "Hom. in Mt. 71",
+     "Przy pytaniu o przykazanie największe Chryzostom zauważa, że pytający chciał wywołać odpowiedź, która zlekceważyłaby część Prawa, i że właśnie dlatego odpowiedź nie odrzuca niczego, lecz podaje zasadę. Przy drugim przykazaniu kładzie nacisk na określenie „podobne\": nie mniejsze, lecz tego samego rodzaju — i wyprowadza z tego, że miłości Boga nie da się mieć bez miłości bliźniego. Przy zdaniu o Prawie zawieszonym podkreśla, że czasownik mówi o zawieszeniu, czyli że całość trzyma się tych dwóch zdań i bez nich opada."
+    ],
+    [
+     "w. 34–40",
+     "św. Augustyn",
+     "De doctrina christiana",
+     "ks. I (de dilectione)",
+     "Augustyn czyni z tych dwóch przykazań zasadę całej wykładni Pisma: wszystko, co w Pismach nie prowadzi do miłości Boga i bliźniego, jest zrozumiane źle, a kto zrozumiał Pismo tak, że buduje miłość, nie pobłądził, choćby się mylił w szczegółach. Jest to w dziejach najszersze zastosowanie zdania z wiersza czterdziestego i zasada, na której oparła się cała zachodnia nauka o czytaniu Pisma. Locus wymaga sprawdzenia."
+    ],
+    [
+     "w. 41–46",
+     "św. Hieronim",
+     "Commentariorum in Matthaeum libri IV",
+     "ks. III (ad Mt 22,41–46)",
+     "Hieronim czyta pytanie o Syna Dawida jako pytanie o dwie natury: Mesjasz jest synem Dawida wedle ciała i jego panem wedle Bóstwa, a faryzeusze znali pierwsze i nie znali drugiego. Zauważa przy tym, że nie zaprzeczyli przesłance o Dawidowym autorstwie psalmu ani mesjańskiemu odczytaniu wiersza — i że właśnie dlatego nie mieli odpowiedzi. Przy zdaniu kończącym mówi, że milczenie nie było przyznaniem, bo zaraz potem szukali, jak go zabić."
+    ],
+    [
+     "w. 41–46",
+     "św. Tomasz z Akwinu",
+     "Super Evangelium S. Matthaei lectura",
+     "cap. XXII lect. 4",
+     "Tomasz rozkłada dowód z Psalmu na przesłanki i zauważa, że działa on tylko przy dwóch założeniach: Dawidowym autorstwie i mesjańskim odniesieniu wiersza. Oba przyjmuje jako przyjęte przez słuchaczy i wyprowadza stąd, że dowód jest skierowany do ludzi, którzy je podzielają — a zatem nie jest dowodem powszechnym, lecz argumentem wobec określonych przeciwników. Rozróżnienie to jest w jego logice ważne i warto je zapisać, bo ustawia całą scenę jako rozmowę, nie jako wykład."
+    ]
+   ],
+   "textual": [
+    [
+     17,
+     "εἰπὲ οὖν ἡμῖν τί σοι δοκεῖ",
+     "opuszczenie wezwania w jednej wersji",
+     "Wersja syryjska synajska opuszcza zwrot εἰπὲ οὖν ἡμῖν (powiedz nam więc), zostawiając samo pytanie o to, co się zdaje. Osobno kodeks C, Washingtonianus i część świadków zmieniają imiesłów w wierszu szesnastym.",
+     "Wariant jest drobny i najpewniej jest skróceniem tłumacza, który uznał podwójne wezwanie — „powiedz nam, co ci się zdaje\" — za pleonazm. Dla sensu jest obojętny, lecz usuwa z pytania ton nalegania, który w potrzasku jest istotny: pytający nie czekają, lecz żądają odpowiedzi."
+    ],
+    [
+     21,
+     "ἀπόδοτε οὖν τὰ Καίσαρος Καίσαρι",
+     "dopisany przedimek i zaimek",
+     "Kodeks D i kilka innych świadków opuszczają zaimek αὐτῷ (mu) przy „mówią\"; część świadków dodaje w zdaniu o cezarze przedimek przed drugie „Καίσαρι\".",
+     "Oba warianty są bez znaczenia dla sensu i zapisane są dlatego, że pokazują stabilność tego wiersza. Zdanie, które w dziejach wykładni unosi najwięcej, jest w tradycji rękopiśmiennej niemal nietknięte: żaden świadek nie zmienia w nim ani czasownika ἀπόδοτε, ani budowy dwóch członków. Jest to argument mocniejszy niż jakikolwiek wywód o jego pierwotności."
+    ],
+    [
+     24,
+     "ἐπιγαμβρεύσει ὁ ἀδελφὸς αὐτοῦ τὴν γυναῖκα αὐτοῦ",
+     "opuszczenie dopełnienia",
+     "Część świadków opuszcza zwrot τὴν γυναῖκα αὐτοῦ (jego żonę), zostawiając sam czasownik.",
+     "Czasownik ἐπιγαμβρεύω sam z siebie oznacza wejście w powinowactwo przez małżeństwo z wdową po bracie, więc dopełnienie jest w nim zawarte i jego opuszczenie nie zmienia sensu. Wariant jest wart zapisania z innego powodu: pokazuje, że kopiści odczuwali to przytoczenie jako niedokładne i próbowali je przybliżyć do brzmienia Powtórzonego Prawa, gdzie tego czasownika nie ma."
+    ],
+    [
+     30,
+     "οὔτε γαμίζονται, ἀλλʼ ὡς ἄγγελοι ἐν τῷ οὐρανῷ",
+     "forma czasownika i dopowiedzenie przy aniołach",
+     "Przy drugim czasowniku część świadków ma formę γαμίσκονται albo ἐκγαμίζονται w miejscu przyjętego γαμίζονται. Przy aniołach część świadków dodaje τοῦ θεοῦ (Boży) — brzmienie to ma Wulgata (sicut angeli Dei in caelo) — a część zmienia liczbę na οὐρανοῖς (w niebiosach).",
+     "Formy czasownika są wariantami słowotwórczymi tego samego wyrazu i dla sensu obojętnymi; przyjęta jest rzadsza, co mówi za jej pierwotnością.\n\nDopowiedzenie „Boży\" jest ciekawsze. Bez niego zdanie mówi tylko „jak aniołowie w niebie\", z nim — „jak aniołowie Boży w niebie\". Różnicy teologicznej nie ma, lecz warto zapisać, że właśnie to brzmienie weszło do Wulgaty i przez nią do całej tradycji łacińskiej oraz do przekładów z niej zależnych; polskie przekłady dawne mają „aniołowie Boży\", nowsze idą za tekstem krytycznym. Zmiana liczby na „niebiosa\" jest upodobnieniem do Mateuszowego zwyczaju, bo on prawie zawsze używa liczby mnogiej."
+    ],
+    [
+     32,
+     "οὐκ ἔστιν ὁ θεὸς νεκρῶν",
+     "przedimek przy Bogu w zdaniu wnioskującym",
+     "Sinaiticus i część świadków opuszczają przedimek przed θεός w zdaniu wnioskującym; wydania krytyczne stawiają go w nawiasie kwadratowym jako niepewny. Osobno część świadków opuszcza powtórzone przedimki przy Izaaku i Jakubie w samym przytoczeniu.",
+     "Rzecz dotyczy gramatyki, lecz ma skutek. Z przedimkiem zdanie brzmi „nie jest Bogiem umarłych\" i mówi o Bogu jako o kimś określonym. Bez przedimka brzmi raczej „nie jest bogiem umarłych\", co w grece czyni z orzecznika określenie rodzajowe. Przyjęte brzmienie z przedimkiem w nawiasie oddaje tę niepewność wiernie.\n\nOpuszczenie powtórzonych przedimków w przytoczeniu jest zmianą ku Septuagincie, która ma je wszystkie; świadkowie, którzy je opuszczają, skracają zatem przytoczenie, a nie przybliżają je do źródła. Przyjęte brzmienie z trzykrotnym „Bóg\" jest zarazem brzmieniem Septuaginty i jest dla dowodu istotne, bo powtórzenie czyni z trzech patriarchów trzy osobne przypadki, nie jeden zbiorowy."
+    ],
+    [
+     35,
+     "εἷς ἐξ αὐτῶν νομικὸς πειράζων αὐτόν",
+     "obecność albo brak rzeczownika „znawca Prawa\"",
+     "Rzeczownik νομικός opuszcza część świadków, w tym kodeks 1 i kilka minuskuł wraz z wersją syryjską synajską i przekładem armeńskim; wydania krytyczne stawiają go w nawiasie kwadratowym. Osobno część świadków dodaje po „wystawiając go na próbę\" zwrot καὶ λέγων (i mówiąc).",
+     "Rzecz jest ważna nie dla sensu, lecz dla pytania o stosunki między Ewangeliami. Rzeczownik νομικός jest wyrazem Łukaszowym i pada u Łukasza sześć razy; Mateusz ma na tę samą grupę γραμματεύς, padający dwadzieścia dwa razy. Jego obecność w tym jednym miejscu u Mateusza da się objaśnić dwojako: albo stał tu od początku i jest jedynym u niego łukaszowym wtrętem słownikowym, albo wszedł z Łukasza do rękopisów Mateuszowych przez harmonizację.\n\nZa drugim objaśnieniem mówi to, że świadectwo za opuszczeniem jest rozproszone geograficznie — syryjskie, armeńskie i greckie — co przy przypadkowym opuszczeniu jest mało prawdopodobne. Za pierwszym mówi przewaga liczbowa świadków, którzy wyraz mają. Wydania krytyczne nie rozstrzygają i nawias kwadratowy oddaje to wiernie."
+    ],
+    [
+     37,
+     "ἐν ὅλῃ τῇ καρδίᾳ σου … ἐν ὅλῃ τῇ διανοίᾳ σου",
+     "trzeci członek przytoczenia i przedimki",
+     "Przy trzecim członku jeden rękopis starej łaciny wraz z wersjami syryjskimi synajską i kuretońską ma ἰσχύι (siłą) w miejscu διανοίᾳ (umysłem); kodeks Θ, 0107, trzynasta rodzina, minuskuła 33 i część świadków wraz z peszittą mają oba członki — siłą twoją i całym umysłem twoim — czyli brzmienie Markowe. Osobno Sinaiticus w pierwszej ręce, Vaticanus, Washingtonianus oraz kodeksy Γ, Δ, Θ, 0102, 0107, 0161, trzynasta rodzina i część minuskuł opuszczają przedimki przy „sercu\" i „duszy\". Zdanie wprowadzające ma również trzy postaci: przyjętą ὁ δὲ ἔφη αὐτῷ mają Sinaiticus, Vaticanus, kodeks L i minuskuły 33 oraz 892; Washingtonianus, kodeks Θ, 0102, 0161, obie rodziny i tekst większościowy mają „Jezus zaś rzekł mu\", a kodeks D wraz z łaciną „rzekł mu Jezus\".",
+     "Wariant trzeciego członka jest w tej perykopie najciekawszy. Hebrajski ma meod (siła), Septuaginta tłumaczy to przez δύναμις albo ἰσχύς, a Mateusz ma διάνοια (umysł) — brzmienie nieznane z żadnego greckiego tekstu Pwt 6,5. Świadkowie, którzy mają ἰσχύι, przybliżają Mateusza do Septuaginty; świadkowie, którzy mają oba członki, przybliżają go do Marka. Oba kierunki są harmonizacją i oba potwierdzają, że brzmienie przyjęte było odczuwane jako osobliwe.\n\nRzecz warto zapisać dokładnie: Mateusz przytacza trzy członki, Marek cztery (serce, dusza, umysł, siła), Łukasz również cztery. Mateuszowe trzy odpowiadają liczbie hebrajskiej, lecz trzeci wyraz jest inny. Najprostsze objaśnienie jest takie, że przytacza z pamięci albo z brzmienia używanego w jego środowisku; pewności nie ma.\n\nOpuszczenie przedimków jest wariantem gramatycznym bez skutku. Zdanie wprowadzające jest typowym miejscem dopisywania imienia tam, gdzie tekst ma sam zaimek — kierunek zmiany prowadzi zawsze ku wyraźniejszemu."
+    ],
+    [
+     39,
+     "δευτέρα δὲ ὁμοία αὐτῇ",
+     "spójnik i forma określenia drugiego przykazania",
+     "Sinaiticus w pierwszej ręce, Vaticanus i kilka świadków wraz z częścią rękopisów sahidyckich i bohairskich opuszczają spójnik δέ. Przy określeniu „podobne do niego\" świadkowie rozchodzą się szeroko: kodeksy K i Γ, trzynasta rodzina oraz minuskuły 565, 892 i 1424 wraz z przekładami sahidyckim i środkowoegipskim mają ὁμοία αὕτη; kodeks Δ i 0102 ὁμοία αὐτῆς; kodeks D i Z ὁμοία ταύτῃ; Vaticanus ma przysłówek ὁμοίως (podobnie); przyjęte ὁμοία αὐτῇ mają kodeks L, kodeks Θ, pierwsza rodzina oraz minuskuły 33, 579, 700 i 1241.",
+     "Rozbieżność dotyczy tego, w jakim stosunku drugie przykazanie stoi do pierwszego, i dlatego nie jest obojętna. Przyjęte ὁμοία αὐτῇ (podobne do niego) mówi o podobieństwie rodzaju: drugie jest tego samego rodzaju co pierwsze. Czytanie Vaticanusa ὁμοίως (podobnie) przenosi podobieństwo na sposób wypowiedzenia — „podobnie powiedziano\" — i osłabia zdanie. Pozostałe warianty są próbami uzgodnienia przypadków i wynikają z tego, że grecki w tym miejscu dopuszcza kilka konstrukcji.\n\nPrzyjęte brzmienie jest dla wykładni istotne, bo właśnie na nim opiera się uwaga Chryzostoma, że drugie przykazanie nie jest mniejsze, lecz tego samego rodzaju. Marek mówi w tym miejscu tylko „drugie to\" (Mk 12,31), więc określenie o podobieństwie jest Mateuszowe — i jest w tej perykopie jednym z dwóch jego własnych wkładów, obok zdania o Prawie zawieszonym."
+    ],
+    [
+     44,
+     "κάθου ἐκ δεξιῶν μου … ὑποκάτω τῶν ποδῶν σου",
+     "brzmienie przytoczenia wobec Septuaginty",
+     "Washingtonianus, 0102, 0161, 0281, pierwsza rodzina, minuskuła 33 i tekst większościowy wraz z łaciną i przekładem środkowoegipskim mają ὑποπόδιον (podnóżek) w miejscu przyjętego ὑποκάτω (pod); przyjęte mają Sinaiticus, Vaticanus, kodeksy D, L, Z, Γ, Θ, trzynasta rodzina oraz minuskuły 579 i 892 wraz z częścią starej łaciny i przekładami koptyjskimi. Osobno kodeks L, Washingtonianus, kodeks Θ i wiele innych dodają przedimek przed κύριος.",
+     "Wariant jest wzorowym przykładem harmonizacji ku Septuagincie. Septuaginta ma w Ps 110,1 ὑποπόδιον τῶν ποδῶν σου (podnóżek twoich stóp); Mateusz i Marek mają ὑποκάτω τῶν ποδῶν σου (pod twoje stopy), czyli brzmienie krótsze i nieznane z Septuaginty. Kopiści poprawiają je na brzmienie znane, i to szeroko — w tym w całej tradycji łacińskiej, co widać w Wulgacie (scabellum pedum tuorum). Łukasz ma przy tym brzmienie Septuaginty (Łk 20,43), więc poprawka mogła iść także od niego.\n\nPrzyjęte ὑποκάτω jest zatem trudniejsze i lepiej poświadczone przez najstarszych świadków, a jego zgodność z Markiem wskazuje na wspólne źródło brzmienia. Dodanie przedimka przed pierwsze κύριος jest zmianą gramatyczną: bez przedimka wyraz brzmi jak imię własne, co w przekładzie imienia Bożego jest w Septuagincie regułą — więc przyjęte brzmienie zachowuje tę regułę, a świadkowie ją zacierają."
+    ],
+    [
+     46,
+     "ἀπʼ ἐκείνης τῆς ἡμέρας",
+     "dzień albo godzina w zdaniu zamykającym",
+     "Kodeks D, Washingtonianus, pierwsza rodzina i kilka minuskuł wraz z dwoma rękopisami starej łaciny, wersjami syryjskimi synajską i kuretońską oraz jednym rękopisem bohairskim mają ὥρας (godziny) w miejscu przyjętego ἡμέρας (dnia).",
+     "Wariant zacieśnia granicę: od owej godziny, nie od owego dnia. Przyjęte brzmienie jest przy tym spięte z wierszem dwudziestym trzecim, gdzie stoi Ἐν ἐκείνῃ τῇ ἡμέρᾳ (w owym dniu) — a zatem cała perykopa dzieje się w jednym dniu i w zdaniu końcowym dzień ten zostaje nazwany granicą. Wariant z godziną tę symetrię znosi.\n\nKierunek zmiany prowadzi ku większej dokładności, co jest u kopistów częste; świadectwo zachodnie jest tu ograniczone. Przyjęte brzmienie zachowuje nadto Mateuszowy zwyczaj zamykania scen klamrą czasową."
+    ]
+   ],
+   "sections": [
+    {
+     "type": "context",
+     "title": "Kontekst historyczny, językowy, kulturowy i religijny",
+     "children": [
+      [
+       "Podatek pogłówny, denar i bunty",
+       "Rzeczownik κῆνσος jest łacinizmem — od census — i oznacza podatek pogłówny, płacony przez ludność prowincji bezpośrednio skarbowi cesarskiemu. W Judei wprowadzono go po odsunięciu Archelaosa w roku szóstym naszej ery, wraz ze spisem przeprowadzonym przez Kwiryniusza, i był on od początku znakiem podległości: płacić pogłówne znaczyło uznać, że ziemia nie jest wolna.\n\nSpis wywołał wystąpienie Judy Galilejczyka, o którym mówią Flawiusz i Dzieje Apostolskie (Dz 5,37), a które Flawiusz uważa za początek stronnictwa odrzucającego wszelką władzę poza Bożą. Pytanie o godziwość podatku nie było zatem teoretyczne: odpowiedź „nie wolno\" była hasłem politycznym i w obecności herodian — ludzi władzy — dałaby się użyć w oskarżeniu. Łukasz podaje ten zamiar wprost: posłali podstawionych ludzi, żeby go wydać prokuratorowi (Łk 20,20).\n\nMonetą pogłównego był denar, srebrna moneta rzymska odpowiadająca dziennej zapłacie robotnika (20,2). Denar Tyberiusza nosił na jednej stronie podobiznę cesarza z legendą wymieniającą go jako syna boskiego Augusta, a na odwrocie tytuł najwyższego kapłana. Napis był zatem wyznaniem boskości poprzednika, a obraz podobizną — i jedno i drugie było dla ścisłych stronnictw żydowskich rzeczą sporną. Monety bite w Palestynie na użytek miejscowy podobizn zwykle unikały.\n\nRzecz ta ma dla scenki skutek, którego Mateusz nie nazywa: pytający przynoszą denara natychmiast. Mają go przy sobie. Brzmienie legendy i szczegóły mennicze wymagają sprawdzenia przy zbiorach numizmatycznych."
+      ],
+      [
+       "Faryzeusze, saduceusze i herodianie: trzy stronnictwa jednego dnia",
+       "Perykopa przeprowadza przez trzy stronnictwa i każde przychodzi z własnym narzędziem.\n\nFaryzeusze byli stronnictwem Prawa i tradycji ustnej, opartym na uczonych, nie na kapłanach; przyjmowali zmartwychwstanie, aniołów i opatrzność. U Mateusza są głównymi przeciwnikami i padają w jego księdze dwadzieścia dziewięć razy. W tej perykopie występują trzy razy: posyłają uczniów z herodianami (22,16), zbierają się po porażce saduceuszów (22,34) i zostają zapytani o Mesjasza (22,41).\n\nSaduceusze byli stronnictwem związanym z arystokracją kapłańską i z zarządem świątyni. Odrzucali zmartwychwstanie, nieśmiertelność duszy i aniołów, a za podstawę przyjmowali Pięcioksiąg, odrzucając tradycję ustną w zasadzie; Flawiusz i Dzieje zgodnie to poświadczają (Dz 23,8). U Mateusza padają siedem razy, pięć z nich w parze z faryzeuszami — co jest zestawieniem jego własnym i historycznie osobliwym, bo oba stronnictwa były wobec siebie w opozycji.\n\nHerodianie nie byli stronnictwem religijnym, lecz ludźmi związanymi z dynastią Heroda i z nią współpracującymi politycznie. Padają u Mateusza raz, poza nim dwa razy u Marka (Mk 3,6; 12,13). Ich obecność w pierwszej scenie jest obliczona na skutek prawny.\n\nCzwartym uczestnikiem jest νομικός (znawca Prawa) z wiersza trzydziestego piątego, lecz jego obecność w tekście jest niepewna i omówiono ją w notach tekstualnych.\n\nRzecz warto zapisać jako całość: w jednym dniu przychodzą do Jezusa wszystkie stronnictwa, które w tej księdze mu się przeciwstawiają, i żadne nie odchodzi z odpowiedzią. Mateusz podaje nadto, że faryzeusze przychodzą po tym, jak usłyszeli o porażce saduceuszów — czyli że przeciwnicy są między sobą podzieleni i mimo to łączą się przeciw niemu."
+      ],
+      [
+       "Lewirat: przepis, obrzęd odmowy i dwa opowiadania",
+       "Lewirat — od łacińskiego levir (szwagier) — był instytucją, wedle której brat zmarłego bezdzietnie poślubiał wdowę, a pierworodny z tego związku dziedziczył imię zmarłego, żeby jego imię nie zostało wymazane z Izraela (Pwt 25,5–6). Celem nie było zaopatrzenie wdowy, lecz zachowanie imienia i działu ziemi w rodzie.\n\nPrawo przewidywało obrzęd odmowy, opisany szczegółowo: wdowa przychodziła do starszych u bramy, oświadczała odmowę szwagra, a ten, wezwany i trwający w odmowie, miał zdjęty sandał i był opluty, a jego dom nazywano „domem bez sandała\" (Pwt 25,7–10). Obrzęd ten nazywano w języku rabinicznym chalica (zdjęcie), a samo małżeństwo jibbum.\n\nW Pismach instytucja ta ma dwa opowiadania. Pierwsze: dzieje Tamar i Judy, w których Onan odmawia i ginie, a Tamar uzyskuje potomstwo podstępem i zostaje nazwana sprawiedliwszą (Rdz 38). Drugie: Księga Rut, gdzie Boaz jako wykupujący powinowaty wykupuje pole i wdowę (Rt 4,1–10). Oba należą do rodowodu, którym Ewangelia Mateusza się otwiera (1,3.5) — co przy tej perykopie warto zapisać, choć Mateusz tej zbieżności nie zaznacza.\n\nCzy lewirat był w pierwszym wieku praktykowany, jest sporne. Rozstrzygnięcia rabiniczne omawiają go obszernie, lecz samo ich istnienie nie dowodzi praktyki, a w okresie późniejszym chalica stała się regułą, a jibbum wyjątkiem. Dla pytania saduceuszów nie ma to znaczenia: przypadek jest szkolny i doprowadzony do skrajności, żeby sprawdzić zasadę, a nie opowiedziany jako zdarzenie. Loci rabiniczne wymagają sprawdzenia."
+      ],
+      [
+       "Szema i spór o przykazanie największe",
+       "Szema — od pierwszego słowa „słuchaj\" — jest podstawową formułą wiary judaizmu: słuchaj, Izraelu, Pan jest naszym Bogiem, Pan jeden; i będziesz miłował Pana, twojego Boga, całym swoim sercem, całą swoją duszą i całą swoją siłą (Pwt 6,4–5). Odmawiano ją dwa razy dziennie, rano i wieczorem, a jej słowa zapisywano na zwojach wkładanych do filakterii noszonych na ręce i na głowie oraz do futerału przy odrzwiach domu — co samo Prawo nakazuje w wierszach następnych (Pwt 6,8–9).\n\nPytanie o przykazanie największe należało do rozstrzygnięć szkolnych i dotyczyło dwóch rzeczy: czy przykazania mają różny ciężar i czy istnieje zasada, z której całość da się wyprowadzić. Tradycja rabiniczna zna liczbę sześciuset trzynastu przykazań Prawa — dwustu czterdziestu ośmiu nakazów i trzystu sześćdziesięciu pięciu zakazów — oraz próby sprowadzenia całości do kilku zasad albo do jednej. Najbardziej znaną jest odpowiedź Hillela poganinowi, który żądał, by nauczono go całego Prawa, stojąc na jednej nodze: czego nienawidzisz, nie czyń bliźniemu — to całe Prawo, a reszta jest wykładem. Loci i datowania wymagają sprawdzenia.\n\nOdpowiedź z tej perykopy jest w tym porządku odpowiedzią pełną: podaje nie jedną zasadę, lecz dwie, i orzeka o ich stosunku — druga jest „podobna\" do pierwszej, czyli tego samego rodzaju. Połączenie Pwt 6,5 z Kpł 19,18 nie jest przy tym u Jezusa nowością w sensie materiału, bo oba wiersze były znane i oba ważone; nowością jest ich zestawienie jako pary i zdanie, że na nich wisi całość.\n\nRzecz warto zapisać także ze strony Mateusza: on jeden przytacza Kpł 19,18 trzy razy (5,43; 19,19; 22,39) i on jeden dokłada zdanie o Prawie i Prorokach zawieszonych na dwóch przykazaniach."
+      ],
+      [
+       "Psalm 110 i jego odczytanie mesjańskie",
+       "Psalm 110 jest w Nowym Testamencie przytaczany częściej niż jakikolwiek inny wiersz Pisma: jego pierwszy wiersz pada w Ewangeliach synoptycznych, w mowie Piotra w Dziejach, u Pawła i wielokrotnie w Liście do Hebrajczyków, a wiersz czwarty o kapłaństwie Melchizedeka jest podstawą całego wywodu tego listu.\n\nW tekście hebrajskim pierwszy wiersz zawiera dwa różne wyrazy: niewymawiane imię Boże i rzeczownik adon (pan) z zaimkiem dzierżawczym — wyrocznia JHWH do mojego pana. Przekład grecki oddaje oba jednym rzeczownikiem κύριος, bo imię Boże czytano w synagodze jako Adonaj. Stąd Mateuszowe εἶπεν κύριος τῷ κυρίῳ μου, w którym dwa różne odniesienia stają się jednym wyrazem.\n\nOdczytanie mesjańskie tego psalmu jest w tradycji żydowskiej poświadczone, lecz nie było powszechne. Psalm jest nadpisany „Dawidowy\" i w dawniejszym użyciu był czytany jako wypowiedź dworska o królu: prorok albo kapłan przekazuje królowi wyrocznię Pana. Przy takim czytaniu „mój pan\" oznacza panującego króla, a nie Mesjasza. Odczytanie mesjańskie przenosi wyrocznię na przyszłego potomka Dawida i wtedy „mój pan\" w ustach Dawida odnosi się do kogoś, kto po nim przyjdzie.\n\nDowód z wiersza czterdziestego piątego działa tylko przy odczytaniu mesjańskim i przy Dawidowym autorstwie. Mateusz zakłada oba jako rzeczy przyjęte, a faryzeusze ich nie podważają — co jest w tej scenie milczącym potwierdzeniem. Rzecz warto zapisać uczciwie: późniejsza polemika żydowska odczytanie mesjańskie odrzucała, a nowożytna krytyka podważa także Dawidowe autorstwo. Dowód jest zatem argumentem wobec określonych przeciwników, nie dowodem powszechnym — i tak go rozkłada Tomasz. Loci wymagają sprawdzenia."
+      ]
+     ],
+     "body": null
+    },
+    {
+     "type": "theology",
+     "title": "Obserwacje teologiczne i filozoficzne w duchu tomistycznym",
+     "children": [
+      [
+       "Co cezara, co Boże: zasada bez podziału",
+       "Zdanie ἀπόδοτε οὖν τὰ Καίσαρος Καίσαρι καὶ τὰ τοῦ θεοῦ τῷ θεῷ (oddajcie więc to, co cezara, cezarowi, a to, co Boże, Bogu) jest jednym z najczęściej przywoływanych i najczęściej nadużywanych zdań Ewangelii. Trzeba zatem najpierw powiedzieć, czego ono nie mówi.\n\nNie mówi, co należy do cezara, a co do Boga — podaje zasadę, nie podział. Nie mówi, że istnieją dwa niezależne porządki o równej mocy. Nie rozstrzyga, czy podatek jest godziwy: pytanie o godziwość zostaje odwrócone w pytanie o to, czyj jest znak na monecie. I nie jest nauką o obojętności wobec władzy, bo pierwszy jego członek jest nakazem.\n\nZdanie działa przez symetrię, która nie jest symetrią równości, i na tym opiera się cała jego wykładnia. Pierwszy członek dotyczy rzeczy oznaczonej obrazem cezara, więc jest ograniczony tym, co ten znak nosi: moneta, którą cezar wypuścił, do niego wraca. Drugi dotyczy tego, co Boże, i nie jest ograniczony niczym — a jeśli pytanie o obraz ma sens, to człowiek, który nosi obraz Boży (Rdz 1,26–27), należy do Boga w całości. Hieronim ujmuje to krótko: oddajemy cezarowi monetę, a Bogu siebie.\n\nZ tego wynika rozstrzygnięcie w porządku tomistycznym. Władza świecka ma zakres rzeczowy i w nim jest prawowita; nie ma zakresu, który obejmowałby człowieka całego. Posłuszeństwo jej należne jest zatem posłuszeństwem w rzeczach, nie posłuszeństwem bez granic, a granica wynika nie z osłabienia władzy, lecz z tego, że człowiek jest już oznaczony innym znakiem. Tam, gdzie władza żąda tego, co Boże, pierwszy członek zdania przestaje obowiązywać, bo przestaje być tym członkiem — żądanie wychodzi poza to, co nosi jej obraz.\n\nWykładnia, która czyta to zdanie jako podział władzy na dwie równe części, dokłada do niego rzecz, której w nim nie ma. Taka wykładnia była w dziejach częsta i trzeba to powiedzieć wprost."
+      ],
+      [
+       "Zmartwychwstanie: dowód z przymierza",
+       "Dowód ze zmartwychwstania jest w tej perykopie dowodem z przymierza, nie z natury człowieka, i to rozstrzyga o jego mocy.\n\nNie brzmi: człowiek ma duszę nieśmiertelną, więc zmartwychwstanie jest możliwe. Brzmi: Bóg nazywa siebie Bogiem Abrahama, Izaaka i Jakuba, a Bogiem nieistniejących nikt nie jest — więc oni żyją. Argument idzie zatem nie od człowieka do Boga, lecz od Boga do człowieka: podstawą trwania nie jest własność ludzkiej natury, lecz wierność tego, kto się związał imieniem.\n\nMa to trzy skutki. Pierwszy: dowód nie wymaga żadnej antropologii i dlatego działa wobec saduceuszów, którzy nieśmiertelności duszy nie przyjmowali. Drugi: nie mówi o zmartwychwstaniu ciała wprost, lecz o życiu patriarchów — a przejście od jednego do drugiego jest w nim założone, nie wypowiedziane. Trzeci i najważniejszy: ustawia zmartwychwstanie jako konsekwencję przymierza, a nie jako nagrodę; nie jest ono dodatkiem do życia sprawiedliwego, lecz skutkiem tego, że Bóg nie przestaje być Bogiem tych, których nazwał.\n\nFormalnie dowód opiera się na czasie czasownika, a tekst hebrajski w Wj 3,6 czasownika nie ma: zdanie jest nominalne i „jestem\" jest w nim dopowiedziane, jak w hebrajskim zwykle bywa. Septuaginta dopowiada ἐγώ εἰμι, i na tym brzmieniu dowód stoi. Rzecz warto zapisać bez osłabiania i bez wzmacniania: dowód działa w brzmieniu greckim, a w hebrajskim wymaga tego samego dopowiedzenia, które lektor robił zawsze. Orygenes buduje na tym czasie cały wykład.\n\nZarzut wprowadzający jest przy tym dwuczłonowy: πλανᾶσθε μὴ εἰδότες τὰς γραφὰς μηδὲ τὴν δύναμιν τοῦ θεοῦ (błądzicie, nie znając Pism ani mocy Boga). Dwa braki, nie jeden. Pierwszy jest brakiem wiedzy o tekście, drugi brakiem wiedzy o tym, co Bóg może — a zatem błąd saduceuszów nie jest tylko egzegetyczny: jest zacieśnieniem możliwego do tego, co znane."
+      ],
+      [
+       "Jak aniołowie: granice porównania",
+       "Zdanie ἐν γὰρ τῇ ἀναστάσει οὔτε γαμοῦσιν οὔτε γαμίζονται, ἀλλʼ ὡς ἄγγελοι ἐν τῷ οὐρανῷ εἰσιν (przy zmartwychwstaniu ani się nie żenią, ani nie są wydawane za mąż, lecz są jak aniołowie w niebie) wymaga trzech rozróżnień, bo w dziejach bywało rozciągane poza swoją treść.\n\nRozróżnienie pierwsze dotyczy zakresu. Zdanie jest odpowiedzią na pytanie o małżeństwo i mówi o jednej rzeczy: że porządek małżeński ustaje. Para czasowników obejmuje oba jego kierunki — γαμέω w stronie czynnej o mężczyźnie, γαμίζω w biernej o kobiecie — więc ustaje całość, nie połowa. Nic więcej zdanie nie mówi.\n\nRozróżnienie drugie dotyczy porównania. „Jak aniołowie\" nie znaczy „aniołami\". Porównanie jest w grece ograniczone przez kontekst do tej jednej rzeczy, o którą pytano, i wszelkie wnioski o bezcielesności albo o zmianie natury są z niego wyprowadzane, nie w nim zawarte. Chryzostom ostrzega przed tym wprost. Paweł będzie o ciele zmartwychwstałym mówił osobno i innym językiem, i będzie mówił o ciele, nie o jego braku (1 Kor 15,35–50).\n\nRozróżnienie trzecie jest tomistyczne i dotyczy tego, dlaczego małżeństwo ustaje. Nie ustaje, bo jest złe — jest ustanowione i Jezus w tej samej księdze potwierdza je przytoczeniem z Księgi Rodzaju (19,4–6). Ustaje, bo ustaje to, dla czego jest: rodzenie potomstwa w porządku, w którym ludzie umierają, i podtrzymywanie imienia, które mogłoby zostać wymazane. Tam, gdzie nikt nie umiera, imienia nie trzeba podtrzymywać potomstwem — i właśnie to objaśnia, dlaczego Prawo lewiratu nie zostaje zniesione, lecz ograniczone do tego porządku. Hilary podaje tę uwagę i jest ona w tej sprawie najtrafniejsza.\n\nZ tego wynika, że zdanie nie jest naganą małżeństwa ani pochwałą bezżenności, choć w dziejach służyło obu. Jest wypowiedzią o granicy jednego porządku."
+      ],
+      [
+       "Dwa przykazania jako zasada całości",
+       "Odpowiedź o przykazaniu największym jest u Mateusza zbudowana w trzech krokach i każdy ma własny ciężar.\n\nKrok pierwszy: pierwsze przykazanie jest przytoczeniem Pwt 6,5, czyli wyznania odmawianego dwa razy dziennie. Nie jest zatem nowe i nie jest wyborem spośród wielu — jest tym, co każdy słuchacz mówił codziennie. Odpowiedź nie wprowadza więc nowej zasady, lecz nazywa zasadę już wyznawaną.\n\nKrok drugi: drugie przykazanie zostaje nazwane ὁμοία αὐτῇ (podobne do niego). Przymiotnik ὅμοιος oznacza u Mateusza „tego samego rodzaju\" i pada w formułach przypowieściowych o królestwie. Drugie nie jest zatem mniejsze ani wtórne; jest tego samego rodzaju co pierwsze. Chryzostom wyprowadza z tego, że miłości Boga nie da się mieć bez miłości bliźniego — i jest to wniosek zgodny z całą tą księgą, która sąd nad narodami opiera na uczynkach wobec najmniejszych (25,31–46).\n\nKrok trzeci: zdanie o Prawie zawieszonym. Czasownik κρεμάννυμι opisuje zwisanie, nie podparcie: całość Prawa i Proroków zwisa z dwóch zdań i trzyma się ich. Obraz jest obciążający i w tej księdze ma odpowiednik w kamieniu młyńskim zawieszonym na szyi (18,6).\n\nW porządku tomistycznym rzecz należy do pytania o to, czym jest zasada w porządku moralnym. Dwa przykazania nie są najwyższymi pośród wielu w tym sensie, w jakim najwyższy jest szczyt listy; są zasadą, z której pozostałe biorą swoje znaczenie, tak jak wniosek bierze je z przesłanki. Dlatego przykazanie, które nie da się do nich odnieść, byłoby w tym Prawie obce — i dlatego Jezus w tej samej księdze może przez nie rozstrzygać spory o szabat i o czystość (12,7; 15,1–20).\n\nAugustyn rozciągnął to na całą wykładnię Pisma: wszystko, co w Pismach nie prowadzi do miłości Boga i bliźniego, jest zrozumiane źle. Jest to zastosowanie najszersze, jakie w dziejach z tego zdania wyprowadzono, i warto zapisać, że jest zastosowaniem, nie treścią zdania."
+      ],
+      [
+       "Syn Dawida i Pan Dawida: chrystologia pytania",
+       "Czwarta wymiana jest w tej perykopie jedyną, w której pyta Jezus, i jedyną, która zostaje bez odpowiedzi. Jej treścią jest pytanie chrystologiczne postawione w formie zagadki.\n\nTrudność jest rzeczowa: w porządku rodzinnym szacunek idzie w górę, nie w dół, więc ojciec nie zwraca się do syna „panie mój\". Jeśli Dawid nazywa Mesjasza swoim panem, Mesjasz jest wobec niego kimś więcej niż potomkiem. Pytanie πῶς υἱὸς αὐτοῦ ἐστιν (jakże jest jego synem) nie zaprzecza zatem synostwu — pyta, jak jedno idzie z drugim.\n\nRzecz warto zapisać dokładnie, bo pytanie bywa czytane jako odrzucenie tytułu Syna Dawida. Nie jest nim. Tytuł ten pada u Mateusza dziewięć razy, a cała jego księga otwiera się dowodem na to pochodzenie: nagłówek nazywa Jezusa synem Dawida (1,1), rodowód prowadzi przez Dawida (1,6), anioł zwraca się do Józefa jako do syna Dawida (1,20). Perykopa mówi nie „nie jest synem Dawida\", lecz „tytuł ten nie wyczerpuje rzeczy\".\n\nOdpowiedź jest w tej księdze podana w innym miejscu i w innej formie, a perykopa jej nie podaje. Dwa pierwsze rozdziały mówią o pochodzeniu; ostatnie zdanie księgi mówi o władzy danej w niebie i na ziemi (28,18); odpowiedź przed arcykapłanem łączy oba porządki, bo wraca w niej dokładnie to samo przytoczenie z Psalmu 110 wraz z Danielowym Synem Człowieka (26,64). Chrystologia tej perykopy jest zatem pośrednia: nie orzeka, lecz stawia pytanie, na które odpowiada całość księgi.\n\nHieronim czyta to pytanie przez dwie natury: synem Dawida wedle ciała, jego panem wedle Bóstwa. Jest to wykładnia późniejsza od tekstu i trzeba to powiedzieć — Mateusz nie mówi o dwóch naturach i nie ma na to języka. Mówi natomiast rzecz, która do tej wykładni prowadzi: że oba zdania są prawdziwe naraz.\n\nTomasz dokłada rozróżnienie logiczne, które ustawia całą scenę: dowód działa tylko przy dwóch założeniach przyjętych przez słuchaczy — Dawidowym autorstwie psalmu i mesjańskim odniesieniu wiersza — a zatem nie jest dowodem powszechnym, lecz argumentem wobec określonych przeciwników. Ci przeciwnicy go nie podważyli, i to jest w tej scenie rozstrzygnięcie."
+      ]
+     ],
+     "body": null
+    },
+    {
+     "type": "human_author",
+     "title": "Autor ludzki: kim jest i co chce przekazać",
+     "body": "Mateusz zbudował z czterech osobnych wymian jedną perykopę i zrobił to czterema zabiegami.\n\nPierwszy: klamra. Rzeczownik λόγος stoi w pierwszym i w ostatnim wierszu — faryzeusze chcą usidlić Jezusa „w słowie\" (22,15), a na końcu nikt nie może mu odpowiedzieć „ani słowem\" (22,46). Symetrii tej nie mają ani Marek, ani Łukasz, choć obaj kończą szereg podobnym stwierdzeniem.\n\nDrugi: spięcie czasowe. Zwrot „w owym dniu\" (22,23) i „od owego dnia\" (22,46) zamykają cztery wymiany w jednym dniu i czynią z tego dnia granicę.\n\nTrzeci: dołożenie zdań, których nie mają pozostali. Zdanie, że faryzeusze zebrali się, usłyszawszy o porażce saduceuszów (22,34), wiąże trzecią wymianę z drugą i pokazuje, że przeciwnicy są między sobą podzieleni. Zdanie o Prawie i Prorokach zawieszonych na dwóch przykazaniach (22,40) nie ma odpowiednika u nikogo. Określenie drugiego przykazania jako „podobnego\" też jest jego.\n\nCzwarty i najmocniejszy: zaostrzenie. U Marka pytanie o przykazanie największe nie jest próbą i kończy się pochwałą pytającego — niedaleko jesteś od królestwa Bożego (Mk 12,34); u Mateusza jest próbą i pochwały nie ma. W pierwszej scenie zamiast Markowego ὑπόκρισις (udawanie) stoi πονηρία (przewrotność), a wyzwisko ὑποκριταί (obłudnicy) jest dołożone. Mateusz usuwa zatem z całego szeregu każdy ślad przychylności przeciwników.\n\nCo chce przekazać, wynika z tych czterech zabiegów razem. Że cały zakres przeciwników — stronnictwo świeckie, kapłańskie i Prawa — przyszedł w jednym dniu i żadne nie odeszło z odpowiedzią. Że pytania nie były pytaniami, lecz potrzaskami, i że Mateusz podaje to czytelnikowi przed odpowiedziami, nie po nich. Że odpowiedzi nie są rozstrzygnięciami sporów, lecz przestawieniem pytań: o monetę zamiast o prawo, o porządek przyszły zamiast o przypadek, o zasadę zamiast o listę. I że na końcu pyta on, a nie oni — po czym pytania się kończą, a następny rozdział jest już mową bez przerwania.",
+     "children": []
+    },
+    {
+     "type": "divine_author",
+     "title": "Autor Boży: co Duch Święty chce przekazać",
+     "body": "Cztery wymiany dotyczą czterech rzeczy, które w porządku wiary są podstawowe: władzy, zmartwychwstania, Prawa i tożsamości Mesjasza. Za każdym razem odpowiedź jest tego samego rodzaju: przestawia pytanie na grunt, na którym rzecz jest widoczna.\n\nW sprawie podatku nie rozstrzyga sporu o godziwość, lecz każe sobie pokazać monetę. Pytający przynoszą ją natychmiast — mają ją przy sobie — i w tym jest odpowiedź: rozstrzygnęli już w praktyce to, o co pytają w teorii. Zdanie, które pada, ma dwa członki i nie są one równe: moneta wraca do tego, kto ją wypuścił, a człowiek nosi obraz Boży i należy do Boga w całości.\n\nW sprawie zmartwychwstania nie rozstrzyga przypadku siedmiu braci, lecz odrzuca przesłankę, że porządek przyszły jest przedłużeniem obecnego. Dowód, który podaje, nie opiera się na naturze człowieka, lecz na wierności Boga: Bóg, który związał się z kimś imieniem, nie jest Bogiem nieistniejących. Jest to w tej perykopie zdanie najdalej idące — zmartwychwstanie wynika nie z tego, czym jest człowiek, lecz z tego, kim jest Bóg.\n\nW sprawie Prawa nie wybiera jednego przykazania z listy, lecz podaje zasadę, z której cała lista bierze znaczenie. Nie odrzuca przy tym niczego: Prawo i Prorocy zostają, lecz zostają zawieszone na dwóch zdaniach. Drugie z nich jest „podobne\" do pierwszego, czyli tego samego rodzaju — a to znaczy, że miłości Boga nie da się mieć bez miłości bliźniego.\n\nW sprawie Mesjasza nie odpowiada wcale. Stawia pytanie i zostawia je otwarte, a odpowiedź leży w całej księdze: jest synem Dawida wedle rodowodu i jego panem wedle tego, kim jest. Jest to w tej perykopie jedyne miejsce, w którym mówi o sobie — i mówi przez pytanie, nie przez orzeczenie.\n\nNa końcu pada zdanie, które jest wyrokiem bez wyroku: nikt nie mógł odpowiedzieć i nikt nie odważył się już zapytać. Nie zabrakło im argumentów — zabrakło odwagi. Po tym zdaniu w tej księdze nikt już o nic nie pyta, a to znaczy, że rozmowa nie zostaje przegrana, lecz porzucona. Jest to najcięższy sposób, w jaki może się skończyć spór o prawdę.",
+     "children": []
+    },
+    {
+     "type": "references",
+     "title": "Sieć odniesień biblijnych",
+     "body": "Cztery przytoczenia na trzydzieści dwa wiersze i każde w innej scenie: Pwt 25,5–6 z Rdz 38,8 w pytaniu saduceuszów (w. 24), Wj 3,6 w odpowiedzi (w. 32), Pwt 6,5 z Kpł 19,18 w sprawie przykazania (w. 37.39) i Ps 110,1 w pytaniu o Mesjasza (w. 44). Żadne nie ma formuły wypełnienia; trzy wprowadzone są pytaniem „czy nie czytaliście\" albo imieniem mówiącego. Cztery pola.\n\nPierwsze pole jest polityczne i dotyczy podatku: scena o didrachmie z jedynym poza tą perykopą wystąpieniem rzeczownika κῆνσος (17,24–27), denar jako dzienna zapłata (20,2), wystąpienie Judy Galilejczyka wywołane spisem (Dz 5,37), zwrot o braku względu na osobę w jego starotestamentowych źródłach (Kpł 19,15; Pwt 10,17) i w nowotestamentowym rozwinięciu (Rz 2,11; Ga 2,6; Jk 2,1), wreszcie rzeczownik εἰκών w jego dwóch polach — stworzenia człowieka (Rdz 1,26–27) i zakazu podobizn (Pwt 4,15–18).\n\nDrugie pole jest zmartwychwstaniowe: przepis o lewiracie wraz z obrzędem odmowy (Pwt 25,5–10), jego dwa opowiadania (Rdz 38; Rt 4,1–10), oba należące do rodowodu tej księgi (1,3.5), siedmiu mężów Sary jako możliwe tło liczby (Tb 3,8; 7,11), świadectwo o stanowisku saduceuszów (Dz 23,8), wiersz Pięcioksięgu, na którym stoi dowód (Wj 3,6), miejsca prorockie, których saduceusze nie przyjmowali (Iz 26,19; Dn 12,2), i Pawłowy wykład o ciele zmartwychwstałym (1 Kor 15,35–50).\n\nTrzecie pole jest prawne: Szema (Pwt 6,4–5), Kpł 19,18 wraz z dwoma pozostałymi Mateuszowymi przytoczeniami tego wiersza (5,43; 19,19), złota reguła zamknięta tym samym zdaniem o Prawie i Prorokach (7,12), programowe zdanie o niezniesieniu Prawa (5,17), kamień młyński jako drugie wystąpienie czasownika „wisieć\" (18,6) oraz trzy nowotestamentowe rozwinięcia zasady miłości (Rz 13,8–10; Ga 5,14; Jk 2,8). Do tego możliwa aluzja do Psalmu drugiego w zwrocie o zebraniu się razem (Ps 2,1–2; por. Dz 4,26).\n\nCzwarte pole jest chrystologiczne: Psalm 110,1 wraz z jego nowotestamentowymi powtórzeniami (26,64; Hbr 1,13), obietnica dla Dawida (2 Sm 7,12–16), miejsca prorockie o dawidowym pochodzeniu (Iz 11,1; Jr 23,5), nagłówek tej Ewangelii (1,1) i mowa, która następuje zaraz po ustaniu pytań (23,1–3).",
+     "children": [
+      [
+       "Mk 12,13–17 → w. 15–22",
+       "Markowa scena o podatku: pytającymi są „niektórzy z faryzeuszów i herodian\", a Mateusz mówi o uczniach faryzeuszów wraz z herodianami; zamiast πονηρία (przewrotność) Marek ma ὑπόκρισις (udawanie), a zamiast „obłudnicy\" nie ma wyzwiska wcale."
+      ],
+      [
+       "Łk 20,20–26 → w. 15–22",
+       "Łukasz podaje cel wprost: posłali podstawionych ludzi, żeby go wydać władzy prokuratora; zamiast przewrotności ma πανουργία (przebiegłość). Jest to najwyraźniejsze z trzech brzmień co do politycznego zamiaru pytania."
+      ],
+      [
+       "Mt 17,24–27 → w. 15–22",
+       "Scena o didrachmie: ta sama rodzina pytań o podatek i jedyne poza tą perykopą wystąpienie rzeczownika κῆνσος u Mateusza (17,25). Tam pytanie dotyczy podatku świątynnego, a odpowiedź brzmi, że synowie są wolni, lecz zapłacić należy."
+      ],
+      [
+       "Kpł 19,15 → w. 15–22",
+       "Nie będziesz miał względu na osobę w sądzie — przepis, z którego pochodzi zwrot „nie patrzysz na oblicze ludzi\" użyty w pochwale; wraz z Pwt 10,17 i 2 Krn 19,7 należy do opisu sędziego sprawiedliwego."
+      ],
+      [
+       "Pwt 10,17 → w. 15–22",
+       "Bóg wielki, który nie ma względu na osobę i nie przyjmuje daru — miejsce, w którym ten sam zwrot odnosi się do Boga; pochwała sięga więc po język, w którym mówi się o Bogu jako sędzim."
+      ],
+      [
+       "Rz 2,11 → w. 15–22",
+       "U Boga nie ma względu na osobę — zwrot ten przeszedł do Nowego Testamentu jako określenie bezstronności Bożej; wraca u Pawła i u Jakuba (Ga 2,6; Jk 2,1)."
+      ],
+      [
+       "Rdz 1,26–27 → w. 15–22",
+       "Uczyńmy człowieka na nasz obraz — miejsce, w którym rzeczownik εἰκών (obraz) ma w Septuagincie swoje najważniejsze użycie. Pytanie „czyj to obraz\" dotyczy wyrazu obciążonego, choć Mateusz tego nie nazywa."
+      ],
+      [
+       "Pwt 4,15–18 → w. 15–22",
+       "Zakaz czynienia podobizn — drugie starotestamentowe pole dla rzeczownika εἰκών; wraz z zakazem Dekalogu objaśnia, dlaczego moneta z podobizną władcy była dla ścisłych stronnictw żydowskich rzeczą sporną."
+      ],
+      [
+       "Mt 20,2 → w. 15–22",
+       "Denar jako dzienna zapłata robotnika w winnicy — miara, która objaśnia, czym była moneta przyniesiona w tej scenie; rzeczownik δηνάριον pada u Mateusza sześć razy."
+      ],
+      [
+       "Dz 5,37 → w. 15–22",
+       "Juda Galilejczyk, który powstał w dniach spisu i pociągnął lud za sobą — wystąpienie wywołane podatkiem pogłównym, poświadczające, że odpowiedź „nie wolno\" była w tym czasie hasłem politycznym."
+      ],
+      [
+       "Mt 12,14 → w. 15–22",
+       "Pierwsze z pięciu wystąpień zwrotu συμβούλιον ἔλαβον (naradzili się) u Mateusza, zawsze o postanowieniu przeciw Jezusowi; pozostałe w 22,15; 27,1.7; 28,12."
+      ],
+      [
+       "Mk 12,18–27 → w. 23–33",
+       "Markowa scena o zmartwychwstaniu: braci wylicza po kolei, a Mateusz skraca środek w jedno zdanie; zdanie wprowadzające zarzut jest u obu niemal identyczne, lecz Marek powtarza je na końcu („bardzo błądzicie\", Mk 12,27)."
+      ],
+      [
+       "Łk 20,27–40 → w. 23–33",
+       "Łukasz rozbudowuje odpowiedź o zdanie, że zmartwychwstali są synami Bożymi i nie mogą już umrzeć (Łk 20,35–36), i dodaje pochwałę ze strony uczonych w Piśmie. Jego zakończenie jest zarazem odpowiednikiem Mt 22,46."
+      ],
+      [
+       "Pwt 25,5–10 → w. 23–33",
+       "Przepis o lewiracie wraz z obrzędem odmowy: brat zmarłego bezdzietnie poślubia wdowę, a pierworodny dziedziczy imię zmarłego, żeby nie zostało wymazane z Izraela. Saduceusze przytaczają go, lecz nie dosłownie."
+      ],
+      [
+       "Rdz 38,8 → w. 23–33",
+       "Juda do Onana: wejdź do żony twojego brata i wzbudź potomstwo bratu — miejsce, z którego pochodzi czasownik ἐπιγαμβρεύω użyty w przytoczeniu saduceuszów; łączą zatem dwa miejsca Pięcioksięgu w jedno."
+      ],
+      [
+       "Rt 4,1–10 → w. 23–33",
+       "Boaz wykupuje pole i wdowę jako wykupujący powinowaty — drugie biblijne opowiadanie o lewiracie; obie te historie należą do rodowodu, którym ta księga się otwiera (1,3.5)."
+      ],
+      [
+       "Tb 3,8; 7,11 → w. 23–33",
+       "Siedmiu mężów Sary, którzy umarli, nie dotknąwszy jej — możliwe tło liczby siedmiu w przypadku saduceuszów. Księga ta nie należała do ich kanonu, lecz była znana; rzecz zapisana jako możliwość."
+      ],
+      [
+       "Dz 23,8 → w. 23–33",
+       "Saduceusze mówią, że nie ma zmartwychwstania ani anioła, ani ducha — świadectwo niezależne, potwierdzające to, co Mateusz podaje w wierszu dwudziestym trzecim, i objaśniające, dlaczego porównanie z aniołami było przy nich zabiegiem."
+      ],
+      [
+       "Wj 3,6 → w. 23–33",
+       "Ja jestem Bóg twojego ojca, Bóg Abrahama, Bóg Izaaka i Bóg Jakuba — wiersz, na którym stoi cały dowód. Tekst hebrajski nie ma w nim czasownika; Septuaginta dopowiada ἐγώ εἰμι, a dowód opiera się na czasie teraźniejszym."
+      ],
+      [
+       "Iz 26,19 → w. 23–33",
+       "Ożyją twoi umarli, powstaną ciała — jedno z miejsc prorockich, w których zmartwychwstania szukano zwykle; saduceusze nie przyjmowali ich jako dowodu, i dlatego Jezus odsyła do Pięcioksięgu."
+      ],
+      [
+       "Dn 12,2 → w. 23–33",
+       "Wielu, którzy śpią w prochu ziemi, obudzi się: jedni do życia wiecznego, drudzy ku hańbie — najwyraźniejsze miejsce starotestamentowe o zmartwychwstaniu i również nieprzyjmowane przez saduceuszów."
+      ],
+      [
+       "1 Kor 15,35–50 → w. 23–33",
+       "Pawłowy wykład o ciele zmartwychwstałym, postawiony jako odpowiedź na pytanie „w jakim ciele przychodzą\". Jest to w Nowym Testamencie najpełniejsze rozwinięcie tego, co u Mateusza mieści się w jednym zdaniu o aniołach, i zarazem miara ostrożności, z jaką tego zdania należy używać."
+      ],
+      [
+       "Mt 24,38 → w. 23–33",
+       "Ludzie przed potopem żenili się i wydawali za mąż, nie wiedząc nic — drugie z dwóch wystąpień czasownika γαμίζω u Mateusza; ten sam wyraz opisuje porządek, który ustaje, i beztroskę, która go nie przewidziała."
+      ],
+      [
+       "Mk 12,28–34 → w. 34–40",
+       "U Marka pytanie nie jest próbą, odpowiedź zaczyna się od wiersza o jedności Boga (Pwt 6,4), ma cztery członki i kończy się pochwałą pytającego: niedaleko jesteś od królestwa Bożego. Mateusz nie ma ani wiersza o jedności, ani pochwały, a pytanie nazywa próbą."
+      ],
+      [
+       "Łk 10,25–28 → w. 34–40",
+       "U Łukasza pytanie stawia νομικός (znawca Prawa) i dotyczy życia wiecznego, a przykazania przytacza sam pytający; po odpowiedzi następuje przypowieść o miłosiernym Samarytaninie, której Mateusz nie ma."
+      ],
+      [
+       "Pwt 6,4–5 → w. 34–40",
+       "Szema: słuchaj, Izraelu, Pan jest naszym Bogiem, Pan jeden; i będziesz miłował Pana, twojego Boga, całym swoim sercem, całą swoją duszą i całą swoją siłą. Mateusz przytacza tylko wiersz piąty, a trzeci jego członek oddaje przez διάνοια (umysł), czego nie ma żadne znane brzmienie greckie."
+      ],
+      [
+       "Kpł 19,18 → w. 34–40",
+       "Będziesz miłował swojego bliźniego jak siebie samego — wiersz, który Mateusz przytacza trzy razy i za każdym razem w innym układzie (5,43; 19,19; 22,39); jest jedynym ewangelistą, który robi to trzykrotnie."
+      ],
+      [
+       "Mt 5,43–44 → w. 34–40",
+       "Pierwsze z trzech Mateuszowych przytoczeń Kpł 19,18, w antytezie, gdzie przykazanie zostaje rozszerzone na wrogów. Jest to w tej księdze najdalsze rozwinięcie przykazania drugiego."
+      ],
+      [
+       "Mt 19,19 → w. 34–40",
+       "Drugie przytoczenie Kpł 19,18, dołożone do wyliczenia przykazań dla bogatego młodzieńca — czego nie mają ani Marek, ani Łukasz."
+      ],
+      [
+       "Mt 7,12 → w. 34–40",
+       "Złota reguła zamknięta zdaniem „to jest Prawo i Prorocy\". Mateusz podaje zatem tę samą rzecz dwa razy: raz jako regułę postępowania w Kazaniu na Górze, raz jako dwa przykazania w sporze z faryzeuszami."
+      ],
+      [
+       "Mt 5,17 → w. 34–40",
+       "Nie przyszedłem znieść Prawa ani Proroków, lecz wypełnić — programowe zdanie tej księgi, z którym zdanie o Prawie zawieszonym na dwóch przykazaniach jest w pełnej zgodzie."
+      ],
+      [
+       "Mt 18,6 → w. 34–40",
+       "Kamień młyński zawieszony na szyi — jedyne poza 22,40 wystąpienie czasownika κρεμάννυμι u Mateusza. Ten sam wyraz opisuje ciężar, który pociąga w dół, i Prawo zawieszone na dwóch zdaniach."
+      ],
+      [
+       "Ps 2,1–2 → w. 34–40",
+       "Zbierają się razem przeciw Panu i jego Pomazańcowi królowie ziemi i książęta — zwrot συνήχθησαν ἐπὶ τὸ αὐτό z Mt 22,34 brzmi jak ten wiersz w Septuagincie. Mateusz nie podaje formuły przytoczenia; wiersz ten zostanie przytoczony wprost w Dziejach (Dz 4,26)."
+      ],
+      [
+       "Rz 13,8–10 → w. 34–40",
+       "Kto miłuje bliźniego, wypełnił Prawo; miłość jest wypełnieniem Prawa. Paweł podaje tę samą zasadę, lecz sprowadza całość do przykazania drugiego, nie do dwóch."
+      ],
+      [
+       "Ga 5,14 → w. 34–40",
+       "Całe Prawo wypełnia się w jednym słowie: będziesz miłował bliźniego swego jak siebie samego — najkrótsze nowotestamentowe sformułowanie tej samej rzeczy."
+      ],
+      [
+       "Jk 2,8 → w. 34–40",
+       "Jeśli wypełniacie prawo królewskie wedle Pisma: będziesz miłował bliźniego swego — jedyne miejsce, w którym Kpł 19,18 zostaje nazwane „prawem królewskim\"."
+      ],
+      [
+       "Mk 12,35–37 → w. 41–46",
+       "U Marka Jezus pyta sam, nie wywołany, i mówi „jak uczeni w Piśmie mówią, że Mesjasz jest synem Dawida\"; u Mateusza pyta zebranych faryzeuszów i to oni odpowiadają. Brzmienie przytoczenia z Ps 110,1 jest u obu to samo, z ὑποκάτω."
+      ],
+      [
+       "Łk 20,41–44 → w. 41–46",
+       "Łukasz ma tę samą wymianę bez pytania do słuchaczy i z brzmieniem Septuaginty w przytoczeniu (ὑποπόδιον); jego zakończenie szeregu jest wcześniej (Łk 20,40)."
+      ],
+      [
+       "Ps 110,1 → w. 41–46",
+       "Wyrocznia Pana do mojego pana: siądź po mojej prawicy, aż położę twoich wrogów jako podnóżek twoich stóp. Wiersz ten jest w Nowym Testamencie przytaczany częściej niż jakikolwiek inny; w tekście hebrajskim stoją w nim dwa różne wyrazy, oddane greckim κύριος."
+      ],
+      [
+       "2 Sm 7,12–16 → w. 41–46",
+       "Obietnica dla Dawida: wzbudzę po tobie potomka i utwierdzę tron jego królestwa na wieki. Jest to podstawa odpowiedzi faryzeuszów i podstawa rodowodu, którym ta księga się otwiera."
+      ],
+      [
+       "Iz 11,1 → w. 41–46",
+       "Wyrośnie różdżka z pnia Jessego — drugie miejsce prorockie o dawidowym pochodzeniu Mesjasza; wraz z Jr 23,5 czyni odpowiedź faryzeuszów oczywistą."
+      ],
+      [
+       "Mt 1,1 → w. 41–46",
+       "Księga rodu Jezusa Chrystusa, syna Dawida, syna Abrahama — nagłówek tej Ewangelii. Perykopa nie zaprzecza temu tytułowi; mówi, że go nie wyczerpuje."
+      ],
+      [
+       "Mt 26,63–64 → w. 41–46",
+       "Odpowiedź przed arcykapłanem, w której zdanie o zasiadaniu po prawicy pada z Ps 110,1 wraz z Dn 7,13. Jest to jedyne miejsce w tej księdze, w którym Jezus mówi o sobie wprost — i wraca w nim to samo przytoczenie."
+      ],
+      [
+       "Hbr 1,13 → w. 41–46",
+       "List do Hebrajczyków przytacza Ps 110,1 w dowodzie o wyższości Syna nad aniołami i wraca do niego kilkakrotnie (Hbr 1,3; 8,1; 10,12–13); jest to najszersze nowotestamentowe wykorzystanie tego wiersza."
+      ],
+      [
+       "Mt 23,1–3 → w. 41–46",
+       "Po zdaniu o ustaniu pytań następuje mowa przeciw uczonym w Piśmie i faryzeuszom, wypowiedziana bez przerwania. Spory jerozolimskie kończą się więc nie zwycięstwem w rozmowie, lecz ustaniem rozmowy."
+      ]
+     ]
+    },
+    {
+     "type": "reception",
+     "title": "Znaczenie w historii i liturgii Kościoła",
+     "children": [
+      [
+       "Dwa porządki w dziejach: od Augustyna do nowożytności",
+       "Zdanie o cezarze i Bogu jest jednym z tych, na których w dziejach zbudowano najwięcej, i trzeba to pokazać wraz z miarą.\n\nAugustyn nie czyta go jako podziału władzy, lecz jako rozróżnienie dwóch porządków miłości, i na tym opiera obraz dwóch państw: ziemskiego, zbudowanego na miłości siebie, i Bożego, zbudowanego na miłości Boga. Oba przechodzą przez te same instytucje i nie da się ich rozdzielić geograficznie ani prawnie — co jest wykładnią znacznie ostrożniejszą niż późniejsze.\n\nŚredniowiecze sięgnęło po to zdanie w sporze o dwa miecze, w którym chodziło o stosunek władzy papieskiej do cesarskiej. Przywoływano je po obu stronach: obrońcy niezależności cesarskiej czytali je jako wyznaczenie dwóch zakresów, obrońcy zwierzchności papieskiej — jako podporządkowanie, bo i cezar jest człowiekiem noszącym obraz Boży. Rozstrzygnięcia nie było i rzecz warto zapisać: oba czytania dokładają do zdania podział, którego w nim nie ma.\n\nReformacja użyła go w nauce o dwóch porządkach albo dwóch władzach, gdzie władza świecka ma zakres zewnętrzny, a duchowa wewnętrzny. Nowożytność uczyniła z niego jedno z podstawowych miejsc dla idei rozdziału porządku religijnego od państwowego — co jest zastosowaniem najdalszym od treści, bo zdanie nie mówi o instytucjach, lecz o monecie i o człowieku.\n\nWątkiem osobnym i ciemnym jest użycie tego zdania w nauce o posłuszeństwie władzy. Przywoływane wraz z Rz 13,1–7 służyło do uzasadniania posłuszeństwa bezwarunkowego, a w dwudziestym wieku bywało używane w sporach o postawę Kościołów wobec władz totalitarnych. Przeciw temu użyciu stoi sama budowa zdania: drugi jego członek nie ma ograniczenia, a zatem tam, gdzie władza żąda tego, co Boże, pierwszy przestaje obowiązywać. Sigla i datowania wymagają sprawdzenia."
+      ],
+      [
+       "Dwa przykazania jako zasada całości",
+       "Zdanie o dwóch przykazaniach, na których wisi całe Prawo i Prorocy, miało w dziejach recepcję najszerszą z całej tej perykopy i w trzech kierunkach.\n\nPierwszy jest hermeneutyczny i pochodzi od Augustyna. W dziele o nauce chrześcijańskiej czyni on z tych dwóch przykazań zasadę całej wykładni Pisma: wszystko, co w Pismach nie prowadzi do miłości Boga i bliźniego, jest zrozumiane źle, a kto zrozumiał Pismo tak, że buduje miłość, nie pobłądził, choćby się mylił w szczegółach. Zasada ta weszła do całej zachodniej nauki o czytaniu Pisma i wraca w nauczaniu współczesnym.\n\nDrugi jest moralny i scholastyczny. Tomasz czyni z miłości formę wszystkich cnót i na tym opiera układ całego traktatu o cnotach; dwa przykazania są u niego nie dwiema regułami, lecz jedną zasadą o dwóch odniesieniach. Z tej linii wyrasta formuła, że miłość jest pełnią Prawa, i cała późniejsza nauka o przykazaniu miłości jako streszczeniu Dekalogu — przy czym Dekalog dzieli się wtedy na dwie tablice odpowiadające dwóm przykazaniom.\n\nTrzeci jest katechetyczny i najtrwalszy. Dwa przykazania weszły do katechizmów jako „największe przykazanie\" i są w nauczaniu podawane jako streszczenie całości; w katechizmie Kościoła katolickiego stoją u wejścia do części o życiu w Chrystusie. Formuła „miłuj Boga i bliźniego\" jest przy tym tak oswojona, że traci ostrość, którą ma w tekście — a ostrość ta leży w czasowniku „wisi\": całość zwisa z dwóch zdań i bez nich opada.\n\nOsobnym wątkiem jest spór o to, czy przykazanie miłości jest w Ewangeliach nowością. Nie jest: oba wiersze pochodzą z Prawa i oba były znane. Nowe jest ich zestawienie jako pary i zdanie o całości na nich zawieszonej. Zdanie Janowe o przykazaniu nowym (J 13,34) mówi o czym innym — o mierze, którą jest „jak ja was umiłowałem\". Loci wymagają sprawdzenia."
+      ],
+      [
+       "Liturgia",
+       "Perykopa rozpada się w lekcjonarzu na cztery czytania i każde ma własne miejsce.\n\nScena o podatku jest ewangelią dwudziestej dziewiątej niedzieli zwykłej roku A, czytaną wraz z Iz 45,1–6 o Cyrusie, którego Bóg nazywa swoim pomazańcem, choć ten go nie zna — zestawienie jest celowe i czyni z tej scenki czytanie o władzy poddanej Bogu, także wtedy, gdy o tym nie wie.\n\nSpór o zmartwychwstanie czyta się w wersji Łukaszowej jako ewangelię trzydziestej drugiej niedzieli zwykłej roku C, wraz z 2 Mch 7 o siedmiu braciach — zestawienie jest tam jeszcze mocniejsze, bo siedmiu braci z Księgi Machabejskiej umiera za wiarę w zmartwychwstanie. Wersję Mateuszową czyta się w dni powszednie.\n\nPytanie o przykazanie największe jest ewangelią trzydziestej niedzieli zwykłej roku A, czytaną wraz z Wj 22,20–26 o obcym, wdowie i sierocie — czyli z przepisami, w których miłość bliźniego jest podana jako prawo.\n\nPytanie o Syna Dawida czyta się w dni powszednie i jest najrzadziej słyszaną częścią tej perykopy.\n\nOsobnym wątkiem jest obecność Szema w liturgii. Pwt 6,4–5 jest jednym z czytań w liturgii godzin i w formularzach o miłości Bożej, a jego pierwszy wiersz o jedności Boga — którego Mateusz nie przytacza — wszedł do tradycji chrześcijańskiej przez Marka. Psalm 110 jest z kolei jednym z psalmów nieszpornych w niedziele i uroczystości i należy do najczęściej odmawianych w liturgii godzin. Sigla lekcjonarza i przydziały dni wymagają sprawdzenia przy księgach liturgicznych."
+      ],
+      [
+       "Denar w sztuce i w kazaniu",
+       "Scena o denarze należy do tematów chętnie podejmowanych w sztuce, i to z powodu obrazowego: ma w środku przedmiot, który można pokazać. Przedstawienia skupiają się na chwili pokazywania monety i zwykle układają trzy ręce — pytającego, Jezusa i monetę — w jednym miejscu obrazu; temat ten powraca w malarstwie nowożytnym, gdzie bywa tytułowany od zdania o cezarze. Scena o zmartwychwstaniu i pytanie o Syna Dawida w sztuce prawie nie występują, bo nie mają co pokazać.\n\nW kaznodziejstwie dzieje są odwrotne. Zdanie o cezarze było przywoływane przede wszystkim w kazaniach o powinnościach wobec władzy i o płaceniu podatków, co zawężało je do pierwszego członka; Hieronimowe sformułowanie — oddajemy cezarowi monetę, a Bogu siebie — było w tej funkcji najczęściej powtarzane i przywracało zdaniu drugi członek.\n\nDwa przykazania weszły do kaznodziejstwa jako temat stały i do katechizmów jako formuła. Pytanie o Syna Dawida było w kazaniach używane w wykładzie o dwóch naturach, zwykle za Hieronimem, i w tej funkcji straciło swój charakter pytania — w tekście zostaje bez odpowiedzi, w kazaniu zwykle ją dostaje.\n\nOsobnym wątkiem recepcji jest zdanie o aniołach. W dziejach duchowości i w piśmiennictwie o bezżenności przywoływano je jako uzasadnienie życia dziewiczego jako „życia anielskiego\", a formuła vita angelica ma w nim jedno ze swoich źródeł. Jest to zastosowanie, nie treść zdania, i warto to zapisać: zdanie mówi o porządku po zmartwychwstaniu, nie o tym życiu. Datowania i atrybucje wymagają sprawdzenia."
+      ]
+     ],
+     "body": null
+    },
+    {
+     "type": "patristics",
+     "title": "Komentarze Ojców Kościoła (catena patrum)",
+     "body": "Tradycja pracowała nad czterema scenami tej perykopy bardzo nierówno.\n\nNad sceną o podatku pracowano wiele i w jednym kierunku: wszyscy zatrzymują się nad dwoma obrazami — cezara na monecie i Boga w człowieku — i wszyscy wyprowadzają z tego to samo rozstrzygnięcie. Hieronim ujmuje je najkrócej: oddajemy cezarowi monetę, a Bogu siebie. Chryzostom dokłada uwagę, której nie ma nikt inny: że pochwała jest częścią potrzasku, i że wszystko, co pytający powiedzieli, było prawdą, a powiedzieli to, żeby zabić. Obaj zauważają też rzecz rzeczową — że pytający przynoszą denara natychmiast.\n\nNad sporem o zmartwychwstanie pracowano najdokładniej. Orygenes buduje cały wykład na czasie czasownika w przytoczeniu: Bóg nie mówi „byłem Bogiem\", lecz „jestem\", a Bogiem nieistniejących nikt nie jest. Chryzostom rozkłada zarzut na dwie części, tak jak go podaje tekst — nie znają Pism i nie znają mocy — i ostrzega przed rozciąganiem porównania z aniołami: powiedziano „jak aniołowie\", a nie „aniołami\". Hilary podaje przy tej scenie wykładnię alegoryczną siedmiu braci, która z tekstu nie wynika, lecz dokłada uwagę trafną: że Prawo lewiratu zostaje nie zniesione, lecz ograniczone do porządku, w którym imię może zostać wymazane.\n\nNad pytaniem o przykazanie największe tradycja mówi jedną rzecz i mówi ją zgodnie: że drugie przykazanie jest tego samego rodzaju co pierwsze i że miłości Boga nie da się mieć bez miłości bliźniego. Augustyn rozszerza to na całą wykładnię Pisma i czyni z dwóch przykazań zasadę czytania — jest to w dziejach najszersze zastosowanie zdania o Prawie zawieszonym.\n\nNad pytaniem o Syna Dawida pracowano w jednym kierunku: Hieronim czyta je przez dwie natury, a za nim prawie wszyscy. Jest to wykładnia późniejsza od tekstu i warto to powiedzieć. Tomasz dokłada rozróżnienie logiczne, które ustawia całą scenę: dowód działa tylko przy założeniach przyjętych przez słuchaczy, a zatem jest argumentem wobec określonych przeciwników, nie dowodem powszechnym — i ci przeciwnicy go nie podważyli.\n\nKateny poniżej są parafrazami myśli, nie cytatami, a loci podano wedle numeracji standardowej i wymagają sprawdzenia przy źródłach.",
+     "children": []
+    },
+    {
+     "type": "conclusion",
+     "title": "Zakończenie: intencja całości",
+     "body": "Cztery pytania jednego dnia i jedna klamra: faryzeusze naradzają się, jak go usidlić „w słowie\", a na końcu nikt nie może mu odpowiedzieć „ani słowem\".\n\nPierwsze pytanie jest potrzaskiem politycznym i zostaje postawione po pochwale, w której wszystko jest prawdą. Odpowiedź nie rozstrzyga sporu o prawo: każe sobie pokazać monetę, którą pytający mają przy sobie. Zdanie, które pada, ma dwa członki i nie są one równe — moneta wraca do tego, kto ją wypuścił, a człowiek nosi obraz Boży. Pytający zdumieli się i odeszli.\n\nDrugie jest potrzaskiem z Pisma: siedmiu braci, jedna żona, niedorzeczność. Odpowiedź nie rozstrzyga przypadku i nie podważa Prawa — odrzuca przesłankę, że porządek przyszły jest przedłużeniem obecnego. Dowód opiera się na jednym wierszu Pięcioksięgu, czyli na tej jednej części Pisma, którą saduceusze przyjmowali, i opiera się nie na naturze człowieka, lecz na wierności Boga: Bóg, który związał się z kimś imieniem, nie jest Bogiem nieistniejących. Tłumy zdumiewały się nad jego nauką.\n\nTrzecie jest pytaniem o zasadę i jest nazwane próbą. Odpowiedź nie wybiera jednego przykazania z listy sześciuset trzynastu, lecz podaje dwa — i nazywa drugie „podobnym\" do pierwszego, czyli tego samego rodzaju. Zdanie kończące nie ma odpowiednika u nikogo: na tych dwóch przykazaniach wisi całe Prawo i Prorocy. Czasownik mówi o zwisaniu — całość trzyma się tych dwóch zdań i bez nich opada.\n\nCzwarte nie jest już pytaniem do niego. Pyta on, a pytanie dotyczy jego samego, choć nie mówi o nim wprost: jeśli Dawid nazywa Mesjasza swoim panem, jakże Mesjasz jest jego synem. Pytanie zostaje bez odpowiedzi, a odpowiedź leży w całej tej księdze — która otwiera się rodowodem Syna Dawida i kończy zdaniem o wszelkiej władzy danej w niebie i na ziemi.\n\nA potem nie ma już pytań. Nikt nie mógł odpowiedzieć i nikt nie odważył się zapytać; czasownik mówi o odwadze, nie o możliwości. Po tym wierszu w Ewangelii Mateusza nikt już o nic nie pyta — następny rozdział jest mową bez przerwania. Spory kończą się nie przegraną, lecz porzuceniem rozmowy.",
+     "children": []
+    },
+    {
+     "type": "note",
+     "title": "Nota warsztatowa",
+     "body": "Rzeczy świadomie nierozstrzygnięte.\n\nBrzmienie legendy na denarze Tyberiusza. Podano jako wyznanie boskości poprzednika wraz z tytułem najwyższego kapłana i oznaczono jako wymagające sprawdzenia przy zbiorach numizmatycznych; nie rozstrzygnięto, która emisja była w obiegu w Judei w tym czasie.\n\nCzy lewirat był w pierwszym wieku praktykowany. Zapisano, że rozstrzygnięcia rabiniczne omawiają go obszernie, lecz samo ich istnienie nie dowodzi praktyki, i że dla pytania saduceuszów nie ma to znaczenia, bo przypadek jest szkolny.\n\nCzy liczba siedmiu braci nawiązuje do Księgi Tobiasza. Zapisano jako możliwość z zastrzeżeniem, że księga ta nie należała do kanonu saduceuszów.\n\nDlaczego Mateusz nie przytacza wiersza o jedności Boga (Pwt 6,4), który ma Marek. Podano objaśnienie najczęstsze — że pisze do czytelników, dla których jedność Boga nie jest sporna — i zapisano, że pewności nie ma.\n\nSkąd u Mateusza διάνοια (umysł) w trzecim członku przytoczenia Pwt 6,5. Zapisano, że brzmienie to nie występuje w żadnym znanym greckim tekście tego wiersza, podano brzmienia Marka i Łukasza oraz kierunki poprawek w rękopisach, i nie rozstrzygnięto, czy Mateusz przytacza z pamięci, czy z brzmienia używanego w jego środowisku.\n\nCzy rzeczownik νομικός stał w tekście Mateusza od początku. Omówiono świadectwa po obu stronach i zapisano, że wydania stawiają go w nawiasie kwadratowym; podano dwa objaśnienia i nie wybrano jednego.\n\nCzy mesjańskie odczytanie Psalmu 110 było w pierwszym wieku powszechne. Zapisano, że jest poświadczone, lecz nie powszechne, i że późniejsza polemika je odrzucała; zapisano też, że dowód działa tylko przy tym odczytaniu i przy Dawidowym autorstwie, a faryzeusze żadnego z tych założeń nie podważyli.\n\nZakres zdania o aniołach. Podano trzy rozróżnienia i zapisano wprost, że wnioski o naturze ciała zmartwychwstałego są z tego zdania wyprowadzane, nie w nim zawarte.\n\nZakres zdania o cezarze i Bogu. Podano, czego zdanie nie mówi, i zapisano, że wykładnia czytająca je jako podział władzy na dwie równe części dokłada do niego rzecz, której w nim nie ma.\n\nLoci patrystyczne — Chryzostom Hom. 70 i 71, Hieronim ks. III, Orygenes t. XVII, Hilary rozdz. 22, Augustyn De doctrina christiana ks. I, Tomasz Super Mt. cap. XXII lect. 4 — podano wedle numeracji standardowej i wymagają sprawdzenia przy źródłach (Źródła Myśli Teologicznej, PSP, Migne); przy Chryzostomie przydział dwóch homilii do czterech scen trzeba zweryfikować osobno. Sprawdzenia wymagają też: sigla rabiniczne o Szema, o liczbie sześciuset trzynastu przykazań i o odpowiedzi Hillela, loci o lewiracie, sigla Flawiusza o saduceuszach i o Judzie Galilejczyku, sigla sporu o dwa miecze, locus Tomasza o miłości jako formie cnót, formuła vita angelica oraz przydziały dni i siglów w lekcjonarzu.",
+     "children": []
+    }
+   ],
+   "citations": [
+    [
+     "św. Jan Chryzostom",
+     "Hom. in Mt. 70",
+     [
+      "section",
+      "Co cezara, co Boże: zasada bez podziału"
+     ],
+     "Chryzostom zastrzega, że dwa członki zdania o cezarze i Bogu nie są równe: pierwszy dotyczy rzeczy, drugi człowieka, a kto oddaje Bogu to, co Boże, nie zubaża cezara. Locus wymaga sprawdzenia.",
+     "Homiliae in Matthaeum"
+    ],
+    [
+     "św. Jan Chryzostom",
+     "Hom. in Mt. 70",
+     [
+      "section",
+      "Jak aniołowie: granice porównania"
+     ],
+     "Chryzostom ostrzega przed rozciąganiem porównania z aniołami: powiedziano „jak aniołowie\", a nie „aniołami\", i powiedziano to w jednej sprawie, o którą pytano. Locus wymaga sprawdzenia.",
+     "Homiliae in Matthaeum"
+    ],
+    [
+     "św. Jan Chryzostom",
+     "Hom. in Mt. 71",
+     [
+      "section",
+      "Dwa przykazania jako zasada całości"
+     ],
+     "Przy drugim przykazaniu Chryzostom kładzie nacisk na określenie „podobne\": nie mniejsze, lecz tego samego rodzaju — i wyprowadza z tego, że miłości Boga nie da się mieć bez miłości bliźniego. Locus wymaga sprawdzenia.",
+     "Homiliae in Matthaeum"
+    ],
+    [
+     "św. Hieronim",
+     "Comm. in Mt. III (ad 22,15–22)",
+     [
+      "section",
+      "Co cezara, co Boże: zasada bez podziału"
+     ],
+     "Hieronim zestawia dwa obrazy — cezara na denarze i Boga w człowieku — i wyprowadza z tego zdanie, które przeszło do tradycji: oddajemy cezarowi monetę, a Bogu siebie. Locus wymaga sprawdzenia.",
+     "Commentariorum in Matthaeum libri IV"
+    ],
+    [
+     "św. Hieronim",
+     "Comm. in Mt. III (ad 22,41–46)",
+     [
+      "section",
+      "Syn Dawida i Pan Dawida: chrystologia pytania"
+     ],
+     "Hieronim czyta pytanie o Syna Dawida przez dwie natury: Mesjasz jest synem Dawida wedle ciała i jego panem wedle Bóstwa. Wykładnia ta jest późniejsza od tekstu, bo Mateusz nie mówi o dwóch naturach i nie ma na to języka. Locus wymaga sprawdzenia.",
+     "Commentariorum in Matthaeum libri IV"
+    ],
+    [
+     "Orygenes",
+     "Comm. in Mt. XVII",
+     [
+      "section",
+      "Zmartwychwstanie: dowód z przymierza"
+     ],
+     "Orygenes buduje wykład na czasie czasownika w przytoczeniu z Wyjścia: Bóg nie mówi „byłem Bogiem\", lecz „jestem\", a Bogiem nieistniejących nikt nie jest. Locus wymaga sprawdzenia.",
+     "Commentarium in Matthaeum"
+    ],
+    [
+     "św. Hilary z Poitiers",
+     "In Mt. 22",
+     [
+      "section",
+      "Jak aniołowie: granice porównania"
+     ],
+     "Hilary zauważa, że Prawo lewiratu nie zostaje zniesione, lecz ograniczone do porządku, w którym imię może zostać wymazane — a tam, gdzie nikt nie umiera, imienia nie trzeba podtrzymywać potomstwem. Jest to przy tej scenie uwaga najtrafniejsza. Locus wymaga sprawdzenia.",
+     "Commentarius in Matthaeum"
+    ],
+    [
+     "św. Augustyn",
+     "De doctrina christiana I",
+     [
+      "section",
+      "Dwa przykazania jako zasada całości"
+     ],
+     "Augustyn czyni z dwóch przykazań zasadę całej wykładni Pisma: wszystko, co w Pismach nie prowadzi do miłości Boga i bliźniego, jest zrozumiane źle, a kto zrozumiał Pismo tak, że buduje miłość, nie pobłądził, choćby się mylił w szczegółach. Locus wymaga sprawdzenia.",
+     "De doctrina christiana"
+    ],
+    [
+     "św. Augustyn",
+     "De civitate Dei XIX",
+     [
+      "section",
+      "Dwa porządki w dziejach: od Augustyna do nowożytności"
+     ],
+     "Augustyn nie czyta zdania o cezarze jako podziału władzy, lecz jako rozróżnienie dwóch porządków miłości, i na tym opiera obraz dwóch państw przechodzących przez te same instytucje. Jest to wykładnia ostrożniejsza niż późniejsze spory o dwa miecze. Locus wymaga sprawdzenia.",
+     "De civitate Dei"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "Super Mt. XXII lect. 4",
+     [
+      "section",
+      "Syn Dawida i Pan Dawida: chrystologia pytania"
+     ],
+     "Tomasz rozkłada dowód z Psalmu na przesłanki i zauważa, że działa on tylko przy dwóch założeniach przyjętych przez słuchaczy — Dawidowym autorstwie i mesjańskim odniesieniu wiersza — a zatem jest argumentem wobec określonych przeciwników, nie dowodem powszechnym. Locus wymaga sprawdzenia.",
+     "Super Evangelium S. Matthaei lectura"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "Summa Theologiae II-II, q. 23, a. 8",
+     [
+      "section",
+      "Dwa przykazania jako zasada całości"
+     ],
+     "Tomasz czyni z miłości formę wszystkich cnót i na tym opiera układ traktatu o cnotach; dwa przykazania są u niego nie dwiema regułami, lecz jedną zasadą o dwóch odniesieniach. Locus wymaga sprawdzenia.",
+     "Summa Theologiae"
+    ],
+    [
+     "Józef Flawiusz",
+     "Antiquitates Iudaicae XVIII,1–10",
+     [
+      "section",
+      "Podatek pogłówny, denar i bunty"
+     ],
+     "Flawiusz opisuje spis Kwiryniusza, wprowadzenie podatku pogłównego w Judei i wystąpienie Judy Galilejczyka, które uważa za początek stronnictwa odrzucającego wszelką władzę poza Bożą. Sigla wymagają sprawdzenia.",
+     "Antiquitates Iudaicae"
+    ],
+    [
+     "Józef Flawiusz",
+     "Bellum Iudaicum II,162–166",
+     [
+      "section",
+      "Faryzeusze, saduceusze i herodianie: trzy stronnictwa jednego dnia"
+     ],
+     "Flawiusz podaje stanowiska stronnictw żydowskich: faryzeuszów, saduceuszów i esseńczyków, wraz z ich poglądami na nieśmiertelność i na opatrzność. Jest to podstawowe świadectwo o tym, czym różnili się saduceusze od faryzeuszów. Sigla wymagają sprawdzenia.",
+     "Bellum Iudaicum"
+    ],
+    [
+     "Miszna",
+     "Jewamot",
+     [
+      "section",
+      "Lewirat: przepis, obrzęd odmowy i dwa opowiadania"
+     ],
+     "Rozstrzygnięcia miszniczne o lewiracie i o obrzędzie odmowy są najstarszym zachowanym zapisem prawa, do którego odwołuje się pytanie saduceuszów. Siglum podano ogólnie, bo przypisanie szczegółowe wymaga sprawdzenia przy źródle.",
+     "Mishna"
+    ],
+    [
+     "Talmud Babiloński",
+     "Szabat 31a",
+     [
+      "section",
+      "Szema i spór o przykazanie największe"
+     ],
+     "Odpowiedź Hillela poganinowi, który żądał, by nauczono go całego Prawa, stojąc na jednej nodze: czego nienawidzisz, nie czyń bliźniemu — to całe Prawo, a reszta jest wykładem. Jest to najbardziej znana próba sprowadzenia Prawa do jednej zasady; datowanie i brzmienie wymagają sprawdzenia.",
+     "Talmud Bavli"
+    ],
+    [
+     "Miszna",
+     "Berachot",
+     [
+      "section",
+      "Szema i spór o przykazanie największe"
+     ],
+     "Rozstrzygnięcia o odmawianiu Szema — dwa razy dziennie, w określonych porach — oraz o sposobie wypełnienia tego obowiązku. Siglum podano ogólnie; przypisanie szczegółowe wymaga sprawdzenia.",
+     "Mishna"
+    ],
+    [
+     "U. Luz",
+     "Das Evangelium nach Matthäus",
+     [
+      "section",
+      "Dwa porządki w dziejach: od Augustyna do nowożytności"
+     ],
+     "Luz omawia dzieje recepcji zdania o cezarze i pokazuje, jak kolejne epoki wyczytywały z niego własne rozstrzygnięcia o stosunku władzy duchownej do świeckiej — zwykle dokładając do niego podział, którego w nim nie ma.",
+     "Das Evangelium nach Matthäus"
+    ],
+    [
+     "W. D. Davies, D. C. Allison",
+     "The Gospel According to Saint Matthew (ICC)",
+     [
+      "section",
+      "Psalm 110 i jego odczytanie mesjańskie"
+     ],
+     "Komentarz zestawia świadectwa o mesjańskim odczytaniu Psalmu 110 w judaizmie i omawia jego nowotestamentowe wykorzystanie wraz z pytaniem o moc dowodu z wiersza czterdziestego piątego.",
+     "The Gospel According to Saint Matthew (ICC)"
+    ],
+    [
+     "A. Paciorek",
+     "Ewangelia według świętego Mateusza (Nowy Komentarz Biblijny)",
+     [
+      "section",
+      "Szema i spór o przykazanie największe"
+     ],
+     "Komentarz polski omawia pytanie o przykazanie największe na tle rozstrzygnięć szkolnych i podaje różnice między trzema brzmieniami synoptycznymi przytoczenia Pwt 6,5.",
+     "Ewangelia według świętego Mateusza (Nowy Komentarz Biblijny)"
+    ],
+    [
+     "J. Homerski",
+     "Ewangelia według św. Mateusza",
+     [
+      "section",
+      "Lewirat: przepis, obrzęd odmowy i dwa opowiadania"
+     ],
+     "Komentarz omawia przepis o lewiracie i jego miejsce w pytaniu saduceuszów, wraz z pytaniem o praktykę tej instytucji w pierwszym wieku.",
+     "Ewangelia według św. Mateusza"
+    ]
+   ],
+   "theme_links": [
+    [
+     "cztery pytania jednego dnia",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "cztery pytania jednego dnia",
+     [
+      "unit",
+      "w. 15–22",
+      0
+     ]
+    ],
+    [
+     "cztery pytania jednego dnia",
+     [
+      "section",
+      "Faryzeusze, saduceusze i herodianie: trzy stronnictwa jednego dnia"
+     ]
+    ],
+    [
+     "pochwała jako przygotowanie potrzasku",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "pochwała jako przygotowanie potrzasku",
+     [
+      "unit",
+      "w. 15–22",
+      2
+     ]
+    ],
+    [
+     "denar, obraz i napis",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "denar, obraz i napis",
+     [
+      "unit",
+      "w. 15–22",
+      4
+     ]
+    ],
+    [
+     "denar, obraz i napis",
+     [
+      "section",
+      "Podatek pogłówny, denar i bunty"
+     ]
+    ],
+    [
+     "ἀπόδοτε τὰ Καίσαρος: granice jednego zdania",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "ἀπόδοτε τὰ Καίσαρος: granice jednego zdania",
+     [
+      "unit",
+      "w. 15–22",
+      4
+     ]
+    ],
+    [
+     "ἀπόδοτε τὰ Καίσαρος: granice jednego zdania",
+     [
+      "section",
+      "Co cezara, co Boże: zasada bez podziału"
+     ]
+    ],
+    [
+     "ἀπόδοτε τὰ Καίσαρος: granice jednego zdania",
+     [
+      "section",
+      "Dwa porządki w dziejach: od Augustyna do nowożytności"
+     ]
+    ],
+    [
+     "saduceusze i dowód przez niedorzeczność",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "saduceusze i dowód przez niedorzeczność",
+     [
+      "unit",
+      "w. 23–33",
+      2
+     ]
+    ],
+    [
+     "saduceusze i dowód przez niedorzeczność",
+     [
+      "section",
+      "Lewirat: przepis, obrzęd odmowy i dwa opowiadania"
+     ]
+    ],
+    [
+     "ὡς ἄγγελοι ἐν τῷ οὐρανῷ: co zdanie mówi, a czego nie",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "ὡς ἄγγελοι ἐν τῷ οὐρανῷ: co zdanie mówi, a czego nie",
+     [
+      "unit",
+      "w. 23–33",
+      3
+     ]
+    ],
+    [
+     "ὡς ἄγγελοι ἐν τῷ οὐρανῷ: co zdanie mówi, a czego nie",
+     [
+      "section",
+      "Jak aniołowie: granice porównania"
+     ]
+    ],
+    [
+     "dowód z Pięcioksięgu: Bóg Abrahama",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "dowód z Pięcioksięgu: Bóg Abrahama",
+     [
+      "unit",
+      "w. 23–33",
+      4
+     ]
+    ],
+    [
+     "dowód z Pięcioksięgu: Bóg Abrahama",
+     [
+      "section",
+      "Zmartwychwstanie: dowód z przymierza"
+     ]
+    ],
+    [
+     "największe przykazanie i Szema bez wiersza o jedności",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "największe przykazanie i Szema bez wiersza o jedności",
+     [
+      "unit",
+      "w. 34–40",
+      2
+     ]
+    ],
+    [
+     "największe przykazanie i Szema bez wiersza o jedności",
+     [
+      "section",
+      "Szema i spór o przykazanie największe"
+     ]
+    ],
+    [
+     "największe przykazanie i Szema bez wiersza o jedności",
+     [
+      "section",
+      "Dwa przykazania jako zasada całości"
+     ]
+    ],
+    [
+     "Syn Dawida i Pan Dawida",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "Syn Dawida i Pan Dawida",
+     [
+      "unit",
+      "w. 41–46",
+      1
+     ]
+    ],
+    [
+     "Syn Dawida i Pan Dawida",
+     [
+      "unit",
+      "w. 41–46",
+      2
+     ]
+    ],
+    [
+     "Syn Dawida i Pan Dawida",
+     [
+      "section",
+      "Psalm 110 i jego odczytanie mesjańskie"
+     ]
+    ],
+    [
+     "Syn Dawida i Pan Dawida",
+     [
+      "section",
+      "Syn Dawida i Pan Dawida: chrystologia pytania"
+     ]
+    ],
+    [
+     "klamra całego szeregu: od słowa do słowa",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "klamra całego szeregu: od słowa do słowa",
+     [
+      "unit",
+      "w. 41–46",
+      3
+     ]
+    ],
+    [
+     "Syn Dawida i chrystologia królewska",
+     [
+      "unit",
+      "w. 41–46",
+      0
+     ]
+    ],
+    [
+     "Syn Dawida pierwszy raz",
+     [
+      "unit",
+      "w. 41–46",
+      2
+     ]
+    ],
+    [
+     "κῆνσος: danina świątynna obok cesarskiej",
+     [
+      "unit",
+      "w. 15–22",
+      3
+     ]
+    ],
+    [
+     "κῆνσος: danina świątynna obok cesarskiej",
+     [
+      "section",
+      "Podatek pogłówny, denar i bunty"
+     ]
+    ],
+    [
+     "synowie wolni, a jednak płacący",
+     [
+      "unit",
+      "w. 15–22",
+      3
+     ]
+    ],
+    [
+     "ἐφιμώθη: milczenie bez odpowiedzi",
+     [
+      "unit",
+      "w. 34–40",
+      0
+     ]
+    ],
+    [
+     "bali się tłumu: Jan w 14,5 i Jezus w 21,46",
+     [
+      "unit",
+      "w. 15–22",
+      1
+     ]
+    ],
+    [
+     "Panie, Panie: imię użyte i wola niewypełniona",
+     [
+      "section",
+      "Dwa przykazania jako zasada całości"
+     ]
+    ]
+   ],
+   "revision_note": "Perykopa czterdziesta dziewiąta, Mt 22,15–46, cztery pytania jednego dnia: cztery bloki, osiemnaście jednostek analizy, czterdzieści pięć odniesień biblijnych, dziesięć not tekstualnych, dwadzieścia przytoczeń z dzieł, dziewięć głosów kateny, dziesięć nowych motywów i osiem powiązań z motywami perykop wcześniejszych, piętnaście leksemów, trzy terminy semickie, trzy nowe dzieła. Status: w_opracowaniu.\n\nOsie analizy: klamra perykopy przez rzeczownik λόγος — usidlić „w słowie\" (22,15) i nie móc odpowiedzieć „ani słowem\" (22,46); klamra czasowa „w owym dniu\" i „od owego dnia\" (22,23.46); παγιδεύω w całym Nowym Testamencie jedyne; συμβούλιον ἔλαβον pięć razy u Mateusza i zawsze o postanowieniu przeciw Jezusowi; herodianie jako świadkowie potrzebni do potrzasku prawnego; pochwała z czterech prawdziwych zdań, w której μέλω i ἀληθής padają u Mateusza po razie; πονηρία zamiast Markowego ὑπόκρισις i dołożone ὑποκριταί; κῆνσος trzy razy i tylko u Mateusza, z didrachmą w 17,25; νόμισμα, εἰκών i ἐπιγραφή po razie, z εἰκών w polu Rdz 1,26–27; przesunięcie czasownika z δοῦναι na ἀπόδοτε; ἀνάστασις cztery razy i wszystkie w tej perykopie; ἐπιγαμβρεύω w całym Nowym Testamencie jedyne, a przytoczenie saduceuszów łączy Pwt 25,5–6 z Rdz 38,8; zbieżność rdzenia ἀνίστημι w „wzbudzi potomstwo\" i w „zmartwychwstanie\"; dwuczłonowy zarzut o Pismach i o mocy; γαμέω i γαμίζω jako dwa porządki, oba ustające, z 24,38 jako drugim wystąpieniem γαμίζω; porównanie z aniołami postawione przy tych, którzy aniołów nie przyjmowali (Dz 23,8); dowód z Wj 3,6 oparty na czasie teraźniejszym, którego tekst hebrajski nie ma; formuła τὸ ῥηθὲν z Bogiem jako mówiącym i z zaimkiem „wam\"; φιμόω dwa razy i oba w tym rozdziale (22,12.34); συνήχθησαν ἐπὶ τὸ αὐτό jako możliwa aluzja do Ps 2,2; νομικός jako wyraz Łukaszowy w nawiasie kwadratowym; διάνοια w trzecim członku Szema, czego nie ma żadne znane brzmienie greckie; brak wiersza o jedności Boga, który ma Marek; ὁμοία αὐτῇ jako Mateuszowe określenie drugiego przykazania; πλησίον trzy razy i wszystkie jako przytoczenia Kpł 19,18; κρεμάννυμι dwa razy, z kamieniem młyńskim (18,6); ἐπερωτάω cztery razy, z jednym wystąpieniem o pytaniu Jezusa; ὑποκάτω wobec septuagintalnego ὑποποδίον; τολμάω w całej księdze jedyne.\n\nLoci patrystyczne — Chryzostom Hom. 70 i 71, Hieronim ks. III, Orygenes t. XVII, Hilary rozdz. 22, Augustyn De doctrina christiana ks. I i De civitate Dei ks. XIX, Tomasz Super Mt. cap. XXII lect. 4 oraz Summa II-II, q. 23, a. 8 — podano wedle numeracji standardowej i wymagają sprawdzenia przy źródłach (Źródła Myśli Teologicznej, PSP, Migne); przy Chryzostomie przydział dwóch homilii do czterech scen trzeba zweryfikować osobno. Sprawdzenia wymagają też: brzmienie legendy na denarze Tyberiusza, sigla Flawiusza o spisie Kwiryniusza i o stronnictwach, sigla miszniczne o lewiracie i o Szema, locus Hillela, sigla sporu o dwa miecze, formuła vita angelica oraz przydziały dni i siglów w lekcjonarzu. Rzeczy świadomie nierozstrzygnięte wyliczono w nocie warsztatowej: brzmienie legendy monety, praktyka lewiratu, tło liczby siedmiu, brak Pwt 6,4, pochodzenie διάνοια, obecność νομικός, powszechność mesjańskiego odczytania Ps 110, zakres zdania o aniołach i zakres zdania o cezarze."
+  }
+ ]
+}

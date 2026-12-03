@@ -1,0 +1,3519 @@
+{
+ "books": [],
+ "verses": {
+  "chapter": 9,
+  "items": [
+   [
+    9,
+    35,
+    "Καὶ περιῆγεν ὁ Ἰησοῦς τὰς πόλεις πάσας καὶ τὰς κώμας διδάσκων ἐν ταῖς συναγωγαῖς αὐτῶν καὶ κηρύσσων τὸ εὐαγγέλιον τῆς βασιλείας καὶ θεραπεύων πᾶσαν νόσον καὶ πᾶσαν μαλακίαν.",
+    "I obchodził Jezus wszystkie miasta i wioski, nauczając w ich synagogach, głosząc dobrą nowinę o królestwie i uzdrawiając wszelką chorobę i wszelką słabość."
+   ],
+   [
+    9,
+    36,
+    "Ἰδὼν δὲ τοὺς ὄχλους ἐσπλαγχνίσθη περὶ αὐτῶν, ὅτι ἦσαν ἐσκυλμένοι καὶ ἐρριμμένοι ὡσεὶ πρόβατα μὴ ἔχοντα ποιμένα.",
+    "A widząc tłumy, ulitował się nad nimi, bo byli zmęczeni i porzuceni jak owce niemające pasterza."
+   ],
+   [
+    9,
+    37,
+    "τότε λέγει τοῖς μαθηταῖς αὐτοῦ· ὁ μὲν θερισμὸς πολύς, οἱ δὲ ἐργάται ὀλίγοι·",
+    "Wtedy mówi swoim uczniom: Żniwo wprawdzie wielkie, ale robotników niewielu."
+   ],
+   [
+    9,
+    38,
+    "δεήθητε οὖν τοῦ κυρίου τοῦ θερισμοῦ ὅπως ἐκβάλῃ ἐργάτας εἰς τὸν θερισμὸν αὐτοῦ.",
+    "Proście więc Pana żniwa, aby wyrzucił robotników na swoje żniwo."
+   ],
+   [
+    10,
+    1,
+    "Καὶ προσκαλεσάμενος τοὺς δώδεκα μαθητὰς αὐτοῦ ἔδωκεν αὐτοῖς ἐξουσίαν πνευμάτων ἀκαθάρτων ὥστε ἐκβάλλειν αὐτὰ καὶ θεραπεύειν πᾶσαν νόσον καὶ πᾶσαν μαλακίαν.",
+    "I przywoławszy swoich dwunastu uczniów, dał im władzę nad duchami nieczystymi, aby je wyrzucali i uzdrawiali wszelką chorobę i wszelką słabość."
+   ],
+   [
+    10,
+    2,
+    "Τῶν δὲ δώδεκα ἀποστόλων τὰ ὀνόματά ἐστιν ταῦτα· πρῶτος Σίμων ὁ λεγόμενος Πέτρος καὶ Ἀνδρέας ὁ ἀδελφὸς αὐτοῦ, καὶ Ἰάκωβος ὁ τοῦ Ζεβεδαίου καὶ Ἰωάννης ὁ ἀδελφὸς αὐτοῦ,",
+    "Imiona dwunastu apostołów są te: pierwszy Szymon, zwany Piotrem, i Andrzej, jego brat, i Jakub, syn Zebedeusza, i Jan, jego brat,"
+   ],
+   [
+    10,
+    3,
+    "Φίλιππος καὶ Βαρθολομαῖος, Θωμᾶς καὶ Μαθθαῖος ὁ τελώνης, Ἰάκωβος ὁ τοῦ Ἁλφαίου καὶ Θαδδαῖος,",
+    "Filip i Bartłomiej, Tomasz i Mateusz celnik, Jakub, syn Alfeusza, i Tadeusz,"
+   ],
+   [
+    10,
+    4,
+    "Σίμων ὁ Καναναῖος καὶ Ἰούδας ὁ Ἰσκαριώτης ὁ καὶ παραδοὺς αὐτόν.",
+    "Szymon Kananejczyk i Judasz Iskariota, ten, który go też wydał."
+   ],
+   [
+    10,
+    5,
+    "Τούτους τοὺς δώδεκα ἀπέστειλεν ὁ Ἰησοῦς παραγγείλας αὐτοῖς λέγων· εἰς ὁδὸν ἐθνῶν μὴ ἀπέλθητε καὶ εἰς πόλιν Σαμαριτῶν μὴ εἰσέλθητε·",
+    "Tych dwunastu wysłał Jezus, nakazując im: Na drogę narodów nie wychodźcie i do miasta Samarytan nie wchodźcie,"
+   ],
+   [
+    10,
+    6,
+    "πορεύεσθε δὲ μᾶλλον πρὸς τὰ πρόβατα τὰ ἀπολωλότα οἴκου Ἰσραήλ.",
+    "idźcie raczej do owiec zgubionych z domu Izraela."
+   ],
+   [
+    10,
+    7,
+    "πορευόμενοι δὲ κηρύσσετε λέγοντες ὅτι ἤγγικεν ἡ βασιλεία τῶν οὐρανῶν.",
+    "Idąc zaś, głoście, mówiąc: Przybliżyło się królestwo niebios."
+   ],
+   [
+    10,
+    8,
+    "ἀσθενοῦντας θεραπεύετε, νεκροὺς ἐγείρετε, λεπροὺς καθαρίζετε, δαιμόνια ἐκβάλλετε· δωρεὰν ἐλάβετε, δωρεὰν δότε.",
+    "Chorych uzdrawiajcie, umarłych wskrzeszajcie, trędowatych oczyszczajcie, demony wyrzucajcie. Darmo wzięliście, darmo dawajcie."
+   ],
+   [
+    10,
+    9,
+    "Μὴ κτήσησθε χρυσὸν μηδὲ ἄργυρον μηδὲ χαλκὸν εἰς τὰς ζώνας ὑμῶν,",
+    "Nie nabywajcie złota ani srebra, ani miedzi do swoich pasów,"
+   ],
+   [
+    10,
+    10,
+    "μὴ πήραν εἰς ὁδὸν μηδὲ δύο χιτῶνας μηδὲ ὑποδήματα μηδὲ ῥάβδον· ἄξιος γὰρ ὁ ἐργάτης τῆς τροφῆς αὐτοῦ.",
+    "ani torby na drogę, ani dwóch tunik, ani sandałów, ani laski; godny bowiem robotnik swojego pożywienia."
+   ],
+   [
+    10,
+    11,
+    "εἰς ἣν δʼ ἂν πόλιν ἢ κώμην εἰσέλθητε, ἐξετάσατε τίς ἐν αὐτῇ ἄξιός ἐστιν· κἀκεῖ μείνατε ἕως ἂν ἐξέλθητε.",
+    "A do któregokolwiek miasta albo wioski wejdziecie, wypytajcie, kto w nim jest godny, i tam zostańcie, aż wyjdziecie."
+   ],
+   [
+    10,
+    12,
+    "εἰσερχόμενοι δὲ εἰς τὴν οἰκίαν ἀσπάσασθε αὐτήν·",
+    "Wchodząc zaś do domu, pozdrówcie go."
+   ],
+   [
+    10,
+    13,
+    "καὶ ἐὰν μὲν ᾖ ἡ οἰκία ἀξία, ἐλθάτω ἡ εἰρήνη ὑμῶν ἐπʼ αὐτήν, ἐὰν δὲ μὴ ᾖ ἀξία, ἡ εἰρήνη ὑμῶν πρὸς ὑμᾶς ἐπιστραφήτω.",
+    "I jeśli dom będzie godny, niech przyjdzie na niego wasz pokój; jeśli zaś nie będzie godny, niech wasz pokój wróci do was."
+   ],
+   [
+    10,
+    14,
+    "καὶ ὃς ἂν μὴ δέξηται ὑμᾶς μηδὲ ἀκούσῃ τοὺς λόγους ὑμῶν, ἐξερχόμενοι ἔξω τῆς οἰκίας ἢ τῆς πόλεως ἐκείνης ἐκτινάξατε τὸν κονιορτὸν τῶν ποδῶν ὑμῶν.",
+    "A kto by was nie przyjął ani nie wysłuchał waszych słów, wychodząc z tego domu albo miasta, strząśnijcie pył ze swoich stóp."
+   ],
+   [
+    10,
+    15,
+    "ἀμὴν λέγω ὑμῖν, ἀνεκτότερον ἔσται γῇ Σοδόμων καὶ Γομόρρων ἐν ἡμέρᾳ κρίσεως ἢ τῇ πόλει ἐκείνῃ.",
+    "Amen mówię wam, znośniej będzie ziemi Sodomy i Gomory w dniu sądu niż temu miastu."
+   ]
+  ]
+ },
+ "lexemes": [
+  [
+   "κώμη",
+   "kome",
+   "rzeczownik",
+   "wioska, osada bez murów — u Mateusza cztery wystąpienia i wszystkie w parze z miastem: obchodził wszystkie miasta i wioski (9,35), do któregokolwiek miasta albo wioski wejdziecie (10,11), oraz w 14,15 o wioskach, gdzie tłumy miałyby kupić żywność. Rozróżnienie nie jest ozdobą: miasto miało mury i zarząd, wioska nie, więc para obejmuje całość zamieszkanego terytorium i wyznacza zasięg posłania"
+  ],
+  [
+   "σπλαγχνίζομαι",
+   "splanchnizomai",
+   "czasownik",
+   "ulitować się, wzruszyć się do wnętrza — u Mateusza pięć wystąpień i podmiotem jest zawsze Jezus albo pan w przypowieści: nad tłumami bez pasterza (9,36), nad chorymi przed rozmnożeniem chlebów (14,14), nad głodnymi tłumami (15,32), pan nad dłużnikiem (18,27) i nad dwoma niewidomymi (20,34). Czasownik jest urobiony od σπλάγχνα, czyli wnętrzności, które w języku semickim są siedliskiem uczuć; nie oznacza współczucia na odległość, lecz poruszenie wnętrza"
+  ],
+  [
+   "σκύλλω",
+   "skyllo",
+   "czasownik",
+   "trudzić, męczyć, oskórować — u Mateusza jedyne wystąpienie, w 9,36, w imiesłowie czasu przeszłego strony biernej. Czasownik pierwotnie oznaczał zdzieranie skóry i w grece potocznej znaczył zamęczanie albo kłopotanie kogoś. Imiesłów opisuje więc stan ludzi wykończonych przez kogoś, nie zmęczonych pracą; przy obrazie owiec bez pasterza wskazuje na tych, którzy mieli ich prowadzić"
+  ],
+  [
+   "ῥίπτω",
+   "rhipto",
+   "czasownik",
+   "rzucić, porzucić, zwalić — u Mateusza trzy wystąpienia i ich zestawienie jest wymowne: tłumy były porzucone jak owce bez pasterza (9,36), chorych rzucono mu do stóp (15,30), a Judasz rzucił srebrniki do świątyni (27,5). Imiesłów w 9,36 opisuje ludzi zwalonych na ziemię i leżących — nie rozproszonych, lecz porzuconych tam, gdzie upadli"
+  ],
+  [
+   "ποιμήν",
+   "poimen",
+   "rzeczownik",
+   "pasterz — u Mateusza trzy wystąpienia i każde w miejscu rozstrzygającym: tłumy są jak owce niemające pasterza (9,36), Syn Człowieczy oddzieli ludzi jak pasterz owce od kozłów (25,32), a przy pojmaniu pada przytoczenie Za 13,7 o uderzonym pasterzu i rozproszonych owcach (26,31). Rzeczownik ten jest w Pismach tytułem Boga i króla (Ps 23,1; Ez 34), a brak pasterza jest w Lb 27,17 i 1 Krl 22,17 formułą opisującą lud bez wodza"
+  ],
+  [
+   "θερισμός",
+   "therismos",
+   "rzeczownik",
+   "żniwo — u Mateusza sześć wystąpień i dwa pola znaczeń. Pierwsze jest misyjne i należy do tej perykopy: żniwo wielkie, robotników niewielu, Pan żniwa (9,37–38). Drugie jest sądowe i należy do przypowieści o chwaście: pozwólcie obojgu rosnąć do żniwa, a żniwo jest końcem wieku (13,30.39). Ten sam rzeczownik oznacza więc u niego zbieranie, które trzeba podjąć, i zbieranie, które będzie sądem"
+  ],
+  [
+   "ἐργάτης",
+   "ergates",
+   "rzeczownik",
+   "robotnik, najemnik — u Mateusza sześć wystąpień: dwa o robotnikach żniwa (9,37.38), jedno w zasadzie, że robotnik godny jest swojego pożywienia (10,10), i trzy w przypowieści o robotnikach w winnicy (20,1.2.8). Rzeczownik oznacza człowieka pracującego za dniówkę, nie rzemieślnika ani sługę — więc obraz żniwa zakłada ludzi wynajętych na czas, a nie urząd"
+  ],
+  [
+   "δέομαι",
+   "deomai",
+   "czasownik",
+   "prosić usilnie, błagać — u Mateusza jedyne wystąpienie, w 9,38. Czasownik należy do próśb o rzecz konieczną i jest w grece modlitw częstszy niż αἰτέω; tryb rozkazujący aorystu — δεήθητε — nakazuje jedną usilną prośbę, nie trwanie w niej. Jest to jedyne w tej Ewangelii miejsce, w którym Jezus poleca prosić o kogoś, a nie o coś"
+  ],
+  [
+   "προσκαλέομαι",
+   "proskaleomai",
+   "czasownik",
+   "przywołać do siebie — u Mateusza sześć wystąpień i wszystkie opisują wezwanie przez kogoś mającego władzę: Jezus przywołuje Dwunastu (10,1), przywołuje tłum (15,10), przywołuje uczniów przed rozmnożeniem (15,32), przywołuje dziecko i stawia je w środku (18,2), przywołuje uczniów, by im powiedzieć o władzy narodów (20,25); w przypowieści pan przywołuje nielitościwego dłużnika (18,32). Forma medialna mówi o wezwaniu do siebie, nie o wołaniu w ogóle"
+  ],
+  [
+   "ἀκάθαρτος",
+   "akathartos",
+   "przymiotnik",
+   "nieczysty — u Mateusza dwa wystąpienia i oba o duchach: władza nad duchami nieczystymi dana Dwunastu (10,1) i duch nieczysty, który wychodzi i wraca (12,43). Przymiotnik należy do słownictwa kultowego — nieczysty to ten, kto nie może zbliżyć się do świętego — a zastosowany do ducha oznacza moc wykluczającą z obecności Bożej. W 8,16 Mateusz pisze o duchach bez tego przymiotnika"
+  ],
+  [
+   "ἀπόστολος",
+   "apostolos",
+   "rzeczownik",
+   "wysłannik, apostoł — u Mateusza jedyne wystąpienie, w 10,2, i jest to fakt leksykalny pierwszego rzędu. Wszędzie indziej mówi o Dwunastu uczniach (10,1; 11,1; 20,17; 26,20) albo po prostu o uczniach; rzeczownika apostoł używa raz, w nagłówku listy imion, i nigdy więcej. Wyraz jest urobiony od ἀποστέλλω (posłać) i w judaizmie hellenistycznym oznaczał wysłannika z pełnomocnictwem, odpowiednik hebrajskiego שָׁלִיחַ (szaliach), którego czyn miał moc czynu posyłającego"
+  ],
+  [
+   "Σίμων",
+   "Simon",
+   "rzeczownik",
+   "Szymon — u Mateusza imię czterech różnych osób, co w tej perykopie jest widoczne, bo dwie z nich stoją na jednej liście: Szymon zwany Piotrem (10,2) i Szymon Kananejczyk (10,4). Dalej imię noszą Szymon Trędowaty z Betanii (26,6) i Szymon z Cyreny, który niesie krzyż (27,32); w 13,55 wymieniony jest także Szymon jako brat Jezusa. Było to jedno z najpospolitszych imion żydowskich tego okresu i właśnie dlatego wymaga przydomków"
+  ],
+  [
+   "Καναναῖος",
+   "Kananaios",
+   "rzeczownik",
+   "Kananejczyk — przydomek drugiego Szymona na liście Dwunastu (10,4). Nie oznacza pochodzenia z Kany ani z Kanaanu: jest to grecka postać aramejskiego קַנְאָנָא (qanana), czyli zelota, gorliwca, i Łukasz tłumaczy go wprost przez ζηλωτής (Łk 6,15; Dz 1,13). Przydomek wskazuje więc na przynależność do nurtu gorliwości o Prawo, a w gronie Dwunastu stawia go obok celnika — czyli obok człowieka współpracującego z obcą administracją"
+  ],
+  [
+   "Ἰσκαριώτης",
+   "Iskariotes",
+   "rzeczownik",
+   "Iskariota — przydomek Judasza, u Mateusza trzy razy (10,4; 26,14; 26,25 w postaci pokrewnej). Dwa wyjaśnienia są poważne: hebrajskie אִישׁ קְרִיּוֹת (isz Kerijot), czyli człowiek z Kariot — miejscowości w południowej Judei, co czyniłoby go jedynym Judejczykiem w gronie Galilejczyków — albo łacińskie sicarius, nożownik, co wiązałoby go z nurtem zbrojnym. Pierwsze jest językowo prostsze. W każdej z Ewangelii imię Judasza pada ostatnie na liście i zawsze z dopowiedzeniem o wydaniu"
+  ],
+  [
+   "παραγγέλλω",
+   "parangello",
+   "czasownik",
+   "nakazać, przekazać polecenie — u Mateusza dwa wystąpienia: nakaz dla Dwunastu (10,5) i polecenie tłumom, by usiadły na ziemi przed rozmnożeniem chlebów (15,35). Czasownik należy do języka rozporządzeń wojskowych i urzędowych, w którym rozkaz jest przekazywany dalej przez szereg — co odpowiada temu, co w tej perykopie się dzieje: posłani mają przekazać to, co usłyszeli"
+  ],
+  [
+   "Σαμαρίτης",
+   "Samarites",
+   "rzeczownik",
+   "Samarytanin — u Mateusza jedyne wystąpienie, w 10,5, w zakazie wchodzenia do ich miast. Samarytanie byli potomkami ludności północnej, którzy uznawali Pięcioksiąg, odrzucali świątynię jerozolimską i mieli własne sanktuarium na górze Garizim, zburzone przez Jana Hirkana w drugim wieku przed Chrystusem. Wrogość była wzajemna i trwała; Mateusz nie opowiada o nich nic więcej i nie ma u niego ani dobrego Samarytanina, ani samarytańskiej kobiety"
+  ],
+  [
+   "ἀσθενέω",
+   "astheneo",
+   "czasownik",
+   "być słabym, chorować — u Mateusza trzy wystąpienia: chorych uzdrawiajcie w zleceniu dla Dwunastu (10,8) i dwa w mowie o sądzie, gdzie chorym byłem i odwiedziliście mnie (25,36.39). Czasownik jest pokrewny rzeczownikowi ἀσθένεια z przytoczenia Iz 53,4 (8,17), więc to, co Sługa wziął na siebie, zostaje w 10,8 zlecone jako zadanie"
+  ],
+  [
+   "δωρεάν",
+   "dorean",
+   "przysłówek",
+   "darmo, bez zapłaty — u Mateusza dwa wystąpienia i oba w jednym zdaniu: darmo wzięliście, darmo dawajcie (10,8). Przysłówek jest biernikiem rzeczownika δωρεά (dar) użytym przysłówkowo i oznacza brak wynagrodzenia, nie bezinteresowność uczuciową. Zdanie to jest u Mateusza jedynym miejscem, w którym zapłata za czynność uzdrawiania jest wprost wykluczona — a dwa wiersze dalej stoi zasada, że robotnik godny jest swojego pożywienia"
+  ],
+  [
+   "κτάομαι",
+   "ktaomai",
+   "czasownik",
+   "nabyć, zdobyć na własność — u Mateusza jedyne wystąpienie, w 10,9, i jego znaczenie rozstrzyga o sensie całego zakazu. Czasownik nie znaczy mieć ani nieść, lecz nabywać; zakaz nie dotyczy więc tego, co posłani mają przy sobie, lecz gromadzenia zapasu na drogę. Marek pisze, by nic nie brali (Mk 6,8), Łukasz, by nic nie nosili (Łk 9,3) — Mateuszowa postać jest najwęższa i najmniej absolutna"
+  ],
+  [
+   "χρυσός",
+   "chrysos",
+   "rzeczownik",
+   "złoto — u Mateusza pięć wystąpień, a pierwsze i to są najdalej od siebie: magowie przynieśli złoto, kadzidło i mirrę (2,11), a posłanym zabrania się nabywać złota (10,9). Trzy pozostałe należą do mowy przeciw faryzeuszom, którzy przysięgają na złoto świątyni i stawiają je wyżej niż świątynię (23,16–17). Trzy rejestry: dar królewski, zakaz dla posłanych i przedmiot przysięgi"
+  ],
+  [
+   "ἄργυρος",
+   "argyros",
+   "rzeczownik",
+   "srebro — u Mateusza jedyne wystąpienie, w 10,9. Od pokrewnego rzeczownika ἀργύριον urobione są srebrniki, którymi opłacono wydanie Jezusa (26,15; 27,3–9) i strażników grobu (28,12); samo słowo srebro pada zaś tylko w tym zakazie"
+  ],
+  [
+   "χαλκός",
+   "chalkos",
+   "rzeczownik",
+   "miedź, brąz, drobna moneta — u Mateusza jedyne wystąpienie, w 10,9. Wyliczenie złoto, srebro, miedź obejmuje trzy kruszce monetarne od najwyższego do najniższego, czyli całość pieniądza; zakaz nie dotyczy więc bogactwa, lecz zapasu w ogóle, choćby najdrobniejszego"
+  ],
+  [
+   "πήρα",
+   "pera",
+   "rzeczownik",
+   "torba podróżna, sakwa — u Mateusza jedyne wystąpienie, w 10,10. Torba na ramieniu należała do wyposażenia wędrownego i w świecie greckim była rozpoznawalnym znakiem żebrzącego filozofa cynickiego, który chodził z sakwą, laską i jednym płaszczem. Zakaz Mateuszowy obejmuje przy tym także laskę, więc posłani nie mają nawet tego, co miał cynik"
+  ],
+  [
+   "ῥάβδος",
+   "rhabdos",
+   "rzeczownik",
+   "laska, kij — u Mateusza jedyne wystąpienie, w 10,10, i jest to miejsce rozbieżności synoptycznej najczęściej omawianej w tej mowie: Marek pozwala wziąć laskę i sandały (Mk 6,8–9), Mateusz i Łukasz ich zabraniają. Laska służyła do podparcia i do obrony przed psami; jej brak oznacza bezbronność, a nie tylko ubóstwo"
+  ],
+  [
+   "ἄξιος",
+   "axios",
+   "przymiotnik",
+   "godny, wart — u Mateusza dziewięć wystąpień, a pięć z nich jest w tym rozdziale: robotnik godny pożywienia (10,10), godny w mieście (10,11), dom godny albo niegodny (10,13 dwukrotnie), i trzykrotnie o tym, kto nie jest godny Jezusa — kto miłuje ojca albo matkę bardziej (10,37 dwukrotnie) i kto nie bierze swojego krzyża (10,38). Przymiotnik waży tu więc najpierw zapłatę, potem gościnę, a na końcu przynależność"
+  ],
+  [
+   "ἐξετάζω",
+   "exetazo",
+   "czasownik",
+   "wypytać dokładnie, zbadać — u Mateusza dwa wystąpienia i ich zestawienie jest ostre: Herod wypytuje dokładnie o dziecko, żeby je zgładzić (2,8), a posłani mają wypytać, kto w mieście jest godny (10,11). Czasownik oznacza dochodzenie, nie zwykłe pytanie; w obu wypadkach chodzi o rozpoznanie przed działaniem, lecz cele są przeciwne"
+  ],
+  [
+   "μένω",
+   "meno",
+   "czasownik",
+   "zostać, pozostać, trwać — u Mateusza tylko trzy wystąpienia, z których dwa są nakazami: zostańcie w tym domu, aż wyjdziecie (10,11), oraz zostańcie tu i czuwajcie ze mną w Getsemani (26,38). Trzecie stoi w zdaniu o Sodomie, która pozostałaby do dziś, gdyby w niej dokonały się dzieła mocy uczynione w Kafarnaum (11,23). Nakaz z 10,11 zakazuje przy tym rzeczy konkretnej: przenoszenia się do lepszego domu"
+  ],
+  [
+   "ἀσπάζομαι",
+   "aspazomai",
+   "czasownik",
+   "pozdrowić, przywitać — u Mateusza dwa wystąpienia: pytanie, czy jest zasługą pozdrawiać tylko braci (5,47), i nakaz pozdrowienia domu (10,12). Pozdrowienie w świecie semickim nie było formą uprzejmości, lecz udzieleniem pokoju — stąd w następnym wierszu pokój może wrócić do posłanych, jeśli dom nie jest godny"
+  ],
+  [
+   "εἰρήνη",
+   "eirene",
+   "rzeczownik",
+   "pokój — u Mateusza cztery wystąpienia i wszystkie cztery w tym jednym rozdziale, w dwóch parach wzajemnie sprzecznych. Najpierw pokój posłanych przychodzi na dom godny albo wraca do nich (10,13 dwukrotnie). Potem Jezus mówi: nie przyszedłem przynieść pokoju, lecz miecz (10,34 dwukrotnie). Rzeczownik odpowiada hebrajskiemu שָׁלוֹם (szalom), które znaczy całość i nienaruszoność, nie brak wojny — i właśnie dlatego może być w jednym rozdziale dane domowi i odmówione ziemi"
+  ],
+  [
+   "δέχομαι",
+   "dechomai",
+   "czasownik",
+   "przyjąć, ugościć — u Mateusza dziesięć wystąpień i siedem z nich jest w tym rozdziale: kto by was nie przyjął (10,14), kto przyjmuje was, mnie przyjmuje, a kto mnie przyjmuje, przyjmuje tego, który mnie posłał (10,40 czterokrotnie), kto przyjmuje proroka albo sprawiedliwego (10,41 dwukrotnie). Dalej czasownik opisuje przyjęcie Jana jako Eliasza (11,14) i dwukrotnie przyjęcie dziecka (18,5). Przyjęcie jest u Mateusza czynnością rozstrzygającą: w 10,40 przyjęcie posłanego jest przyjęciem Posyłającego"
+  ],
+  [
+   "ἐκτινάσσω",
+   "ektinasso",
+   "czasownik",
+   "strząsnąć, wytrzepać — u Mateusza jedyne wystąpienie, w 10,14. Gest strząśnięcia pyłu był u Żydów znany przy powrocie z terenu pogańskiego, gdzie nawet proch uznawano za nieczysty; zastosowany wobec miasta izraelskiego oznacza więc uznanie go za obce. Nie jest to przeklęcie ani kara, lecz oświadczenie o zakończeniu sprawy — i gest ten wykonuje Paweł w Antiochii Pizydyjskiej (Dz 13,51)"
+  ],
+  [
+   "κονιορτός",
+   "koniortos",
+   "rzeczownik",
+   "pył, kurz uniesiony — u Mateusza jedyne wystąpienie, w 10,14. Rzeczownik oznacza kurz wzbijany w powietrze, nie proch ziemi; chodzi więc o pył osiadły na stopach w czasie drogi, który posłani mają strząsnąć, opuszczając miejsce"
+  ],
+  [
+   "ἀνεκτός",
+   "anektos",
+   "przymiotnik",
+   "znośny, dający się wytrzymać — u Mateusza trzy wystąpienia, wszystkie w stopniu wyższym i wszystkie w zdaniach o sądzie: znośniej będzie ziemi Sodomy i Gomory niż temu miastu (10,15), znośniej będzie Tyrowi i Sydonowi niż Korozain i Betsaidzie (11,22), znośniej ziemi Sodomy niż Kafarnaum (11,24). Przymiotnik mierzy więc nie winę, lecz wytrzymałość wyroku — i zawsze porównuje miasto izraelskie z pogańskim"
+  ],
+  [
+   "Σόδομα",
+   "Sodoma",
+   "rzeczownik",
+   "Sodoma — u Mateusza trzy wystąpienia i wszystkie w porównaniach sądowych (10,15; 11,23.24). Miasto zniszczone w Rdz 19 jest w Pismach stałym przykładem wyroku dokonanego (Pwt 29,22; Iz 1,9; Jr 23,14; Ez 16,46–50), przy czym Ezechiel nazywa jej winę inaczej, niż zwykło się powtarzać: pycha, przesyt i brak troski o ubogiego"
+  ],
+  [
+   "Γόμορρα",
+   "Gomorra",
+   "rzeczownik",
+   "Gomora — u Mateusza jedyne wystąpienie, w 10,15, zawsze w parze z Sodomą. Obie nazwy występują w Pismach razem jako jedno porównanie i razem oznaczają zniszczenie dokonane bez reszty"
+  ],
+  [
+   "πορεύομαι",
+   "poreuomai",
+   "czasownik",
+   "iść, wyruszyć — u Mateusza około trzydziestu wystąpień; w tej perykopie dwa, w dwóch kolejnych wierszach i w dwóch trybach: idźcie raczej do owiec zgubionych (10,6) i idąc, głoście (10,7). Czasownik niesie u niego nakazy posłania — idźcie i nauczcie się (9,13), idźcie i donieście Janowi (11,4), idźcie i nauczajcie wszystkie narody (28,19) — przy czym pierwszy nakaz zakreśla granicę Izraela, a ostatni ją znosi"
+  ]
+ ],
+ "semitic": [
+  [
+   "רֹעֶה",
+   "roe",
+   "hbr",
+   "pasterz — w Pismach tytuł Boga wobec ludu (Ps 23,1; 80,2), króla i wodza (2 Sm 5,2; Ez 37,24) oraz zwierzchników, którzy ten obowiązek zawiedli (Jr 23,1–4; Ez 34,2–10). Formuła owce niemające pasterza pada w Lb 27,17, gdy Mojżesz prosi o następcę, i w 1 Krl 22,17, gdy prorok widzi rozproszony Izrael; w obu wypadkach brak pasterza oznacza brak wodza, nie brak opieki uczuciowej. Zdanie z Mt 9,36 jest zatem orzeczeniem o zwierzchnikach ludu"
+  ],
+  [
+   "רַחֲמִים",
+   "rachamim",
+   "hbr",
+   "miłosierdzie, litość — rzeczownik w liczbie mnogiej, urobiony od רֶחֶם (rechem), czyli łona, i oznaczający poruszenie wnętrza wobec cudzej nędzy. Grecki σπλαγχνίζομαι, urobiony od wnętrzności, odpowiada mu dokładnie: w obu językach litość nie jest postawą umysłu, lecz poruszeniem trzewi. Hebrajskie wyrażenie należy przy tym do opisu Boga samego (Wj 34,6; Ps 103,13), co czyni czasownik z Mt 9,36 słowem o ciężarze teologicznym"
+  ],
+  [
+   "קָצִיר",
+   "qacir",
+   "hbr",
+   "żniwo — w Pismach zarówno pora zbioru, jak i obraz sądu: puśćcie sierp, bo dojrzało żniwo (Jl 4,13), żniwo jest końcem (Jr 51,33). Dwuznaczność ta stoi za Mateuszowym podwójnym użyciem rzeczownika θερισμός: w 9,37–38 żniwo jest zadaniem, do którego brakuje robotników, a w 13,39 jest końcem wieku. Mateusz nie łączy tych dwóch pól żadnym zdaniem, lecz używa jednego wyrazu"
+  ],
+  [
+   "שָׁלִיחַ",
+   "szaliach",
+   "hbr",
+   "wysłannik z pełnomocnictwem — instytucja prawa żydowskiego, w której wysłany działa z mocą posyłającego, a jego czynność ma skutek taki, jakby dokonał jej posyłający. Zasada ta, sformułowana w literaturze rabinicznej jako wysłannik człowieka jest jak on sam, jest najbliższym tłem greckiego ἀπόστολος z Mt 10,2 i rozstrzyga o sensie zdania z 10,40: kto was przyjmuje, mnie przyjmuje"
+  ],
+  [
+   "קַנְאָנָא",
+   "qanana",
+   "aram",
+   "gorliwiec, zelota — aramejski wyraz stojący za greckim Καναναῖος, przydomkiem drugiego Szymona na liście Dwunastu (10,4). Łukasz tłumaczy go wprost przez ζηλωτής (Łk 6,15; Dz 1,13), więc nie chodzi ani o Kanę, ani o Kanaan. Gorliwość o Prawo, do której nazwa odsyła, miała w judaizmie wzór w Pinchasie (Lb 25,11) i w Eliaszu (1 Krl 19,10), a w pierwszym wieku także nurt zbrojny"
+  ],
+  [
+   "אִישׁ קְרִיּוֹת",
+   "isz Kerijot",
+   "hbr",
+   "człowiek z Kariot — najprostsze wyjaśnienie przydomka Iskariota: Kerijot to miejscowość w południowej Judei wymieniona w Joz 15,25 i Am 2,2, co czyniłoby Judasza jedynym Judejczykiem w gronie Galilejczyków. Drugie wyjaśnienie wyprowadza przydomek z łacińskiego sicarius (nożownik) i wiąże go z nurtem zbrojnym; pierwsze jest językowo prostsze, drugie bardziej spekulatywne"
+  ],
+  [
+   "שָׁלוֹם",
+   "szalom",
+   "hbr",
+   "pokój — nie brak wojny, lecz całość, nienaruszoność i pełnia dobra; słowo codziennego pozdrowienia i zarazem treść obietnicy mesjańskiej (Iz 9,5; Mi 5,4). Pozdrowienie nie było więc formą uprzejmości, lecz udzieleniem dobra, które można przyjąć albo odrzucić — i właśnie dlatego w Mt 10,13 pokój posłanych może wrócić do nich, jeśli dom nie jest godny"
+  ],
+  [
+   "נָעַר",
+   "naar",
+   "hbr",
+   "otrząsnąć, strząsnąć — czasownik, którym Pismo opisuje strząśnięcie czegoś z siebie jako zakończenie sprawy (Ne 5,13: tak niech Bóg otrząśnie każdego, kto nie wypełni tego słowa). Gest strząśnięcia pyłu ze stóp (Mt 10,14) należy do tego rejestru i oznacza oświadczenie o zakończeniu, nie przeklęcie; Żydzi wracający z terenu pogańskiego otrząsali proch, bo i jego uznawano za nieczysty"
+  ]
+ ],
+ "lexeme_semitic": [
+  [
+   "ποιμήν",
+   "roe",
+   "Formuła owce niemające pasterza pada w Lb 27,17 i 1 Krl 22,17 i w obu miejscach oznacza lud bez wodza, nie bez opieki. Zdanie z Mt 9,36 jest więc orzeczeniem o zwierzchnikach, a nie opisem nastroju tłumu."
+  ],
+  [
+   "σπλαγχνίζομαι",
+   "rachamim",
+   "Grecki czasownik urobiony od wnętrzności odpowiada hebrajskiemu rzeczownikowi urobionemu od łona: w obu językach litość jest poruszeniem trzewi, nie postawą umysłu. Hebrajskie słowo należy przy tym do opisu Boga samego (Wj 34,6)."
+  ],
+  [
+   "θερισμός",
+   "qacir",
+   "Hebrajskie żniwo jest zarazem porą zbioru i obrazem sądu (Jl 4,13; Jr 51,33). Mateusz używa jednego greckiego rzeczownika w obu polach: jako zadania (9,37–38) i jako końca wieku (13,39)."
+  ],
+  [
+   "ἀπόστολος",
+   "szaliach",
+   "Instytucja wysłannika z pełnomocnictwem, w której czyn wysłanego ma moc czynu posyłającego, jest najbliższym tłem greckiego rzeczownika. Rozstrzyga ona o sensie zdania z Mt 10,40: kto was przyjmuje, mnie przyjmuje."
+  ],
+  [
+   "Καναναῖος",
+   "qanana",
+   "Przydomek drugiego Szymona jest grecką postacią aramejskiego wyrazu oznaczającego gorliwca, co Łukasz tłumaczy wprost przez ζηλωτής (Łk 6,15). Nie odsyła więc ani do Kany, ani do Kanaanu."
+  ],
+  [
+   "Ἰσκαριώτης",
+   "isz Kerijot",
+   "Najprostsze wyjaśnienie przydomka Judasza: człowiek z Kerijot, miejscowości w południowej Judei (Joz 15,25; Am 2,2), co czyniłoby go jedynym Judejczykiem w gronie Galilejczyków."
+  ],
+  [
+   "εἰρήνη",
+   "szalom",
+   "Hebrajskie szalom znaczy całość i pełnię dobra, nie brak wojny, a pozdrowienie jest udzieleniem tego dobra. Dlatego w Mt 10,13 pokój posłanych może wrócić do nich, jeśli dom nie jest godny."
+  ],
+  [
+   "ἐκτινάσσω",
+   "naar",
+   "Strząśnięcie czegoś z siebie jest w Piśmie gestem zakończenia sprawy (Ne 5,13). Strząśnięcie pyłu ze stóp nie jest więc przeklęciem, lecz oświadczeniem; Żydzi otrząsali proch po powrocie z terenu pogańskiego."
+  ]
+ ],
+ "occurrences": [
+  [
+   "περιάγω",
+   9,
+   35,
+   "περιῆγεν"
+  ],
+  [
+   "πόλις",
+   9,
+   35,
+   "πόλεις"
+  ],
+  [
+   "κώμη",
+   9,
+   35,
+   "κώμας"
+  ],
+  [
+   "διδάσκω",
+   9,
+   35,
+   "διδάσκων"
+  ],
+  [
+   "συναγωγή",
+   9,
+   35,
+   "συναγωγαῖς"
+  ],
+  [
+   "κηρύσσω",
+   9,
+   35,
+   "κηρύσσων"
+  ],
+  [
+   "εὐαγγέλιον",
+   9,
+   35,
+   "εὐαγγέλιον"
+  ],
+  [
+   "βασιλεία",
+   9,
+   35,
+   "βασιλείας"
+  ],
+  [
+   "θεραπεύω",
+   9,
+   35,
+   "θεραπεύων"
+  ],
+  [
+   "νόσος",
+   9,
+   35,
+   "νόσον"
+  ],
+  [
+   "μαλακία",
+   9,
+   35,
+   "μαλακίαν"
+  ],
+  [
+   "ὄχλος",
+   9,
+   36,
+   "ὄχλους"
+  ],
+  [
+   "σπλαγχνίζομαι",
+   9,
+   36,
+   "ἐσπλαγχνίσθη"
+  ],
+  [
+   "σκύλλω",
+   9,
+   36,
+   "ἐσκυλμένοι"
+  ],
+  [
+   "ῥίπτω",
+   9,
+   36,
+   "ἐρριμμένοι"
+  ],
+  [
+   "ὡσεί",
+   9,
+   36,
+   "ὡσεί"
+  ],
+  [
+   "πρόβατον",
+   9,
+   36,
+   "πρόβατα"
+  ],
+  [
+   "ποιμήν",
+   9,
+   36,
+   "ποιμένα"
+  ],
+  [
+   "μαθητής",
+   9,
+   37,
+   "μαθηταῖς"
+  ],
+  [
+   "θερισμός",
+   9,
+   37,
+   "θερισμός"
+  ],
+  [
+   "ἐργάτης",
+   9,
+   37,
+   "ἐργάται"
+  ],
+  [
+   "ὀλίγος",
+   9,
+   37,
+   "ὀλίγοι"
+  ],
+  [
+   "δέομαι",
+   9,
+   38,
+   "δεήθητε"
+  ],
+  [
+   "κύριος",
+   9,
+   38,
+   "κυρίου"
+  ],
+  [
+   "θερισμός",
+   9,
+   38,
+   "θερισμοῦ"
+  ],
+  [
+   "ἐκβάλλω",
+   9,
+   38,
+   "ἐκβάλῃ"
+  ],
+  [
+   "ἐργάτης",
+   9,
+   38,
+   "ἐργάτας"
+  ],
+  [
+   "προσκαλέομαι",
+   10,
+   1,
+   "προσκαλεσάμενος"
+  ],
+  [
+   "δώδεκα",
+   10,
+   1,
+   "δώδεκα"
+  ],
+  [
+   "μαθητής",
+   10,
+   1,
+   "μαθητάς"
+  ],
+  [
+   "ἐξουσία",
+   10,
+   1,
+   "ἐξουσίαν"
+  ],
+  [
+   "πνεῦμα",
+   10,
+   1,
+   "πνευμάτων"
+  ],
+  [
+   "ἀκάθαρτος",
+   10,
+   1,
+   "ἀκαθάρτων"
+  ],
+  [
+   "ἐκβάλλω",
+   10,
+   1,
+   "ἐκβάλλειν"
+  ],
+  [
+   "θεραπεύω",
+   10,
+   1,
+   "θεραπεύειν"
+  ],
+  [
+   "νόσος",
+   10,
+   1,
+   "νόσον"
+  ],
+  [
+   "μαλακία",
+   10,
+   1,
+   "μαλακίαν"
+  ],
+  [
+   "δώδεκα",
+   10,
+   2,
+   "δώδεκα"
+  ],
+  [
+   "ἀπόστολος",
+   10,
+   2,
+   "ἀποστόλων"
+  ],
+  [
+   "ὄνομα",
+   10,
+   2,
+   "ὀνόματα"
+  ],
+  [
+   "πρῶτον",
+   10,
+   2,
+   "πρῶτος"
+  ],
+  [
+   "Σίμων",
+   10,
+   2,
+   "Σίμων"
+  ],
+  [
+   "Πέτρος",
+   10,
+   2,
+   "Πέτρος"
+  ],
+  [
+   "ἀδελφός",
+   10,
+   2,
+   "ἀδελφός"
+  ],
+  [
+   "Ζεβεδαῖος",
+   10,
+   2,
+   "Ζεβεδαίου"
+  ],
+  [
+   "τελώνης",
+   10,
+   3,
+   "τελώνης"
+  ],
+  [
+   "Σίμων",
+   10,
+   4,
+   "Σίμων"
+  ],
+  [
+   "Καναναῖος",
+   10,
+   4,
+   "Καναναῖος"
+  ],
+  [
+   "Ἰσκαριώτης",
+   10,
+   4,
+   "Ἰσκαριώτης"
+  ],
+  [
+   "παραδίδωμι",
+   10,
+   4,
+   "παραδούς"
+  ],
+  [
+   "δώδεκα",
+   10,
+   5,
+   "δώδεκα"
+  ],
+  [
+   "ἀποστέλλω",
+   10,
+   5,
+   "ἀπέστειλεν"
+  ],
+  [
+   "παραγγέλλω",
+   10,
+   5,
+   "παραγγείλας"
+  ],
+  [
+   "ὁδός",
+   10,
+   5,
+   "ὁδόν"
+  ],
+  [
+   "ἔθνος",
+   10,
+   5,
+   "ἐθνῶν"
+  ],
+  [
+   "πόλις",
+   10,
+   5,
+   "πόλιν"
+  ],
+  [
+   "Σαμαρίτης",
+   10,
+   5,
+   "Σαμαριτῶν"
+  ],
+  [
+   "πορεύομαι",
+   10,
+   6,
+   "πορεύεσθε"
+  ],
+  [
+   "μᾶλλον",
+   10,
+   6,
+   "μᾶλλον"
+  ],
+  [
+   "πρόβατον",
+   10,
+   6,
+   "πρόβατα"
+  ],
+  [
+   "ἀπόλλυμι",
+   10,
+   6,
+   "ἀπολωλότα"
+  ],
+  [
+   "οἶκος",
+   10,
+   6,
+   "οἴκου"
+  ],
+  [
+   "Ἰσραήλ",
+   10,
+   6,
+   "Ἰσραήλ"
+  ],
+  [
+   "πορεύομαι",
+   10,
+   7,
+   "πορευόμενοι"
+  ],
+  [
+   "κηρύσσω",
+   10,
+   7,
+   "κηρύσσετε"
+  ],
+  [
+   "ἐγγίζω",
+   10,
+   7,
+   "ἤγγικεν"
+  ],
+  [
+   "βασιλεία",
+   10,
+   7,
+   "βασιλεία"
+  ],
+  [
+   "οὐρανός",
+   10,
+   7,
+   "οὐρανῶν"
+  ],
+  [
+   "ἀσθενέω",
+   10,
+   8,
+   "ἀσθενοῦντας"
+  ],
+  [
+   "θεραπεύω",
+   10,
+   8,
+   "θεραπεύετε"
+  ],
+  [
+   "νεκρός",
+   10,
+   8,
+   "νεκρούς"
+  ],
+  [
+   "ἐγείρω",
+   10,
+   8,
+   "ἐγείρετε"
+  ],
+  [
+   "λεπρός",
+   10,
+   8,
+   "λεπρούς"
+  ],
+  [
+   "καθαρίζω",
+   10,
+   8,
+   "καθαρίζετε"
+  ],
+  [
+   "δαιμόνιον",
+   10,
+   8,
+   "δαιμόνια"
+  ],
+  [
+   "ἐκβάλλω",
+   10,
+   8,
+   "ἐκβάλλετε"
+  ],
+  [
+   "δωρεάν",
+   10,
+   8,
+   "δωρεάν"
+  ],
+  [
+   "λαμβάνω",
+   10,
+   8,
+   "ἐλάβετε"
+  ],
+  [
+   "κτάομαι",
+   10,
+   9,
+   "κτήσησθε"
+  ],
+  [
+   "χρυσός",
+   10,
+   9,
+   "χρυσόν"
+  ],
+  [
+   "ἄργυρος",
+   10,
+   9,
+   "ἄργυρον"
+  ],
+  [
+   "χαλκός",
+   10,
+   9,
+   "χαλκόν"
+  ],
+  [
+   "ζώνη",
+   10,
+   9,
+   "ζώνας"
+  ],
+  [
+   "πήρα",
+   10,
+   10,
+   "πήραν"
+  ],
+  [
+   "ὁδός",
+   10,
+   10,
+   "ὁδόν"
+  ],
+  [
+   "χιτών",
+   10,
+   10,
+   "χιτῶνας"
+  ],
+  [
+   "ὑπόδημα",
+   10,
+   10,
+   "ὑποδήματα"
+  ],
+  [
+   "ῥάβδος",
+   10,
+   10,
+   "ῥάβδον"
+  ],
+  [
+   "ἄξιος",
+   10,
+   10,
+   "ἄξιος"
+  ],
+  [
+   "ἐργάτης",
+   10,
+   10,
+   "ἐργάτης"
+  ],
+  [
+   "τροφή",
+   10,
+   10,
+   "τροφῆς"
+  ],
+  [
+   "πόλις",
+   10,
+   11,
+   "πόλιν"
+  ],
+  [
+   "κώμη",
+   10,
+   11,
+   "κώμην"
+  ],
+  [
+   "ἐξετάζω",
+   10,
+   11,
+   "ἐξετάσατε"
+  ],
+  [
+   "ἄξιος",
+   10,
+   11,
+   "ἄξιος"
+  ],
+  [
+   "μένω",
+   10,
+   11,
+   "μείνατε"
+  ],
+  [
+   "οἰκία",
+   10,
+   12,
+   "οἰκίαν"
+  ],
+  [
+   "ἀσπάζομαι",
+   10,
+   12,
+   "ἀσπάσασθε"
+  ],
+  [
+   "οἰκία",
+   10,
+   13,
+   "οἰκία"
+  ],
+  [
+   "ἄξιος",
+   10,
+   13,
+   "ἀξία"
+  ],
+  [
+   "εἰρήνη",
+   10,
+   13,
+   "εἰρήνη"
+  ],
+  [
+   "ἄξιος",
+   10,
+   13,
+   "ἀξία"
+  ],
+  [
+   "εἰρήνη",
+   10,
+   13,
+   "εἰρήνη"
+  ],
+  [
+   "στρέφω",
+   10,
+   13,
+   "ἐπιστραφήτω"
+  ],
+  [
+   "δέχομαι",
+   10,
+   14,
+   "δέξηται"
+  ],
+  [
+   "λόγος",
+   10,
+   14,
+   "λόγους"
+  ],
+  [
+   "οἰκία",
+   10,
+   14,
+   "οἰκίας"
+  ],
+  [
+   "πόλις",
+   10,
+   14,
+   "πόλεως"
+  ],
+  [
+   "ἐκτινάσσω",
+   10,
+   14,
+   "ἐκτινάξατε"
+  ],
+  [
+   "κονιορτός",
+   10,
+   14,
+   "κονιορτόν"
+  ],
+  [
+   "πούς",
+   10,
+   14,
+   "ποδῶν"
+  ],
+  [
+   "ἀνεκτός",
+   10,
+   15,
+   "ἀνεκτότερον"
+  ],
+  [
+   "γῆ",
+   10,
+   15,
+   "γῇ"
+  ],
+  [
+   "Σόδομα",
+   10,
+   15,
+   "Σοδόμων"
+  ],
+  [
+   "Γόμορρα",
+   10,
+   15,
+   "Γομόρρων"
+  ],
+  [
+   "ἡμέρα",
+   10,
+   15,
+   "ἡμέρᾳ"
+  ],
+  [
+   "κρίσις",
+   10,
+   15,
+   "κρίσεως"
+  ],
+  [
+   "πόλις",
+   10,
+   15,
+   "πόλει"
+  ]
+ ],
+ "works": [
+  [
+   "Diogenes Laertios",
+   "Vitae philosophorum",
+   "Żywoty i poglądy słynnych filozofów",
+   "III",
+   "ancient_philosophy"
+  ],
+  [
+   "Franciszek z Asyżu",
+   "Regula non bullata",
+   "Reguła niezatwierdzona",
+   "1221",
+   "other"
+  ],
+  [
+   "Sobór Chalcedoński",
+   "Canones (451)",
+   "Kanony Soboru Chalcedońskiego",
+   "451",
+   "magisterium"
+  ]
+ ],
+ "themes": [
+  [
+   "klamra sumariów: 4,23 i 9,35",
+   "Dwa niemal identyczne zdania obejmują u Mateusza pięć rozdziałów. W 4,23: obchodził całą Galileę, nauczając w ich synagogach, głosząc dobrą nowinę o królestwie i uzdrawiając wszelką chorobę i wszelką słabość w ludzie. W 9,35: obchodził wszystkie miasta i wioski, nauczając w ich synagogach, głosząc dobrą nowinę o królestwie i uzdrawiając wszelką chorobę i wszelką słabość. Różnice są dwie i obie znaczące: zasięg rozszerza się z jednej krainy na wszystkie miasta i wioski, a wzmianka o ludzie znika — część świadków ją w 9,35 dopisuje. Między tymi dwoma zdaniami stoi wszystko, co Mateusz chciał pokazać: trzy rozdziały mowy i dwa rozdziały czynów, czyli nauczanie i uzdrawianie z formuły. Klamra ta jest u niego najdokładniejsza w całej księdze i wyznacza jednostkę kompozycyjną, po której następuje przekazanie tych samych czynności Dwunastu (10,1)."
+  ],
+  [
+   "owce niemające pasterza",
+   "Zdanie z 9,36 nie jest obrazem nastroju, lecz formułą prawną z Pism. W Lb 27,17 Mojżesz prosi o następcę, żeby zgromadzenie Pańskie nie było jak owce niemające pasterza; w 1 Krl 22,17 prorok Micheasz widzi Izraela rozproszonego po górach jak owce bez pasterza i orzeka przez to o śmierci króla. Ez 34 rozwija ten obraz w oskarżenie zwierzchników, którzy paśli siebie, a nie owce, i w zapowiedź, że Bóg sam będzie pasterzem. Zdanie Mateusza jest więc orzeczeniem o tych, którzy mieli lud prowadzić — i dwa imiesłowy, które je poprzedzają, mówią to samo: ἐσκυλμένοι znaczy zamęczonych przez kogoś, a ἐρριμμένοι porzuconych tam, gdzie upadli. Rzeczownik ποιμήν wraca u Mateusza jeszcze dwa razy: o Synu Człowieczym oddzielającym owce od kozłów (25,32) i w przytoczeniu Za 13,7 o uderzonym pasterzu (26,31)."
+  ],
+  [
+   "żniwo jako zadanie i jako sąd",
+   "θερισμός pada u Mateusza sześć razy i w dwóch polach, których on nie łączy żadnym zdaniem. W tej perykopie żniwo jest zadaniem: jest wielkie, robotników niewielu, trzeba prosić Pana żniwa, żeby ich wyrzucił na swoje żniwo (9,37–38). W przypowieści o chwaście żniwo jest końcem wieku, a żniwiarzami są aniołowie (13,30.39). Hebrajskie קָצִיר (qacir) niesie oba znaczenia — puśćcie sierp, bo dojrzało żniwo (Jl 4,13) — więc dwuznaczność jest w samym słowie, nie w Mateuszowej grze. Rozstrzygające jest to, że w 9,38 żniwo należy do kogoś: κύριος τοῦ θερισμοῦ, Pan żniwa, i to on wysyła robotników. Prośba dotyczy więc ludzi, nie powodzenia — jedyny raz w tej Ewangelii Jezus każe prosić o kogoś, a nie o coś — a czasownik, którym ma ich wysłać, brzmi ἐκβάλλῃ, czyli wyrzucić, ten sam, którym wyrzuca się demony."
+  ],
+  [
+   "jedyny raz apostołowie",
+   "Rzeczownik ἀπόστολος pada u Mateusza jeden raz: w nagłówku listy imion (10,2). Wszędzie indziej mówi o Dwunastu uczniach (10,1; 11,1; 20,17; 26,20) albo po prostu o uczniach, a określenie dwunastu apostołów nie wraca u niego nigdy. Dla porównania Łukasz używa tego rzeczownika szeroko i czyni z niego nazwę grona, Marek raz, Jan nie używa go w znaczeniu technicznym. Wyraz jest urobiony od ἀποστέλλω (posłać), a jego tłem prawnym jest instytucja שָׁלִיחַ (szaliach) — wysłannika z pełnomocnictwem, którego czyn ma moc czynu posyłającego. To tło rozstrzyga o zdaniu, które domknie tę mowę: kto was przyjmuje, mnie przyjmuje, a kto mnie przyjmuje, przyjmuje tego, który mnie posłał (10,40). Mateusz nie potrzebuje więc tytułu, bo ma zasadę."
+  ],
+  [
+   "lista Dwunastu i jej szwy",
+   "Mateusz podaje listę w sześciu parach połączonych spójnikiem i w kolejności, która ma trzy osobliwości. Pierwsza: Szymon jest nazwany πρῶτος (pierwszy), i jest to u Mateusza jedyne takie oznaczenie — żaden inny nie jest numerowany, więc słowo nie liczy, lecz wyróżnia. Druga: przy Mateuszu stoi zawód — ὁ τελώνης, celnik — i jest to jedyne w czterech nowotestamentowych listach imię opatrzone zajęciem. Trzecia: para z wiersza czwartego zestawia zelotę z celnikiem, czyli gorliwca o Prawo z człowiekiem współpracującym z obcą administracją, a zamyka ją Judasz z dopowiedzeniem o wydaniu. Lista jest przy tym w szczegółach rozchwiana w przekazie: Tadeusza część świadków zastępuje Lebbeuszem albo łączy oba imiona, a Marek i Mateusz mają Tadeusza tam, gdzie Łukasz ma Judasza, syna Jakuba. Cztery listy zgadzają się w pierwszej czwórce i w ostatnim imieniu, a różnią w środku."
+  ],
+  [
+   "zakaz pogan i Samarytan",
+   "Nakaz z 10,5–6 jest w całej Ewangelii Mateusza najtrudniejszym zdaniem do uzgodnienia z jej zakończeniem. Posłanym zabroniono wychodzić na drogę narodów i wchodzić do miast samarytańskich, a kazano iść do owiec zgubionych z domu Izraela; w 15,24 Jezus powie o sobie to samo — jestem posłany tylko do owiec zgubionych domu Izraela. W 28,19 nakaz brzmi odwrotnie: nauczajcie wszystkie narody. Mateusz nie uzgadnia tych zdań i nie zaciera żadnego, co jest u niego regułą; ten sam autor, który zapisał zakaz, umieścił w rodowodzie cztery kobiety spoza Izraela, przyprowadził magów ze Wschodu, kazał setnikowi usłyszeć pochwałę wiary i zapowiedział przybyszów ze wschodu i zachodu przy stole patriarchów (8,11). Rozstrzygnięcie, które tekst dopuszcza, jest czasowe, nie zasadnicze: zakaz dotyczy jednego posłania przed męką, nakaz z 28,19 należy do czasu po niej. Σαμαρίτης pada przy tym u Mateusza jedyny raz i właśnie w tym zakazie."
+  ],
+  [
+   "cztery czynności przekazane",
+   "Zlecenie z 10,8 wylicza cztery czynności — chorych uzdrawiajcie, umarłych wskrzeszajcie, trędowatych oczyszczajcie, demony wyrzucajcie — i wszystkie cztery są dokładnie tym, co Jezus zrobił w dwóch poprzednich rozdziałach: uzdrowił chorych w sumariach (8,16; 9,35), wskrzesił córkę przełożonego (9,25), oczyścił trędowatego (8,3) i wyrzucił demony (8,16.32; 9,33). Kolejność nie jest rosnąca ani malejąca, lecz odpowiada rozkładowi scen bloku. Do tego dochodzi przekazanie samej ἐξουσία: w 9,8 tłumy orzekły, że Bóg dał taką władzę ludziom, w 10,1 władza zostaje dana Dwunastu, w 28,18 Zmartwychwstały oświadcza, że dana mu jest wszelka władza. Dwa zdania z 10,8 o darmowości domykają to przekazanie warunkiem: δωρεὰν ἐλάβετε, δωρεὰν δότε — darmo wzięliście, darmo dawajcie."
+  ],
+  [
+   "darmo dawajcie i godny pożywienia",
+   "Dwa zdania stoją w odległości dwóch wierszy i wyglądają na sprzeczne. Najpierw: darmo wzięliście, darmo dawajcie (10,8), gdzie przysłówek δωρεάν wyklucza zapłatę za czynność. Potem: godny bowiem robotnik swojego pożywienia (10,10), gdzie przymiotnik ἄξιος tę zapłatę przyznaje. Sprzeczności nie ma, bo przedmioty są różne: zakazana jest cena za uzdrowienie, uznane jest utrzymanie posłanego. Rozróżnienie to przejmie Paweł, który w 1 Kor 9,4–14 powoła się na nakaz Pański o prawie do utrzymania, a zarazem oświadczy, że sam z tego prawa nie korzysta. Mateuszowa postać zasady mówi przy tym o pożywieniu, nie o zapłacie — τροφή, nie μισθός — i część świadków poprawia ją właśnie na zapłatę, zgodnie z Łk 10,7. Jest to jedna z najstarszych reguł utrzymania głoszących i przeszła do 1 Tm 5,18 w postaci przytoczenia."
+  ],
+  [
+   "co wolno wziąć na drogę",
+   "Zakaz z 10,9–10 wylicza siedem rzeczy: złoto, srebro, miedź, torbę, dwie tuniki, sandały i laskę. Trzy pierwsze obejmują całość pieniądza od najwyższego kruszcu do najniższego, więc nie chodzi o bogactwo, lecz o zapas w ogóle. Czasownik jest przy tym rozstrzygający i u Mateusza jedyny: κτάομαι znaczy nabywać, a nie mieć ani nieść — zakaz dotyczy zatem gromadzenia na drogę, nie posiadania czegokolwiek. Marek pisze, by nic nie brali, i pozwala wziąć laskę oraz sandały (Mk 6,8–9); Łukasz, by nic nie nosili (Łk 9,3). Mateuszowa postać jest najwęższa składniowo i najostrzejsza w treści, bo zabrania także laski i sandałów. Zestaw torby, laski i jednego płaszcza był w świecie greckim rozpoznawalnym wyposażeniem wędrownego filozofa cynickiego; posłani nie mają więc nawet tego, co miał cynik, a ich utrzymanie ma pochodzić wyłącznie z gościny."
+  ],
+  [
+   "pokój, który wraca",
+   "Rzeczownik εἰρήνη pada u Mateusza cztery razy i wszystkie cztery wystąpienia są w tym jednym rozdziale, w dwóch parach wzajemnie sprzecznych. Najpierw pokój posłanych przychodzi na dom godny, a jeśli dom nie jest godny, wraca do nich (10,13). Dwadzieścia jeden wierszy dalej: nie sądźcie, że przyszedłem przynieść pokój na ziemię; nie przyszedłem przynieść pokoju, lecz miecz (10,34). Hebrajskie שָׁלוֹם (szalom) nie znaczy braku wojny, lecz całość i pełnię dobra, a pozdrowienie jest udzieleniem tego dobra — stąd możliwość jego zwrotu, która po polsku brzmi obco, a w rejestrze semickim jest zwyczajna. Dwie pary razem dają u Mateusza regułę: pokój jest dawany domom, nie ziemi, i jest odwoływalny. Czasownik, którym wraca, to ἐπιστρέφω — ten sam, którym Mateusz mówi o nawróceniu (13,15)."
+  ],
+  [
+   "strząśnięcie pyłu i porównanie z Sodomą",
+   "Gest z 10,14 nie jest przeklęciem. Strząśnięcie czegoś z siebie jest w Piśmie oświadczeniem o zakończeniu sprawy (Ne 5,13), a Żydzi wracający z terenu pogańskiego otrząsali proch, bo i jego uznawano za nieczysty — zastosowanie tego gestu wobec miasta izraelskiego oznacza więc uznanie go za obce. Oba rzeczowniki są u Mateusza jedyne: ἐκτινάσσω i κονιορτός. Paweł wykona ten gest w Antiochii Pizydyjskiej (Dz 13,51). Następny wiersz podaje miarę: znośniej będzie ziemi Sodomy i Gomory w dniu sądu niż temu miastu. Przymiotnik ἀνεκτότερον pada u Mateusza trzy razy i wszystkie trzy wystąpienia porównują miasto izraelskie z pogańskim — Sodomę z tym miastem (10,15), Tyr i Sydon z Korozain i Betsaidą (11,22), Sodomę z Kafarnaum (11,24). Miara nie dotyczy więc win, lecz odpowiedzialności za to, co się widziało."
+  ],
+  [
+   "mowa misyjna i jej dwa czasy",
+   "Mowa z rozdziału dziesiątego jest drugą z pięciu wielkich mów Mateusza i jedyną, której adresaci są wymienieni imiennie. Jej pierwsza część (10,5–15) jest instrukcją na jedno posłanie i mówi o rzeczach doraźnych: zasięgu, treści głoszenia, bagażu, gościnie i odejściu. Druga (10,16–42) mówi o prześladowaniach, o sądach, o synagogach i o namiestnikach, czyli o położeniu, którego w ramach tego posłania być nie mogło — Mateusz nie opowiada bowiem, że Dwunastu wyruszyło ani że wróciło. Mowa przechodzi więc z jednej misji w czas Kościoła, w którym ewangelista pisze, i granica tego przejścia jest w wierszu szesnastym. Delimitacja perykopy idzie za tą granicą: 10,15 kończy instrukcję, a 10,16 otwiera zapowiedź. Zdanie domykające mowę — καὶ ἐγένετο ὅτε ἐτέλεσεν ὁ Ἰησοῦς — pada w 11,1 i jest drugim z pięciu szwów księgi."
+  ]
+ ],
+ "pericopes": [
+  {
+   "pericope": {
+    "cs": 9,
+    "vs": 35,
+    "ce": 10,
+    "ve": 15,
+    "title": "Messis, electio Duodecim et sermo missionis (Żniwo, wybór Dwunastu i mowa misyjna)",
+    "motto": "Gratis accepistis, gratis date (Darmo wzięliście, darmo dawajcie)",
+    "status": "in_progress",
+    "position": 20
+   },
+   "intro": "Perykopa zaczyna się zdaniem, które już było. Sumarium z 9,35 powtarza niemal dosłownie sumarium z 4,23 — nauczając w ich synagogach, głosząc dobrą nowinę o królestwie i uzdrawiając wszelką chorobę i wszelką słabość — i tym powtórzeniem domyka pięć rozdziałów: trzy mowy i dwa czynów. Klamra jest u Mateusza najdokładniejsza w całej księdze, a to, co po niej następuje, jest przekazaniem tych samych czynności innym.\n\nPrzekazanie odbywa się w czterech krokach i każdy ma własne słowo. Najpierw litość: ἐσπλαγχνίσθη, poruszenie wnętrza nad tłumami, które są jak owce niemające pasterza — formuła z Lb 27,17 i 1 Krl 22,17, orzekająca o braku wodza, nie o nastroju. Potem prośba: δεήθητε, jedyny raz w tej Ewangelii Jezus każe prosić o kogoś, a nie o coś, i prosić Pana żniwa, żeby wyrzucił robotników. Potem władza: ἔδωκεν αὐτοῖς ἐξουσίαν — ta sama ἐξουσία, o której tłumy orzekły, że Bóg dał ją ludziom (9,8). Na końcu wyliczenie czterech czynności, które wszystkie Jezus w dwóch poprzednich rozdziałach wykonał (10,8).\n\nLista imion stoi w środku i ma trzy osobliwości. Szymon jest nazwany pierwszym — jedyne takie oznaczenie u Mateusza, bo nikt inny nie jest numerowany. Przy Mateuszu stoi zawód, celnik, i jest to jedyne w czterech nowotestamentowych listach imię opatrzone zajęciem. A para z wiersza czwartego zestawia gorliwca o Prawo z człowiekiem, który pracował dla obcej administracji, i zamyka się Judaszem z dopowiedzeniem o wydaniu. Rzeczownik ἀπόστολος pada przy tym u Mateusza jeden raz, właśnie w nagłówku tej listy, i nigdy więcej.\n\nInstrukcja, która za tym idzie, jest najtrudniejszym zdaniem całej księgi do uzgodnienia z jej zakończeniem: na drogę narodów nie wychodźcie i do miasta Samarytan nie wchodźcie. W 28,19 nakaz brzmi odwrotnie. Mateusz żadnego z tych zdań nie zaciera i nie uzgadnia — co jest u niego regułą, a nie przeoczeniem.",
+   "structure": "Cztery części w porządku rosnącej konkretności. Pierwsza (9,35–36) jest sumarium i litością, czyli powodem. Druga (9,37–38) jest obrazem i prośbą. Trzecia (10,1–4) jest wyborem i listą imion. Czwarta (10,5–15) jest instrukcją, rozpisaną na pięć spraw: zasięg (10,5–6), treść głoszenia (10,7), czynności i ich darmowość (10,8), bagaż (10,9–10) i postępowanie w mieście (10,11–15).\n\nSpoiny między częściami są zrobione powtórzeniami. Zdanie o uzdrawianiu wszelkiej choroby i wszelkiej słabości pada dwa razy — w sumarium o Jezusie (9,35) i w zdaniu o władzy danej Dwunastu (10,1) — a trzecie powtórzenie tych samych czynności stoi w wyliczeniu z 10,8. Czasownik ἐκβάλλω wiąże prośbę o robotników (9,38) z władzą wyrzucania duchów (10,1) i z nakazem ich wyrzucania (10,8), choć w pierwszym miejscu znaczy wysłać, a w dwóch pozostałych wyrzucić. Rzeczownik ἐργάτης wiąże obraz żniwa (9,37–38) z zasadą utrzymania (10,10).\n\nRachunek liczbowy biegnie przez całość i jest dwuczłonowy. Robotników jest ὀλίγοι (niewielu, 9,37), a wybranych δώδεκα (dwunastu) — liczba podana trzykrotnie w pięciu wierszach (10,1.2.5) i w tej Ewangelii po raz pierwszy odniesiona do grona. Liczba dwanaście padła u Mateusza przedtem tylko raz i oznaczała lata krwotoku kobiety (9,20).\n\nGranice perykopy wyznaczają dwa szwy. Wiersz 9,35 zamyka blok uzdrowień powtórzeniem sumarium otwierającego, a 10,15 kończy instrukcję na jedno posłanie; od 10,16 mowa przechodzi w zapowiedź prześladowań, sądów i namiestników, czyli w położenie, którego w ramach tego posłania być nie mogło. Mateusz nie opowiada przy tym, że Dwunastu wyruszyło ani że wróciło — mowa kończy się w 11,1 formułą domknięcia, po której Jezus sam idzie nauczać.",
+   "blocks": [
+    {
+     "cs": 9,
+     "vs": 35,
+     "ce": 9,
+     "ve": 36,
+     "label": "w. 9,35–36",
+     "greek": "Καὶ περιῆγεν ὁ Ἰησοῦς τὰς πόλεις πάσας καὶ τὰς κώμας διδάσκων ἐν ταῖς συναγωγαῖς αὐτῶν καὶ κηρύσσων τὸ εὐαγγέλιον τῆς βασιλείας καὶ θεραπεύων πᾶσαν νόσον καὶ πᾶσαν μαλακίαν. Ἰδὼν δὲ τοὺς ὄχλους ἐσπλαγχνίσθη περὶ αὐτῶν, ὅτι ἦσαν ἐσκυλμένοι καὶ ἐρριμμένοι ὡσεὶ πρόβατα μὴ ἔχοντα ποιμένα.",
+     "transl": "I obchodził Jezus wszystkie miasta i wioski, nauczając w ich synagogach, głosząc dobrą nowinę o królestwie i uzdrawiając wszelką chorobę i wszelką słabość. A widząc tłumy, ulitował się nad nimi, bo byli zmęczeni i porzuceni jak owce niemające pasterza.",
+     "units": [
+      [
+       "Καὶ περιῆγεν ὁ Ἰησοῦς τὰς πόλεις πάσας καὶ τὰς κώμας",
+       "I obchodził Jezus wszystkie miasta i wioski",
+       "Zdanie powtarza niemal dosłownie 4,23 i przez to domyka pięć rozdziałów. Różnica jest w zasięgu: tam była cała Galilea, tutaj wszystkie miasta i wioski, bez nazwy krainy. Para πόλις i κώμη obejmuje całość zamieszkanego terytorium, bo miasto miało mury i zarząd, a wioska nie; rzeczownik κώμη pada u Mateusza cztery razy i zawsze w tej parze (9,35; 10,11; 14,15; 21,2). Druga różnica jest w zakończeniu: 4,23 ma dodatek ἐν τῷ λαῷ (w ludzie), którego tu nie ma — i część świadków, w tym poprawiona ręka kodeksu C i tekst większościowy, dopisuje go właśnie dla zgodności."
+      ],
+      [
+       "διδάσκων ἐν ταῖς συναγωγαῖς αὐτῶν",
+       "nauczając w ich synagogach",
+       "Zaimek αὐτῶν (ich) jest w tym zdaniu najbardziej Mateuszowy i zarazem najbardziej sporny: tak samo pisze w 4,23; 12,9 i 13,54, mówiąc o synagogach jako o czymś, co należy do nich, a nie do nas. Jest to jeden z najmocniejszych śladów położenia wspólnoty, w której Mateusz pisze — po rozejściu się z synagogą, gdy jej budynki i jej zgromadzenia są już cudze. Trzy czynności tego zdania — nauczanie, głoszenie i uzdrawianie — są tymi samymi, które zostaną przekazane w 10,1.7–8."
+      ],
+      [
+       "καὶ κηρύσσων τὸ εὐαγγέλιον τῆς βασιλείας",
+       "głosząc dobrą nowinę o królestwie",
+       "Zwrot εὐαγγέλιον τῆς βασιλείας pada u Mateusza cztery razy (4,23; 9,35; 24,14; 26,13 w postaci pokrewnej) i jest u niego jedynym sposobem nazwania treści głoszenia; nie mówi nigdy o ewangelii Jezusa Chrystusa ani o ewangelii Bożej, jak Marek i Paweł. Rzeczownik βασιλεία z dopełniaczem rozstrzyga, o czym idzie mowa: nie o osobie głoszącego, lecz o królowaniu, które się przybliżyło — i dokładnie to zdanie otrzymają w 10,7 posłani."
+      ],
+      [
+       "θεραπεύων πᾶσαν νόσον καὶ πᾶσαν μαλακίαν",
+       "uzdrawiając wszelką chorobę i wszelką słabość",
+       "Para νόσος i μαλακία pada u Mateusza trzy razy i zawsze razem: w 4,23, tutaj i w 10,1, gdzie zostaje przekazana Dwunastu. Nie są to dwie kategorie medyczne, lecz zwrot obejmujący całość dolegliwości — pierwszy rzeczownik oznacza chorobę wyraźną, drugi słabość i niedomaganie. Zaimek πᾶς powtórzony dwukrotnie jest u Mateusza stałym wzmocnieniem sumariów i właśnie on czyni z tego zdania formułę, nie sprawozdanie."
+      ],
+      [
+       "Ἰδὼν δὲ τοὺς ὄχλους ἐσπλαγχνίσθη",
+       "A widząc tłumy, ulitował się",
+       "σπλαγχνίζομαι pada u Mateusza pięć razy i podmiotem jest zawsze Jezus albo pan w przypowieści (9,36; 14,14; 15,32; 18,27; 20,34). Czasownik jest urobiony od σπλάγχνα, czyli wnętrzności, i odpowiada hebrajskiemu רַחֲמִים (rachamim), rzeczownikowi urobionemu od łona — w obu językach litość jest poruszeniem trzewi, nie postawą umysłu, a hebrajskie słowo należy do opisu Boga samego (Wj 34,6). Imiesłów widzenia wprowadza u Mateusza decyzję: tak samo w 8,18, gdzie widok tłumu każe odpłynąć, i w 9,22, gdzie spojrzenie poprzedza słowo do kobiety."
+      ],
+      [
+       "ὅτι ἦσαν ἐσκυλμένοι καὶ ἐρριμμένοι ὡσεὶ πρόβατα μὴ ἔχοντα ποιμένα",
+       "bo byli zmęczeni i porzuceni jak owce niemające pasterza",
+       "Dwa imiesłowy i jedna formuła, a wszystkie trzy są orzeczeniem o zwierzchnikach ludu, nie o jego nastroju. σκύλλω, u Mateusza jedyne, znaczy pierwotnie zdzierać skórę i w grece potocznej zamęczać kogoś — więc opisuje ludzi wykończonych przez kogoś. ῥίπτω znaczy zwalić i porzucić; imiesłów opisuje leżących tam, gdzie upadli, a nie rozproszonych. Formuła owce niemające pasterza pada w Lb 27,17, gdy Mojżesz prosi o następcę, i w 1 Krl 22,17, gdy prorok widzi rozproszony Izrael i orzeka o śmierci króla; Ez 34 rozwija ją w oskarżenie pasterzy, którzy paśli siebie. Rzeczownik ποιμήν wraca u Mateusza dwa razy: o Synu Człowieczym oddzielającym owce (25,32) i w przytoczeniu Za 13,7 o uderzonym pasterzu (26,31)."
+      ]
+     ]
+    },
+    {
+     "cs": 9,
+     "vs": 37,
+     "ce": 9,
+     "ve": 38,
+     "label": "w. 9,37–38",
+     "greek": "τότε λέγει τοῖς μαθηταῖς αὐτοῦ· ὁ μὲν θερισμὸς πολύς, οἱ δὲ ἐργάται ὀλίγοι· δεήθητε οὖν τοῦ κυρίου τοῦ θερισμοῦ ὅπως ἐκβάλῃ ἐργάτας εἰς τὸν θερισμὸν αὐτοῦ.",
+     "transl": "Wtedy mówi swoim uczniom: Żniwo wprawdzie wielkie, ale robotników niewielu. Proście więc Pana żniwa, aby wyrzucił robotników na swoje żniwo.",
+     "units": [
+      [
+       "ὁ μὲν θερισμὸς πολύς, οἱ δὲ ἐργάται ὀλίγοι",
+       "Żniwo wprawdzie wielkie, ale robotników niewielu",
+       "Zdanie bez orzeczenia, zbudowane na parze μέν–δέ, czyli na przeciwstawieniu dwóch wielkości. Para πολύς i ὀλίγος wraca u Mateusza w dwóch innych rachunkach: liczni wchodzą szeroką bramą, a nieliczni znajdują wąską (7,13–14), i wielu jest wezwanych, a niewielu wybranych (22,14). Tutaj proporcja jest odwrócona wobec obu tamtych: to nie ludzie do zbawienia są nieliczni, lecz pracujący przy zbiorze. θερισμός oznacza przy tym u Mateusza dwie rzeczy — zadanie tutaj (9,37–38) i koniec wieku w przypowieści o chwaście (13,30.39) — a dwuznaczność jest już w hebrajskim קָצִיר (qacir), którym Jl 4,13 opisuje sąd."
+      ],
+      [
+       "δεήθητε οὖν",
+       "Proście więc",
+       "δέομαι pada u Mateusza jedyny raz i należy do próśb o rzecz konieczną; tryb rozkazujący aorystu nakazuje jedną usilną prośbę, nie trwanie w niej. Rozstrzygające jest to, o co każe prosić: jest to jedyne miejsce w tej Ewangelii, w którym Jezus poleca prosić o ludzi, a nie o rzeczy ani o wybawienie. Modlitwa Pańska prosi o chleb, o odpuszczenie i o wybawienie (6,11–13), Kazanie każe prosić, szukać i kołatać bez wskazania przedmiotu (7,7), a Getsemani jest prośbą o kielich (26,39) — tutaj przedmiotem prośby są robotnicy."
+      ],
+      [
+       "τοῦ κυρίου τοῦ θερισμοῦ",
+       "Pana żniwa",
+       "Tytuł pada u Mateusza jedyny raz i jest określeniem Boga przez rzecz, która do niego należy: żniwo jest jego, a nie ich. Zaimek w zakończeniu wiersza to potwierdza — εἰς τὸν θερισμὸν αὐτοῦ, na swoje żniwo. Rozstrzyga to o sensie całej prośby: posłani nie będą pracować na swoim i nie będą rozporządzać wynikiem. W przypowieści o chwaście tym, kto wysyła żniwiarzy, będzie Syn Człowieczy, a żniwiarzami aniołowie (13,39–41); tutaj nie powiedziano, kto ma być wysłany, i następny rozdział odpowiada na to imionami."
+      ],
+      [
+       "ὅπως ἐκβάλῃ ἐργάτας",
+       "aby wyrzucił robotników",
+       "Czasownik jest w tym zdaniu zaskakujący i nie należy go łagodzić. ἐκβάλλω znaczy wyrzucić i u Mateusza obsługuje wyrzucanie demonów (8,16.31; 9,33.34; 10,1.8; 12,24–28), wyrzucenie z królestwa (8,12), wyrzucenie z sali weselnej (22,13) i wyrzucenie przedających ze świątyni (21,12). W 9,25 wyrzucony zostaje tłum żałobny z domu. Tutaj wyrzucani są robotnicy na żniwo — wysłanie jest więc opisane słowem gwałtownym, a nie zaproszeniem. Trzy wiersze dalej ta sama czynność będzie nazwana ἀποστέλλω (10,5), czyli posłaniem z pełnomocnictwem."
+      ],
+      [
+       "εἰς τὸν θερισμὸν αὐτοῦ",
+       "na swoje żniwo",
+       "Rzeczownik θερισμός pada w dwóch wierszach trzy razy — wielkie żniwo, Pan żniwa, jego żniwo — i to nagromadzenie jest u Mateusza celowe. Każde powtórzenie dokłada jedną rzecz: że zbiór jest duży, że ma właściciela i że właściciel jest tym, do kogo należy posłanie. Prośba kończy się więc na tym, od czego się zaczęła: robotnicy są potrzebni, lecz nie oni rozstrzygają o swoim wyjściu. Odpowiedź przychodzi natychmiast i jest u Mateusza umieszczona bez żadnego słowa przejścia: następny wiersz zaczyna się przywołaniem dwunastu uczniów."
+      ]
+     ]
+    },
+    {
+     "cs": 10,
+     "vs": 1,
+     "ce": 10,
+     "ve": 4,
+     "label": "w. 10,1–4",
+     "greek": "Καὶ προσκαλεσάμενος τοὺς δώδεκα μαθητὰς αὐτοῦ ἔδωκεν αὐτοῖς ἐξουσίαν πνευμάτων ἀκαθάρτων ὥστε ἐκβάλλειν αὐτὰ καὶ θεραπεύειν πᾶσαν νόσον καὶ πᾶσαν μαλακίαν. Τῶν δὲ δώδεκα ἀποστόλων τὰ ὀνόματά ἐστιν ταῦτα· πρῶτος Σίμων ὁ λεγόμενος Πέτρος καὶ Ἀνδρέας ὁ ἀδελφὸς αὐτοῦ, καὶ Ἰάκωβος ὁ τοῦ Ζεβεδαίου καὶ Ἰωάννης ὁ ἀδελφὸς αὐτοῦ, Φίλιππος καὶ Βαρθολομαῖος, Θωμᾶς καὶ Μαθθαῖος ὁ τελώνης, Ἰάκωβος ὁ τοῦ Ἁλφαίου καὶ Θαδδαῖος, Σίμων ὁ Καναναῖος καὶ Ἰούδας ὁ Ἰσκαριώτης ὁ καὶ παραδοὺς αὐτόν.",
+     "transl": "I przywoławszy swoich dwunastu uczniów, dał im władzę nad duchami nieczystymi, aby je wyrzucali i uzdrawiali wszelką chorobę i wszelką słabość. Imiona dwunastu apostołów są te: pierwszy Szymon, zwany Piotrem, i Andrzej, jego brat, i Jakub, syn Zebedeusza, i Jan, jego brat, Filip i Bartłomiej, Tomasz i Mateusz celnik, Jakub, syn Alfeusza, i Tadeusz, Szymon Kananejczyk i Judasz Iskariota, ten, który go też wydał.",
+     "units": [
+      [
+       "Καὶ προσκαλεσάμενος τοὺς δώδεκα μαθητὰς αὐτοῦ",
+       "I przywoławszy swoich dwunastu uczniów",
+       "Mateusz nie opowiada wyboru: nie ma u niego nocy na modlitwie ani wyjścia na górę, które ma Łukasz (Łk 6,12–13), ani ustanowienia, które ma Marek (Mk 3,13–14). Dwunastu pojawia się u niego z rodzajnikiem — τοὺς δώδεκα — jakby grono było już znane, choć dotąd nie wymienił go ani razu. Liczebnik δώδεκα pada przedtem u niego jeden raz i oznacza lata krwotoku kobiety (9,20); tutaj po raz pierwszy oznacza grono i w pięciu wierszach powtarza się trzykrotnie (10,1.2.5). προσκαλέομαι opisuje wezwanie do siebie przez kogoś mającego władzę i pada u Mateusza sześć razy."
+      ],
+      [
+       "ἔδωκεν αὐτοῖς ἐξουσίαν πνευμάτων ἀκαθάρτων",
+       "dał im władzę nad duchami nieczystymi",
+       "Piąte z dziesięciu wystąpień rzeczownika ἐξουσία u Mateusza i pierwsze, w którym władza zostaje dana ludziom imiennie. Łańcuch jest u niego własny i ciągnie się przez całą księgę: władza nazwana przez narratora po Kazaniu (7,29), objaśniona przez poganina (8,9), przypisana Synowi Człowieka na ziemi (9,6), uznana przez tłumy jako dana ludziom (9,8), przekazana Dwunastu tutaj, zakwestionowana w świątyni (21,23–27) i ogłoszona w pełni przez Zmartwychwstałego (28,18). Dopełniacz πνευμάτων ἀκαθάρτων jest składniowo twardy — władza duchów nieczystych — i część świadków wygładza go, dokładając przyimek κατά. Przymiotnik ἀκάθαρτος pada u Mateusza tylko dwa razy (10,1; 12,43); w 8,16 pisał o duchach bez niego."
+      ],
+      [
+       "καὶ θεραπεύειν πᾶσαν νόσον καὶ πᾶσαν μαλακίαν",
+       "i uzdrawiali wszelką chorobę i wszelką słabość",
+       "Zdanie powtarza co do słowa zakończenie sumarium z poprzedniego wiersza i z 4,23. Trzy razy ta sama formuła: raz o Jezusie na początku działalności, raz o nim przy jej podsumowaniu, raz o Dwunastu przy przekazaniu. Powtórzenie jest u Mateusza sposobem orzekania o tożsamości czynności, a nie stylistyczną niedbałością — i właśnie dlatego lista czynności z 10,8 wyliczy je jeszcze raz, już w trybie rozkazującym. Część świadków dokłada tu dodatek ἐν τῷ λαῷ z 4,23."
+      ],
+      [
+       "Τῶν δὲ δώδεκα ἀποστόλων τὰ ὀνόματα",
+       "Imiona dwunastu apostołów",
+       "Jedyne u Mateusza wystąpienie rzeczownika ἀπόστολος. Wszędzie indziej mówi o Dwunastu uczniach (10,1; 11,1; 20,17; 26,20) albo po prostu o uczniach; określenie dwunastu apostołów nie wraca u niego nigdy. Wyraz jest urobiony od ἀποστέλλω (posłać), a jego tłem prawnym jest instytucja שָׁלִיחַ (szaliach) — wysłannika z pełnomocnictwem, którego czynność ma skutek czynności posyłającego. To tło rozstrzyga o zdaniu, które domknie tę mowę: kto was przyjmuje, mnie przyjmuje, a kto mnie przyjmuje, przyjmuje tego, który mnie posłał (10,40). Mateusz nie potrzebuje więc tytułu, bo ma zasadę."
+      ],
+      [
+       "πρῶτος Σίμων ὁ λεγόμενος Πέτρος",
+       "pierwszy Szymon, zwany Piotrem",
+       "Liczebnik πρῶτος jest u Mateusza jedynym takim oznaczeniem na liście: żaden inny apostoł nie jest numerowany, więc słowo nie liczy, lecz wyróżnia. Czasownik λεγόμενος (zwany) wskazuje przy tym na przydomek, nie na imię — Szymon jest imieniem, Piotr nazwaniem, które Mateusz objaśni w 16,18. Imię Szymon nosi w tej Ewangelii czterech ludzi, a dwaj z nich stoją na tej liście: Szymon Piotr i Szymon Kananejczyk. Lista jest zbudowana w sześciu parach połączonych spójnikiem, co odpowiada wysłaniu po dwóch — czego Mateusz nie mówi, a co Marek podaje wprost (Mk 6,7)."
+      ],
+      [
+       "Ἀνδρέας ὁ ἀδελφὸς αὐτοῦ ... Ἰωάννης ὁ ἀδελφὸς αὐτοῦ",
+       "Andrzej, jego brat ... Jan, jego brat",
+       "Dwie pierwsze pary są parami braci i obie zostały powołane nad jeziorem w jednej scenie (4,18–22). Mateusz podaje przy nich pokrewieństwo dwukrotnie, tym samym zwrotem, a przy Jakubie dodaje ojca — ὁ τοῦ Ζεβεδαίου — żeby odróżnić go od drugiego Jakuba, syna Alfeusza, w wierszu trzecim. Cztery pierwsze imiona są we wszystkich czterech nowotestamentowych listach te same i zawsze na początku; różnice między listami zaczynają się od piątego imienia."
+      ],
+      [
+       "Μαθθαῖος ὁ τελώνης",
+       "Mateusz celnik",
+       "Jedyne w czterech nowotestamentowych listach imię opatrzone zawodem. Marek i Łukasz wymieniają Mateusza bez dopowiedzenia, a człowieka powołanego przy komorze celnej nazywają Lewim (Mk 2,14; Łk 5,27). Dopisek jest więc Mateuszowy i wiąże listę z perykopą o powołaniu (9,9) — a przy tym stawia celnika w jednym szeregu z gorliwcem o Prawo z następnego wiersza. W układzie par jest to zestawienie najostrzejsze w całym gronie."
+      ],
+      [
+       "Σίμων ὁ Καναναῖος καὶ Ἰούδας ὁ Ἰσκαριώτης",
+       "Szymon Kananejczyk i Judasz Iskariota",
+       "Przydomek Kananejczyk nie odsyła ani do Kany, ani do Kanaanu: jest to grecka postać aramejskiego קַנְאָנָא (qanana), czyli gorliwca, i Łukasz tłumaczy go wprost przez ζηλωτής (Łk 6,15; Dz 1,13). Przydomek Judasza najprościej wyjaśnia hebrajskie אִישׁ קְרִיּוֹת (isz Kerijot), człowiek z Kerijot w południowej Judei (Joz 15,25; Am 2,2), co czyniłoby go jedynym Judejczykiem w gronie Galilejczyków; drugie wyjaśnienie wyprowadza go z łacińskiego sicarius. Lista kończy się dopowiedzeniem ὁ καὶ παραδοὺς αὐτόν — ten, który go też wydał — a czasownik παραδίδωμι pada u Mateusza trzydzieści jeden razy i to jest jego trzecie wystąpienie. Imię Tadeusza jest w przekazie rozchwiane: kodeks D i Orygenes w przekładzie łacińskim mają Lebbeusza, a liczni świadkowie łączą oba imiona."
+      ]
+     ]
+    },
+    {
+     "cs": 10,
+     "vs": 5,
+     "ce": 10,
+     "ve": 8,
+     "label": "w. 10,5–8",
+     "greek": "Τούτους τοὺς δώδεκα ἀπέστειλεν ὁ Ἰησοῦς παραγγείλας αὐτοῖς λέγων· εἰς ὁδὸν ἐθνῶν μὴ ἀπέλθητε καὶ εἰς πόλιν Σαμαριτῶν μὴ εἰσέλθητε· πορεύεσθε δὲ μᾶλλον πρὸς τὰ πρόβατα τὰ ἀπολωλότα οἴκου Ἰσραήλ. πορευόμενοι δὲ κηρύσσετε λέγοντες ὅτι ἤγγικεν ἡ βασιλεία τῶν οὐρανῶν. ἀσθενοῦντας θεραπεύετε, νεκροὺς ἐγείρετε, λεπροὺς καθαρίζετε, δαιμόνια ἐκβάλλετε· δωρεὰν ἐλάβετε, δωρεὰν δότε.",
+     "transl": "Tych dwunastu wysłał Jezus, nakazując im: Na drogę narodów nie wychodźcie i do miasta Samarytan nie wchodźcie, idźcie raczej do owiec zgubionych z domu Izraela. Idąc zaś, głoście, mówiąc: Przybliżyło się królestwo niebios. Chorych uzdrawiajcie, umarłych wskrzeszajcie, trędowatych oczyszczajcie, demony wyrzucajcie. Darmo wzięliście, darmo dawajcie.",
+     "units": [
+      [
+       "Τούτους τοὺς δώδεκα ἀπέστειλεν ὁ Ἰησοῦς",
+       "Tych dwunastu wysłał Jezus",
+       "Trzecie w pięciu wierszach wystąpienie liczby dwanaście i jedyne w tej perykopie wystąpienie czasownika ἀποστέλλω — tego, od którego urobiony jest rzeczownik z wiersza drugiego. Mateusz nie opowiada przy tym samego wyruszenia ani powrotu: Marek podaje, że wyszli i głosili, i że wrócili z opowieścią (Mk 6,12–13.30), Łukasz to samo (Łk 9,6.10), a u Mateusza mowa przechodzi w zapowiedź prześladowań i kończy się formułą domknięcia, po której Jezus idzie nauczać sam (11,1). Posłanie zostaje więc u niego nakazane i nieopowiedziane."
+      ],
+      [
+       "εἰς ὁδὸν ἐθνῶν μὴ ἀπέλθητε",
+       "Na drogę narodów nie wychodźcie",
+       "Zakaz jest w całej Ewangelii Mateusza zdaniem najtrudniejszym do uzgodnienia z jej zakończeniem, gdzie nakaz brzmi: nauczajcie wszystkie narody (28,19). Zwrot ὁδὸς ἐθνῶν może znaczyć drogę prowadzącą do pogan albo ich sposób postępowania; pierwsze jest prostsze i zgodne z drugim członem o mieście Samarytan. Mateusz nie uzgadnia tych zdań i żadnego nie zaciera, co jest u niego regułą — ten sam autor umieścił w rodowodzie cztery kobiety spoza Izraela, przyprowadził magów ze Wschodu, dał setnikowi usłyszeć pochwałę wiary i zapowiedział przybyszów ze wschodu i zachodu przy stole patriarchów (8,11). Rozstrzygnięcie, które tekst dopuszcza, jest czasowe: zakaz dotyczy jednego posłania przed męką."
+      ],
+      [
+       "καὶ εἰς πόλιν Σαμαριτῶν μὴ εἰσέλθητε",
+       "i do miasta Samarytan nie wchodźcie",
+       "Σαμαρίτης pada u Mateusza jedyny raz i właśnie w tym zakazie; nie ma u niego ani dobrego Samarytanina, ani rozmowy przy studni. Samarytanie byli potomkami ludności północnej, uznawali Pięcioksiąg, odrzucali świątynię jerozolimską i mieli własne sanktuarium na Garizim, zburzone przez Jana Hirkana w drugim wieku przed Chrystusem; wrogość była wzajemna i trwała. Zakaz obejmuje więc nie tylko pogan, lecz i tych, którzy stali pośrodku — co czyni granicę posłania ściślejszą, niż gdyby chodziło tylko o nie-Żydów."
+      ],
+      [
+       "πορεύεσθε δὲ μᾶλλον πρὸς τὰ πρόβατα τὰ ἀπολωλότα οἴκου Ἰσραήλ",
+       "idźcie raczej do owiec zgubionych z domu Izraela",
+       "Zwrot wraca u Mateusza raz jeszcze i wtedy mówi o samym Jezusie: jestem posłany tylko do owiec zgubionych domu Izraela (15,24), i mówi to kobiecie kananejskiej, której prośbę zaraz potem spełnia. Przymiotnik ἀπολωλότα jest imiesłowem czasu przeszłego i znaczy zgubione, nie zagubione przez siebie; w 18,12–14 ta sama metafora opisuje jedną owcę, za którą pasterz idzie, a w 9,36 tłumy są jak owce bez pasterza. Dopełniacz οἴκου Ἰσραήλ (domu Izraela) jest przy tym formułą prorocką z Ez 34 i nie oznacza części ludu, lecz całość."
+      ],
+      [
+       "κηρύσσετε λέγοντες ὅτι ἤγγικεν ἡ βασιλεία τῶν οὐρανῶν",
+       "głoście, mówiąc: Przybliżyło się królestwo niebios",
+       "Zdanie jest co do słowa tym samym, które głosił Jan Chrzciciel (3,2) i które głosił Jezus, zaczynając działalność (4,17). Trzy razy ta sama formuła w ustach trzech różnych podmiotów — poprzednika, Mesjasza i posłanych — i ani razu nie zostaje objaśniona. Czasownik ἐγγίζω pada u Mateusza siedem razy i w tych trzech miejscach stoi w czasie przeszłym dokonanym: przybliżyło się i jest blisko. Mateusz nie dodaje posłanym nic do głoszenia poza tym jednym zdaniem; cała treść ich mowy jest powtórzeniem."
+      ],
+      [
+       "ἀσθενοῦντας θεραπεύετε, νεκροὺς ἐγείρετε",
+       "Chorych uzdrawiajcie, umarłych wskrzeszajcie",
+       "Cztery czynności wyliczone w tym wierszu są dokładnie czterema rzeczami, które Jezus zrobił w dwóch poprzednich rozdziałach: uzdrowił chorych w sumariach (8,16; 9,35), wskrzesił córkę przełożonego (9,25), oczyścił trędowatego (8,3), wyrzucił demony (8,16.32; 9,33). Wyliczenie nie jest więc programem ogólnym, lecz spisem tego, co czytelnik właśnie przeczytał. Czasownik ἀσθενέω pada u Mateusza trzy razy, a dwa pozostałe wystąpienia są w mowie o sądzie — chorym byłem i odwiedziliście mnie (25,36.39) — więc czynność zlecona w 10,8 wróci tam jako kryterium wyroku. Kolejność czterech czynności jest w przekazie rozchwiana i świadkowie podają co najmniej pięć jej wariantów."
+      ],
+      [
+       "λεπροὺς καθαρίζετε, δαιμόνια ἐκβάλλετε",
+       "trędowatych oczyszczajcie, demony wyrzucajcie",
+       "Czasownik καθαρίζω jest w tym zdaniu tym samym, którym trędowaty prosił i którym został oczyszczony (8,2–3), a ἐκβάλλω — tym, którym Jezus wyrzucał duchy słowem (8,16) i którym, o dziesięć wierszy wcześniej, miał być wyrzucony robotnik na żniwo (9,38). Dwa z czterech zleceń dotyczą więc rzeczy, które w Prawie należały do kapłana albo były poza zasięgiem człowieka: orzeczenia czystości i władzy nad duchami. Lista wraca u Mateusza w odpowiedzi dla Chrzciciela (11,5), gdzie te same czynności są podane w stronie biernej jako dowód."
+      ],
+      [
+       "δωρεὰν ἐλάβετε, δωρεὰν δότε",
+       "Darmo wzięliście, darmo dawajcie",
+       "Dwa razy ten sam przysłówek i dwa czasowniki w przeciwnych kierunkach; zdanie jest u Mateusza jedynym miejscem, w którym zapłata za czynność uzdrawiania zostaje wprost wykluczona. δωρεάν jest biernikiem rzeczownika δωρεά (dar) użytym przysłówkowo i oznacza brak wynagrodzenia, nie bezinteresowność uczuciową. Dwa wiersze dalej stoi zdanie, które wygląda na przeciwne: godny jest robotnik swojego pożywienia (10,10) — sprzeczności jednak nie ma, bo przedmioty są różne. Zakazana jest cena za uzdrowienie, uznane jest utrzymanie posłanego. Rozróżnienie to przejmie Paweł, powołując się na nakaz Pański o prawie do utrzymania i zarazem oświadczając, że z tego prawa nie korzysta (1 Kor 9,4–18)."
+      ]
+     ]
+    },
+    {
+     "cs": 10,
+     "vs": 9,
+     "ce": 10,
+     "ve": 10,
+     "label": "w. 10,9–10",
+     "greek": "Μὴ κτήσησθε χρυσὸν μηδὲ ἄργυρον μηδὲ χαλκὸν εἰς τὰς ζώνας ὑμῶν, μὴ πήραν εἰς ὁδὸν μηδὲ δύο χιτῶνας μηδὲ ὑποδήματα μηδὲ ῥάβδον· ἄξιος γὰρ ὁ ἐργάτης τῆς τροφῆς αὐτοῦ.",
+     "transl": "Nie nabywajcie złota ani srebra, ani miedzi do swoich pasów, ani torby na drogę, ani dwóch tunik, ani sandałów, ani laski; godny bowiem robotnik swojego pożywienia.",
+     "units": [
+      [
+       "Μὴ κτήσησθε",
+       "Nie nabywajcie",
+       "Czasownik rozstrzyga o sensie całego zakazu i u Mateusza pada jedyny raz. κτάομαι znaczy nabywać, zdobywać na własność — nie mieć i nie nieść. Zakaz dotyczy więc gromadzenia zapasu na drogę, a nie posiadania czegokolwiek: posłani nie mają sobie sprawiać wyprawki. Marek pisze, by nic nie brali w drogę poza laską (Mk 6,8), Łukasz, by nic nie nosili (Łk 9,3); Mateuszowa postać jest najwęższa składniowo, bo mówi o nabywaniu, a najszersza w wyliczeniu, bo zabrania także laski i sandałów."
+      ],
+      [
+       "χρυσὸν μηδὲ ἄργυρον μηδὲ χαλκόν",
+       "złota ani srebra, ani miedzi",
+       "Trzy kruszce monetarne od najwyższego do najniższego, czyli całość pieniądza; zakaz nie dotyczy więc bogactwa, lecz zapasu w ogóle, choćby najdrobniejszego. ἄργυρος i χαλκός padają u Mateusza jedyny raz, a χρυσός pięć razy, z czego pierwsze wystąpienie to dar magów (2,11), a trzy ostatnie — przedmiot przysięgi faryzeuszów, którzy stawiają złoto świątyni wyżej niż świątynię (23,16–17). Trzy rejestry jednego kruszcu: dar królewski, zakaz dla posłanych i przedmiot fałszywej przysięgi."
+      ],
+      [
+       "εἰς τὰς ζώνας ὑμῶν",
+       "do swoich pasów",
+       "Pas noszony na biodrach był zarazem sakiewką: monety wkładano w jego zakładkę albo w przywiązaną do niego kieszeń. Rzeczownik ζώνη pada u Mateusza dwa razy, a pierwsze wystąpienie opisuje skórzany pas Jana Chrzciciela (3,4) — ten sam przedmiot jest więc raz znakiem surowości proroka, raz miejscem, w którym nie wolno nosić pieniędzy."
+      ],
+      [
+       "μὴ πήραν εἰς ὁδὸν μηδὲ δύο χιτῶνας",
+       "ani torby na drogę, ani dwóch tunik",
+       "πήρα, u Mateusza jedyne, oznacza torbę podróżną noszoną na ramieniu. Zakaz dwóch tunik nie dotyczy przy tym zmiany odzieży, lecz zapasowego okrycia na noc: χιτών jest szatą spodnią, a w 5,40 Jezus każe oddać wraz z płaszczem i ją. Zestaw torby, laski i jednego płaszcza był w świecie greckim rozpoznawalnym wyposażeniem wędrownego filozofa cynickiego, o którym Diogenes Laertios pisze jako o znaku dobrowolnego ubóstwa — posłani Mateusza nie mają więc nawet tego, co miał cynik."
+      ],
+      [
+       "μηδὲ ὑποδήματα μηδὲ ῥάβδον",
+       "ani sandałów, ani laski",
+       "Tu leży najczęściej omawiana rozbieżność synoptyczna tej mowy: Marek pozwala wziąć laskę i włożyć sandały (Mk 6,8–9), Mateusz i Łukasz jedno i drugie zabraniają. ῥάβδος pada u Mateusza jedyny raz; laska służyła do podparcia i do obrony przed psami, więc jej brak znaczy bezbronność, nie tylko ubóstwo. ὑπόδημα pada dwa razy, a pierwsze wystąpienie należy do Chrzciciela, który nie jest godny nosić sandałów Mocniejszego (3,11). Rzecz warta zauważenia: w 10,14 posłani mają strząsnąć pył ze stóp, co przy braku sandałów znaczy dokładnie to, co znaczy."
+      ],
+      [
+       "ἄξιος γὰρ ὁ ἐργάτης τῆς τροφῆς αὐτοῦ",
+       "godny bowiem robotnik swojego pożywienia",
+       "Zdanie uzasadnia cały zakaz i zarazem go ogranicza: posłani nie mają zapasu, bo mają prawo do utrzymania. Rzeczownik ἐργάτης wiąże to zdanie z obrazem żniwa z 9,37–38 — robotnicy wyrzuceni na żniwo mają prawo do pożywienia od tych, do których idą. Mateusz pisze przy tym τροφή (pożywienie), a nie μισθός (zapłata), i część świadków poprawia go właśnie na zapłatę, zgodnie z Łk 10,7; w tej drugiej postaci zdanie przeszło do 1 Tm 5,18 jako przytoczenie. Paweł powoła się na tę zasadę jako na nakaz Pański i zarazem oświadczy, że sam z niej nie korzysta (1 Kor 9,14–18). Zestawienie z poprzednim wierszem jest rozstrzygające: zakazana jest cena za uzdrowienie, uznane jest utrzymanie posłanego."
+      ]
+     ]
+    },
+    {
+     "cs": 10,
+     "vs": 11,
+     "ce": 10,
+     "ve": 15,
+     "label": "w. 10,11–15",
+     "greek": "εἰς ἣν δʼ ἂν πόλιν ἢ κώμην εἰσέλθητε, ἐξετάσατε τίς ἐν αὐτῇ ἄξιός ἐστιν· κἀκεῖ μείνατε ἕως ἂν ἐξέλθητε. εἰσερχόμενοι δὲ εἰς τὴν οἰκίαν ἀσπάσασθε αὐτήν· καὶ ἐὰν μὲν ᾖ ἡ οἰκία ἀξία, ἐλθάτω ἡ εἰρήνη ὑμῶν ἐπʼ αὐτήν, ἐὰν δὲ μὴ ᾖ ἀξία, ἡ εἰρήνη ὑμῶν πρὸς ὑμᾶς ἐπιστραφήτω. καὶ ὃς ἂν μὴ δέξηται ὑμᾶς μηδὲ ἀκούσῃ τοὺς λόγους ὑμῶν, ἐξερχόμενοι ἔξω τῆς οἰκίας ἢ τῆς πόλεως ἐκείνης ἐκτινάξατε τὸν κονιορτὸν τῶν ποδῶν ὑμῶν. ἀμὴν λέγω ὑμῖν, ἀνεκτότερον ἔσται γῇ Σοδόμων καὶ Γομόρρων ἐν ἡμέρᾳ κρίσεως ἢ τῇ πόλει ἐκείνῃ.",
+     "transl": "A do któregokolwiek miasta albo wioski wejdziecie, wypytajcie, kto w nim jest godny, i tam zostańcie, aż wyjdziecie. Wchodząc zaś do domu, pozdrówcie go. I jeśli dom będzie godny, niech przyjdzie na niego wasz pokój; jeśli zaś nie będzie godny, niech wasz pokój wróci do was. A kto by was nie przyjął ani nie wysłuchał waszych słów, wychodząc z tego domu albo miasta, strząśnijcie pył ze swoich stóp. Amen mówię wam, znośniej będzie ziemi Sodomy i Gomory w dniu sądu niż temu miastu.",
+     "units": [
+      [
+       "εἰς ἣν δʼ ἂν πόλιν ἢ κώμην εἰσέλθητε",
+       "A do któregokolwiek miasta albo wioski wejdziecie",
+       "Para miasto i wioska wraca z sumarium (9,35) i wyznacza ten sam zasięg: całość zamieszkanego terytorium, bo miasto miało mury i zarząd, a wioska nie. Konstrukcja z ἄν i coniunctivem mówi o każdym wypadku, nie o jednym — instrukcja jest więc regułą, a nie poleceniem na jedną drogę. Rzecz warta zauważenia przy porównaniu: Łukasz w mowie do siedemdziesięciu dwóch ma tę samą regułę, lecz bez wioski (Łk 10,5–12)."
+      ],
+      [
+       "ἐξετάσατε τίς ἐν αὐτῇ ἄξιός ἐστιν",
+       "wypytajcie, kto w nim jest godny",
+       "ἐξετάζω oznacza dochodzenie, nie zwykłe pytanie, i pada u Mateusza dwa razy — tutaj oraz w 2,8, gdzie Herod wypytuje dokładnie o dziecko, żeby je zgładzić. Ten sam czasownik obsługuje więc rozpoznanie przed zabiciem i rozpoznanie przed gościną. Przymiotnik ἄξιος pada w tym rozdziale pięć razy i jego znaczenie przesuwa się przez całą mowę: najpierw godny jest robotnik pożywienia (10,10), potem godny jest gospodarz, potem dom (10,13), a na końcu niegodny jest ten, kto miłuje ojca bardziej niż Jezusa i kto nie bierze krzyża (10,37–38). Nie powiedziano, czym się godność mierzy."
+      ],
+      [
+       "κἀκεῖ μείνατε ἕως ἂν ἐξέλθητε",
+       "i tam zostańcie, aż wyjdziecie",
+       "Nakaz zakazuje rzeczy konkretnej: przenoszenia się do lepszego domu. Łukasz mówi to wprost — nie przechodźcie z domu do domu (Łk 10,7) — a Mateusz pozostawia samo zostańcie. μένω pada u Mateusza trzy razy, a drugi nakaz pozostania jest w Getsemani: zostańcie tu i czuwajcie ze mną (26,38). Zasada ma przy tym tło gospodarcze: wędrowny nauczyciel, przechodzący do zamożniejszego gospodarza, stawałby się ciężarem i budził podejrzenie o wyzysk gościny — czego Didache zakazuje wprost, ograniczając pobyt proroka do dwóch dni (Didache 11,5)."
+      ],
+      [
+       "εἰσερχόμενοι δὲ εἰς τὴν οἰκίαν ἀσπάσασθε αὐτήν",
+       "Wchodząc zaś do domu, pozdrówcie go",
+       "Pozdrowienie nie jest w rejestrze semickim formą uprzejmości, lecz udzieleniem dobra: hebrajskie שָׁלוֹם (szalom) znaczy całość i pełnię, nie brak wojny, a życzenie go jest przekazaniem czegoś, co można przyjąć albo odrzucić. ἀσπάζομαι pada u Mateusza dwa razy, a pierwsze wystąpienie pyta, czy jest zasługą pozdrawiać tylko braci (5,47). Liczni świadkowie dokładają tu treść pozdrowienia — pokój temu domowi — zgodnie z Łk 10,5; tekst drukowany jej nie ma, a następny wiersz pokazuje, że i bez niej mowa o pokoju jest zrozumiała."
+      ],
+      [
+       "ἐὰν μὲν ᾖ ἡ οἰκία ἀξία, ἐλθάτω ἡ εἰρήνη ὑμῶν ἐπʼ αὐτήν",
+       "jeśli dom będzie godny, niech przyjdzie na niego wasz pokój",
+       "Pokój jest tu rzeczą, która przychodzi i odchodzi, a nie uczuciem — i właśnie dlatego może być dany domowi. Rzeczownik εἰρήνη pada u Mateusza cztery razy i wszystkie cztery wystąpienia są w tym rozdziale, w dwóch parach wzajemnie sprzecznych: dwa tutaj i dwa w zdaniu, że nie przyszedł przynieść pokoju, lecz miecz (10,34). Reguła, którą z tego widać, jest u niego konsekwentna: pokój jest dawany domom, nie ziemi, i jest odwoływalny. Przymiotnik ἄξιος pada w tym wierszu dwa razy, raz w zdaniu dodatnim, raz w przeczącym."
+      ],
+      [
+       "ἡ εἰρήνη ὑμῶν πρὸς ὑμᾶς ἐπιστραφήτω",
+       "niech wasz pokój wróci do was",
+       "Zdanie brzmi po polsku obco, a w rejestrze semickim jest zwyczajne: udzielone dobro, którego nie przyjęto, wraca do dającego i nie zostaje stracone. Czasownik ἐπιστρέφω jest tym samym, którym Mateusz mówi o nawróceniu w przytoczeniu Izajasza (13,15). Rozstrzygające jest to, czego w tym zdaniu nie ma: nie ma przekleństwa i nie ma kary. Dom niegodny traci pokój, a nie dostaje nic w jego miejsce — i dopiero wiersz piętnasty mówi o sądzie, i to nie o domu, lecz o mieście."
+      ],
+      [
+       "ὃς ἂν μὴ δέξηται ὑμᾶς μηδὲ ἀκούσῃ τοὺς λόγους ὑμῶν",
+       "kto by was nie przyjął ani nie wysłuchał waszych słów",
+       "δέχομαι pada u Mateusza dziesięć razy, a siedem z nich jest w tym rozdziale. Tutaj chodzi o nieprzyjęcie, a trzydzieści wierszy dalej o przyjęcie, i tam pada zdanie rozstrzygające o całej mowie: kto was przyjmuje, mnie przyjmuje, a kto mnie przyjmuje, przyjmuje tego, który mnie posłał (10,40). Jest to dokładnie zasada prawna wysłannika z pełnomocnictwem — hebrajskiego שָׁלִיחַ (szaliach) — wedle której czyn wysłanego ma moc czynu posyłającego. Dwa warunki tego wiersza są przy tym rozdzielone: nieprzyjęcie gościny i niewysłuchanie słów, a spójnik μηδέ łączy je bez stopniowania."
+      ],
+      [
+       "ἐκτινάξατε τὸν κονιορτὸν τῶν ποδῶν ὑμῶν",
+       "strząśnijcie pył ze swoich stóp",
+       "Oba wyrazy padają u Mateusza jedyny raz. Gest nie jest przeklęciem: strząśnięcie czegoś z siebie jest w Piśmie oświadczeniem o zakończeniu sprawy (Ne 5,13), a Żydzi wracający z terenu pogańskiego otrząsali proch, bo i jego uznawano za nieczysty. Zastosowanie tego gestu wobec miasta izraelskiego oznacza więc uznanie go za obce. Paweł wykona go w Antiochii Pizydyjskiej (Dz 13,51), a Łukasz zachowa nakaz w mowie do siedemdziesięciu dwóch (Łk 10,11). Rzecz warta zauważenia: posłani, którym zabroniono sandałów, mają strząsnąć pył ze stóp — co przy braku obuwia znaczy dokładnie tyle, ile mówi."
+      ],
+      [
+       "ἀνεκτότερον ἔσται γῇ Σοδόμων καὶ Γομόρρων",
+       "znośniej będzie ziemi Sodomy i Gomory",
+       "Zdanie jest pierwszym w tej mowie orzeczeniem o sądzie i ma formę porównania, nie wyroku. ἀνεκτότερον pada u Mateusza trzy razy i wszystkie trzy wystąpienia porównują miasto izraelskie z pogańskim: Sodomę z tym miastem (10,15), Tyr i Sydon z Korozain i Betsaidą (11,22), Sodomę z Kafarnaum (11,24). Miara nie dotyczy więc win, lecz odpowiedzialności za to, co się widziało i słyszało. Sodoma jest w Pismach stałym przykładem wyroku dokonanego (Rdz 19; Pwt 29,22; Iz 1,9; Jr 23,14), a Ezechiel nazywa jej winę inaczej, niż zwykło się powtarzać: pycha, przesyt i brak troski o ubogiego (Ez 16,49–50). Formuła ἀμὴν λέγω ὑμῖν otwiera to zdanie jako orzeczenie uroczyste, a ἐν ἡμέρᾳ κρίσεως umieszcza je w dniu sądu — zwrot, który u Mateusza wraca w 11,22.24 i 12,36."
+      ]
+     ]
+    }
+   ],
+   "sections": [
+    {
+     "type": "context",
+     "title": "Kontekst historyczny, językowy, kulturowy i religijny",
+     "body": null,
+     "children": [
+      [
+       "Pasterz i owce: formuła o braku wodza",
+       "Zdanie z 9,36 nie jest obrazem wziętym z pasterstwa, lecz formułą z Pism, i ma w nich dokładnie określone użycie. W Lb 27,17 Mojżesz prosi o następcę, aby zgromadzenie Pańskie nie było jak owce niemające pasterza; w 1 Krl 22,17 prorok Micheasz widzi Izraela rozproszonego po górach jak owce bez pasterza i orzeka tym widzeniem o śmierci króla Achaba. Oba miejsca mówią o braku wodza, nie o braku opieki uczuciowej. Ezechiel rozwija obraz w oskarżenie: pasterze paśli siebie, a nie owce, nie umocnili słabej, nie szukali zagubionej, więc Bóg odbierze im trzodę i sam będzie jej pasterzem (Ez 34,2–16). Jr 23,1–4 mówi to samo o zwierzchnikach Judy. Przy tym tle zdanie Mateusza jest orzeczeniem o tych, którzy mieli prowadzić lud — a dwa imiesłowy, które je poprzedzają, wskazują sprawcę: ἐσκυλμένοι znaczy zamęczonych przez kogoś, nie zmęczonych pracą."
+      ],
+      [
+       "Żniwo w Galilei i obraz zbioru",
+       "Żniwo zbóż w Galilei przypadało na kwiecień i maj, a jego pośpiech był przysłowiowy: zboże dojrzałe trzeba zebrać w ciągu kilku tygodni, zanim ziarno zacznie wypadać z kłosa, więc na czas zbioru najmowano robotników z zewnątrz i pracowano od świtu. Przypowieść o robotnikach w winnicy opisuje to najmowanie ze szczegółami — gospodarz wychodzi po nich pięć razy w ciągu dnia (20,1–7). Rzeczownik ἐργάτης oznacza człowieka pracującego za dniówkę, nie rzemieślnika ani sługę, więc obraz żniwa zakłada ludzi wynajętych na czas, a nie urząd. Drugie pole znaczeń jest prorockie i sądowe: puśćcie sierp, bo dojrzało żniwo (Jl 4,13), żniwo córki Babilonu (Jr 51,33). Hebrajskie קָצִיר (qacir) niesie oba znaczenia, a Mateusz używa greckiego θερισμός w obu — jako zadania tutaj i jako końca wieku w przypowieści o chwaście (13,39). Nie łączy ich żadnym zdaniem."
+      ],
+      [
+       "Dwunastu: liczba i jej znaczenie",
+       "Liczba dwanaście nie jest w judaizmie Drugiej Świątyni liczbą organizacyjną, lecz odniesieniem do dwunastu plemion Izraela — a to znaczy do całości ludu, w tym do dziesięciu plemion uprowadzonych przez Asyrię i uważanych za zaginione. Wybranie dwunastu jest więc znakiem odnowienia całości, nie podziału zadań, i właśnie dlatego Mateusz mówi w 19,28 o dwunastu tronach i o sądzeniu dwunastu plemion Izraela. Qumran znało podobną strukturę: Reguła zgromadzenia przewiduje radę dwunastu ludzi i trzech kapłanów (1QS VIII,1), a Reguła Wojny rozpisuje szyki na plemiona. Wspólnota, która liczy dwunastu, orzeka przez to o sobie, że jest Izraelem odnowionym. Rozstrzyga to także o zakazie z 10,5: posłanie do owiec zgubionych domu Izraela jest zadaniem dokładnie odpowiadającym liczbie posłanych."
+      ],
+      [
+       "Cztery listy Dwunastu i ich różnice",
+       "Listy imion są w Nowym Testamencie cztery: Mt 10,2–4, Mk 3,16–19, Łk 6,14–16 i Dz 1,13, przy czym ostatnia nie ma już Judasza. Zgadzają się one w pierwszej czwórce — Szymon Piotr, Andrzej, Jakub i Jan — i w ostatnim imieniu; różnice zaczynają się od piątego. Najpoważniejsza dotyczy dziesiątego imienia: Mateusz i Marek mają Tadeusza, Łukasz w obu miejscach Judasza, syna Jakuba. Rozwiązania bywają dwa — dwa imiona jednej osoby albo dwie różne osoby w jednym miejscu listy — i tekst żadnego nie przesądza. Sam przekaz imienia Tadeusz jest przy tym rozchwiany: kodeks D i Orygenes w przekładzie łacińskim mają Lebbeusza, liczni świadkowie łączą oba imiona, a syryjski sinajski nie ma żadnego. Drugą różnicą jest szyk: Mateusz układa listę w sześć par połączonych spójnikiem, co odpowiada wysłaniu po dwóch, o którym mówi Marek (Mk 6,7), a czego Mateusz nie wspomina."
+      ],
+      [
+       "Zelota i celnik w jednym gronie",
+       "Przydomek Szymona — Καναναῖος — jest grecką postacią aramejskiego קַנְאָנָא (qanana), czyli gorliwca, co Łukasz tłumaczy wprost przez ζηλωτής (Łk 6,15; Dz 1,13). Gorliwość o Prawo miała w judaizmie wzór w Pinchasie, który przeszył włócznią bezbożnika (Lb 25,11), i w Eliaszu, który pozabijał proroków Baala (1 Krl 19,10); w pierwszym wieku dała też nazwę nurtowi zbrojnemu, choć zeloci jako stronnictwo wojenne ukształtowali się dopiero w czasie wojny żydowskiej, czyli po śmierci Jezusa — nazwy nie należy więc wstecz anachronizować. Niezależnie od tego sąsiedztwo na liście jest ostre: w tym samym gronie stoi człowiek nazwany gorliwcem i człowiek, który pracował przy poborze opłat dla obcej administracji, czyli ktoś, kogo gorliwiec uważałby za zdrajcę. Mateusz nie komentuje tego sąsiedztwa i nie opowiada o żadnym sporze między nimi."
+      ],
+      [
+       "Wysłannik z pełnomocnictwem",
+       "Prawo żydowskie znało instytucję wysłannika — שָׁלִיחַ (szaliach) — w której wysłany działa z mocą posyłającego, a jego czynność ma skutek taki, jakby dokonał jej posyłający; literatura rabiniczna formułuje tę zasadę zwięźle: wysłannik człowieka jest jak on sam. Dotyczyło to zaręczyn, rozwodów, składania ofiar i pełnomocnictw majątkowych, więc była to instytucja prawna, nie metafora. Grecki ἀπόστολος oddaje ten właśnie zakres i w judaizmie hellenistycznym oznaczał wysłannika upoważnionego. Zasada rozstrzyga o dwóch miejscach tej mowy. Pierwsze: kto was przyjmuje, mnie przyjmuje, a kto mnie przyjmuje, przyjmuje tego, który mnie posłał (10,40) — to jest dokładna formuła prawna, nie wzniosłe porównanie. Drugie: nieprzyjęcie posłanych jest nieprzyjęciem posyłającego, i dlatego wiersz piętnasty mówi o sądzie nad miastem, a nie o rozczarowaniu wysłanych."
+      ],
+      [
+       "Wędrowni głosiciele: cynicy i Didache",
+       "Zestaw torby, laski i jednego płaszcza był w świecie greckim rozpoznawalnym wyposażeniem wędrownego filozofa cynickiego, o którym Diogenes Laertios pisze jako o znaku dobrowolnego ubóstwa; cynik chodził od miasta do miasta, nauczał publicznie i żył z tego, co mu dawano. Zakaz z Mt 10,9–10 jest wobec tego wzoru ostrzejszy, bo odbiera posłanym także torbę i laskę — czyli to, co cynik miał. Druga dana jest chrześcijańska i wczesna: Didache reguluje przyjmowanie wędrownych apostołów i proroków szczegółowo, ograniczając pobyt do dnia albo dwóch, zakazując proszenia o pieniądze i uznając za fałszywego proroka tego, kto zostaje trzy dni albo każe zastawić stół i sam z niego je (Didache 11,3–6; 12,1–5). Reguły te są niemal technicznym komentarzem do Mt 10,9–11 i pokazują, że instrukcja była w drugim wieku stosowana w praktyce — oraz że bywała nadużywana."
+      ],
+      [
+       "Samarytanie i granica posłania",
+       "Samarytanie byli potomkami ludności północnej, która po upadku Samarii w 722 roku przed Chrystusem pozostała w kraju i pomieszała się z osadnikami; uznawali Pięcioksiąg w własnej recenzji, odrzucali świątynię jerozolimską i mieli sanktuarium na górze Garizim, zburzone przez Jana Hirkana około 110 roku przed Chrystusem. Wrogość była wzajemna, trwała i przejawiała się w drobnych rzeczach: Żydzi unikali ich terytorium w drodze do Jerozolimy, a Samarytanie odmawiali gościny pielgrzymom. Józef Flawiusz opisuje zatargi i profanacje po obu stronach. Dla zakazu z Mt 10,5 ma to znaczenie rozstrzygające: granica posłania jest u Mateusza ściślejsza niż granica między Żydami i poganami, bo wyłącza także tych, którzy stali pośrodku — uznawali Mojżesza, lecz nie świątynię. Σαμαρίτης pada u niego jedyny raz i właśnie w tym zakazie; nie ma u niego ani dobrego Samarytanina, ani rozmowy przy studni."
+      ]
+     ]
+    },
+    {
+     "type": "theology",
+     "title": "Obserwacje teologiczne i filozoficzne w duchu tomistycznym",
+     "body": "Pięć kwestii, z których dwie Tomasz omawia, przytaczając wprost zdania tej perykopy: czym jest litość w Bogu, jak władza dana różni się od własnej, czy posłanie mogło być ograniczone do Izraela, dlaczego darmowość nie wyklucza utrzymania, i wedle czego mierzy się odpowiedzialność miasta.",
+     "children": [
+      [
+       "Litość: poruszenie czy skutek",
+       "Czasownik ἐσπλαγχνίσθη opisuje poruszenie wnętrza i odpowiada hebrajskiemu רַחֲמִים (rachamim), rzeczownikowi urobionemu od łona. Pytanie, czy można to przypisać Bogu, scholastyka stawia wprost i odpowiada rozróżnieniem: miłosierdzie przysługuje Bogu najwyżej, lecz nie jako uczucie smutku nad cudzą nędzą, bo w Bogu nie ma biernych poruszeń, tylko jako skutek — usuwanie niedostatku (ST I, q. 21, a. 3). W Chrystusie natomiast poruszenia uczuciowe są prawdziwe, bo przyjął naturę ludzką wraz z jej władzami pożądliwymi, i nie są wadą, dopóki nie wyprzedzają rozumu (ST III, q. 15, a. 4 i 6–7). Przy tym rozróżnieniu zdanie z 9,36 jest jednym z najmocniejszych w tej Ewangelii świadectw prawdziwego człowieczeństwa, a zarazem orzeka o Bogu to, co o nim orzeka Wj 34,6. Teologicznie waży przy tym kolejność: najpierw litość, potem prośba o robotników, a tylko potem wybór i posłanie — czyli działanie wychodzi z poruszenia, nie z planu."
+      ],
+      [
+       "Władza dana i władza własna",
+       "W jednym rozdziale dwa zdania mówią o tej samej ἐξουσία: tłumy orzekły, że Bóg dał taką władzę ludziom (9,8), a Jezus dał ją Dwunastu (10,1). Scholastyka rozwiązuje to przez rozróżnienie mocy głównej i narzędziowej: Chrystus ma władzę z nadmiaru, *potestas excellentiae*, przysługującą mu jako Bogu, a szafarze działają jako narzędzia w jego mocy, nie we własnej (ST III, q. 64, a. 3–4). Dlatego może ją przekazać, nie tracąc, i dlatego przekazana zostaje nazwana tym samym słowem. Mateusz prowadzi ten łańcuch przez całą księgę: władza nazwana przez narratora (7,29), objaśniona przez poganina (8,9), przypisana Synowi Człowieka na ziemi (9,6), uznana jako dana ludziom (9,8), przekazana Dwunastu (10,1), zakwestionowana w świątyni (21,23–27) i ogłoszona w pełni przez Zmartwychwstałego (28,18). Rzecz warta zauważenia: przekazanie dotyczy czynności, nie tytułu — rzeczownik apostoł pada u niego raz jeden."
+      ],
+      [
+       "Czy posłanie mogło być ograniczone",
+       "Zakaz z 10,5 Tomasz omawia wprost, pytając, czy Chrystus miał głosić naukę nie poganom, lecz tylko Żydom, i odpowiada twierdząco z trzech racji (ST III, q. 42, a. 1). Pierwsza jest obietnica: posługiwanie Chrystusa należało najpierw do tych, którym dano przymierze, a Paweł mówi, że stał się sługą obrzezanych dla prawdziwości Bożych obietnic (Rz 15,8). Druga jest porządek: pierwszeństwo ma ten, kto był pierwszy wezwany, i dlatego Dzieje mówią, że wam najpierw należało głosić słowo Boże (Dz 13,46). Trzecia jest praktyczna: żeby nie dać Żydom powodu do odrzucenia go jako tego, kto przeszedł do pogan. Tomasz dodaje, że Chrystus nie wykluczył pogan całkowicie, bo przyjął tych, którzy sami przyszli — i wymienia setnika oraz Kananejkę. Rozstrzygnięcie jest więc czasowe, nie zasadnicze, i dokładnie takie, jakiego wymaga zestawienie 10,5 z 28,19."
+      ],
+      [
+       "Darmowość i utrzymanie",
+       "Dwa zdania w odległości dwóch wierszy wyglądają na sprzeczne: darmo wzięliście, darmo dawajcie (10,8), i godny jest robotnik swojego pożywienia (10,10). Scholastyka rozdziela przedmioty i na pierwszym z tych zdań opiera całe prawo o świętokupstwie. Tomasz orzeka, że sprzedawanie rzeczy duchowych jest niegodziwe, bo nie są nasze, lecz dane darmo, i przytacza właśnie Mt 10,8 jako podstawę (ST II–II, q. 100, a. 1). Zaraz jednak stwierdza, że przyjmowanie utrzymania przez tych, którzy posługują duchowo, nie jest sprzedażą, lecz należnością wynikającą z pracy, i powołuje się na prawo głoszących do życia z Ewangelii (ST II–II, q. 100, a. 2; por. 1 Kor 9,14). Rozróżnienie jest ścisłe: zakazana jest cena za rzecz duchową, uznane jest utrzymanie posługującego. Mateusz pisze przy tym τροφή, czyli pożywienie, a nie μισθός, czyli zapłatę — i ta ostrożność jest w jego postaci zasady widoczna."
+      ],
+      [
+       "Miara odpowiedzialności miasta",
+       "Zdanie z 10,15 jest porównaniem, nie wyrokiem: znośniej będzie ziemi Sodomy niż temu miastu. Miara, którą stosuje, nie dotyczy win, lecz wiedzy — i scholastyka opisuje to przez stosunek niewiedzy do winy. Niewiedza niezawiniona zmniejsza winę albo ją znosi, a niewiedza zawiniona, zwłaszcza zawiniona odmową poznania, jej nie zmniejsza (ST I–II, q. 76, a. 2–4); kto więcej otrzymał, więcej będzie wymagane, co Mateusz powie wprost w 25,14–30. Przy tej zasadzie Sodoma, która nie słyszała, jest w lepszym położeniu niż miasto, które słyszało i nie przyjęło — i właśnie dlatego to samo porównanie wraca w 11,22–24, gdzie Tyr i Sydon są postawione wyżej niż Korozain i Betsaida, a Sodoma wyżej niż Kafarnaum. Teologicznie waży jeszcze jedno: wyrok jest w tym zdaniu zapowiedziany, lecz nie wykonany, a posłanym nakazano odejść, nie karać. Gest strząśnięcia pyłu jest oświadczeniem o zakończeniu sprawy, nie przeklęciem."
+      ]
+     ]
+    },
+    {
+     "type": "human_author",
+     "title": "Autor ludzki: kim jest i co chce przekazać",
+     "body": "Perykopa jest zbudowana z czterech kawałków, które u pozostałych synoptyków leżą w trzech różnych miejscach, i właśnie to zestawienie jest tutaj pracą Mateusza.\n\nSumarium z 9,35 jest jego własne i jest powtórzeniem jego własnego zdania z 4,23. Zdanie o litości nad tłumami bez pasterza ma Marek w zupełnie innym kontekście, przed rozmnożeniem chlebów (Mk 6,34). Słowa o żniwie i robotnikach stoją u Łukasza w mowie do siedemdziesięciu dwóch (Łk 10,2), nie przy Dwunastu. Lista imion jest u Marka przy ustanowieniu Dwunastu, na górze i bez posłania (Mk 3,13–19), a u Łukasza po nocy modlitwy (Łk 6,12–16). Instrukcja misyjna jest u Marka krótka (Mk 6,8–11), u Łukasza podana dwukrotnie — raz Dwunastu, raz siedemdziesięciu dwóm (Łk 9,1–5; 10,1–12). Mateusz bierze wszystkie te kawałki i składa z nich jedną scenę w porządku: powód, prośba, wybór, posłanie.\n\nDwa usunięcia są przy tym najbardziej znaczące. Pierwsze: nie ma u niego ustanowienia Dwunastu jako osobnego zdarzenia — żadnej góry, żadnej nocy modlitwy, żadnego oświadczenia, że ich uczynił. Grono pojawia się z rodzajnikiem, jakby było już znane, choć dotąd nie wymienił go ani razu. Drugie: nie ma u niego wyruszenia ani powrotu. Marek podaje, że wyszli, głosili i wrócili z opowieścią (Mk 6,12–13.30), Łukasz to samo (Łk 9,6.10); u Mateusza mowa przechodzi w zapowiedź prześladowań, kończy się formułą domknięcia, a potem Jezus idzie nauczać sam (11,1). Posłanie zostaje nakazane i nieopowiedziane — co jest u niego decyzją kompozycyjną, nie przeoczeniem.\n\nZ tych dwóch usunięć wynika trzecia rzecz, najważniejsza dla czytania całego rozdziału dziesiątego. Pierwsza część mowy (10,5–15) jest instrukcją na jedno posłanie i mówi o rzeczach doraźnych: zasięgu, treści, bagażu, gościnie i odejściu. Druga (10,16–42) mówi o wydawaniu przed sądy, o biczowaniu w synagogach, o namiestnikach i królach, o nienawiści wszystkich narodów i o braciach wydających braci — czyli o położeniu, którego w ramach jednej galilejskiej wędrówki być nie mogło. Granica przejścia jest w wierszu szesnastym i dlatego właśnie tam kończy się ta perykopa. Mateusz przeprowadza mowę z jednej misji w czas, w którym sam pisze — a skoro nie opowiada powrotu, nic w jego tekście nie zamyka tej instrukcji w przeszłości.\n\nDwa drobne szwy potwierdzają to samo. Zaimek w zwrocie ἐν ταῖς συναγωγαῖς αὐτῶν — w ich synagogach (9,35) — jest u Mateusza stały (4,23; 12,9; 13,54) i jest jednym z najmocniejszych śladów wspólnoty już rozeszłej z synagogą: budynki i zgromadzenia są cudze. A rzeczownik ἀπόστολος, którego używa jeden raz i tylko w nagłówku listy, pokazuje, że tytułu nie potrzebuje: potrzebuje zasady, i podaje ją w 10,40, gdzie przyjęcie posłanego jest przyjęciem Posyłającego. To zdanie, nie tytuł, jest u niego treścią apostolstwa.\n\nZostaje wreszcie zakaz z 10,5 i jego stosunek do 28,19. Mateusz nie uzgadnia tych dwóch zdań i żadnego nie łagodzi, choć miał na to pięć rozdziałów miejsca. Ten sam autor umieścił w rodowodzie cztery kobiety spoza Izraela, przyprowadził magów ze Wschodu, dał poganinowi usłyszeć, że takiej wiary nie znalazł w Izraelu, i zapowiedział przybyszów ze wschodu i zachodu przy stole patriarchów. Jeśli więc zakaz zostawił w tekście nietknięty, to nie z niedbałości: jest u niego porządkiem czasu, a nie granicą zasady — najpierw do owiec zgubionych domu Izraela, i to przez tych dwunastu, których liczba odpowiada dwunastu plemionom.",
+     "children": []
+    },
+    {
+     "type": "divine_author",
+     "title": "Autor Boży: co Duch Święty chce przekazać",
+     "body": "Perykopa stoi na powtórzeniach i na policzalnych osobliwościach: jedna formuła powtórzona trzy razy, jedno zdanie głoszenia w trzech ustach, jeden rzeczownik użyty raz w całej księdze, dwa zdania o zapłacie, które wyglądają na sprzeczne, i dwa nakazy o przeciwnym zasięgu na dwóch końcach Ewangelii.",
+     "children": [
+      [
+       "Trzy razy ta sama formuła",
+       "Zwrot θεραπεύων πᾶσαν νόσον καὶ πᾶσαν μαλακίαν — uzdrawiając wszelką chorobę i wszelką słabość — pada u Mateusza trzy razy: w sumarium otwierającym działalność (4,23), w sumarium ją podsumowującym (9,35) i w zdaniu o władzy danej Dwunastu (10,1). Czwarte powtórzenie, już w trybie rozkazującym i rozpisane na cztery czynności, stoi w 10,8. Powtórzenie jest u Mateusza sposobem orzekania o tożsamości czynności: to, co robił Jezus, robią teraz posłani, i nie jest to naśladowanie, lecz ta sama rzecz wykonywana władzą daną. Rachunek domyka się w odpowiedzi dla Chrzciciela, gdzie te same czynności zostają wymienione w stronie biernej jako dowód (11,5) — bez wskazania, kto je wykonuje."
+      ],
+      [
+       "Jedno zdanie, trzy usta",
+       "ἤγγικεν ἡ βασιλεία τῶν οὐρανῶν — przybliżyło się królestwo niebios — pada u Mateusza trzy razy i za każdym razem w innych ustach: Jana Chrzciciela (3,2), Jezusa na początku działalności (4,17) i posłanych Dwunastu (10,7). Treść nie zmienia się ani w jednym wyrazie, nie zostaje ani raz objaśniona i nie dostaje żadnego dodatku. Czasownik stoi w czasie przeszłym dokonanym: przybliżyło się i jest blisko. Rozstrzygające jest to, czego Mateusz posłanym nie dał: nie dał im nowej treści, nie kazał mówić o sobie i nie polecił niczego dowodzić. Cała ich mowa jest powtórzeniem jednego zdania, które przed nimi wypowiedział poprzednik i sam Jezus — a ich własnym wkładem są tylko czyny z następnego wiersza."
+      ],
+      [
+       "Jedyny raz apostołowie",
+       "Rzeczownik ἀπόστολος pada u Mateusza jeden raz, w nagłówku listy imion (10,2), i nigdy więcej. Wszędzie indziej mówi o Dwunastu uczniach albo po prostu o uczniach, a określenie dwunastu apostołów u niego nie wraca. Dla porównania Łukasz czyni z tego rzeczownika nazwę grona i używa go kilkanaście razy. Mateusz tytułu nie potrzebuje, bo ma zasadę prawną: wysłannik działa z mocą posyłającego, a jego przyjęcie jest przyjęciem posyłającego — i tę zasadę wypowiada wprost trzydzieści wierszy dalej, w zdaniu zbudowanym z trzech ogniw: kto was przyjmuje, mnie przyjmuje, a kto mnie przyjmuje, przyjmuje tego, który mnie posłał (10,40). Apostolstwo jest u niego stosunkiem, nie godnością, i dlatego nie wymaga nazwy."
+      ],
+      [
+       "Darmo i godny",
+       "Dwa zdania w odległości dwóch wierszy: δωρεὰν ἐλάβετε, δωρεὰν δότε (10,8) i ἄξιος γὰρ ὁ ἐργάτης τῆς τροφῆς αὐτοῦ (10,10). Pierwsze wyklucza zapłatę, drugie ją przyznaje, a sprzeczności nie ma, bo przedmioty są różne: zakazana jest cena za uzdrowienie, uznane jest utrzymanie posłanego. Mateusz zaznacza tę różnicę doborem rzeczownika: pisze o pożywieniu, nie o zapłacie, i część świadków poprawia go właśnie na zapłatę, zgodnie z Łukaszem. Rozróżnienie to stało się w Kościele podstawą prawa o świętokupstwie, a Paweł oparł na nim swoje rozstrzygnięcie: powołał się na nakaz Pański o prawie do utrzymania i w tym samym miejscu oświadczył, że sam z tego prawa nie korzysta (1 Kor 9,14–18). Zestawienie obu zdań jest u Mateusza tak ciasne, że nie da się wziąć jednego bez drugiego."
+      ],
+      [
+       "Zakaz i nakaz",
+       "Na dwóch końcach tej Ewangelii stoją dwa nakazy o przeciwnym zasięgu. Tutaj: na drogę narodów nie wychodźcie i do miasta Samarytan nie wchodźcie, idźcie raczej do owiec zgubionych z domu Izraela (10,5–6). Na końcu: idąc, nauczajcie wszystkie narody, chrzcząc je w imię Ojca i Syna i Ducha Świętego (28,19). Mateusz nie uzgadnia tych zdań, nie łagodzi pierwszego i nie zapowiada w nim drugiego. Rozstrzygnięcie, które tekst dopuszcza, jest czasowe: zakaz dotyczy jednego posłania przed męką, a nakaz czasu po zmartwychwstaniu — i taki porządek potwierdza sam Mateusz, bo w 15,24 Jezus mówi to samo o sobie, a zaraz potem spełnia prośbę kobiety kananejskiej. Trzeba jednak nazwać, czego w tekście nie ma: nie ma zdania, które by zakaz odwoływało. Jest tylko nowy nakaz, wypowiedziany po tym, jak to, co miało się stać w Jerozolimie, już się stało."
+      ]
+     ]
+    },
+    {
+     "type": "references",
+     "title": "Sieć odniesień biblijnych",
+     "body": "Perykopa nie ma przytoczenia Pisma — i to jest przy niej pierwsza rzecz warta zauważenia, bo zdanie o owcach bez pasterza brzmi jak cytat, a nim nie jest. Jest formułą, którą Pismo stosuje czterokrotnie i zawsze w jednej sprawie: Lb 27,17 przy prośbie o następcę Mojżesza, 1 Krl 22,17 przy wyroku na króla, Za 10,2 przy udręczeniu ludu i Ez 34 przy oskarżeniu pasterzy, którzy paśli siebie. Mateusz jej nie przytacza i nie wskazuje; składa z niej zdanie.\n\nDrugie pole jest żniwne i dwuznaczne: Jl 4,13 i Jr 51,33 używają żniwa jako obrazu sądu, a J 4,35–38 jako obrazu misji. Mateusz ma oba znaczenia w jednym rzeczowniku — zadanie tutaj, koniec wieku w 13,39 — i nie łączy ich.\n\nTrzecie pole dotyczy Dwunastu i jest w znacznej części porównawcze: trzy pozostałe listy imion (Mk 3,16–19; Łk 6,14–16; Dz 1,13), dwanaście tronów z Mt 19,28 i dwanaście fundamentów z imionami apostołów w Ap 21,14, gdzie obie dwunastki — plemion i apostołów — stoją razem.\n\nCzwarte pole dotyczy posłania i jego granic: Mt 15,24 z tym samym zwrotem o owcach zgubionych, Mt 28,19 z nakazem przeciwnym, a przy nich dwa miejsca, w których Paweł formułuje pierwszeństwo czasowe wprost (Rz 1,16; Dz 13,46). Osobno stoi 2 Krl 5,15–16, gdzie Elizeusz odmawia przyjęcia daru od uzdrowionego z trądu — najbliższa figura zasady darmo wzięliście, darmo dawajcie — i Dz 8,18–20, gdzie próba kupienia daru dała nazwę świętokupstwu.\n\nPiąte pole jest praktyczne i dotyczy utrzymania: 1 Kor 9,4–18, gdzie Paweł powołuje się na nakaz Pański i zarazem z niego nie korzysta, 1 Tm 5,18 z przytoczeniem zasady w postaci o zapłacie, oraz Lb 18,31 z utrzymaniem lewitów, którzy nie mieli działu w ziemi. Szóste, ostatnie, dotyczy odrzucenia: Ne 5,13 z gestem otrząśnięcia, Dz 13,51 z jego wykonaniem, Rdz 19 z Sodomą, Ez 16,49–50 z nazwaniem jej winy jako braku troski o ubogiego, i Iz 1,9–10, gdzie Sodomą nazwana jest Jerozolima.",
+     "children": [
+      [
+       "Mt 4,23–25 → w. 9,35–36",
+       "Obchodził całą Galileę, nauczając w ich synagogach, głosząc dobrą nowinę o królestwie i uzdrawiając wszelką chorobę i wszelką słabość w ludzie. Zdanie z 9,35 powtarza je niemal co do słowa i różni się dwiema rzeczami: zasięg rozszerza się z jednej krainy na wszystkie miasta i wioski, a wzmianka o ludzie znika."
+      ],
+      [
+       "Mk 6,34 → w. 9,35–36",
+       "Marek ma zdanie o litości nad tłumem bez pasterza, lecz w zupełnie innym miejscu: przed rozmnożeniem chlebów, i wyprowadza z niego nauczanie, nie posłanie. U Mateusza litość prowadzi do prośby o robotników i do wyboru Dwunastu."
+      ],
+      [
+       "Lb 27,15–17 → w. 9,35–36",
+       "Mojżesz prosi o człowieka nad zgromadzeniem, aby zgromadzenie Pańskie nie było jak owce niemające pasterza. Pierwsze w Pismach użycie formuły i rozstrzygające dla jej sensu: brak pasterza oznacza brak wodza, a prośba dotyczy następcy."
+      ],
+      [
+       "1 Krl 22,17 → w. 9,35–36",
+       "Micheasz widzi Izraela rozproszonego po górach jak owce niemające pasterza i orzeka tym widzeniem o śmierci króla. Drugie użycie formuły, również prawne i również o zwierzchniku."
+      ],
+      [
+       "Ez 34,2–16 → w. 9,35–36",
+       "Pasterze paśli siebie, a nie owce: nie umocnili słabej, nie szukali zagubionej — więc Bóg odbierze im trzodę i sam będzie jej pasterzem. Najpełniejsze rozwinięcie formuły w oskarżenie zwierzchników i w zapowiedź, że pasterzem będzie Bóg; stąd u Mateusza owce zgubione z domu Izraela w 10,6."
+      ],
+      [
+       "Jr 23,1–4 → w. 9,35–36",
+       "Biada pasterzom, którzy gubią i rozpraszają owce mojego pastwiska. To samo oskarżenie u Jeremiasza, wraz z zapowiedzią pasterzy, którzy je będą paść, i że nie będą się już bały."
+      ],
+      [
+       "Za 10,2 → w. 9,35–36",
+       "Dlatego lud wędrował jak owce, był udręczony, bo nie było pasterza. Czwarte miejsce tej formuły w Pismach i najbliższe Mateuszowemu brzmieniu, bo łączy brak pasterza z udręczeniem."
+      ],
+      [
+       "Mt 14,13–14 → w. 9,35–36",
+       "Ulitował się nad nimi i uzdrowił ich chorych. Drugie z pięciu u Mateusza wystąpień czasownika σπλαγχνίζομαι; podmiotem jest zawsze Jezus albo pan w przypowieści."
+      ],
+      [
+       "Mt 26,31 → w. 9,35–36",
+       "Uderzę pasterza i rozproszą się owce trzody — przytoczenie Za 13,7 przy pojmaniu. Trzecie i ostatnie u Mateusza wystąpienie rzeczownika ποιμήν: tam, gdzie pasterz jest, owce zostają rozproszone jego uderzeniem."
+      ],
+      [
+       "Wj 34,6–7 → w. 9,35–36",
+       "Pan, Bóg miłosierny i litościwy, cierpliwy, bogaty w łaskę i wierność. Rzeczownik רַחֲמִים (rachamim), urobiony od łona, należy do tego właśnie opisu Boga — a grecki σπλαγχνίζομαι, urobiony od wnętrzności, jest jego dokładnym odpowiednikiem."
+      ],
+      [
+       "Łk 10,1–2 → w. 9,37–38",
+       "U Łukasza słowa o żniwie i robotnikach stoją w mowie do siedemdziesięciu dwóch, nie przy Dwunastu, i są wstępem do drugiego posłania. Mateusz nie ma tego drugiego posłania wcale i wstawia te słowa przed wybór Dwunastu."
+      ],
+      [
+       "Jl 4,12–13 → w. 9,37–38",
+       "Puśćcie sierp, bo dojrzało żniwo; dolina rozstrzygnięcia. Główne miejsce, w którym żniwo oznacza w Pismach sąd — i podstawa drugiego pola znaczeń rzeczownika θερισμός u Mateusza (13,39)."
+      ],
+      [
+       "Jr 51,33 → w. 9,37–38",
+       "Córka Babilonu jest jak klepisko w czasie młocki; przyszedł czas jej żniwa. Drugie prorockie użycie żniwa jako wyroku."
+      ],
+      [
+       "Mt 13,36–43 → w. 9,37–38",
+       "Żniwo jest końcem wieku, a żniwiarzami są aniołowie. Drugie pole znaczeń tego samego rzeczownika u Mateusza: tutaj żniwo jest zadaniem, do którego brakuje robotników, tam sądem, który wykonują aniołowie. Mateusz nie łączy obu miejsc żadnym zdaniem."
+      ],
+      [
+       "Mt 20,1–8 → w. 9,37–38",
+       "Gospodarz wychodzi pięć razy w ciągu dnia, żeby najmować robotników do winnicy. Trzy z sześciu wystąpień rzeczownika ἐργάτης u Mateusza są tam i opisują najem dniówkowy — ten sam rodzaj pracy, który zakłada obraz żniwa."
+      ],
+      [
+       "J 4,35–38 → w. 9,37–38",
+       "Podnieście oczy i patrzcie na pola, że białe są do żniwa; inni się trudzili, a wy weszliście w ich trud. Jedyne miejsce w czwartej Ewangelii z tym obrazem, i również o robotnikach, lecz z odwróconą perspektywą: tam żniwo już trwa."
+      ],
+      [
+       "Mk 3,13–19 → w. 10,1–4",
+       "Marek ma ustanowienie Dwunastu jako osobne zdarzenie: wychodzi na górę, przywołuje, których chciał, i ustanawia dwunastu, żeby z nim byli i żeby ich posyłał. Mateusz nie ma ani góry, ani ustanowienia — grono pojawia się u niego z rodzajnikiem, jakby było znane."
+      ],
+      [
+       "Łk 6,12–16 → w. 10,1–4",
+       "U Łukasza wybór poprzedza noc spędzona na modlitwie, a lista ma na dziesiątym miejscu Judasza, syna Jakuba, nie Tadeusza. Trzy z czterech list zgadzają się w pierwszej czwórce i w ostatnim imieniu, a różnią w środku."
+      ],
+      [
+       "Dz 1,13–14 → w. 10,1–4",
+       "Czwarta lista, już bez Judasza, z Szymonem Zelotą i Judaszem, synem Jakuba. Przydomek Zelota jest tam greckim tłumaczeniem tego, co Mateusz podaje w postaci aramejskiej jako Kananejczyk."
+      ],
+      [
+       "Mt 19,27–28 → w. 10,1–4",
+       "Usiądziecie na dwunastu tronach, sądząc dwanaście plemion Izraela. Zdanie to rozstrzyga o sensie liczby dwanaście u Mateusza: nie jest liczbą organizacyjną, lecz odniesieniem do całości ludu."
+      ],
+      [
+       "Mt 9,6–8 → w. 10,1–4",
+       "Syn Człowieka ma władzę na ziemi odpuszczać grzechy, a tłumy chwalą Boga, który dał taką władzę ludziom. Zdanie z 9,8 jest zapowiedzią tego, co w 10,1 dzieje się imiennie: ta sama ἐξουσία zostaje dana Dwunastu."
+      ],
+      [
+       "Mt 28,18–20 → w. 10,1–4",
+       "Dana mi jest wszelka władza na niebie i na ziemi; idąc więc, nauczajcie wszystkie narody. Ostatnie ogniwo łańcucha ἐξουσία u Mateusza i zarazem nakaz o zasięgu przeciwnym niż zakaz z 10,5."
+      ],
+      [
+       "Mt 9,9 → w. 10,1–4",
+       "Zobaczył człowieka siedzącego przy komorze celnej, zwanego Mateuszem. Dopisek ὁ τελώνης przy imieniu na liście (10,3) wiąże ją z tą scenką i jest jedynym w czterech listach imieniem opatrzonym zawodem."
+      ],
+      [
+       "Mt 4,18–22 → w. 10,1–4",
+       "Czterech rybaków — dwie pary braci — zostaje wezwanych nad jeziorem. Są to cztery pierwsze imiona listy, w tej samej kolejności i z tym samym pokrewieństwem, podanym dwukrotnie tym samym zwrotem."
+      ],
+      [
+       "Ap 21,12–14 → w. 10,1–4",
+       "Mur miasta ma dwanaście fundamentów, a na nich dwanaście imion dwunastu apostołów Baranka, i dwanaście bram z imionami dwunastu plemion Izraela. Najpełniejsze w Nowym Testamencie połączenie obu dwunastek, do którego Mateuszowa liczba przygotowuje."
+      ],
+      [
+       "Mk 6,7–13 → w. 10,5–8",
+       "Marek posyła ich po dwóch, pozwala wziąć laskę i włożyć sandały, i podaje, że wyszli, głosili nawrócenie, wyrzucali demony i namaszczali chorych oliwą. Mateusz nie ma ani namaszczania, ani wyruszenia, a laskę i sandały zabrania."
+      ],
+      [
+       "Łk 9,1–6 → w. 10,5–8",
+       "Łukasz podaje, że wyszli i obchodzili wioski, głosząc dobrą nowinę i uzdrawiając wszędzie. U Mateusza instrukcja przechodzi w zapowiedź prześladowań i nie ma ani wyruszenia, ani powrotu."
+      ],
+      [
+       "Mt 15,21–28 → w. 10,5–8",
+       "Jestem posłany tylko do owiec zgubionych domu Izraela — mówi Jezus kobiecie kananejskiej, a zaraz potem spełnia jej prośbę. Jedyne poza 10,6 miejsce z tym zwrotem i jedyne, w którym zakaz zostaje w praktyce przekroczony."
+      ],
+      [
+       "Mt 3,1–2 → w. 10,5–8",
+       "Jan Chrzciciel głosi: nawracajcie się, bo przybliżyło się królestwo niebios. Pierwsze z trzech u Mateusza wystąpień tej formuły; drugie jest w ustach Jezusa (4,17), trzecie w ustach posłanych (10,7)."
+      ],
+      [
+       "Mt 4,17 → w. 10,5–8",
+       "Od tego czasu zaczął Jezus głosić i mówić: nawracajcie się, bo przybliżyło się królestwo niebios. Treść głoszenia posłanych jest u Mateusza powtórzeniem co do słowa i bez żadnego dodatku."
+      ],
+      [
+       "Dz 13,44–47 → w. 10,5–8",
+       "Wam najpierw należało głosić słowo Boże; skoro je odrzucacie, zwracamy się do narodów. Porządek pierwszeństwa, który Paweł formułuje wprost, jest tym samym porządkiem, jaki zakłada zakaz z Mt 10,5."
+      ],
+      [
+       "Rz 1,16 → w. 10,5–8",
+       "Ewangelia jest mocą Bożą ku zbawieniu dla każdego wierzącego, najpierw dla Żyda, potem dla Greka. Najzwięźlejsze sformułowanie tego samego pierwszeństwa czasowego."
+      ],
+      [
+       "Mt 11,2–6 → w. 10,5–8",
+       "Niewidomi widzą, chromi chodzą, trędowaci są oczyszczani, głusi słyszą, umarli są wskrzeszani, ubogim głosi się dobrą nowinę. Te same czynności, które w 10,8 zostają zlecone, wracają tam w stronie biernej jako dowód — bez wskazania, kto je wykonuje."
+      ],
+      [
+       "2 Krl 5,15–16 → w. 10,5–8",
+       "Elizeusz odmawia przyjęcia daru od uzdrowionego Naamana: jak żyje Pan, nie wezmę. Najbliższa figura zasady darmo wzięliście, darmo dawajcie — i to w scenie uzdrowienia z trądu."
+      ],
+      [
+       "Dz 8,18–20 → w. 10,5–8",
+       "Szymon chce kupić władzę udzielania Ducha i słyszy: niech twoje pieniądze przepadną z tobą. Scena ta dała nazwę świętokupstwu, a prawo kościelne oparło zakaz na zdaniu z Mt 10,8."
+      ],
+      [
+       "Iz 53,6 → w. 10,5–8",
+       "Wszyscy jak owce zbłądziliśmy, każdy z nas na własną drogę się obrócił. Obraz owiec zgubionych jest w Pismach obrazem całego ludu, nie jego części — co potwierdza dopełniacz οἴκου Ἰσραήλ w Mt 10,6."
+      ],
+      [
+       "Mk 6,8–9 → w. 10,9–10",
+       "Marek pozwala wziąć laskę i włożyć sandały, zabraniając chleba, torby i miedzi w pasie. Jest to najczęściej omawiana rozbieżność tej mowy: Mateusz i Łukasz zabraniają laski i sandałów, Marek je dopuszcza."
+      ],
+      [
+       "Łk 10,3–4 → w. 10,9–10",
+       "Nie noście trzosa ani torby, ani sandałów i nikogo w drodze nie pozdrawiajcie. Łukaszowa postać zakazu dodaje zakaz pozdrawiania, którego Mateusz nie ma — i który u Mateusza byłby sprzeczny z 10,12."
+      ],
+      [
+       "Mt 3,4 → w. 10,9–10",
+       "Jan miał odzienie z sierści wielbłądziej i pas skórzany na biodrach. Rzeczownik ζώνη pada u Mateusza dwa razy: raz jako znak surowości proroka, raz jako miejsce, w którym nie wolno nosić pieniędzy."
+      ],
+      [
+       "Mt 5,38–40 → w. 10,9–10",
+       "Temu, kto chce się z tobą prawować i wziąć twoją tunikę, oddaj i płaszcz. Zakaz dwóch tunik dotyczy więc tego samego przedmiotu, który w Kazaniu ma być oddany razem z wierzchnim okryciem."
+      ],
+      [
+       "1 Kor 9,4–18 → w. 10,9–10",
+       "Tak też Pan postanowił, aby ci, którzy głoszą Ewangelię, z Ewangelii żyli — a jednak nie korzystałem z tego prawa. Paweł powołuje się na zasadę z Mt 10,10 jako na nakaz Pański i w tym samym miejscu oświadcza, że z niej nie korzysta."
+      ],
+      [
+       "1 Tm 5,17–18 → w. 10,9–10",
+       "Godny jest robotnik swojej zapłaty — przytoczone obok nakazu z Pwt 25,4 o niezawiązywaniu pyska wołowi młócącemu. W tej postaci, z zapłatą zamiast pożywienia, zasada weszła do pism pasterskich; część świadków poprawia tak także Mateusza."
+      ],
+      [
+       "Lb 18,31 → w. 10,9–10",
+       "To jest wasza zapłata za służbę przy Namiocie Spotkania. Prawo przewidywało utrzymanie lewitów z dziesięcin właśnie dlatego, że nie mieli działu w ziemi — i to jest biblijne tło zasady o godności robotnika."
+      ],
+      [
+       "Mt 6,25–34 → w. 10,9–10",
+       "Nie troszczcie się o swoje życie, co będziecie jeść, ani o ciało, w co się przyodziejecie. Zakaz zapasu z 10,9–10 jest zastosowaniem tej samej zasady do jednego posłania; w obu miejscach chodzi o pokarm i odzienie."
+      ],
+      [
+       "Łk 10,5–12 → w. 10,11–15",
+       "Łukasz ma tę samą instrukcję w mowie do siedemdziesięciu dwóch, z podaną treścią pozdrowienia — pokój temu domowi — i z zakazem przechodzenia z domu do domu. Mateusz nie ma treści pozdrowienia, a zakaz przenoszenia się podaje jako nakaz pozostania."
+      ],
+      [
+       "Mt 10,40–42 → w. 10,11–15",
+       "Kto was przyjmuje, mnie przyjmuje, a kto mnie przyjmuje, przyjmuje tego, który mnie posłał. Zdanie to jest dokładną formułą prawną wysłannika z pełnomocnictwem i rozstrzyga o wadze nieprzyjęcia z 10,14."
+      ],
+      [
+       "Ne 5,13 → w. 10,11–15",
+       "Otrząsnąłem zanadrze i powiedziałem: tak niech Bóg otrząśnie każdego, kto nie wypełni tego słowa. Gest otrząśnięcia jest w Piśmie oświadczeniem o zakończeniu sprawy, nie przeklęciem."
+      ],
+      [
+       "Dz 13,50–51 → w. 10,11–15",
+       "Strząsnęli na nich proch ze swoich nóg i przyszli do Ikonium. Paweł i Barnaba wykonują nakaz z Mt 10,14 dosłownie, w Antiochii Pizydyjskiej."
+      ],
+      [
+       "Rdz 19,23–29 → w. 10,11–15",
+       "Pan spuścił na Sodomę i Gomorę deszcz siarki i ognia. Zniszczenie obu miast jest w Pismach stałym przykładem wyroku dokonanego i zawsze wymieniane razem."
+      ],
+      [
+       "Ez 16,48–50 → w. 10,11–15",
+       "Oto wina Sodomy: pycha, przesyt chleba i beztroska, a ubogiemu i potrzebującemu ręki nie podała. Ezechiel nazywa winę Sodomy inaczej, niż zwykło się powtarzać — i właśnie to nazwanie czyni porównanie z Mt 10,15 porównaniem o nieprzyjęciu."
+      ],
+      [
+       "Iz 1,9–10 → w. 10,11–15",
+       "Gdyby Pan nie zostawił nam resztki, bylibyśmy jak Sodoma; słuchajcie słowa Pańskiego, zwierzchnicy Sodomy. Izajasz nazywa tak Jerozolimę — co pokazuje, że porównanie miasta izraelskiego z Sodomą było w prorockiej mowie gotowe."
+      ],
+      [
+       "Mt 11,20–24 → w. 10,11–15",
+       "Znośniej będzie Tyrowi i Sydonowi w dniu sądu niż wam; znośniej ziemi Sodomy niż tobie, Kafarnaum. Dwa z trzech u Mateusza wystąpień przymiotnika ἀνεκτότερον są tam, i wszystkie trzy porównują miasto izraelskie z pogańskim."
+      ],
+      [
+       "Mt 25,31–40 → w. 10,11–15",
+       "Przyjąłem gościa, nakarmiono mnie, odwiedzono mnie w chorobie — a cokolwiek uczyniliście jednemu z tych braci moich najmniejszych, mnie uczyniliście. Mowa o sądzie mierzy wyrok przyjęciem posłanych, czyli tą samą zasadą, którą 10,14 stawia w trybie przeciwnym."
+      ]
+     ]
+    },
+    {
+     "type": "reception",
+     "title": "Znaczenie w historii i liturgii Kościoła",
+     "body": null,
+     "children": [
+      [
+       "Od listy imion do kolegium",
+       "Lista z 10,2–4 jest najkrótszym w Nowym Testamencie tekstem o Dwunastu i zarazem jednym z najważniejszych dla późniejszej nauki o Kościele. Trzy rzeczy weszły z niej do tradycji. Pierwsza: liczba dwanaście jako znak całości ludu, a nie jako liczba urzędów — co pozwoliło czytać Mt 19,28 i Ap 21,14 razem i uznać grono za fundament. Druga: oznaczenie Szymona jako pierwszego, które w tradycji łacińskiej stało się jednym z argumentów za pierwszeństwem Piotra; trzeba przy tym nazwać, że sam Mateusz nie wyjaśnia, w czym to pierwszeństwo polega, i objaśni je dopiero w 16,18–19. Trzecia: określenie dwunastu apostołów, które u Mateusza pada raz, a w Kościele stało się nazwą stanu. Linia ta prowadzi przez Dz 1,15–26, gdzie grono zostaje uzupełnione do dwunastu po odpadnięciu Judasza, przez listy Pawła, gdzie apostolstwo jest już urzędem, i dalej do nauki o sukcesji; przy czym Mateusz do żadnego z tych rozwinięć nie dostarcza narzędzi — dostarcza liczby i imion."
+      ],
+      [
+       "Zakaz z 10,5 i dzieje wykładni",
+       "Zdanie, którym zabroniono iść do pogan, było w dziejach wykładni czytane na trzy sposoby i każdy z nich zostawił ślad. Patrystyka czytała je jako porządek czasu: najpierw do Izraela, potem do narodów, i powoływała się przy tym na Rz 1,16 oraz Dz 13,46 — to odczytanie przejęła scholastyka, a Tomasz omówił je wprost, pytając, czy Chrystus miał głosić tylko Żydom. Drugie odczytanie, marginalne i odrzucone, czyniło z zakazu zasadę trwałą i wyprowadzało z niego ograniczenie misji; przeciw niemu stoi zakończenie tej samej Ewangelii. Trzecie jest nowożytne i krytyczne: widzi w zakazie ślad wspólnoty judeochrześcijańskiej, dla której Mateusz pisał, i czyta go jako zachowany zapis stanu wcześniejszego niż jej własna praktyka. Rozstrzygnięcie zależy od tego, czy Mateusz zachowywał to, co miał, czy pisał to, co uważał za obowiązujące — a że zachował oba zdania, zakaz i nakaz, bez próby uzgodnienia, jest argumentem za pierwszym."
+      ],
+      [
+       "Darmo wzięliście: prawo o świętokupstwie",
+       "Zdanie z 10,8 stało się podstawą jednej z najstarszych i najtrwalszych norm prawa kościelnego. Sobór Chalcedoński zakazał udzielania święceń za pieniądze i karał złożeniem z urzędu zarówno przyjmującego, jak i dającego (kanon 2, 451), a nazwa występku — świętokupstwo, od Szymona z Dz 8,18–20 — utrwaliła się w średniowieczu. Spór o nią stał się w jedenastym i dwunastym wieku jedną z osi reformy gregoriańskiej, gdzie zarzut świętokupstwa kierowano przeciw nadawaniu urzędów kościelnych przez władców świeckich; scholastyka ujęła to w tezę, że rzeczy duchowych nie można sprzedawać, bo nie są nasze, i przytaczała właśnie Mt 10,8. Rozstrzygające dla całej tej linii jest rozróżnienie, które Mateusz podaje dwa wiersze dalej: zakazana jest cena za rzecz duchową, uznane jest utrzymanie posługującego — i dlatego prawo kościelne zawsze odróżniało symonię od należności."
+      ],
+      [
+       "Wyposażenie posłanego i spór o ubóstwo",
+       "Zakaz z 10,9–10 wszedł do reguł zakonnych jako tekst podstawowy. Franciszek z Asyżu umieścił go w Regule niezatwierdzonej niemal co do słowa, nakazując braciom iść bez złota, srebra, pieniędzy, torby, dwóch tunik i laski, i czytając ten zakaz jako opis własnego sposobu życia, nie jako zalecenie na jedną podróż. Z tego odczytania wyrosła cała praktyka zakonów żebraczych, a następnie spór o ubóstwo Chrystusa i apostołów, zakończony konstytucją Jana XXII *Cum inter nonnullos* z 1323 roku. Rozbieżność synoptyczna stała się przy tym w tym sporze przedmiotem argumentacji: Marek pozwala wziąć laskę i sandały (Mk 6,8–9), Mateusz i Łukasz ich zabraniają — i obie strony sporu mogły powołać się na inną Ewangelię. Rozstrzygnięcie, które tekst Mateusza dopuszcza, leży w czasowniku: κτάομαι znaczy nabywać, a nie mieć, więc zakaz dotyczy gromadzenia zapasu, nie posiadania rzeczy."
+      ],
+      [
+       "Liturgia",
+       "W rycie rzymskim po odnowie soborowej perykopa jest podzielona na trzy Ewangelie dni powszednich czternastego tygodnia okresu zwykłego — Mt 9,32–38 we wtorek, Mt 10,1–7 w środę, Mt 10,7–15 w czwartek — przy czym pierwsza z nich przekracza granicę naszej perykopy w drugą stronę; przypisanie dni wymaga sprawdzenia w Lekcjonarzu. Ważniejsze jest miejsce niedzielne: Mt 9,36 – 10,8 jest Ewangelią jedenastej niedzieli okresu zwykłego w roku A, czyli całość od litości nad tłumami do zdania o darmowości czytana jest w niedzielę jako jeden tekst. Osobne i najtrwalsze użycie ma wiersz trzydziesty ósmy rozdziału dziewiątego: proście Pana żniwa, aby wyrzucił robotników na swoje żniwo — jest to tekst podstawowy modlitwy o powołania i formularza mszalnego w tej intencji, a Światowy Dzień Modlitw o Powołania, obchodzony w czwartą niedzielę Wielkanocy, opiera się na nim wprost. W tradycji bizantyjskiej Mt 9,36 – 10,8 należy do czytań na święto Dwunastu Apostołów, obchodzone trzydziestego czerwca, a Mt 10,1.5–8 wraca w formularzach poszczególnych apostołów; zakresy wymagają sprawdzenia w Ewangeliarzu. Wiersze dziewiąty i dziesiąty weszły wreszcie do obrzędów związanych z posłaniem misyjnym i do formularzy o świętych zakonodawcach, co trzeba sprawdzić w Lekcjonarzu o świętych."
+      ]
+     ]
+    },
+    {
+     "type": "patristics",
+     "title": "Komentarze Ojców Kościoła (catena patrum)",
+     "body": "Pięć głosów na pięć miejsc: czym jest litość nad tłumami, dlaczego robotników jest niewielu, co znaczy dobór dwunastu imion, dlaczego zabroniono iść do pogan i jak czytać zakaz bagażu. Orygenes nie wchodzi do kateny, bo jego komentarz do Mateusza zachował się od rozdziału trzynastego. Treść podano w parafrazie, nie jako cytat, a loci wymagają sprawdzenia przy źródłach.",
+     "children": []
+    },
+    {
+     "type": "conclusion",
+     "title": "Zakończenie: intencja całości",
+     "body": "Perykopa zaczyna się zdaniem, które już było. Sumarium z 9,35 powtarza niemal co do słowa sumarium z 4,23 i tym powtórzeniem domyka pięć rozdziałów: trzy mowy i dwa czynów. Dalej Mateusz nie dodaje do tego nic nowego — przekazuje to samo innym, i robi to w czterech krokach, z których każdy ma własne słowo.\n\nPierwszy jest litością. Czasownik mówi o poruszeniu wnętrza i odpowiada hebrajskiemu rzeczownikowi urobionemu od łona, który w Pismach należy do opisu Boga samego. Przedmiotem litości są tłumy zamęczone i porzucone jak owce niemające pasterza — a to nie jest obraz nastroju, lecz formuła, którą Pismo stosuje przy braku wodza i którą Ezechiel rozwinął w oskarżenie zwierzchników. Drugi krok jest prośbą, i jest to jedyny raz w tej Ewangelii, kiedy Jezus każe prosić o ludzi, a nie o rzeczy. Trzeci jest wyborem: dwunastu, czyli tyle, ile plemion, i nic w tym wyborze nie zostaje opowiedziane — żadnej góry, żadnej nocy modlitwy, żadnego ustanowienia. Czwarty jest przekazaniem władzy i wyliczeniem czterech czynności, które wszystkie Jezus w dwóch poprzednich rozdziałach wykonał.\n\nNa przekazaniu położone są przy tym dwa warunki i oba są zdaniami o pieniądzach. Darmo wzięliście, darmo dawajcie — więc za uzdrowienie nie wolno brać ceny. Godny jest robotnik swojego pożywienia — więc utrzymanie posłanemu się należy. Dwa wiersze odległości i żadna sprzeczność: zakazana jest zapłata za rzecz, która nie jest ich, uznane jest utrzymanie człowieka, który pracuje. Na tym rozróżnieniu Kościół zbudował później całe prawo o świętokupstwie, a Paweł oparł na nim swoje postępowanie: powołał się na nakaz Pański o prawie do utrzymania i w tym samym miejscu oświadczył, że z tego prawa nie korzysta.\n\nZostaje zakaz, którego Mateusz nie uzgadnia z niczym. Na drogę narodów nie wychodźcie i do miasta Samarytan nie wchodźcie. Ten sam autor umieścił w rodowodzie cztery kobiety spoza Izraela, przyprowadził magów ze Wschodu, dał poganinowi usłyszeć, że takiej wiary nie znalazł w Izraelu, zapowiedział przybyszów ze wschodu i zachodu przy stole patriarchów — i tym samym piórem zapisał na końcu nakaz nauczania wszystkich narodów. Nie ma u niego zdania, które zakaz odwołuje; jest nowy nakaz, wypowiedziany po tym, co stało się w Jerozolimie. Jeśli więc zostawił w tekście jedno i drugie, to nie z niedbałości, lecz dlatego, że porządek był u niego czasowy: najpierw do owiec zgubionych domu Izraela, i to przez tych dwunastu, których liczba odpowiada dwunastu plemionom.\n\nMowa, która tu się zaczyna, nie zostaje zresztą domknięta żadnym sprawozdaniem. Mateusz nie opowiada, że Dwunastu wyruszyło, i nie opowiada, że wróciło — a od wiersza szesnastego instrukcja na jedną drogę przechodzi w zapowiedź sądów, biczowania w synagogach, namiestników i królów, czyli położenia, którego w jednej galilejskiej wędrówce być nie mogło. Instrukcja zostaje więc otwarta. Posłani mają jedno zdanie do głoszenia, cztery czynności do wykonania, nic do wzięcia na drogę i prawo do pożywienia — a jeśli ich nie przyjmą, mają wyjść i strząsnąć pył ze stóp, których nie wolno im było obuć.",
+     "children": []
+    },
+    {
+     "type": "note",
+     "title": "Nota warsztatowa",
+     "body": "Perykopa dwudziesta bazy Mateusza (Mt 9,35 – 10,15), druga przechodząca przez granicę rozdziału. Wersety, wystąpienia leksykalne i noty aparatu podano w wariancie z numerem rozdziału na początku, a etykiety bloków zapisano z rozdziałem. Sekcja I w sześciu blokach i czterdziestu dwóch jednostkach analizy.\n\nDelimitacja wymaga uzasadnienia, bo mowa misyjna nie kończy się w 10,15. Granica wzięta z tabeli w README idzie za zmianą rejestru: wiersze 10,5–15 są instrukcją na jedno posłanie i mówią o zasięgu, treści, bagażu, gościnie i odejściu, a od 10,16 mowa przechodzi w zapowiedź wydawania przed sądy, biczowania w synagogach i nienawiści narodów, czyli w położenie, którego w ramach jednej wędrówki być nie mogło. Pozostała część mowy należy do perykopy dwudziestej pierwszej.\n\nLiczby wystąpień policzono po numerach Stronga w bazie tekstowej repozytorium: σπλαγχνίζομαι pięć (9,36; 14,14; 15,32; 18,27; 20,34), σκύλλω jeden, ῥίπτω trzy (9,36; 15,30; 27,5), πρόβατον jedenaście, ποιμήν trzy (9,36; 25,32; 26,31), θερισμός sześć (9,37.38 dwukrotnie; 13,30 dwukrotnie; 13,39), ἐργάτης sześć (9,37.38; 10,10; 20,1.2.8), δέομαι jeden, προσκαλέομαι sześć (10,1; 15,10.32; 18,2.32; 20,25), ἀκάθαρτος dwa (10,1; 12,43), ἀπόστολος jeden, Σαμαρίτης jeden, ἀσθενέω trzy (10,8; 25,36.39), δωρεάν dwa (oba w 10,8), κτάομαι jeden, χρυσός pięć (2,11; 10,9; 23,16.17 dwukrotnie), ἄργυρος jeden, χαλκός jeden, πήρα jeden, ῥάβδος jeden, ἄξιος dziewięć z pięcioma w rozdziale dziesiątym, ἐξετάζω dwa (2,8; 10,11), μένω trzy (10,11; 11,23; 26,38), ἀσπάζομαι dwa (5,47; 10,12), εἰρήνη cztery i wszystkie w rozdziale dziesiątym (10,13 dwukrotnie; 10,34 dwukrotnie), δέχομαι dziesięć z siedmioma w rozdziale dziesiątym, ἐκτινάσσω jeden, κονιορτός jeden, ἀνεκτός trzy (10,15; 11,22.24), Σόδομα trzy (10,15; 11,23.24), Γόμορρα jeden, κώμη cztery (9,35; 10,11; 14,15; 21,2), ἐγγίζω siedem z trzema w formule o przybliżeniu królestwa (3,2; 4,17; 10,7). Trzy z tych rachunków poprawiono wobec pierwszego zapisu.\n\nDo sprawdzenia przy źródłach: numery homilii Chryzostoma do rozdziałów dziewiątego i dziesiątego, podział komentarza Hieronima na księgi, numeracja rozdziałów komentarza Hilarego oraz miejsce w *Super Mt.* Tomasza. Odniesienie do Tomasza przy zakazie z 10,5 podano jako ST III, q. 42, a. 1 i jest ono pewne co do treści, lecz numer artykułu warto potwierdzić.\n\nDo sprawdzenia rzeczowego: sigla Reguły zgromadzenia z Qumran przy radzie dwunastu (1QS VIII,1), sigla Didache przy regułach o wędrownych apostołach (11,3–6; 12,1–5), sigla Diogenesa Laertiosa przy wyposażeniu cynika, datowanie zburzenia sanktuarium na Garizim, brzmienie zasady rabinicznej o wysłanniku, kanon drugi Soboru Chalcedońskiego o święceniach za pieniądze oraz brzmienie Reguły niezatwierdzonej Franciszka przy przytoczeniu Mt 10,9–10. Nazwa zeloci jako stronnictwa wojennego odnosi się do czasu wojny żydowskiej i w nocie o przydomku Szymona zostało to wprost powiedziane, żeby nie anachronizować.\n\nDo sprawdzenia liturgicznego: przypisanie Mt 9,32–38, Mt 10,1–7 i Mt 10,7–15 dniom czternastego tygodnia okresu zwykłego, zakres Ewangelii jedenastej niedzieli okresu zwykłego w roku A, oparcie Światowego Dnia Modlitw o Powołania na Mt 9,38 oraz zakres czytań na święto Dwunastu Apostołów w tradycji bizantyjskiej.\n\nJedna rzecz została rozstrzygnięta i warto to nazwać. Zakaz z 10,5 omówiono jako porządek czasowy, nie jako granicę zasady, i podano trzy odczytania z dziejów wykładni; wskazano przy tym, że sam Mateusz nie podaje zdania odwołującego zakaz, a jedynie nowy nakaz w 28,19. Nie przyjęto natomiast odczytania, wedle którego zakaz miałby być w tekście śladem wspólnoty, który Mateusz zachował wbrew swojej praktyce — jest ono możliwe i zostało podane w sekcji o recepcji, lecz nie użyte jako klucz, bo wymaga założeń o wspólnocie, których tekst nie potwierdza.",
+     "children": []
+    }
+   ],
+   "patristic": [
+    [
+     "w. 9,35–36",
+     "św. Jan Chryzostom",
+     "Homiliae in Matthaeum",
+     "Hom. in Mt. 32",
+     "Chryzostom zatrzymuje się nad słowem, którym Mateusz nazywa litość, i podkreśla, że nie jest to współczucie na odległość, lecz poruszenie wnętrza. Zaraz jednak przenosi uwagę na przedmiot: tłumy są zamęczone i porzucone, a to znaczy, że ktoś je zamęczył i porzucił. Wskazuje na zwierzchników ludu i powiada, że wina za stan tłumów leży po stronie tych, którzy mieli je prowadzić, a nie po stronie tłumów. Druga jego uwaga dotyczy kolejności: najpierw Jezus sam obchodzi miasta i wioski, i dopiero widząc, ile jest do zrobienia, posyła innych — więc posłanie nie jest u niego zastąpieniem siebie, lecz pomnożeniem tego, co już robił. Trzecia uwaga jest pastoralna i wraca u Chryzostoma często: ten, kto ma litość, nie zatrzymuje jej dla siebie, lecz szuka robotników."
+    ],
+    [
+     "w. 9,37–38",
+     "św. Hieronim",
+     "Commentariorum in Matthaeum libri IV",
+     "Comm. in Mt. I (ad 9,37)",
+     "Hieronim czyta obraz żniwa przez proporcję i nie łagodzi jej. Żniwo jest wielkie, robotników niewielu — a to znaczy, powiada, że brak nie jest po stronie pola ani po stronie Pana żniwa, lecz po stronie ludzi gotowych do pracy. Zauważa przy tym rzecz, która w tym wierszu bywa przeoczana: nie powiedziano, żeby sami szli, lecz żeby prosili o posłanych; wyjście na żniwo nie jest więc decyzją robotnika. Druga jego uwaga dotyczy czasownika: Pan żniwa ma ich wyrzucić, a nie zaprosić, i Hieronim nie usuwa tej gwałtowności, lecz wiąże ją z przymusem, jakiego doświadczali prorocy. Trzecia dotyczy kolejności w całym rozdziale: najpierw prośba o robotników, potem imiona dwunastu — więc odpowiedź na prośbę przychodzi natychmiast i jest nią wybór tych, którzy stali obok."
+    ],
+    [
+     "w. 10,1–4",
+     "św. Hilary z Poitiers",
+     "Commentarius in Matthaeum",
+     "In Matth. 10",
+     "Hilary czyta listę imion jako znak całości i podaje przy tym wyjaśnienie liczby: dwunastu wybranych odpowiada dwunastu plemionom, bo Izrael ma być odnowiony, a nie zastąpiony. Druga jego uwaga dotyczy doboru: w jednym gronie stoją rybacy, celnik i człowiek nazwany gorliwcem, a żaden z nich nie jest ani kapłanem, ani uczonym w Piśmie. Wyprowadza z tego wniosek o źródle władzy, którą otrzymali: nie wnieśli jej ze sobą, bo nie mieli skąd, więc cała jest dana. Trzecia uwaga dotyczy ostatniego imienia. Hilary zauważa, że ewangelista nie usunął Judasza z listy i nie pominął dopowiedzenia o wydaniu, choć pisał po fakcie — i widzi w tym dowód, że wybór nie był pomyłką, lecz że władza dana nie znosi wolności tego, komu ją dano."
+    ],
+    [
+     "w. 10,5–8",
+     "św. Augustyn",
+     "De consensu euangelistarum",
+     "De cons. ev. II,30",
+     "Augustyn bierze się do zakazu, który już w jego czasach był trudnością: dlaczego posłanym zabroniono iść do pogan, jeśli na końcu kazano im nauczać wszystkie narody. Rozstrzyga to porządkiem czasu i powołuje się na Pawła — wam najpierw należało głosić — wskazując, że pierwszeństwo należy do tych, którym dano obietnice, i że przejście do narodów nastąpiło po odrzuceniu. Druga jego uwaga dotyczy sposobu, w jaki Ewangelie podają tę instrukcję: Mateusz ma zakaz, Marek i Łukasz go nie mają, i Augustyn nie uznaje tego za sprzeczność, bo brak zdania nie jest jego zaprzeczeniem. Trzecia dotyczy darmowości: zauważa, że zakaz brania zapłaty nie dotyczy przyjmowania tego, co konieczne, i że gdyby dotyczył, zdanie z następnego wiersza o godności robotnika byłoby niezrozumiałe."
+    ],
+    [
+     "w. 10,9–10",
+     "św. Jan Chryzostom",
+     "Homiliae in Matthaeum",
+     "Hom. in Mt. 32",
+     "Chryzostom czyta zakaz bagażu jako naukę o źródle utrzymania, nie o ubóstwie jako cnocie. Jego teza: przez odebranie zapasu posłani zostają związani z tymi, do których idą, bo muszą od nich przyjąć pożywienie — i właśnie to przyjmowanie, a nie posiadanie, jest w tym nakazie rzeczą istotną. Zauważa przy tym, że zakaz obejmuje także laskę i sandały, czyli rzeczy same w sobie bezwartościowe, i wyprowadza stąd, że nie chodzi o cenę przedmiotów, lecz o zupełne pozbawienie oparcia. Druga uwaga dotyczy godności robotnika: Chryzostom rozumie ją jako prawo, lecz prawo do pożywienia, nie do zapłaty, i podkreśla, że mowa jest o utrzymaniu dnia, nie o gromadzeniu. Trzecia jest pastoralna i ostra: ten, kto bierze więcej, niż potrzebuje na dzień, nie jest już robotnikiem godnym pożywienia, lecz handlarzem."
+    ]
+   ],
+   "textual": [
+    [
+     9,
+     35,
+     "πᾶσαν μαλακίαν",
+     "dodatek z 4,23",
+     "Po słowach o wszelkiej słabości poprawiona ręka kodeksu C, kodeksy K, Γ, Θ, minuskuły 579 i 700, znaczna część rękopisów oraz część przekazu Wulgaty dokładają ἐν τῷ λαῷ (w ludzie); rękopisy starołacińskie a, b i h mają zamiast tego καὶ πολλοὶ ἠκολούθησαν αὐτῷ (i wielu szło za nim), a pierwotna ręka Sinaiticusa wraz z L, rodziną f13 i minuskułem 1424 łączy oba dodatki.",
+     "Wszystkie trzy dodatki są wyrównaniami do 4,23, gdzie zwrot w ludzie stoi w tekście drukowanym, i do 4,25, gdzie mowa o idących za nim. Ich nagromadzenie pokazuje, jak wyraźnie starożytni czytelnicy widzieli, że 9,35 jest powtórzeniem 4,23 — i jak odruchowo uzupełniali je do pełnej zgodności. Tekst drukowany zostawia różnicę, a ona właśnie jest w tym zdaniu znacząca: zasięg rozszerza się z Galilei na wszystkie miasta i wioski, a wzmianka o ludzie znika."
+    ],
+    [
+     9,
+     36,
+     "ἐσκυλμένοι",
+     "wymiana imiesłowu",
+     "Zamiast ἐσκυλμένοι (zamęczeni) kodeksy L, V i minuskuł 1424 mają ἐκλελυμένοι (osłabieni, wyczerpani). Niektóre świadki dokładają przy tym podmiot ὁ Ἰησοῦς po słowie o tłumach.",
+     "Wariant jest poświadczony cienko, ale ciekawy znaczeniowo. ἐκλύομαι opisuje wyczerpanie własne, bez sprawcy; σκύλλω — zamęczenie przez kogoś, bo czasownik pierwotnie oznaczał zdzieranie skóry. Lekcja drukowana jest więc oskarżeniem, a wariant tylko opisem stanu — i to pokazuje, że dla kopisty zdanie o pasterzach było mniej oczywiste niż dla czytelnika Ezechiela."
+    ],
+    [
+     10,
+     1,
+     "ἐξουσίαν πνευμάτων ἀκαθάρτων",
+     "dopełniacz albo przyimek",
+     "Kodeks L i inne rękopisy wraz z Cyrylem dokładają przed dopełniaczem przyimek κατά (nad), dając władzę nad duchami nieczystymi. Na końcu wiersza kodeks L i dwa rękopisy starołacińskie dokładają ἐν τῷ λαῷ, znowu wedle 4,23.",
+     "Dopełniacz bez przyimka jest składniowo twardy — dosłownie władza duchów nieczystych — i właśnie dlatego poprawiany. Konstrukcja ta jest jednak w grece hellenistycznej możliwa i Mateuszowa postać zostawia dwuznaczność, której przyimek nie dopuszcza: władza nad duchami albo władza taka, jaką mają duchy. Pierwsze jest oczywiste z kontekstu, drugie wykluczone przez bezokolicznik ἐκβάλλειν αὐτά."
+    ],
+    [
+     10,
+     2,
+     "Τῶν δὲ δώδεκα ἀποστόλων",
+     "opuszczenia spójników",
+     "Pierwotna ręka kodeksu D, Θ i rodzina f13 opuszczają spójnik δέ. Ważniejsze jest drugie opuszczenie: poprawiona ręka Sinaiticusa, C, D, L, W, Θ, rodziny f1 i f13, minuskuł 33 i tekst większościowy wraz z tradycją łacińską, harkleńskim i koptyjskimi opuszczają καί przed Jakubem, czyli przed drugą parą braci; tekstu z tym spójnikiem trzymają się pierwotna ręka Sinaiticusa, Vaticanus i kodeks Γ.",
+     "Rzecz dotyczy struktury listy. Ze spójnikiem lista rozpada się na trzy czwórki, każda złożona z dwóch par; bez niego pary biegną jedna za drugą bez wyraźnego podziału. Większość świadków idzie za postacią bez spójnika, lecz dwa najlepsze kodeksy mają go — i wydawcy przyjmują ich lekcję, przez co podział na czwórki jest u Mateusza widoczny."
+    ],
+    [
+     10,
+     3,
+     "Θαδδαῖος",
+     "imię dziesiątego apostoła",
+     "Kodeks D, rękopis starołaciński k i Orygenes w przekładzie łacińskim mają Λεββαῖος (Lebbeusz); poprawiona ręka kodeksu C oraz L, W, Θ, rodzina f1, minuskuł 33 i tekst większościowy łączą oba imiona — Lebbeusz, zwany Tadeuszem — a minuskuł 13 odwraca kolejność tego połączenia. Rękopisy starołacińskie mają w tym miejscu Judas Zelotes, a syryjski sinajski nie ma żadnego imienia. Lekcji drukowanej trzymają się Sinaiticus, Vaticanus, rodzina f13, minuskuł 892 i lekcjonarz 2211.",
+     "Jest to najbardziej rozchwiane miejsce na wszystkich czterech listach apostolskich i rozchwianie ma przyczynę rzeczową: Łukasz w obu swoich listach ma tu Judasza, syna Jakuba (Łk 6,16; Dz 1,13), a Mateusz i Marek Tadeusza. Kopiści próbowali to uzgodnić trzema sposobami — podstawiając inne imię, łącząc dwa albo wpisując Judasza — i wszystkie trzy próby są w przekazie widoczne. Tekst drukowany trzyma imię najkrótsze i najlepiej poświadczone, zostawiając rozbieżność z Łukaszem nierozwiązaną."
+    ],
+    [
+     10,
+     4,
+     "ὁ Καναναῖος ... ὁ Ἰσκαριώτης",
+     "formy obu przydomków",
+     "Zamiast Καναναῖος Sinaiticus, kodeksy W i Θ, rodzina f13 oraz tekst większościowy i harkleński mają Κανανίτης. Przy Judaszu poprawiona ręka Sinaiticusa, L, W, Γ, rodzina f13 i część minuskułów mają samo Ἰσκαριώτης bez rodzajnika, kodeks C i minuskuł 1424 postać Ἰσκαριώθ, kodeks D wraz z tradycją łacińską Σκαριώτης, a Orygenes czyta Σίμωνος Ἰσκαριώτου, czyli syna Szymona Iskarioty. Syryjski sinajski dokłada tu jeszcze jedno imię: i Judasz, syn Jakuba, zgodnie z Łukaszem.",
+     "Wahanie przy obu przydomkach ma ten sam powód: oba są obce dla greckiego ucha i oba domagały się objaśnienia. Postać Κανανίτης brzmi jak przymiotnik od Kany albo Kanaanu i właśnie dlatego jest wtórna — pierwotna postać jest grecką transkrypcją aramejskiego קַנְאָנָא (qanana), czyli gorliwca, co Łukasz tłumaczy wprost przez ζηλωτής. Postać Σκαριώτης u kodeksu D i w łacinie zatarła z kolei ślad hebrajskiego אִישׁ (isz, człowiek), który w Ἰσκαριώτης jest jeszcze widoczny. Lekcja Orygenesa jest osobna i warta uwagi, bo zna ojca Judasza — czego czwarta Ewangelia potwierdza (J 6,71)."
+    ],
+    [
+     10,
+     8,
+     "νεκροὺς ἐγείρετε, λεπροὺς καθαρίζετε, δαιμόνια ἐκβάλλετε",
+     "kolejność czterech czynności i opuszczenia",
+     "Kolejność czterech zleceń jest w przekazie rozchwiana i świadkowie podają co najmniej pięć jej wariantów. Poprawiona ręka kodeksu C oraz K, L, Γ, Θ, minuskuł 700 i tekst większościowy wraz z częścią rękopisów starołacińskich, peszittą, sahidyckim, mezokemskim i Euzebiuszem opuszczają zlecenie wskrzeszania umarłych; kodeksy P, W i Δ wraz z harkleńskim przestawiają je na koniec; inne rękopisy mają jeszcze inne układy. Lekcji drukowanej trzymają się Sinaiticus, Vaticanus, pierwotna ręka C, kodeks N, 0281, rodziny f1 i f13, minuskuły 33, 565, 892, margines 700, lekcjonarz 2211, tradycja łacińska, syryjski sinajski i bohairski.",
+     "Rozchwianie dotyczy jednego zlecenia: wskrzeszania umarłych. Opuszczenie jest łatwe do wyjaśnienia — jest to zlecenie najtrudniejsze i jedyne, którego wykonania Nowy Testament nie opowiada przy Dwunastu — więc kopiści mieli powód je usuwać, a nie dodawać. Przemawia to za pierwotnością lekcji dłuższej, którą potwierdza też sam Mateusz, bo wymienia wskrzeszanie umarłych w odpowiedzi dla Chrzciciela (11,5). Rzecz warta zauważenia: cztery zlecenia odpowiadają dokładnie czterem rodzajom czynów z rozdziałów ósmego i dziewiątego, a usunięcie jednego z nich tę odpowiedniość psuje."
+    ],
+    [
+     10,
+     10,
+     "μηδὲ ῥάβδον ... τῆς τροφῆς",
+     "liczba laski i przedmiot godności",
+     "Zamiast liczby pojedynczej ῥάβδον kodeksy C, L, W, rodzina f13 i tekst większościowy wraz z częścią rękopisów starołacińskich, harkleńskim i jednym bohairskim mają liczbę mnogą ῥάβδους (lasek). Zamiast τῆς τροφῆς (pożywienia) kodeks K, minuskuły 565 i 892 oraz inne rękopisy wraz z rękopisami starołacińskimi i marginaliami harkleńskimi mają τοῦ μισθοῦ (zapłaty).",
+     "Oba warianty mają tę samą przyczynę: uzgodnienie z paralelami. Liczba mnoga lasek zbliża zakaz do Marka, który pozwala wziąć jedną laskę (Mk 6,8) — przy liczbie mnogiej zakaz dotyczyłby zapasowej, nie jedynej, i sprzeczność między Ewangeliami znikałaby. Zamiana pożywienia na zapłatę idzie za Łk 10,7 i za postacią, w jakiej zasada weszła do 1 Tm 5,18. Tekst drukowany trzyma w obu miejscach lekcję trudniejszą i ostrzejszą: jedna laska zakazana, a należne jest pożywienie, nie wynagrodzenie."
+    ],
+    [
+     10,
+     12,
+     "ἀσπάσασθε αὐτήν",
+     "dodanie treści pozdrowienia",
+     "Po nakazie pozdrowienia pierwotna i druga ręka Sinaiticusa oraz kodeksy D, L, W, Θ, 0281, rodzina f1, minuskuł 1424 i inne rękopisy wraz z tradycją starołacińską i Wulgatą klementyńską dokładają λέγοντες· εἰρήνη τῷ οἴκῳ τούτῳ (mówiąc: pokój temu domowi).",
+     "Dodatek pochodzi z Łk 10,5 i jest w pełni zrozumiały, bo następny wiersz mówi o pokoju, którego treść nie została wymieniona. Właśnie ta niespójność jest jednak Mateuszowa: nakazuje pozdrowić, nie podając formuły, i dopiero z wiersza trzynastego wynika, że pozdrowienie było udzieleniem pokoju. Lekcja krótsza jest lepiej poświadczona u najstarszych świadków i trudniejsza, więc wydawcy ją przyjmują; dodatek pokazuje przy tym, że w drugim i trzecim wieku formuła pokój temu domowi była już w użyciu."
+    ],
+    [
+     10,
+     14,
+     "τῆς οἰκίας ἢ τῆς πόλεως",
+     "opuszczenia i dodatki w jednym wierszu",
+     "Kodeks D opuszcza słowa o domu, pozostawiając samo miasto. Papirus 110, Sinaiticus, 0281, rodzina f13 i minuskuł 892 wraz z częścią rękopisów Wulgaty i przekładami koptyjskimi dokładają po mieście ἢ κώμης (albo wioski). Sinaiticus, kodeks C, 0281, minuskuły 33 i 892 oraz tradycja łacińska dokładają przy pyle przyimek ἐκ, a papirus 110 ἀπό.",
+     "Dodatek o wiosce jest wyrównaniem do wiersza jedenastego, gdzie para miasto i wioska stoi w tekście drukowanym; opuszczenie domu w kodeksie D idzie w stronę przeciwną i upraszcza zdanie. Dodanie przyimka przy pyle jest poprawką gramatyczną, bo dopełniacz bez przyimka jest twardy. Papirus 110, datowany na trzeci wiek, jest przy tym jednym z najstarszych świadków tego miejsca i poświadcza dodatek o wiosce — co pokazuje, że wyrównanie było bardzo wczesne."
+    ],
+    [
+     10,
+     15,
+     "Γομόρρων",
+     "forma nazwy",
+     "Zamiast dopełniacza Γομόρρων kodeksy D, L, N, P, Θ, rodzina f1 i minuskuł 1424 wraz z rękopisami starołacińskimi h i k mają Γομόρρας; kodeks C ma γῇ Γομόρρας, a Sinaiticus γῇ Γομόρρων.",
+     "Wahanie dotyczy wyłącznie formy nazwy, która w grece biblijnej występuje i jako rodzaj żeński w liczbie pojedynczej, i jako liczba mnoga nijaka. Rzeczowo nic się nie zmienia: obie nazwy stoją zawsze razem i razem oznaczają zniszczenie dokonane bez reszty. Γόμορρα pada u Mateusza jedyny raz, podczas gdy Sodoma trzy razy (10,15; 11,23.24)."
+    ]
+   ],
+   "citations": [
+    [
+     "Qumran",
+     "1QS VIII,1",
+     [
+      "section",
+      "Dwunastu: liczba i jej znaczenie"
+     ],
+     "Reguła przewiduje w radzie zgromadzenia dwunastu ludzi i trzech kapłanów. Struktura dwunastki jako znaku całości Izraela była więc w judaizmie Drugiej Świątyni w użyciu; sigla wymagają sprawdzenia.",
+     "Serek ha-jachad (1QS)"
+    ],
+    [
+     "Didache",
+     "Didache 11,3–6; 12,1–5",
+     [
+      "section",
+      "Wędrowni głosiciele: cynicy i Didache"
+     ],
+     "Apostoł może zostać dzień albo dwa, trzy dni czynią go fałszywym prorokiem; jeśli odchodząc prosi o pieniądze, jest fałszywym prorokiem. Reguły te są niemal technicznym komentarzem do Mt 10,9–11 i pokazują, że instrukcja była w drugim wieku stosowana w praktyce — oraz że bywała nadużywana.",
+     "Didache"
+    ],
+    [
+     "Diogenes Laertios",
+     "Vitae philosophorum VI,22–23",
+     [
+      "section",
+      "Wędrowni głosiciele: cynicy i Didache"
+     ],
+     "Zestaw torby, laski i jednego płaszcza jest u cyników znakiem dobrowolnego ubóstwa. Zakaz z Mt 10,9–10 jest wobec tego wzoru ostrzejszy, bo odbiera posłanym także torbę i laskę; sigla wymagają sprawdzenia.",
+     "Vitae philosophorum"
+    ],
+    [
+     "Józef Flawiusz",
+     "Antiquitates XIII,254–256; XVIII,29–30",
+     [
+      "section",
+      "Samarytanie i granica posłania"
+     ],
+     "Zburzenie sanktuarium na Garizim przez Jana Hirkana i zatargi między Żydami a Samarytanami, w tym profanacja świątyni jerozolimskiej. Wrogość była wzajemna i trwała; sigla wymagają sprawdzenia w wydaniu.",
+     "Antiquitates Iudaicae"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "ST I, q. 21, a. 3",
+     [
+      "section",
+      "Litość: poruszenie czy skutek"
+     ],
+     "Miłosierdzie przysługuje Bogu najwyżej, lecz nie jako uczucie smutku nad cudzą nędzą, bo w Bogu nie ma biernych poruszeń, tylko jako skutek — usuwanie niedostatku. Rozróżnienie to pozwala przypisać Bogu to, co Wj 34,6 o nim orzeka.",
+     "Summa Theologiae"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "ST III, q. 15, a. 4 i 6–7",
+     [
+      "section",
+      "Litość: poruszenie czy skutek"
+     ],
+     "W Chrystusie poruszenia uczuciowe są prawdziwe, bo przyjął naturę ludzką wraz z jej władzami pożądliwymi, i nie są wadą, dopóki nie wyprzedzają rozumu. Zdanie z Mt 9,36 jest przy tym rozróżnieniu jednym z najmocniejszych świadectw prawdziwego człowieczeństwa.",
+     "Summa Theologiae"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "ST III, q. 64, a. 3–4",
+     [
+      "section",
+      "Władza dana i władza własna"
+     ],
+     "Chrystus ma władzę z nadmiaru, przysługującą mu jako Bogu, a szafarze działają jako narzędzia w jego mocy, nie we własnej. Dlatego może ją przekazać, nie tracąc, i dlatego przekazana zostaje nazwana tym samym słowem (9,8; 10,1).",
+     "Summa Theologiae"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "ST III, q. 42, a. 1",
+     [
+      "section",
+      "Czy posłanie mogło być ograniczone"
+     ],
+     "Chrystus miał głosić naukę nie poganom, lecz Żydom, z trzech racji: obietnic danych ojcom, porządku pierwszeństwa i tego, by nie dać powodu do odrzucenia go jako przechodzącego do pogan — a jednak nie wykluczył pogan, bo przyjął tych, którzy sami przyszli. Tomasz omawia więc zakaz z Mt 10,5 wprost i rozstrzyga go czasowo.",
+     "Summa Theologiae"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "ST II–II, q. 100, a. 1–2",
+     [
+      "section",
+      "Darmowość i utrzymanie"
+     ],
+     "Sprzedawanie rzeczy duchowych jest niegodziwe, bo nie są nasze, lecz dane darmo — i dowodem jest Mt 10,8; przyjmowanie utrzymania przez posługujących duchowo nie jest jednak sprzedażą, lecz należnością. Na tym rozróżnieniu oparło się prawo o świętokupstwie.",
+     "Summa Theologiae"
+    ],
+    [
+     "św. Tomasz z Akwinu",
+     "ST I–II, q. 76, a. 2–4",
+     [
+      "section",
+      "Miara odpowiedzialności miasta"
+     ],
+     "Niewiedza niezawiniona zmniejsza winę albo ją znosi, a zawiniona jej nie zmniejsza. Przy tej zasadzie Sodoma, która nie słyszała, jest w lepszym położeniu niż miasto, które słyszało i nie przyjęło — co wyjaśnia porównanie z Mt 10,15 i jego powtórzenia w 11,22–24.",
+     "Summa Theologiae"
+    ],
+    [
+     "Sobór Chalcedoński",
+     "Kanon 2 (451)",
+     [
+      "section",
+      "Darmo wzięliście: prawo o świętokupstwie"
+     ],
+     "Sobór zakazał udzielania święceń za pieniądze i karał złożeniem z urzędu zarówno przyjmującego, jak i dającego. Najstarsza powszechna norma oparta na zasadzie z Mt 10,8; brzmienie kanonu wymaga sprawdzenia.",
+     "Canones (451)"
+    ],
+    [
+     "Franciszek z Asyżu",
+     "Regula non bullata, rozdz. 14",
+     [
+      "section",
+      "Wyposażenie posłanego i spór o ubóstwo"
+     ],
+     "Franciszek przytacza zakaz z Mt 10,9–10 niemal co do słowa, nakazując braciom iść bez złota, srebra, pieniędzy, torby, dwóch tunik i laski, i czyta go jako opis sposobu życia, nie jako zalecenie na jedną podróż. Numer rozdziału wymaga sprawdzenia.",
+     "Regula non bullata"
+    ],
+    [
+     "Jan XXII",
+     "Cum inter nonnullos (1323)",
+     [
+      "section",
+      "Wyposażenie posłanego i spór o ubóstwo"
+     ],
+     "Konstytucja zamknęła spór o ubóstwo Chrystusa i apostołów, uznając za błędne twierdzenie, że nie mieli nic ani osobno, ani wspólnie. Rozbieżność synoptyczna przy lasce i sandałach była w tym sporze przedmiotem argumentacji po obu stronach.",
+     "Cum inter nonnullos"
+    ],
+    [
+     "U. Luz",
+     "Das Evangelium nach Matthäus, II, ad 10,5–15",
+     [
+      "section",
+      "Autor ludzki: kim jest i co chce przekazać"
+     ],
+     "Luz wskazuje, że granica między instrukcją na jedno posłanie i mową o położeniu Kościoła leży w 10,16, oraz że brak sprawozdania z wyruszenia i powrotu jest u Mateusza decyzją kompozycyjną. Jest to główny argument za czytaniem rozdziału dziesiątego jako mowy otwartej.",
+     "Das Evangelium nach Matthäus"
+    ],
+    [
+     "A. Paciorek",
+     "Ewangelia według świętego Mateusza, ad 10,5–6",
+     [
+      "section",
+      "Zakaz z 10,5 i dzieje wykładni"
+     ],
+     "Komentarz polski omawia trzy odczytania zakazu i opowiada się za porządkiem czasowym, wskazując, że Mateusz nie podaje zdania odwołującego zakaz, lecz nowy nakaz w 28,19. Przyjęto tu to samo stanowisko.",
+     "Ewangelia według świętego Mateusza (Nowy Komentarz Biblijny)"
+    ]
+   ],
+   "theme_links": [
+    [
+     "klamra sumariów: 4,23 i 9,35",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "klamra sumariów: 4,23 i 9,35",
+     [
+      "unit",
+      "w. 9,35–36",
+      0
+     ]
+    ],
+    [
+     "klamra sumariów: 4,23 i 9,35",
+     [
+      "unit",
+      "w. 9,35–36",
+      3
+     ]
+    ],
+    [
+     "klamra sumariów: 4,23 i 9,35",
+     [
+      "section",
+      "Trzy razy ta sama formuła"
+     ]
+    ],
+    [
+     "owce niemające pasterza",
+     [
+      "block",
+      "w. 9,35–36"
+     ]
+    ],
+    [
+     "owce niemające pasterza",
+     [
+      "unit",
+      "w. 9,35–36",
+      5
+     ]
+    ],
+    [
+     "owce niemające pasterza",
+     [
+      "section",
+      "Pasterz i owce: formuła o braku wodza"
+     ]
+    ],
+    [
+     "owce niemające pasterza",
+     [
+      "section",
+      "Litość: poruszenie czy skutek"
+     ]
+    ],
+    [
+     "żniwo jako zadanie i jako sąd",
+     [
+      "block",
+      "w. 9,37–38"
+     ]
+    ],
+    [
+     "żniwo jako zadanie i jako sąd",
+     [
+      "unit",
+      "w. 9,37–38",
+      0
+     ]
+    ],
+    [
+     "żniwo jako zadanie i jako sąd",
+     [
+      "unit",
+      "w. 9,37–38",
+      4
+     ]
+    ],
+    [
+     "żniwo jako zadanie i jako sąd",
+     [
+      "section",
+      "Żniwo w Galilei i obraz zbioru"
+     ]
+    ],
+    [
+     "jedyny raz apostołowie",
+     [
+      "unit",
+      "w. 10,1–4",
+      3
+     ]
+    ],
+    [
+     "jedyny raz apostołowie",
+     [
+      "section",
+      "Wysłannik z pełnomocnictwem"
+     ]
+    ],
+    [
+     "jedyny raz apostołowie",
+     [
+      "section",
+      "Jedyny raz apostołowie"
+     ]
+    ],
+    [
+     "lista Dwunastu i jej szwy",
+     [
+      "block",
+      "w. 10,1–4"
+     ]
+    ],
+    [
+     "lista Dwunastu i jej szwy",
+     [
+      "unit",
+      "w. 10,1–4",
+      4
+     ]
+    ],
+    [
+     "lista Dwunastu i jej szwy",
+     [
+      "unit",
+      "w. 10,1–4",
+      6
+     ]
+    ],
+    [
+     "lista Dwunastu i jej szwy",
+     [
+      "unit",
+      "w. 10,1–4",
+      7
+     ]
+    ],
+    [
+     "lista Dwunastu i jej szwy",
+     [
+      "section",
+      "Cztery listy Dwunastu i ich różnice"
+     ]
+    ],
+    [
+     "lista Dwunastu i jej szwy",
+     [
+      "section",
+      "Dwunastu: liczba i jej znaczenie"
+     ]
+    ],
+    [
+     "lista Dwunastu i jej szwy",
+     [
+      "section",
+      "Zelota i celnik w jednym gronie"
+     ]
+    ],
+    [
+     "lista Dwunastu i jej szwy",
+     [
+      "section",
+      "Od listy imion do kolegium"
+     ]
+    ],
+    [
+     "zakaz pogan i Samarytan",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "zakaz pogan i Samarytan",
+     [
+      "unit",
+      "w. 10,5–8",
+      1
+     ]
+    ],
+    [
+     "zakaz pogan i Samarytan",
+     [
+      "unit",
+      "w. 10,5–8",
+      2
+     ]
+    ],
+    [
+     "zakaz pogan i Samarytan",
+     [
+      "unit",
+      "w. 10,5–8",
+      3
+     ]
+    ],
+    [
+     "zakaz pogan i Samarytan",
+     [
+      "section",
+      "Samarytanie i granica posłania"
+     ]
+    ],
+    [
+     "zakaz pogan i Samarytan",
+     [
+      "section",
+      "Czy posłanie mogło być ograniczone"
+     ]
+    ],
+    [
+     "zakaz pogan i Samarytan",
+     [
+      "section",
+      "Zakaz i nakaz"
+     ]
+    ],
+    [
+     "zakaz pogan i Samarytan",
+     [
+      "section",
+      "Zakaz z 10,5 i dzieje wykładni"
+     ]
+    ],
+    [
+     "cztery czynności przekazane",
+     [
+      "block",
+      "w. 10,5–8"
+     ]
+    ],
+    [
+     "cztery czynności przekazane",
+     [
+      "unit",
+      "w. 10,5–8",
+      5
+     ]
+    ],
+    [
+     "cztery czynności przekazane",
+     [
+      "unit",
+      "w. 10,1–4",
+      1
+     ]
+    ],
+    [
+     "cztery czynności przekazane",
+     [
+      "section",
+      "Władza dana i władza własna"
+     ]
+    ],
+    [
+     "darmo dawajcie i godny pożywienia",
+     [
+      "unit",
+      "w. 10,5–8",
+      7
+     ]
+    ],
+    [
+     "darmo dawajcie i godny pożywienia",
+     [
+      "unit",
+      "w. 10,9–10",
+      5
+     ]
+    ],
+    [
+     "darmo dawajcie i godny pożywienia",
+     [
+      "section",
+      "Darmowość i utrzymanie"
+     ]
+    ],
+    [
+     "darmo dawajcie i godny pożywienia",
+     [
+      "section",
+      "Darmo i godny"
+     ]
+    ],
+    [
+     "darmo dawajcie i godny pożywienia",
+     [
+      "section",
+      "Darmo wzięliście: prawo o świętokupstwie"
+     ]
+    ],
+    [
+     "co wolno wziąć na drogę",
+     [
+      "block",
+      "w. 10,9–10"
+     ]
+    ],
+    [
+     "co wolno wziąć na drogę",
+     [
+      "unit",
+      "w. 10,9–10",
+      0
+     ]
+    ],
+    [
+     "co wolno wziąć na drogę",
+     [
+      "unit",
+      "w. 10,9–10",
+      4
+     ]
+    ],
+    [
+     "co wolno wziąć na drogę",
+     [
+      "section",
+      "Wędrowni głosiciele: cynicy i Didache"
+     ]
+    ],
+    [
+     "co wolno wziąć na drogę",
+     [
+      "section",
+      "Wyposażenie posłanego i spór o ubóstwo"
+     ]
+    ],
+    [
+     "pokój, który wraca",
+     [
+      "unit",
+      "w. 10,11–15",
+      5
+     ]
+    ],
+    [
+     "pokój, który wraca",
+     [
+      "unit",
+      "w. 10,11–15",
+      6
+     ]
+    ],
+    [
+     "strząśnięcie pyłu i porównanie z Sodomą",
+     [
+      "unit",
+      "w. 10,11–15",
+      8
+     ]
+    ],
+    [
+     "strząśnięcie pyłu i porównanie z Sodomą",
+     [
+      "section",
+      "Miara odpowiedzialności miasta"
+     ]
+    ],
+    [
+     "mowa misyjna i jej dwa czasy",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "mowa misyjna i jej dwa czasy",
+     [
+      "section",
+      "Autor ludzki: kim jest i co chce przekazać"
+     ]
+    ],
+    [
+     "mowa misyjna i jej dwa czasy",
+     [
+      "unit",
+      "w. 10,5–8",
+      0
+     ]
+    ],
+    [
+     "formuła domknięcia pięciu mów",
+     [
+      "pericope"
+     ]
+    ],
+    [
+     "ἐξουσία: od zdumienia tłumów do władzy nad niebem i ziemią",
+     [
+      "unit",
+      "w. 10,1–4",
+      1
+     ]
+    ],
+    [
+     "chorzy przyniesieni: program rozdziałów ósmego i dziewiątego",
+     [
+      "unit",
+      "w. 9,35–36",
+      3
+     ]
+    ],
+    [
+     "Mateusz celnik: imię, zawód i miejsce w liście Dwunastu",
+     [
+      "unit",
+      "w. 10,1–4",
+      6
+     ]
+    ],
+    [
+     "narody u kolebki i w nakazie misyjnym",
+     [
+      "unit",
+      "w. 10,5–8",
+      1
+     ]
+    ],
+    [
+     "królestwo niebios jako omowa",
+     [
+      "unit",
+      "w. 10,5–8",
+      4
+     ]
+    ],
+    [
+     "pójście za: od czterech do tłumów",
+     [
+      "unit",
+      "w. 10,1–4",
+      5
+     ]
+    ]
+   ],
+   "refs": [
+    [
+     [
+      "section",
+      "Mt 4,23–25 → w. 9,35–36"
+     ],
+     "Mt",
+     4,
+     23,
+     4,
+     25,
+     "Mt 4,23–25",
+     "parallel",
+     "Obchodził całą Galileę, nauczając w ich synagogach, głosząc dobrą nowinę o królestwie i uzdrawiając wszelką chorobę i wszelką słabość w ludzie. Zdanie z 9,35 powtarza je niemal co do słowa i różni się dwiema rzeczami: zasięg rozszerza się z jednej krainy na wszystkie miasta i wioski, a wzmianka o ludzie znika."
+    ],
+    [
+     [
+      "section",
+      "Mk 6,34 → w. 9,35–36"
+     ],
+     "Mk",
+     6,
+     34,
+     6,
+     34,
+     "Mk 6,34",
+     "parallel",
+     "Marek ma zdanie o litości nad tłumem bez pasterza, lecz w zupełnie innym miejscu: przed rozmnożeniem chlebów, i wyprowadza z niego nauczanie, nie posłanie. U Mateusza litość prowadzi do prośby o robotników i do wyboru Dwunastu."
+    ],
+    [
+     [
+      "section",
+      "Lb 27,15–17 → w. 9,35–36"
+     ],
+     "Lb",
+     27,
+     15,
+     27,
+     17,
+     "Lb 27,15–17",
+     "background",
+     "Mojżesz prosi o człowieka nad zgromadzeniem, aby zgromadzenie Pańskie nie było jak owce niemające pasterza. Pierwsze w Pismach użycie formuły i rozstrzygające dla jej sensu: brak pasterza oznacza brak wodza, a prośba dotyczy następcy."
+    ],
+    [
+     [
+      "section",
+      "1 Krl 22,17 → w. 9,35–36"
+     ],
+     "1 Krl",
+     22,
+     17,
+     22,
+     17,
+     "1 Krl 22,17",
+     "background",
+     "Micheasz widzi Izraela rozproszonego po górach jak owce niemające pasterza i orzeka tym widzeniem o śmierci króla. Drugie użycie formuły, również prawne i również o zwierzchniku."
+    ],
+    [
+     [
+      "section",
+      "Ez 34,2–16 → w. 9,35–36"
+     ],
+     "Ez",
+     34,
+     2,
+     34,
+     16,
+     "Ez 34,2–16",
+     "typology",
+     "Pasterze paśli siebie, a nie owce: nie umocnili słabej, nie szukali zagubionej — więc Bóg odbierze im trzodę i sam będzie jej pasterzem. Najpełniejsze rozwinięcie formuły w oskarżenie zwierzchników i w zapowiedź, że pasterzem będzie Bóg; stąd u Mateusza owce zgubione z domu Izraela w 10,6."
+    ],
+    [
+     [
+      "section",
+      "Jr 23,1–4 → w. 9,35–36"
+     ],
+     "Jr",
+     23,
+     1,
+     23,
+     4,
+     "Jr 23,1–4",
+     "background",
+     "Biada pasterzom, którzy gubią i rozpraszają owce mojego pastwiska. To samo oskarżenie u Jeremiasza, wraz z zapowiedzią pasterzy, którzy je będą paść, i że nie będą się już bały."
+    ],
+    [
+     [
+      "section",
+      "Za 10,2 → w. 9,35–36"
+     ],
+     "Za",
+     10,
+     2,
+     10,
+     2,
+     "Za 10,2",
+     "background",
+     "Dlatego lud wędrował jak owce, był udręczony, bo nie było pasterza. Czwarte miejsce tej formuły w Pismach i najbliższe Mateuszowemu brzmieniu, bo łączy brak pasterza z udręczeniem."
+    ],
+    [
+     [
+      "section",
+      "Mt 14,13–14 → w. 9,35–36"
+     ],
+     "Mt",
+     14,
+     13,
+     14,
+     14,
+     "Mt 14,13–14",
+     "compare",
+     "Ulitował się nad nimi i uzdrowił ich chorych. Drugie z pięciu u Mateusza wystąpień czasownika σπλαγχνίζομαι; podmiotem jest zawsze Jezus albo pan w przypowieści."
+    ],
+    [
+     [
+      "section",
+      "Mt 26,31 → w. 9,35–36"
+     ],
+     "Mt",
+     26,
+     31,
+     26,
+     31,
+     "Mt 26,31",
+     "compare",
+     "Uderzę pasterza i rozproszą się owce trzody — przytoczenie Za 13,7 przy pojmaniu. Trzecie i ostatnie u Mateusza wystąpienie rzeczownika ποιμήν: tam, gdzie pasterz jest, owce zostają rozproszone jego uderzeniem."
+    ],
+    [
+     [
+      "section",
+      "Wj 34,6–7 → w. 9,35–36"
+     ],
+     "Wj",
+     34,
+     6,
+     34,
+     7,
+     "Wj 34,6–7",
+     "background",
+     "Pan, Bóg miłosierny i litościwy, cierpliwy, bogaty w łaskę i wierność. Rzeczownik רַחֲמִים (rachamim), urobiony od łona, należy do tego właśnie opisu Boga — a grecki σπλαγχνίζομαι, urobiony od wnętrzności, jest jego dokładnym odpowiednikiem."
+    ],
+    [
+     [
+      "section",
+      "Łk 10,1–2 → w. 9,37–38"
+     ],
+     "Łk",
+     10,
+     1,
+     10,
+     2,
+     "Łk 10,1–2",
+     "parallel",
+     "U Łukasza słowa o żniwie i robotnikach stoją w mowie do siedemdziesięciu dwóch, nie przy Dwunastu, i są wstępem do drugiego posłania. Mateusz nie ma tego drugiego posłania wcale i wstawia te słowa przed wybór Dwunastu."
+    ],
+    [
+     [
+      "section",
+      "Jl 4,12–13 → w. 9,37–38"
+     ],
+     "Jl",
+     4,
+     12,
+     4,
+     13,
+     "Jl 4,12–13",
+     "background",
+     "Puśćcie sierp, bo dojrzało żniwo; dolina rozstrzygnięcia. Główne miejsce, w którym żniwo oznacza w Pismach sąd — i podstawa drugiego pola znaczeń rzeczownika θερισμός u Mateusza (13,39)."
+    ],
+    [
+     [
+      "section",
+      "Jr 51,33 → w. 9,37–38"
+     ],
+     "Jr",
+     51,
+     33,
+     51,
+     33,
+     "Jr 51,33",
+     "background",
+     "Córka Babilonu jest jak klepisko w czasie młocki; przyszedł czas jej żniwa. Drugie prorockie użycie żniwa jako wyroku."
+    ],
+    [
+     [
+      "section",
+      "Mt 13,36–43 → w. 9,37–38"
+     ],
+     "Mt",
+     13,
+     36,
+     13,
+     43,
+     "Mt 13,36–43",
+     "elaboration",
+     "Żniwo jest końcem wieku, a żniwiarzami są aniołowie. Drugie pole znaczeń tego samego rzeczownika u Mateusza: tutaj żniwo jest zadaniem, do którego brakuje robotników, tam sądem, który wykonują aniołowie. Mateusz nie łączy obu miejsc żadnym zdaniem."
+    ],
+    [
+     [
+      "section",
+      "Mt 20,1–8 → w. 9,37–38"
+     ],
+     "Mt",
+     20,
+     1,
+     20,
+     8,
+     "Mt 20,1–8",
+     "compare",
+     "Gospodarz wychodzi pięć razy w ciągu dnia, żeby najmować robotników do winnicy. Trzy z sześciu wystąpień rzeczownika ἐργάτης u Mateusza są tam i opisują najem dniówkowy — ten sam rodzaj pracy, który zakłada obraz żniwa."
+    ],
+    [
+     [
+      "section",
+      "J 4,35–38 → w. 9,37–38"
+     ],
+     "J",
+     4,
+     35,
+     4,
+     38,
+     "J 4,35–38",
+     "parallel",
+     "Podnieście oczy i patrzcie na pola, że białe są do żniwa; inni się trudzili, a wy weszliście w ich trud. Jedyne miejsce w czwartej Ewangelii z tym obrazem, i również o robotnikach, lecz z odwróconą perspektywą: tam żniwo już trwa."
+    ],
+    [
+     [
+      "section",
+      "Mk 3,13–19 → w. 10,1–4"
+     ],
+     "Mk",
+     3,
+     13,
+     3,
+     19,
+     "Mk 3,13–19",
+     "parallel",
+     "Marek ma ustanowienie Dwunastu jako osobne zdarzenie: wychodzi na górę, przywołuje, których chciał, i ustanawia dwunastu, żeby z nim byli i żeby ich posyłał. Mateusz nie ma ani góry, ani ustanowienia — grono pojawia się u niego z rodzajnikiem, jakby było znane."
+    ],
+    [
+     [
+      "section",
+      "Łk 6,12–16 → w. 10,1–4"
+     ],
+     "Łk",
+     6,
+     12,
+     6,
+     16,
+     "Łk 6,12–16",
+     "parallel",
+     "U Łukasza wybór poprzedza noc spędzona na modlitwie, a lista ma na dziesiątym miejscu Judasza, syna Jakuba, nie Tadeusza. Trzy z czterech list zgadzają się w pierwszej czwórce i w ostatnim imieniu, a różnią w środku."
+    ],
+    [
+     [
+      "section",
+      "Dz 1,13–14 → w. 10,1–4"
+     ],
+     "Dz",
+     1,
+     13,
+     1,
+     14,
+     "Dz 1,13–14",
+     "parallel",
+     "Czwarta lista, już bez Judasza, z Szymonem Zelotą i Judaszem, synem Jakuba. Przydomek Zelota jest tam greckim tłumaczeniem tego, co Mateusz podaje w postaci aramejskiej jako Kananejczyk."
+    ],
+    [
+     [
+      "section",
+      "Mt 19,27–28 → w. 10,1–4"
+     ],
+     "Mt",
+     19,
+     27,
+     19,
+     28,
+     "Mt 19,27–28",
+     "elaboration",
+     "Usiądziecie na dwunastu tronach, sądząc dwanaście plemion Izraela. Zdanie to rozstrzyga o sensie liczby dwanaście u Mateusza: nie jest liczbą organizacyjną, lecz odniesieniem do całości ludu."
+    ],
+    [
+     [
+      "section",
+      "Mt 9,6–8 → w. 10,1–4"
+     ],
+     "Mt",
+     9,
+     6,
+     9,
+     8,
+     "Mt 9,6–8",
+     "compare",
+     "Syn Człowieka ma władzę na ziemi odpuszczać grzechy, a tłumy chwalą Boga, który dał taką władzę ludziom. Zdanie z 9,8 jest zapowiedzią tego, co w 10,1 dzieje się imiennie: ta sama ἐξουσία zostaje dana Dwunastu."
+    ],
+    [
+     [
+      "section",
+      "Mt 28,18–20 → w. 10,1–4"
+     ],
+     "Mt",
+     28,
+     18,
+     28,
+     20,
+     "Mt 28,18–20",
+     "elaboration",
+     "Dana mi jest wszelka władza na niebie i na ziemi; idąc więc, nauczajcie wszystkie narody. Ostatnie ogniwo łańcucha ἐξουσία u Mateusza i zarazem nakaz o zasięgu przeciwnym niż zakaz z 10,5."
+    ],
+    [
+     [
+      "section",
+      "Mt 9,9 → w. 10,1–4"
+     ],
+     "Mt",
+     9,
+     9,
+     9,
+     9,
+     "Mt 9,9",
+     "compare",
+     "Zobaczył człowieka siedzącego przy komorze celnej, zwanego Mateuszem. Dopisek ὁ τελώνης przy imieniu na liście (10,3) wiąże ją z tą scenką i jest jedynym w czterech listach imieniem opatrzonym zawodem."
+    ],
+    [
+     [
+      "section",
+      "Mt 4,18–22 → w. 10,1–4"
+     ],
+     "Mt",
+     4,
+     18,
+     4,
+     22,
+     "Mt 4,18–22",
+     "background",
+     "Czterech rybaków — dwie pary braci — zostaje wezwanych nad jeziorem. Są to cztery pierwsze imiona listy, w tej samej kolejności i z tym samym pokrewieństwem, podanym dwukrotnie tym samym zwrotem."
+    ],
+    [
+     [
+      "section",
+      "Ap 21,12–14 → w. 10,1–4"
+     ],
+     "Ap",
+     21,
+     12,
+     21,
+     14,
+     "Ap 21,12–14",
+     "compare",
+     "Mur miasta ma dwanaście fundamentów, a na nich dwanaście imion dwunastu apostołów Baranka, i dwanaście bram z imionami dwunastu plemion Izraela. Najpełniejsze w Nowym Testamencie połączenie obu dwunastek, do którego Mateuszowa liczba przygotowuje."
+    ],
+    [
+     [
+      "section",
+      "Mk 6,7–13 → w. 10,5–8"
+     ],
+     "Mk",
+     6,
+     7,
+     6,
+     13,
+     "Mk 6,7–13",
+     "parallel",
+     "Marek posyła ich po dwóch, pozwala wziąć laskę i włożyć sandały, i podaje, że wyszli, głosili nawrócenie, wyrzucali demony i namaszczali chorych oliwą. Mateusz nie ma ani namaszczania, ani wyruszenia, a laskę i sandały zabrania."
+    ],
+    [
+     [
+      "section",
+      "Łk 9,1–6 → w. 10,5–8"
+     ],
+     "Łk",
+     9,
+     1,
+     9,
+     6,
+     "Łk 9,1–6",
+     "parallel",
+     "Łukasz podaje, że wyszli i obchodzili wioski, głosząc dobrą nowinę i uzdrawiając wszędzie. U Mateusza instrukcja przechodzi w zapowiedź prześladowań i nie ma ani wyruszenia, ani powrotu."
+    ],
+    [
+     [
+      "section",
+      "Mt 15,21–28 → w. 10,5–8"
+     ],
+     "Mt",
+     15,
+     21,
+     15,
+     28,
+     "Mt 15,21–28",
+     "parallel",
+     "Jestem posłany tylko do owiec zgubionych domu Izraela — mówi Jezus kobiecie kananejskiej, a zaraz potem spełnia jej prośbę. Jedyne poza 10,6 miejsce z tym zwrotem i jedyne, w którym zakaz zostaje w praktyce przekroczony."
+    ],
+    [
+     [
+      "section",
+      "Mt 3,1–2 → w. 10,5–8"
+     ],
+     "Mt",
+     3,
+     1,
+     3,
+     2,
+     "Mt 3,1–2",
+     "parallel",
+     "Jan Chrzciciel głosi: nawracajcie się, bo przybliżyło się królestwo niebios. Pierwsze z trzech u Mateusza wystąpień tej formuły; drugie jest w ustach Jezusa (4,17), trzecie w ustach posłanych (10,7)."
+    ],
+    [
+     [
+      "section",
+      "Mt 4,17 → w. 10,5–8"
+     ],
+     "Mt",
+     4,
+     17,
+     4,
+     17,
+     "Mt 4,17",
+     "parallel",
+     "Od tego czasu zaczął Jezus głosić i mówić: nawracajcie się, bo przybliżyło się królestwo niebios. Treść głoszenia posłanych jest u Mateusza powtórzeniem co do słowa i bez żadnego dodatku."
+    ],
+    [
+     [
+      "section",
+      "Dz 13,44–47 → w. 10,5–8"
+     ],
+     "Dz",
+     13,
+     44,
+     13,
+     47,
+     "Dz 13,44–47",
+     "compare",
+     "Wam najpierw należało głosić słowo Boże; skoro je odrzucacie, zwracamy się do narodów. Porządek pierwszeństwa, który Paweł formułuje wprost, jest tym samym porządkiem, jaki zakłada zakaz z Mt 10,5."
+    ],
+    [
+     [
+      "section",
+      "Rz 1,16 → w. 10,5–8"
+     ],
+     "Rz",
+     1,
+     16,
+     1,
+     16,
+     "Rz 1,16",
+     "compare",
+     "Ewangelia jest mocą Bożą ku zbawieniu dla każdego wierzącego, najpierw dla Żyda, potem dla Greka. Najzwięźlejsze sformułowanie tego samego pierwszeństwa czasowego."
+    ],
+    [
+     [
+      "section",
+      "Mt 11,2–6 → w. 10,5–8"
+     ],
+     "Mt",
+     11,
+     2,
+     11,
+     6,
+     "Mt 11,2–6",
+     "elaboration",
+     "Niewidomi widzą, chromi chodzą, trędowaci są oczyszczani, głusi słyszą, umarli są wskrzeszani, ubogim głosi się dobrą nowinę. Te same czynności, które w 10,8 zostają zlecone, wracają tam w stronie biernej jako dowód — bez wskazania, kto je wykonuje."
+    ],
+    [
+     [
+      "section",
+      "2 Krl 5,15–16 → w. 10,5–8"
+     ],
+     "2 Krl",
+     5,
+     15,
+     5,
+     16,
+     "2 Krl 5,15–16",
+     "typology",
+     "Elizeusz odmawia przyjęcia daru od uzdrowionego Naamana: jak żyje Pan, nie wezmę. Najbliższa figura zasady darmo wzięliście, darmo dawajcie — i to w scenie uzdrowienia z trądu."
+    ],
+    [
+     [
+      "section",
+      "Dz 8,18–20 → w. 10,5–8"
+     ],
+     "Dz",
+     8,
+     18,
+     8,
+     20,
+     "Dz 8,18–20",
+     "elaboration",
+     "Szymon chce kupić władzę udzielania Ducha i słyszy: niech twoje pieniądze przepadną z tobą. Scena ta dała nazwę świętokupstwu, a prawo kościelne oparło zakaz na zdaniu z Mt 10,8."
+    ],
+    [
+     [
+      "section",
+      "Iz 53,6 → w. 10,5–8"
+     ],
+     "Iz",
+     53,
+     6,
+     53,
+     6,
+     "Iz 53,6",
+     "background",
+     "Wszyscy jak owce zbłądziliśmy, każdy z nas na własną drogę się obrócił. Obraz owiec zgubionych jest w Pismach obrazem całego ludu, nie jego części — co potwierdza dopełniacz οἴκου Ἰσραήλ w Mt 10,6."
+    ],
+    [
+     [
+      "section",
+      "Mk 6,8–9 → w. 10,9–10"
+     ],
+     "Mk",
+     6,
+     8,
+     6,
+     9,
+     "Mk 6,8–9",
+     "parallel",
+     "Marek pozwala wziąć laskę i włożyć sandały, zabraniając chleba, torby i miedzi w pasie. Jest to najczęściej omawiana rozbieżność tej mowy: Mateusz i Łukasz zabraniają laski i sandałów, Marek je dopuszcza."
+    ],
+    [
+     [
+      "section",
+      "Łk 10,3–4 → w. 10,9–10"
+     ],
+     "Łk",
+     10,
+     3,
+     10,
+     4,
+     "Łk 10,3–4",
+     "parallel",
+     "Nie noście trzosa ani torby, ani sandałów i nikogo w drodze nie pozdrawiajcie. Łukaszowa postać zakazu dodaje zakaz pozdrawiania, którego Mateusz nie ma — i który u Mateusza byłby sprzeczny z 10,12."
+    ],
+    [
+     [
+      "section",
+      "Mt 3,4 → w. 10,9–10"
+     ],
+     "Mt",
+     3,
+     4,
+     3,
+     4,
+     "Mt 3,4",
+     "compare",
+     "Jan miał odzienie z sierści wielbłądziej i pas skórzany na biodrach. Rzeczownik ζώνη pada u Mateusza dwa razy: raz jako znak surowości proroka, raz jako miejsce, w którym nie wolno nosić pieniędzy."
+    ],
+    [
+     [
+      "section",
+      "Mt 5,38–40 → w. 10,9–10"
+     ],
+     "Mt",
+     5,
+     38,
+     5,
+     40,
+     "Mt 5,38–40",
+     "compare",
+     "Temu, kto chce się z tobą prawować i wziąć twoją tunikę, oddaj i płaszcz. Zakaz dwóch tunik dotyczy więc tego samego przedmiotu, który w Kazaniu ma być oddany razem z wierzchnim okryciem."
+    ],
+    [
+     [
+      "section",
+      "1 Kor 9,4–18 → w. 10,9–10"
+     ],
+     "1 Kor",
+     9,
+     4,
+     9,
+     18,
+     "1 Kor 9,4–18",
+     "elaboration",
+     "Tak też Pan postanowił, aby ci, którzy głoszą Ewangelię, z Ewangelii żyli — a jednak nie korzystałem z tego prawa. Paweł powołuje się na zasadę z Mt 10,10 jako na nakaz Pański i w tym samym miejscu oświadcza, że z niej nie korzysta."
+    ],
+    [
+     [
+      "section",
+      "1 Tm 5,17–18 → w. 10,9–10"
+     ],
+     "1 Tm",
+     5,
+     17,
+     5,
+     18,
+     "1 Tm 5,17–18",
+     "elaboration",
+     "Godny jest robotnik swojej zapłaty — przytoczone obok nakazu z Pwt 25,4 o niezawiązywaniu pyska wołowi młócącemu. W tej postaci, z zapłatą zamiast pożywienia, zasada weszła do pism pasterskich; część świadków poprawia tak także Mateusza."
+    ],
+    [
+     [
+      "section",
+      "Lb 18,31 → w. 10,9–10"
+     ],
+     "Lb",
+     18,
+     31,
+     18,
+     31,
+     "Lb 18,31",
+     "background",
+     "To jest wasza zapłata za służbę przy Namiocie Spotkania. Prawo przewidywało utrzymanie lewitów z dziesięcin właśnie dlatego, że nie mieli działu w ziemi — i to jest biblijne tło zasady o godności robotnika."
+    ],
+    [
+     [
+      "section",
+      "Mt 6,25–34 → w. 10,9–10"
+     ],
+     "Mt",
+     6,
+     25,
+     6,
+     34,
+     "Mt 6,25–34",
+     "compare",
+     "Nie troszczcie się o swoje życie, co będziecie jeść, ani o ciało, w co się przyodziejecie. Zakaz zapasu z 10,9–10 jest zastosowaniem tej samej zasady do jednego posłania; w obu miejscach chodzi o pokarm i odzienie."
+    ],
+    [
+     [
+      "section",
+      "Łk 10,5–12 → w. 10,11–15"
+     ],
+     "Łk",
+     10,
+     5,
+     10,
+     12,
+     "Łk 10,5–12",
+     "parallel",
+     "Łukasz ma tę samą instrukcję w mowie do siedemdziesięciu dwóch, z podaną treścią pozdrowienia — pokój temu domowi — i z zakazem przechodzenia z domu do domu. Mateusz nie ma treści pozdrowienia, a zakaz przenoszenia się podaje jako nakaz pozostania."
+    ],
+    [
+     [
+      "section",
+      "Mt 10,40–42 → w. 10,11–15"
+     ],
+     "Mt",
+     10,
+     40,
+     10,
+     42,
+     "Mt 10,40–42",
+     "elaboration",
+     "Kto was przyjmuje, mnie przyjmuje, a kto mnie przyjmuje, przyjmuje tego, który mnie posłał. Zdanie to jest dokładną formułą prawną wysłannika z pełnomocnictwem i rozstrzyga o wadze nieprzyjęcia z 10,14."
+    ],
+    [
+     [
+      "section",
+      "Ne 5,13 → w. 10,11–15"
+     ],
+     "Ne",
+     5,
+     13,
+     5,
+     13,
+     "Ne 5,13",
+     "background",
+     "Otrząsnąłem zanadrze i powiedziałem: tak niech Bóg otrząśnie każdego, kto nie wypełni tego słowa. Gest otrząśnięcia jest w Piśmie oświadczeniem o zakończeniu sprawy, nie przeklęciem."
+    ],
+    [
+     [
+      "section",
+      "Dz 13,50–51 → w. 10,11–15"
+     ],
+     "Dz",
+     13,
+     50,
+     13,
+     51,
+     "Dz 13,50–51",
+     "elaboration",
+     "Strząsnęli na nich proch ze swoich nóg i przyszli do Ikonium. Paweł i Barnaba wykonują nakaz z Mt 10,14 dosłownie, w Antiochii Pizydyjskiej."
+    ],
+    [
+     [
+      "section",
+      "Rdz 19,23–29 → w. 10,11–15"
+     ],
+     "Rdz",
+     19,
+     23,
+     19,
+     29,
+     "Rdz 19,23–29",
+     "background",
+     "Pan spuścił na Sodomę i Gomorę deszcz siarki i ognia. Zniszczenie obu miast jest w Pismach stałym przykładem wyroku dokonanego i zawsze wymieniane razem."
+    ],
+    [
+     [
+      "section",
+      "Ez 16,48–50 → w. 10,11–15"
+     ],
+     "Ez",
+     16,
+     48,
+     16,
+     50,
+     "Ez 16,48–50",
+     "background",
+     "Oto wina Sodomy: pycha, przesyt chleba i beztroska, a ubogiemu i potrzebującemu ręki nie podała. Ezechiel nazywa winę Sodomy inaczej, niż zwykło się powtarzać — i właśnie to nazwanie czyni porównanie z Mt 10,15 porównaniem o nieprzyjęciu."
+    ],
+    [
+     [
+      "section",
+      "Iz 1,9–10 → w. 10,11–15"
+     ],
+     "Iz",
+     1,
+     9,
+     1,
+     10,
+     "Iz 1,9–10",
+     "background",
+     "Gdyby Pan nie zostawił nam resztki, bylibyśmy jak Sodoma; słuchajcie słowa Pańskiego, zwierzchnicy Sodomy. Izajasz nazywa tak Jerozolimę — co pokazuje, że porównanie miasta izraelskiego z Sodomą było w prorockiej mowie gotowe."
+    ],
+    [
+     [
+      "section",
+      "Mt 11,20–24 → w. 10,11–15"
+     ],
+     "Mt",
+     11,
+     20,
+     11,
+     24,
+     "Mt 11,20–24",
+     "elaboration",
+     "Znośniej będzie Tyrowi i Sydonowi w dniu sądu niż wam; znośniej ziemi Sodomy niż tobie, Kafarnaum. Dwa z trzech u Mateusza wystąpień przymiotnika ἀνεκτότερον są tam, i wszystkie trzy porównują miasto izraelskie z pogańskim."
+    ],
+    [
+     [
+      "section",
+      "Mt 25,31–40 → w. 10,11–15"
+     ],
+     "Mt",
+     25,
+     31,
+     25,
+     40,
+     "Mt 25,31–40",
+     "compare",
+     "Przyjąłem gościa, nakarmiono mnie, odwiedzono mnie w chorobie — a cokolwiek uczyniliście jednemu z tych braci moich najmniejszych, mnie uczyniliście. Mowa o sądzie mierzy wyrok przyjęciem posłanych, czyli tą samą zasadą, którą 10,14 stawia w trybie przeciwnym."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Lb",
+     27,
+     15,
+     27,
+     17,
+     "Lb 27,15–17",
+     "background",
+     "Mojżesz prosi o człowieka nad zgromadzeniem, aby zgromadzenie Pańskie nie było jak owce niemające pasterza. Pierwsze w Pismach użycie formuły i rozstrzygające dla jej sensu: brak pasterza oznacza brak wodza, a prośba dotyczy następcy."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Ez",
+     34,
+     2,
+     34,
+     16,
+     "Ez 34,2–16",
+     "typology",
+     "Pasterze paśli siebie, a nie owce: nie umocnili słabej, nie szukali zagubionej — więc Bóg odbierze im trzodę i sam będzie jej pasterzem. Najpełniejsze rozwinięcie formuły w oskarżenie zwierzchników i w zapowiedź, że pasterzem będzie Bóg; stąd u Mateusza owce zgubione z domu Izraela w 10,6."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Łk",
+     10,
+     1,
+     10,
+     2,
+     "Łk 10,1–2",
+     "parallel",
+     "U Łukasza słowa o żniwie i robotnikach stoją w mowie do siedemdziesięciu dwóch, nie przy Dwunastu, i są wstępem do drugiego posłania. Mateusz nie ma tego drugiego posłania wcale i wstawia te słowa przed wybór Dwunastu."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Mk",
+     3,
+     13,
+     3,
+     19,
+     "Mk 3,13–19",
+     "parallel",
+     "Marek ma ustanowienie Dwunastu jako osobne zdarzenie: wychodzi na górę, przywołuje, których chciał, i ustanawia dwunastu, żeby z nim byli i żeby ich posyłał. Mateusz nie ma ani góry, ani ustanowienia — grono pojawia się u niego z rodzajnikiem, jakby było znane."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Mt",
+     19,
+     27,
+     19,
+     28,
+     "Mt 19,27–28",
+     "elaboration",
+     "Usiądziecie na dwunastu tronach, sądząc dwanaście plemion Izraela. Zdanie to rozstrzyga o sensie liczby dwanaście u Mateusza: nie jest liczbą organizacyjną, lecz odniesieniem do całości ludu."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Mt",
+     28,
+     18,
+     28,
+     20,
+     "Mt 28,18–20",
+     "elaboration",
+     "Dana mi jest wszelka władza na niebie i na ziemi; idąc więc, nauczajcie wszystkie narody. Ostatnie ogniwo łańcucha ἐξουσία u Mateusza i zarazem nakaz o zasięgu przeciwnym niż zakaz z 10,5."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Ap",
+     21,
+     12,
+     21,
+     14,
+     "Ap 21,12–14",
+     "compare",
+     "Mur miasta ma dwanaście fundamentów, a na nich dwanaście imion dwunastu apostołów Baranka, i dwanaście bram z imionami dwunastu plemion Izraela. Najpełniejsze w Nowym Testamencie połączenie obu dwunastek, do którego Mateuszowa liczba przygotowuje."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Mt",
+     15,
+     21,
+     15,
+     28,
+     "Mt 15,21–28",
+     "parallel",
+     "Jestem posłany tylko do owiec zgubionych domu Izraela — mówi Jezus kobiecie kananejskiej, a zaraz potem spełnia jej prośbę. Jedyne poza 10,6 miejsce z tym zwrotem i jedyne, w którym zakaz zostaje w praktyce przekroczony."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Mt",
+     4,
+     17,
+     4,
+     17,
+     "Mt 4,17",
+     "parallel",
+     "Od tego czasu zaczął Jezus głosić i mówić: nawracajcie się, bo przybliżyło się królestwo niebios. Treść głoszenia posłanych jest u Mateusza powtórzeniem co do słowa i bez żadnego dodatku."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "2 Krl",
+     5,
+     15,
+     5,
+     16,
+     "2 Krl 5,15–16",
+     "typology",
+     "Elizeusz odmawia przyjęcia daru od uzdrowionego Naamana: jak żyje Pan, nie wezmę. Najbliższa figura zasady darmo wzięliście, darmo dawajcie — i to w scenie uzdrowienia z trądu."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Dz",
+     8,
+     18,
+     8,
+     20,
+     "Dz 8,18–20",
+     "elaboration",
+     "Szymon chce kupić władzę udzielania Ducha i słyszy: niech twoje pieniądze przepadną z tobą. Scena ta dała nazwę świętokupstwu, a prawo kościelne oparło zakaz na zdaniu z Mt 10,8."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "1 Kor",
+     9,
+     4,
+     9,
+     18,
+     "1 Kor 9,4–18",
+     "elaboration",
+     "Tak też Pan postanowił, aby ci, którzy głoszą Ewangelię, z Ewangelii żyli — a jednak nie korzystałem z tego prawa. Paweł powołuje się na zasadę z Mt 10,10 jako na nakaz Pański i w tym samym miejscu oświadcza, że z niej nie korzysta."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Ez",
+     16,
+     48,
+     16,
+     50,
+     "Ez 16,48–50",
+     "background",
+     "Oto wina Sodomy: pycha, przesyt chleba i beztroska, a ubogiemu i potrzebującemu ręki nie podała. Ezechiel nazywa winę Sodomy inaczej, niż zwykło się powtarzać — i właśnie to nazwanie czyni porównanie z Mt 10,15 porównaniem o nieprzyjęciu."
+    ],
+    [
+     [
+      "pericope"
+     ],
+     "Mt",
+     11,
+     20,
+     11,
+     24,
+     "Mt 11,20–24",
+     "elaboration",
+     "Znośniej będzie Tyrowi i Sydonowi w dniu sądu niż wam; znośniej ziemi Sodomy niż tobie, Kafarnaum. Dwa z trzech u Mateusza wystąpień przymiotnika ἀνεκτότερον są tam, i wszystkie trzy porównują miasto izraelskie z pogańskim."
+    ]
+   ],
+   "revision_note": "2026-11-30: perykopa dwudziesta bazy Mateusza (Mt 9,35 – 10,15), żniwo, wybór Dwunastu i pierwsza część mowy misyjnej; druga perykopa przechodząca przez granicę rozdziału. Sekcja I w sześciu blokach i czterdziestu dwóch jednostkach analizy. Delimitacja idzie za zmianą rejestru w 10,16, gdzie instrukcja na jedno posłanie przechodzi w zapowiedź prześladowań. Oś pierwsza: sumarium z 9,35 powtarza niemal co do słowa 4,23 i domyka pięć rozdziałów, a ta sama formuła o uzdrawianiu wszelkiej choroby i słabości wraca w 10,1 przy przekazaniu władzy Dwunastu — trzecie powtórzenie, już w trybie rozkazującym, stoi w 10,8. Oś druga: ἀπόστολος pada u Mateusza jeden raz, w nagłówku listy imion, a zasadę apostolstwa podaje on nie przez tytuł, lecz przez formułę prawną wysłannika (10,40). Oś trzecia: dwa zdania o pieniądzach w odległości dwóch wierszy — darmo dawajcie (10,8) i godny robotnik pożywienia (10,10) — na których oparło się prawo o świętokupstwie. Oś czwarta: zakaz z 10,5–6 wobec nakazu z 28,19, nieuzgodniony przez Mateusza i omówiony jako porządek czasowy, z przytoczeniem rozstrzygnięcia Tomasza (ST III, q. 42, a. 1). Pięćdziesiąt trzy odniesienia biblijne, pięć głosów kateny (Chryzostom dwukrotnie, Hieronim, Hilary, Augustyn), jedenaście not aparatu, piętnaście cytacji, trzydzieści sześć nowych leksemów, osiem terminów semickich, dwanaście nowych motywów, trzy nowe dzieła. Liczby wystąpień policzone po numerach Stronga w db.sqlite; trzy z nich poprawiono wobec pierwszego zapisu. Status w_opracowaniu; loci patrystyczne, sigla qumrańskie, sigla Diogenesa Laertiosa, kanon chalcedoński i sigla liturgiczne wymagają weryfikacji przy źródłach."
+  }
+ ]
+}
